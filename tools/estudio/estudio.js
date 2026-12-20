@@ -247,7 +247,7 @@ function normalizarChefe(i) {
 function incursaoEmBranco() {
   return {
     id: "", nome: "", organizacao: "", tamanho: "Média", tier: null,
-    lore_inicial: "", lore_final: "", recompensa_mes: 10, pontos_conclusao: 10, imagem_capa: null,
+    lore_inicial: "", lore_final: "", recompensa_mes: 10, imagem_capa: null, imagem_epilogo: null,
     objetivo: {id: "OBJ", nome: "", tipo: "Combate", descricao: "", monstros: []},
   };
 }
@@ -462,8 +462,8 @@ function mostrarDungeon() {
   $("dLore").value = texto(i.lore_inicial);
   $("dLoreFinal").value = texto(i.lore_final);
   $("dRecompensa").value = i.recompensa_mes ?? "";
-  $("dPontos").value = i.pontos_conclusao ?? "";
   $("dCapa").value = texto(i.imagem_capa);
+  $("dImgEpilogo").value = texto(i.imagem_epilogo);
   atualizarDungeon();
 }
 function contar(alvo, quantos, aviso, teto) {
@@ -528,10 +528,10 @@ function previaDungeon() {
   caixa.append(no("h3", "", titulo));
   caixa.append(no("p", corpo ? "" : "vazio-previa", corpo || "Escreva o texto à esquerda."));
   if (campos.children.length) caixa.append(campos);
-  const capa = texto(i.imagem_capa).trim();
-  if (abaPrevia !== "epilogo" && /^https?:\/\//.test(capa)) {
+  const capa = texto(abaPrevia === "epilogo" ? i.imagem_epilogo : i.imagem_capa).trim();
+  if (/^https?:\/\//.test(capa)) {
     const img = document.createElement("img");
-    img.src = capa; img.alt = "Capa da dungeon"; img.className = "capa";
+    img.src = capa; img.alt = abaPrevia === "epilogo" ? "Imagem do epílogo" : "Capa da dungeon"; img.className = "capa";
     img.addEventListener("error", () => { img.replaceWith(no("p", "legenda", "A imagem não abriu. Confira o endereço.")); });
     caixa.append(img);
   }
@@ -551,8 +551,8 @@ campoDaDungeon("dTamanho", (i, v) => { i.tamanho = v; }, "change");
 campoDaDungeon("dLore", (i, v) => { i.lore_inicial = v; });
 campoDaDungeon("dLoreFinal", (i, v) => { i.lore_final = v; });
 campoDaDungeon("dRecompensa", i => { i.recompensa_mes = numero("dRecompensa"); });
-campoDaDungeon("dPontos", i => { i.pontos_conclusao = numero("dPontos"); });
 campoDaDungeon("dCapa", (i, v) => { i.imagem_capa = v.trim() || null; });
+campoDaDungeon("dImgEpilogo", (i, v) => { i.imagem_epilogo = v.trim() || null; });
 document.querySelectorAll("[data-previa]").forEach(b => b.addEventListener("click", () => {
   abaPrevia = b.dataset.previa; previaDungeon();
 }));
@@ -1108,6 +1108,9 @@ function arquivo() {
   const i = copiar(inc());
   if (!texto(i.lore_final).trim()) delete i.lore_final;
   if (!texto(i.imagem_capa).trim()) delete i.imagem_capa;
+  if (!texto(i.imagem_epilogo).trim()) delete i.imagem_epilogo;
+  // A pontuação da Organização não é mais escolha do autor: o bot decide.
+  delete i.pontos_conclusao;
   return {
     formato: C.formato.nome, versao: C.formato.versao,
     organizacao: texto(i.organizacao), incursao: i, salas: [],
@@ -1160,7 +1163,7 @@ function mostrarRevisao() {
   linhaDoResumo("Simulação do chefe", !m ? "ainda não simulado"
     : m.assinatura !== assinatura() ? `desatualizada (${pct(medida?.taxa)} antes da última mudança)`
     : `${pct(medida?.taxa)} de vitórias com 5 jogadores · ${medida?.rotulo || ""}`, "Chefe");
-  linhaDoResumo("Recompensa", `${i.recompensa_mes ?? 0} MEs por pessoa · ${i.pontos_conclusao ?? 10} pontos para a Organização`);
+  linhaDoResumo("Recompensa", `${i.recompensa_mes ?? 0} MEs por pessoa`);
   linhaDoResumo("Textos", `abertura com ${texto(i.lore_inicial).length} caracteres · ${texto(i.lore_final).trim() ? `epílogo com ${texto(i.lore_final).length}` : "sem epílogo"}`, "Dungeon");
   mostrarMudancas();
   $("btBaixar").textContent = "↓ Baixar arquivo";
@@ -1177,8 +1180,8 @@ const CAMPOS_DA_REVISAO = [
   ["Nome", i => i.nome, "curto"], ["Organização", i => i.organizacao, "curto"],
   ["Tier", i => i.tier, "curto"], ["Tamanho", i => i.tamanho, "curto"],
   ["Lore de abertura", i => i.lore_inicial, "longo"], ["Epílogo", i => i.lore_final, "longo"],
-  ["Recompensa (MEs)", i => i.recompensa_mes, "curto"], ["Pontos", i => i.pontos_conclusao, "curto"],
-  ["Imagem de capa", i => i.imagem_capa, "curto"],
+  ["Recompensa (MEs)", i => i.recompensa_mes, "curto"],
+  ["Imagem de capa", i => i.imagem_capa, "curto"], ["Imagem do epílogo", i => i.imagem_epilogo, "curto"],
   ["Nome da sala do chefe", i => i.objetivo?.nome, "curto"],
   ["Texto da sala do chefe", i => i.objetivo?.descricao, "longo"],
   ["Criaturas do chefe", i => bandoEmTexto(i.objetivo?.monstros), "curto"],
@@ -1324,12 +1327,33 @@ function previaSala(caixa, s) {
     if (!Object.keys(porTier).length && (s.monstros || []).length) campos.append(campoDiscord("Criaturas", bandoEmTexto(s.monstros), false));
   } else {
     if (s.dificuldade) campos.append(campoDiscord("Dificuldade", s.dificuldade));
-    if (s.cd != null) campos.append(campoDiscord("CD (tier 1)", s.cd));
-    if (s.alvo_progresso != null) campos.append(campoDiscord("Sucessos", s.alvo_progresso));
+    const cond = condicaoDaSala(s);
+    if (cond) campos.append(campoDiscord(cond.rotulo, nomeDaCondicao(cond.lista, s[cond.campo])));
     if ((s.pericias || []).length) campos.append(campoDiscord("Perícias", s.pericias.join(", "), false));
   }
-  if (s.recompensa) campos.append(campoDiscord("Recompensa", s.recompensa, false));
+  if (s.recompensa && !condicaoDaSala(s)) campos.append(campoDiscord("Recompensa", s.recompensa, false));
   if (campos.children.length) caixa.append(campos);
+}
+/* Evento escolhe o buff que dá; Armadilha, o debuff que deixa. Vazio é o
+   sorteio do bot. Os outros tipos não escolhem condição. */
+function condicaoDaSala(s) {
+  if (s.tipo === "Evento") return {campo: "buff", rotulo: "Buff ao vencer", lista: C.buffs};
+  if (s.tipo === "Armadilha") return {campo: "debuff", rotulo: "Debuff ao falhar", lista: C.debuffs_de_armadilha};
+  return null;
+}
+function nomeDaCondicao(lista, id) {
+  return (lista.find(c => c[0] === id) || [null, "Aleatório"])[1];
+}
+/* A sala que sai para o arquivo: sem o que o bot decide sozinho. A CD sai
+   da dificuldade, os sucessos são os do bot, os pontos também. */
+function salaParaArquivo(s) {
+  const c = copiar(s);
+  delete c.cd; delete c.alvo_progresso; delete c.pontos_organizacao;
+  if (c.tipo !== "Evento") delete c.buff;
+  if (c.tipo !== "Armadilha") delete c.debuff;
+  if (condicaoDaSala(c)) delete c.recompensa;
+  ["buff", "debuff", "recompensa"].forEach(k => { if (!c[k]) delete c[k]; });
+  return c;
 }
 
 function mostrarEditorSala(s) {
@@ -1350,8 +1374,12 @@ function mostrarEditorSala(s) {
   $("sBlocoCombate").hidden = fam !== "combate";
   if (fam === "teste") {
     preencher($("sDif"), C.dificuldades.map(d => [d, d]), s.dificuldade || C.dificuldades[1]);
-    $("sCd").value = s.cd ?? "";
-    $("sAlvo").value = s.alvo_progresso ?? "";
+    const cond = condicaoDaSala(s);
+    $("sCampoCondicao").hidden = !cond;
+    if (cond) {
+      $("sRotuloCondicao").textContent = cond.rotulo;
+      preencher($("sCondicao"), [["", "Aleatório"], ...cond.lista.map(([id, nome, efeito]) => [id, `${nome} — ${efeito}`])], s[cond.campo] || "");
+    }
     const pericias = Array.isArray(s.pericias) ? s.pericias : [];
     fichas("sPericias", C.pericias, pericias, (pericia, ligar) => {
       const atual = new Set(pericias);
@@ -1364,8 +1392,8 @@ function mostrarEditorSala(s) {
     desenharAbasTier(s);
     tabelaDeCriaturas($("linhasSala"), linhasDoTier(s), () => gravarTier(s));
   }
+  $("sLinhaRecompensa").hidden = !!condicaoDaSala(s);
   $("sRecompensa").value = texto(s.recompensa);
-  $("sPontos").value = s.pontos_organizacao ?? "";
   atualizarEditorSala(s);
 }
 function atualizarEditorSala(s) {
@@ -1373,8 +1401,10 @@ function atualizarEditorSala(s) {
   contar("sNomeConta", texto(s.nome).length, L.aviso_titulo, L.titulo);
   contar("sDescConta", texto(s.descricao).length, L.aviso_descricao, L.descricao);
   const desconto = (C.tipos_de_sala.find(t => t.id === s.tipo) || {}).desconto_cd || 0;
-  $("sDicaCd").textContent = desconto && s.cd
-    ? `Na mesa: ${Math.max(1, s.cd - desconto)} (−${desconto}). O tier soma o ajuste dele.` : "O tier soma o ajuste dele.";
+  const cd = C.cd_da_dificuldade[s.dificuldade];
+  $("sDicaCd").textContent = !cd ? "" : desconto
+    ? `CD ${Math.max(1, cd - desconto)} no tier 1 (${cd} − ${desconto} da Armadilha). O tier soma o ajuste dele.`
+    : `CD ${cd} no tier 1. O tier soma o ajuste dele.`;
   if (familiaDe(s.tipo) === "combate") {
     const bando = (s.monstros_por_tier || {})[String(tierSala)] || [];
     const [frase, ruim] = recadoDoBando(bando, `Sem bando no tier ${tierSala}.`);
@@ -1436,16 +1466,17 @@ function gravarTier(s) {
 function trocarTipoSala(s, tipo) {
   s.tipo = tipo;
   if (familiaDe(tipo) === "combate") {
-    s.dificuldade = null; s.cd = null; s.alvo_progresso = null; s.pericias = [];
+    s.dificuldade = null; s.pericias = [];
     if (!objeto(s.monstros_por_tier)) s.monstros_por_tier = {};
     tierSala = tierInicial(s);
   } else {
     delete s.monstros; delete s.monstros_por_tier; delete s.monstros_por_tema;
     s.dificuldade ||= C.dificuldades[1];
-    if (s.cd == null) s.cd = 13;
-    if (s.alvo_progresso == null) s.alvo_progresso = 3;
     if (!Array.isArray(s.pericias)) s.pericias = [];
   }
+  delete s.cd; delete s.alvo_progresso;
+  if (tipo !== "Evento") delete s.buff;
+  if (tipo !== "Armadilha") delete s.debuff;
   linhasCache.clear();
 }
 function campoDaSala(id, aplicar, evento = "input") {
@@ -1460,10 +1491,8 @@ function campoDaSala(id, aplicar, evento = "input") {
 campoDaSala("sNome", (s, v) => { s.nome = v; listarSalas(); });
 campoDaSala("sDesc", (s, v) => { s.descricao = v; });
 campoDaSala("sDif", (s, v) => { s.dificuldade = v; }, "change");
-campoDaSala("sCd", s => { s.cd = numero("sCd"); });
-campoDaSala("sAlvo", s => { s.alvo_progresso = numero("sAlvo"); });
+campoDaSala("sCondicao", (s, v) => { const cond = condicaoDaSala(s); if (cond) s[cond.campo] = v || null; }, "change");
 campoDaSala("sRecompensa", (s, v) => { s.recompensa = v.trim() || null; });
-campoDaSala("sPontos", s => { s.pontos_organizacao = numero("sPontos") ?? 0; });
 $("sTipo").addEventListener("change", () => {
   const s = salaAtual();
   if (!s) return;
@@ -1518,8 +1547,7 @@ $("btSimularSala").addEventListener("click", async () => {
 function novaSala() {
   const s = {
     id: novoIdDeSala(orgSalas), nome: "", tipo: C.sala_nova.teste, descricao: "", temas: [],
-    dificuldade: C.dificuldades[1], cd: 13, alvo_progresso: 3, pericias: [],
-    recompensa: null, pontos_organizacao: 2,
+    dificuldade: C.dificuldades[1], pericias: [], recompensa: null,
   };
   locais(orgSalas).push(s);
   salvarSalas();
@@ -1528,7 +1556,7 @@ function novaSala() {
 function copiarSalaDoBot() {
   const original = salasDoBot(orgSalas).find(s => s.id === salaAberta?.id);
   if (!original) return;
-  const s = copiar(original);
+  const s = salaParaArquivo(original);
   s.id = novoIdDeSala(orgSalas);
   s.nome = `${texto(original.nome)} (cópia)`;
   locais(orgSalas).push(s);
@@ -1550,7 +1578,7 @@ function apagarSala() {
    qualquer dungeon que conte com elas — sem elas no bot, a dungeon que
    depende delas é recusada. */
 function pacoteDeSalas(org) {
-  return {formato: C.formato.nome, versao: C.formato.versao, organizacao: org, salas: copiar(locais(org))};
+  return {formato: C.formato.nome, versao: C.formato.versao, organizacao: org, salas: locais(org).map(salaParaArquivo)};
 }
 function nomeArquivoSalas(org) { return `salas_${slug(org)}.json`; }
 function agendarConferenciaSalas() {

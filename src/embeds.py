@@ -254,11 +254,20 @@ def lore_abertura(incursao: Incursao, quantos: int) -> discord.Embed:
 
 def lore_fecho(incursao: Incursao) -> discord.Embed:
     """O epílogo, quando o grupo cumpre o objetivo."""
-    return discord.Embed(
+    e = discord.Embed(
         title=f"📖 {titulo_da_incursao(incursao)} — epílogo",
         description=incursao.lore_final,
         color=COR_SUCESSO,
     )
+    return _com_imagem(e, incursao.imagem_epilogo)
+
+
+def _com_imagem(e: discord.Embed, url: Optional[str]) -> discord.Embed:
+    """Põe a imagem no cartão quando ela é uma URL que o Discord carrega."""
+    url = url_de_imagem(url)
+    if url:
+        e.set_image(url=url)
+    return e
 
 
 def votacao(
@@ -1359,6 +1368,7 @@ def run_fracassada(
         ),
         color=COR_FALHA,
     )
+    _com_imagem(e, config.IMAGEM_FALHA)
     campo_caminho(e, caminho)
     campo_ouro(e, ouro)
     # A incursao paga de uma vez, no fecho, e so quando e concluida. Dizer
@@ -1420,6 +1430,7 @@ def run_desistida(
         ),
         color=COR_FALHA,
     )
+    _com_imagem(e, config.IMAGEM_FUGA)
     campo_caminho(e, caminho)
     campo_ouro(e, ouro)
     _campo_pontos(e, lancamentos or [], total_org, incursao.organizacao)

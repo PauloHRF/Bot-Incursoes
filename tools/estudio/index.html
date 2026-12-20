@@ -89,8 +89,8 @@
             </div>
             <div class="form-linha tres">
               <div class="campo"><label for="dRecompensa">Recompensa <span class="legenda">(MEs por pessoa)</span></label><input id="dRecompensa" type="number" min="0" step="1"></div>
-              <div class="campo"><label for="dPontos">Pontos para a Organização</label><input id="dPontos" type="number" min="0" step="1"></div>
               <div class="campo"><label for="dCapa">Imagem de capa <span class="legenda">(URL, opcional)</span></label><input id="dCapa" type="url" spellcheck="false"></div>
+              <div class="campo"><label for="dImgEpilogo">Imagem do epílogo <span class="legenda">(URL, opcional)</span></label><input id="dImgEpilogo" type="url" spellcheck="false"></div>
             </div>
           </div>
           <aside class="previa-coluna" aria-label="Prévia no Discord">
@@ -252,9 +252,8 @@
             <fieldset id="sBlocoTeste" class="bloco">
               <legend>Teste</legend>
               <div class="form-linha tres">
-                <div class="campo"><label for="sDif">Dificuldade</label><select id="sDif"></select></div>
-                <div class="campo"><label for="sCd">CD <span class="legenda">(no tier 1)</span></label><input id="sCd" type="number" min="1" max="40" step="1"><p class="legenda" id="sDicaCd"></p></div>
-                <div class="campo"><label for="sAlvo">Sucessos necessários</label><input id="sAlvo" type="number" min="1" max="99" step="1"></div>
+                <div class="campo"><label for="sDif">Dificuldade</label><select id="sDif"></select><p class="legenda" id="sDicaCd"></p></div>
+                <div class="campo" id="sCampoCondicao"><label for="sCondicao" id="sRotuloCondicao">Buff</label><select id="sCondicao"></select></div>
               </div>
               <div class="campo"><span class="rotulo">Perícias aceitas</span><div id="sPericias" class="fichas" role="group" aria-label="Perícias da sala"></div></div>
             </fieldset>
@@ -277,9 +276,8 @@
               </div>
             </fieldset>
 
-            <div class="form-linha tres">
+            <div class="form-linha tres" id="sLinhaRecompensa">
               <div class="campo"><label for="sRecompensa">Recompensa <span class="legenda">(texto do cartão, opcional)</span></label><input id="sRecompensa" type="text"></div>
-              <div class="campo"><label for="sPontos">Pontos para a Organização</label><input id="sPontos" type="number" min="0" max="99" step="1"></div>
             </div>
             <div class="linha fim"><button id="btApagarSala" class="botao discreto pequena perigo" type="button">Apagar esta sala</button></div>
           </div>

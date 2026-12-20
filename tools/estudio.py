@@ -52,7 +52,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from src import bestiario, incursoes as I, pacotes  # noqa: E402
 from src.rules import ATRIBUTOS, PERICIAS, TIER_MAXIMO, nivel_maximo_do_tier  # noqa: E402
-from src import classes, config  # noqa: E402
+from src import classes, condicoes, config  # noqa: E402
 from tools.simulacao import regua  # noqa: E402
 from tools.simulacao.estatisticas import mesa_azarada  # noqa: E402
 import validar_conteudo as V  # noqa: E402
@@ -159,6 +159,11 @@ FAMILIA_DO_TIPO = {
 # tipo da lista: ele é o de folha em branco — passar dá prêmio, falhar cobra —
 # enquanto Armadilha e Tesouro já trazem uma intenção junto.
 SALA_NOVA = {"teste": "Evento", "combate": "Combate"}
+
+
+def _condicao(cid: str) -> list[str]:
+    c = condicoes.POR_ID[cid]
+    return [c.id, c.nome, c.texto]
 
 
 def _tipos_de_sala() -> list[dict[str, Any]]:
@@ -280,6 +285,11 @@ def conteudo() -> dict[str, Any]:
         "sala_nova": dict(SALA_NOVA),
         "organizacoes": list(I.ORGANIZACOES),
         "dificuldades": list(I.DIFICULDADES),
+        "cd_da_dificuldade": dict(I.CD_DA_DIFICULDADE),
+        # O que o Evento vencido dá e a Armadilha perdida deixa, quando a sala
+        # escolhe em vez de sortear: [id, nome, efeito].
+        "buffs": [_condicao(c) for c in condicoes.BUFFS],
+        "debuffs_de_armadilha": [_condicao(c) for c in condicoes.DEBUFFS_DE_ARMADILHA],
         "pericias": list(PERICIAS),
         "atributos": list(ATRIBUTOS),
         "classes": sorted(classes.CLASSES),
