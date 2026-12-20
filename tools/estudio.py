@@ -161,6 +161,27 @@ FAMILIA_DO_TIPO = {
 SALA_NOVA = {"teste": "Evento", "combate": "Combate"}
 
 
+def _no_catalogo(c: dict[str, Any]) -> list[Any]:
+    meta = c.get("meta") or {}
+    hab = c.get("habilidade") or {}
+    efeitos = [hab] + [g.get("efeito") or {} for g in c.get("golpes") or []]
+    marcas = []
+    if hab.get("nome"):
+        marcas.append("habilidade")
+    if any(e.get("atordoa") for e in efeitos):
+        marcas.append("atordoa")
+    if any(e.get("debuff") for e in efeitos):
+        marcas.append("condicao")
+    if int(hab.get("alvos") or 1) > 1:
+        marcas.append("area")
+    if c.get("matilha"):
+        marcas.append("matilha")
+    if c.get("regeneracao"):
+        marcas.append("regeneracao")
+    return [c["nome"], str(c.get("cr")), meta.get("tipo") or "", meta.get("funcao") or [],
+            bestiario.ambientes_de(c), marcas]
+
+
 def _condicao(cid: str) -> list[str]:
     c = condicoes.POR_ID[cid]
     return [c.id, c.nome, c.texto]
@@ -216,6 +237,13 @@ def _faixas_de_combate() -> dict[str, list[float]]:
     import sugestor
 
     return {nome: list(faixa) for nome, faixa in sugestor.FAIXAS_DE_VITORIA.items()}
+
+
+def _formatos() -> dict[str, str]:
+    """Os formatos do gerador, com o nome que a página mostra."""
+    import sugestor
+
+    return dict(sugestor.FORMATOS)
 
 
 def _python_do_bot() -> Path | None:
@@ -334,6 +362,10 @@ def conteudo() -> dict[str, Any]:
         "criaturas": sorted(
             c["nome"] for c in bestiario.carregar() if c.get("nome")
         ),
+        # A lista do seletor: [nome, CR, tipo, funções, ambientes, marcas].
+        # As marcas são o que a criatura faz além do golpe, para filtrar.
+        "catalogo": [_no_catalogo(c) for c in bestiario.carregar() if c.get("nome")],
+        "formatos": _formatos(),
         "dificuldades_de_combate": _faixas_de_combate(),
         # Como cada faixa se escreve: a régua do resultado usa os nomes dela.
         "rotulos_de_combate": dict(regua.ROTULOS),
@@ -894,27 +926,98 @@ def ajustar(payload: dict[str, Any]) -> dict[str, Any]:
 
 
 def sugerir(payload: dict[str, Any]) -> dict[str, Any]:
-    """Procura um bando que caia na faixa daquela dificuldade.
+    """O gerador: procura bandos de um formato que caiam na faixa pedida.
 
     A dificuldade aqui não é um rótulo que o estúdio escreve: é uma faixa de
-    taxa de vitória que ele PROCURA, simulando. O número que volta é o que ele
-    mediu, e `na_faixa` diz se caiu dentro — inclusive quando não caiu.
+    taxa de vitória que ele PROCURA, simulando. As criaturas candidatas são as
+    que a lista da página deixou (`nomes`); sem lista, o bestiário inteiro. As
+    escolhidas são confirmadas com a MESMA medida do botão Simular, para o
+    número da sugestão valer igual ao que o autor lê depois.
     """
     if falta := _falta_para_simular():
         return {"erro": falta}
+    import simular_combate as sc
     import sugestor
 
-    return sugestor.sugerir(
-        tier=_inteiro(payload.get("tier"), 2, 1, TIER_MAXIMO),
-        ambiente=(payload.get("ambiente") or None),
-        tipo=(payload.get("tipo") or None),
-        dificuldade=str(payload.get("dificuldade") or "media"),
-        classe=str(payload.get("classe") or "") or None,
-        nivel=payload.get("nivel") if isinstance(payload.get("nivel"), int) else None,
-        # Cada sugestão custa uma busca inteira, e a página espera por ela.
-        quantas=_inteiro(payload.get("quantas"), 2, 1, 4),
-        semente=payload.get("semente") if isinstance(payload.get("semente"), int) else None,
-    )
+    tier = _inteiro(payload.get("tier"), 2, 1, TIER_MAXIMO)
+    dificuldade = str(payload.get("dificuldade") or "media")
+    if dificuldade not in regua.FAIXAS_DE_VITORIA:
+        return {"erro": f"faixa '{dificuldade}' não existe. Use {', '.join(regua.FAIXAS_DE_VITORIA)}."}
+    formato = str(payload.get("formato") or "qualquer")
+    if formato not in sugestor.FORMATOS:
+        return {"erro": f"formato '{formato}' não existe. Use {', '.join(sugestor.FORMATOS)}."}
+    quantas = _inteiro(payload.get("quantas"), 2, 1, 4)
+    faixa = regua.FAIXAS_DE_VITORIA[dificuldade]
+    nivel = min(10, tier * 2)
+
+    todas = bestiario.carregar()
+    nomes = payload.get("nomes")
+    if isinstance(nomes, list):
+        pedidos = {str(n) for n in nomes}
+        todas = [c for c in todas if c.get("nome") in pedidos]
+    lo, hi = sugestor.janela_do_formato(tier, dificuldade, formato)
+    na_janela = [c for c in todas if lo <= bestiario.cr_de(c) <= hi]
+    # A janela do tier só corta quando sobra o que buscar: se a lista da
+    # página já foi filtrada para outro CR, vale o que o autor pediu.
+    achadas = na_janela if len(na_janela) >= 3 else todas
+    if not achadas:
+        return {"erro": "nenhuma criatura passa nos filtros da lista. Afrouxe algum filtro."}
+
+    semente = payload.get("semente")
+    if not isinstance(semente, int):
+        semente = random.randrange(1, 10**8)
+    sorteio = random.Random(f"{semente}:candidatas")
+    pedido = _pedido(payload)
+    aviso = _registrar(pedido)
+    medicoes = [0]
+
+    def proxima():
+        medicoes[0] += 1
+        return aviso.fase(f"busca, medição {medicoes[0]}") if aviso else None
+
+    sugestor.aviso_da_busca = proxima
+    try:
+        if formato == "qualquer":
+            buscadas, _ = sugestor.procurar_composicoes(
+                achadas, faixa, None, nivel, semente, sorteio, quantas)
+        else:
+            buscadas = sugestor.procurar_no_formato(
+                achadas, formato, faixa, None, nivel, semente, sorteio, quantas)
+        sugestor.aviso_da_busca = None
+        args = SimpleNamespace(classe=None, nivel=nivel, tier=tier, coletar_detalhes=False,
+                               repeticoes=_inteiro(payload.get("repeticoes"), REPETICOES_PADRAO,
+                                                   50, REPETICOES_MAXIMO))
+        sugestoes = []
+        for n, achada in enumerate(buscadas[:quantas], 1):
+            monstros = [m for p in achada["bando"] for m in sugestor._monstros(p["nome"], p["quantidade"])]
+            medidas = _medidas(sc, monstros, [TAMANHO_MINIMO], args, semente,
+                               aviso.fase(f"confirmando {n} de {min(quantas, len(buscadas))}") if aviso else None)
+            sugestoes.append({
+                "bando": achada["bando"],
+                "medida": {"tier": tier, "semente": semente, "repeticoes": args.repeticoes,
+                           "medidas": medidas},
+            })
+    except Cancelado:
+        return {"cancelado": True}
+    finally:
+        sugestor.aviso_da_busca = None
+        _encerrar(pedido)
+    meio = sum(faixa) / 2
+    sugestoes.sort(key=lambda x: (x["medida"]["medidas"][0].get("dificuldade") != dificuldade,
+                                  abs(x["medida"]["medidas"][0]["taxa"] - meio)))
+    return {
+        "tier": tier, "dificuldade": dificuldade, "formato": formato,
+        "rotulo": regua.ROTULOS[dificuldade], "candidatas": len(achadas),
+        "medicoes": medicoes[0], "sugestoes": sugestoes,
+    }
+
+
+def ficha(payload: dict[str, Any]) -> dict[str, Any]:
+    """A ficha de uma criatura do bestiário, como o bot a lê."""
+    c = bestiario.buscar(str(payload.get("nome") or ""))
+    if not c:
+        return {"erro": "essa criatura não está no bestiário."}
+    return {k: v for k, v in c.items() if k != "id"}
 
 
 ROTAS = {
@@ -923,6 +1026,7 @@ ROTAS = {
     "/api/pool": pool,
     "/api/simular": simular,
     "/api/sugerir": sugerir,
+    "/api/ficha": ficha,
     "/api/andamento": andamento,
     "/api/cancelar": cancelar,
     "/api/ajustar": ajustar,

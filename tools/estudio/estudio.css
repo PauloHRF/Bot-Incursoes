@@ -267,3 +267,36 @@ progress.falta::-moz-progress-bar {background:var(--bad)}
 .levar-para {display:flex; align-items:center; gap:6px; flex-wrap:wrap; margin-top:4px}
 .proposta {display:grid; gap:8px; border:1px solid var(--accent); border-radius:8px; padding:12px 14px; background:var(--tint); margin-top:12px}
 .proposta>p {font-size:12.5px; line-height:1.5}
+
+/* ---- bancada do bestiário ---- */
+.catalogo {margin-top:16px; border:1px solid var(--line); border-radius:10px; background:var(--paper); padding:12px 16px}
+.catalogo>summary {cursor:pointer; font-weight:650; font-size:14px}
+.catalogo-filtros {display:flex; flex-wrap:wrap; gap:8px 10px; align-items:end; margin:12px 0 6px}
+.catalogo-filtros .campo {min-width:110px; margin:0}
+.catalogo-filtros .campo.largo {flex:1 1 200px}
+.catalogo-corpo {display:grid; grid-template-columns:minmax(0,3fr) minmax(260px,2fr); gap:14px; align-items:start}
+@media (max-width:900px) {.catalogo-corpo {grid-template-columns:1fr}}
+.catalogo-lista {max-height:380px; overflow:auto; border:1px solid var(--line); border-radius:6px}
+.tabela-catalogo {width:100%; border-collapse:collapse; font-size:12.5px}
+.tabela-catalogo thead th {position:sticky; top:0; background:var(--soft); text-align:left; padding:4px 6px; border-bottom:1px solid var(--line)}
+.tabela-catalogo thead button {border:0; background:none; font:inherit; font-weight:650; font-size:11px; color:var(--muted); cursor:pointer; padding:0}
+.tabela-catalogo thead button[aria-sort] {color:var(--accent)}
+.tabela-catalogo td {padding:2px 6px; border-bottom:1px solid var(--line)}
+.tabela-catalogo td.n, .tabela-catalogo th.n {text-align:right; width:48px}
+.tabela-catalogo {table-layout:fixed}
+.tabela-catalogo th:first-child, .tabela-catalogo td:first-child {width:34px}
+.tabela-catalogo th:nth-child(3), .tabela-catalogo td:nth-child(3) {width:30%}
+.tabela-catalogo tr[aria-selected=true] td {background:var(--tint)}
+.tabela-catalogo .nome-criatura {border:0; background:none; font:inherit; color:var(--ink); text-align:left; cursor:pointer; padding:2px 0}
+.tabela-catalogo .nome-criatura:hover {color:var(--accent); text-decoration:underline}
+.tabela-catalogo .mais {width:22px; height:22px; min-height:0; padding:0; line-height:1}
+.ficha-criatura {border:1px solid var(--line); border-radius:6px; padding:10px 12px; font-size:12.5px; display:grid; gap:6px; max-height:380px; overflow:auto}
+.ficha-criatura h5 {margin:0; font-size:14px}
+.ficha-criatura .numeros {display:flex; gap:12px; flex-wrap:wrap}
+.ficha-criatura ul {margin:0; padding-left:18px}
+.gerador {border-top:1px solid var(--line); margin-top:12px; padding-top:10px; display:grid; gap:8px}
+.gerador h4 {margin:0; font-size:13px}
+.sugestao {display:grid; gap:6px; border:1px solid var(--line); border-radius:8px; padding:10px 12px}
+.sugestao.na-faixa {border-color:var(--accent); background:var(--tint)}
+.gerador .linha select {width:auto; min-width:150px}
+.sugestao .botao {justify-self:start}

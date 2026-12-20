@@ -125,7 +125,7 @@
             <fieldset class="bloco">
               <legend>Criaturas do chefe</legend>
               <table class="tabela-criaturas">
-                <thead><tr><th>criatura</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
+                <thead><tr><th>criatura</th><th class="n">CR</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
                 <tbody id="linhasChefe"></tbody>
               </table>
               <div class="linha"><button id="btCriatura" class="botao pequena" type="button">+ Criatura</button><span id="recadoChefe" class="legenda"></span></div>
@@ -263,7 +263,7 @@
               <p class="legenda" id="sTiersUsados"></p>
               <div id="abasTier" class="abas-tier" role="tablist" aria-label="Tier do bando"></div>
               <table class="tabela-criaturas">
-                <thead><tr><th>criatura</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
+                <thead><tr><th>criatura</th><th class="n">CR</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
                 <tbody id="linhasSala"></tbody>
               </table>
               <div class="linha"><button id="btCriaturaSala" class="botao pequena" type="button">+ Criatura</button><span id="recadoSala" class="legenda"></span></div>
@@ -298,6 +298,42 @@
   </div>
 
   <datalist id="listaCriaturas"></datalist>
+
+  <!-- A bancada do bestiário: lista com filtros, ficha e gerador. Uma só, que
+       muda de lugar para o bando que está aberto — o do chefe ou o da sala. -->
+  <details id="catalogo" class="catalogo" open hidden>
+    <summary>Bestiário <span class="legenda">(filtre, veja a ficha, adicione ou gere um bando)</span></summary>
+    <div class="catalogo-filtros">
+      <div class="campo largo"><label for="kBusca">Nome</label><input id="kBusca" type="search" placeholder="Buscar criatura" autocomplete="off"></div>
+      <div class="campo"><label for="kTipo">Tipo</label><select id="kTipo"></select></div>
+      <div class="campo"><label for="kCrMin">CR de</label><select id="kCrMin"></select></div>
+      <div class="campo"><label for="kCrMax">até</label><select id="kCrMax"></select></div>
+      <div class="campo"><label for="kFuncao">Papel</label><select id="kFuncao"></select></div>
+      <div class="campo"><label for="kAmbiente">Ambiente</label><select id="kAmbiente"></select></div>
+      <div class="campo"><label for="kMarca">Habilidade</label><select id="kMarca"></select></div>
+      <button id="kLimpar" class="botao discreto pequena" type="button">Limpar filtros</button>
+    </div>
+    <p id="kConta" class="legenda"></p>
+    <div class="catalogo-corpo">
+      <div class="catalogo-lista">
+        <table class="tabela-catalogo">
+          <thead><tr><th><span class="sr-only">adicionar</span></th><th><button type="button" data-ordem="nome">Nome</button></th><th><button type="button" data-ordem="tipo">Tipo</button></th><th class="n"><button type="button" data-ordem="cr">CR</button></th></tr></thead>
+          <tbody id="kLinhas"></tbody>
+        </table>
+      </div>
+      <div id="kFicha" class="ficha-criatura"><p class="legenda">Clique no nome de uma criatura para ver a ficha.</p></div>
+    </div>
+    <div class="gerador">
+      <h4>Gerar bando</h4>
+      <div class="linha">
+        <label class="sr-only" for="gDif">Dificuldade</label><select id="gDif"></select>
+        <label class="sr-only" for="gFormato">Formato</label><select id="gFormato"></select>
+        <button id="btGerar" class="botao principal pequena" type="button">Gerar</button>
+      </div>
+      <p id="gNota" class="legenda"></p>
+      <div id="gSaida"></div>
+    </div>
+  </details>
   <footer>Os rascunhos ficam neste navegador. Baixe os arquivos para guardar o trabalho e para enviar.</footer>
 </div>
 <div id="toast" role="status" class="toast" hidden></div>

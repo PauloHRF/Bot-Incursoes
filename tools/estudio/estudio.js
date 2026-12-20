@@ -610,6 +610,7 @@ function tabelaDeCriaturas(corpo, linhas, gravar) {
         return;
       }
       linhas[i].nome = v;
+      cr.textContent = temFicha(linhas[i]) ? "—" : crDe(v);
       gravar();
     });
     nome.append(campo);
@@ -618,6 +619,8 @@ function tabelaDeCriaturas(corpo, linhas, gravar) {
       marca.title = "Esta criatura tem números escritos no arquivo. Trocar para um nome do bestiário usa os números do livro.";
       nome.append(marca);
     }
+    const cr = no("td", "n cr", temFicha(m) ? "—" : crDe(m.nome));
+    cr.title = temFicha(m) ? "Ficha própria: os números são os do arquivo" : "CR do livro";
     const quantas = no("td", "n");
     const q = document.createElement("input");
     q.type = "number"; q.min = "1"; q.max = String(C.limites.inimigos);
@@ -630,7 +633,7 @@ function tabelaDeCriaturas(corpo, linhas, gravar) {
     tirar.type = "button"; tirar.setAttribute("aria-label", `Remover ${texto(m.nome) || "criatura"}`);
     tirar.addEventListener("click", () => { linhas.splice(i, 1); tabelaDeCriaturas(corpo, linhas, gravar); gravar(); });
     fora.append(tirar);
-    tr.append(nome, quantas, fora);
+    tr.append(nome, cr, quantas, fora);
     corpo.append(tr);
   });
 }
@@ -640,6 +643,228 @@ function novaLinha(corpo, linhas, gravar) {
   const campos = corpo.querySelectorAll('input[type="text"]');
   campos[campos.length - 1]?.focus();
 }
+
+/* ------------------------------------------------ bancada do bestiário
+
+   A lista do bestiário com filtros e ordenação, a ficha de quem se clica e o
+   gerador. É uma só: `usarCatalogo` a põe embaixo do bando aberto (o do
+   chefe ou o de uma sala) e diz onde o "+" e o "Usar" escrevem. */
+
+const TIPOS_PT = {aberration: "Aberração", beast: "Fera", celestial: "Celestial", construct: "Constructo",
+  dragon: "Dragão", elemental: "Elemental", fey: "Fada", fiend: "Corruptor", giant: "Gigante",
+  humanoid: "Humanoide", monstrosity: "Monstruosidade", ooze: "Gosma", plant: "Planta", undead: "Morto-vivo"};
+const AMBIENTES_PT = {arctic: "Ártico", coastal: "Litoral", desert: "Deserto", forest: "Floresta",
+  grassland: "Planície", hill: "Colina", mountain: "Montanha", swamp: "Pântano", underdark: "Subterrâneo",
+  underwater: "Submerso", urban: "Urbano"};
+const MARCAS_PT = {habilidade: "Com habilidade especial", atordoa: "Que atordoa", condicao: "Que deixa condição",
+  area: "Que acerta vários alvos", matilha: "Com Táticas de Matilha", regeneracao: "Com Regeneração"};
+const SAVES_PT = {FOR: "FOR", DES: "DES", CON: "CON", INT: "INT", SAB: "SAB", CAR: "CAR", ATK: "ataque"};
+const CATALOGO = new Map();   // nome -> {nome, cr, crn, tipo, funcao, ambientes, marcas}
+let alvoCatalogo = null;      // {tier(), adicionar(nome), usar(bando, medida)}
+let ordemCatalogo = {campo: "nome", sobe: true}, fichaAberta = "";
+
+function crNumero(cr) {
+  const t = texto(cr);
+  if (t.includes("/")) { const [a, b] = t.split("/").map(Number); return a / b; }
+  return Number(t) || 0;
+}
+function crDe(nome) { return CATALOGO.get(texto(nome).trim())?.cr ?? ""; }
+function prepararCatalogo() {
+  (C.catalogo || []).forEach(([nome, cr, tipo, funcao, ambientes, marcas]) => {
+    CATALOGO.set(nome, {nome, cr, crn: crNumero(cr), tipo, funcao, ambientes, marcas});
+  });
+  const todos = [...CATALOGO.values()];
+  const crs = [...new Set(todos.map(c => c.cr))].sort((a, b) => crNumero(a) - crNumero(b));
+  const tipos = [...new Set(todos.map(c => c.tipo).filter(Boolean))].sort((a, b) => (TIPOS_PT[a] || a).localeCompare(TIPOS_PT[b] || b));
+  const funcoes = [...new Set(todos.flatMap(c => c.funcao))].sort();
+  preencher($("kTipo"), [["", "Todos"], ...tipos.map(t => [t, TIPOS_PT[t] || t])], "");
+  preencher($("kCrMin"), [["", "—"], ...crs.map(c => [c, c])], "");
+  preencher($("kCrMax"), [["", "—"], ...crs.map(c => [c, c])], "");
+  preencher($("kFuncao"), [["", "Todos"], ...funcoes.map(f => [f, f])], "");
+  preencher($("kAmbiente"), [["", "Todos"], ...Object.keys(AMBIENTES_PT).map(a => [a, AMBIENTES_PT[a]])], "");
+  preencher($("kMarca"), [["", "Qualquer"], ...Object.entries(MARCAS_PT)], "");
+  preencher($("gDif"), Object.keys(C.dificuldades_de_combate).map(d => [d, C.rotulos_de_combate[d] || d]), "media");
+  preencher($("gFormato"), Object.entries(C.formatos || {}), "chefe");
+}
+function filtrosAtivos() {
+  return ["kBusca", "kTipo", "kCrMin", "kCrMax", "kFuncao", "kAmbiente", "kMarca"].some(id => $(id).value);
+}
+function criaturasFiltradas() {
+  const busca = normalizar($("kBusca").value.trim()), tipo = $("kTipo").value, funcao = $("kFuncao").value;
+  const amb = $("kAmbiente").value, marca = $("kMarca").value;
+  const lo = $("kCrMin").value ? crNumero($("kCrMin").value) : -1, hi = $("kCrMax").value ? crNumero($("kCrMax").value) : 1e9;
+  const lista = [...CATALOGO.values()].filter(c =>
+    (!busca || normalizar(c.nome).includes(busca)) && (!tipo || c.tipo === tipo)
+    && c.crn >= lo && c.crn <= hi && (!funcao || c.funcao.includes(funcao))
+    && (!amb || c.ambientes.includes(amb)) && (!marca || c.marcas.includes(marca)));
+  const {campo, sobe} = ordemCatalogo, sinal = sobe ? 1 : -1;
+  const chaveDe = c => campo === "cr" ? c.crn : campo === "tipo" ? (TIPOS_PT[c.tipo] || c.tipo) : c.nome;
+  return lista.sort((a, b) => {
+    const x = chaveDe(a), y = chaveDe(b);
+    const d = typeof x === "number" ? x - y : x.localeCompare(y);
+    return (d || a.nome.localeCompare(b.nome)) * sinal;
+  });
+}
+function desenharCatalogo() {
+  const lista = criaturasFiltradas(), corpo = $("kLinhas");
+  $("kConta").textContent = `${lista.length} de ${CATALOGO.size} criaturas.`;
+  document.querySelectorAll("[data-ordem]").forEach(b => {
+    if (b.dataset.ordem === ordemCatalogo.campo) b.setAttribute("aria-sort", ordemCatalogo.sobe ? "ascending" : "descending");
+    else b.removeAttribute("aria-sort");
+    b.textContent = b.textContent.replace(/ [▲▼]$/, "") + (b.dataset.ordem === ordemCatalogo.campo ? (ordemCatalogo.sobe ? " ▲" : " ▼") : "");
+  });
+  corpo.replaceChildren(...lista.map(c => {
+    const tr = no("tr");
+    if (c.nome === fichaAberta) tr.setAttribute("aria-selected", "true");
+    const mais = no("button", "botao pequena mais", "+");
+    mais.type = "button"; mais.title = `Adicionar ${c.nome} ao bando`;
+    mais.setAttribute("aria-label", `Adicionar ${c.nome}`);
+    mais.addEventListener("click", () => alvoCatalogo?.adicionar(c.nome));
+    const nome = no("button", "nome-criatura", c.nome);
+    nome.type = "button";
+    nome.addEventListener("click", () => abrirFicha(c.nome));
+    const tdMais = no("td"), tdNome = no("td");
+    tdMais.append(mais); tdNome.append(nome);
+    tr.append(tdMais, tdNome, no("td", "", TIPOS_PT[c.tipo] || c.tipo), no("td", "n", c.cr));
+    return tr;
+  }));
+}
+function textoDoEfeito(e) {
+  if (!e) return "";
+  const partes = [];
+  if (e.save) partes.push(e.save === "ATK" ? "ataque" : `${SAVES_PT[e.save] || e.save}${e.cd ? ` CD ${e.cd}` : ""}`);
+  if (e.dano) partes.push(e.dano + (e.tipo ? ` ${e.tipo}` : ""));
+  if (e.alvos > 1) partes.push(`${e.alvos} alvos`);
+  if (e.atordoa) partes.push(`atordoa ${e.atordoa} rodada(s)`);
+  const debuffs = [].concat(e.debuff || []);
+  const nomes = new Map([...(C.debuffs_de_armadilha || []), ...(C.buffs || [])].map(([id, nome]) => [id, nome]));
+  if (debuffs.length) partes.push(debuffs.map(d => nomes.get(d) || d).join(", "));
+  if (e.recarga) partes.push(`recarga ${e.recarga}–6`);
+  else if (e.cada) partes.push(`a cada ${e.cada} rodadas`);
+  if (e.metade) partes.push("metade no save");
+  return partes.join(" · ");
+}
+async function abrirFicha(nome) {
+  fichaAberta = nome;
+  desenharCatalogo();
+  const caixa = $("kFicha");
+  caixa.replaceChildren(no("p", "legenda", "Carregando a ficha…"));
+  let f;
+  try { f = await api("/api/ficha", {nome}); } catch (erro) { f = {erro: erro.message}; }
+  if (fichaAberta !== nome) return;
+  caixa.replaceChildren();
+  if (f.erro) { caixa.append(no("p", "aviso-inline", f.erro)); return; }
+  const meta = f.meta || {};
+  caixa.append(no("h5", "", f.nome));
+  caixa.append(no("p", "legenda", [f.nome_en !== f.nome ? f.nome_en : "", TIPOS_PT[meta.tipo] || meta.tipo,
+    (meta.funcao || []).join(", "), (meta.ambientes || []).map(a => AMBIENTES_PT[a] || a).join(", ")].filter(Boolean).join(" · ")));
+  const numeros = no("div", "numeros");
+  numeros.append(campoDiscord("CR", f.cr), campoDiscord("CA", f.ca), campoDiscord("HP", f.hp));
+  caixa.append(numeros);
+  if ((f.golpes || []).length) {
+    caixa.append(no("strong", "", "Golpes por rodada"));
+    const ul = no("ul");
+    f.golpes.forEach(g => ul.append(no("li", "",
+      `${g.nome}: +${g.ataque}, ${g.dano}${g.tipo ? ` ${g.tipo}` : ""}${g.efeito ? ` — ${textoDoEfeito(g.efeito)}` : ""}`)));
+    caixa.append(ul);
+  }
+  if (f.habilidade?.nome) {
+    caixa.append(no("strong", "", `Habilidade: ${f.habilidade.nome}`));
+    caixa.append(no("p", "", textoDoEfeito(f.habilidade)));
+  }
+  const extras = [];
+  if (objeto(f.saves)) extras.push("Saves: " + Object.entries(f.saves).map(([k, v]) => `${k} ${v >= 0 ? "+" : ""}${v}`).join(", "));
+  if (f.matilha) extras.push("Táticas de Matilha");
+  if (f.regeneracao) extras.push(`Regeneração ${f.regeneracao}`);
+  extras.forEach(e => caixa.append(no("p", "legenda", e)));
+  if (f.fora) caixa.append(no("p", "legenda", `Do livro, fora do bot: ${f.fora}`));
+  const add = no("button", "botao pequena", `+ Adicionar ao bando`);
+  add.type = "button";
+  add.addEventListener("click", () => alvoCatalogo?.adicionar(nome));
+  caixa.append(add);
+}
+/* Põe a bancada embaixo de `onde` e liga o "+" e o "Usar" àquele bando. */
+function usarCatalogo(onde, alvo) {
+  const cat = $("catalogo");
+  if (!onde) { cat.hidden = true; alvoCatalogo = null; return; }
+  if (cat.previousElementSibling !== onde) { onde.after(cat); $("gSaida").replaceChildren(); }
+  cat.hidden = false;
+  alvoCatalogo = alvo;
+  atualizarGerador();
+}
+/* Somar ao bando: a criatura que já está nele ganha mais uma cópia. */
+function somarAoBando(linhas, nome) {
+  const ja = linhas.find(m => texto(m.nome).trim() === nome && !temFicha(m));
+  if (ja) ja.quantidade = (Number(ja.quantidade) || 1) + 1;
+  else linhas.push({nome, quantidade: 1});
+  aviso(`${nome} no bando.`);
+}
+function atualizarGerador() {
+  const tier = alvoCatalogo?.tier();
+  const motivo = C.falta_para_simular || (!tier ? "Escolha o tier para gerar." : "");
+  $("btGerar").disabled = simulando || !!motivo;
+  const n = filtrosAtivos() ? criaturasFiltradas().length : CATALOGO.size;
+  $("gNota").textContent = motivo || `Procura no tier ${tier}, entre ${filtrosAtivos() ? `as ${n} criaturas da lista` : "todo o bestiário"}, simulando. Leva de um a seis minutos (a Horda é a mais lenta).`;
+}
+async function gerar() {
+  if (simulando || !alvoCatalogo) return;
+  const tier = alvoCatalogo.tier(), alvo = alvoCatalogo;
+  if (!tier) return;
+  const dificuldade = $("gDif").value, formato = $("gFormato").value;
+  const pedido = {tier, dificuldade, formato, quantas: 2, repeticoes: REPETICOES};
+  if (filtrosAtivos()) pedido.nomes = criaturasFiltradas().map(c => c.nome);
+  const saida = $("gSaida");
+  saida.replaceChildren();
+  simulando = true;
+  atualizarBotoesDeSimular();
+  const botao = $("btGerar"), rotulo = botao.textContent;
+  botao.textContent = "Gerando…";
+  try {
+    const r = await comAndamento("/api/sugerir", pedido, botao.parentElement);
+    if (r.cancelado) { aviso("Geração cancelada."); return; }
+    if (r.erro) { saida.append(no("p", "aviso-inline", r.erro)); return; }
+    if (!r.sugestoes.length) { saida.append(no("p", "aviso-inline", "Não achei bando nesse formato. Afrouxe os filtros ou troque o formato.")); return; }
+    if (!r.sugestoes.some(x => x.medida.medidas[0]?.dificuldade === dificuldade)) {
+      saida.append(no("p", "legenda", `Nenhuma caiu dentro de ${r.rotulo}: estas são as mais perto.`));
+    }
+    r.sugestoes.forEach(sug => {
+      const med = sug.medida.medidas[0] || {};
+      const caixa = no("div", "sugestao" + (med.dificuldade === dificuldade ? " na-faixa" : ""));
+      caixa.append(no("p", "", sug.bando.map(m => `${m.quantidade || 1}× ${m.nome} (CR ${crDe(m.nome)})`).join(" + ")));
+      const topo = no("div", "medida-topo");
+      topo.append(no("b", "taxa-grande", pct(med.taxa)), no("span", "", "de vitórias com 5 jogadores"),
+        no("span", `veredito${med.dificuldade ? "" : " sem-faixa"}`, med.rotulo || ""));
+      caixa.append(topo, escala(med.taxa));
+      const usar = no("button", "botao principal pequena", "Usar este bando");
+      usar.type = "button";
+      usar.addEventListener("click", () => {
+        alvo.usar(sug.bando.map(m => ({...m})), sug.medida);
+        saida.replaceChildren();
+        aviso("Bando trocado pelo gerado.");
+      });
+      caixa.append(usar);
+      saida.append(caixa);
+    });
+  } catch (erro) {
+    saida.replaceChildren(no("p", "aviso-inline", `Não foi possível gerar: ${erro.message}`));
+  } finally {
+    simulando = false;
+    botao.textContent = rotulo;
+    atualizarBotoesDeSimular();
+  }
+}
+["kBusca", "kTipo", "kCrMin", "kCrMax", "kFuncao", "kAmbiente", "kMarca"].forEach(id =>
+  $(id).addEventListener(id === "kBusca" ? "input" : "change", () => { desenharCatalogo(); atualizarGerador(); }));
+$("kLimpar").addEventListener("click", () => {
+  ["kBusca", "kTipo", "kCrMin", "kCrMax", "kFuncao", "kAmbiente", "kMarca"].forEach(id => { $(id).value = ""; });
+  desenharCatalogo(); atualizarGerador();
+});
+document.querySelectorAll("[data-ordem]").forEach(b => b.addEventListener("click", () => {
+  const campo = b.dataset.ordem;
+  ordemCatalogo = {campo, sobe: ordemCatalogo.campo === campo ? !ordemCatalogo.sobe : true};
+  desenharCatalogo();
+}));
+$("btGerar").addEventListener("click", gerar);
 
 /* ---------------------------------------------------------- simulação
 
@@ -784,6 +1009,7 @@ function desenharProposta(caixa, r, aoUsar) {
   caixa.append(bloco);
 }
 function atualizarBotoesDeSimular() {
+  if (alvoCatalogo) atualizarGerador();
   if (parte === "Dungeons" && etapa === "Chefe" && rascunho()) atualizarSimulacao();
   if (parte === "Salas" && salaAberta?.origem === "nova" && salaAtual()) atualizarSimSala();
   document.querySelectorAll(".simular-caminho").forEach(b => {
@@ -882,6 +1108,11 @@ function mostrarChefe() {
   $("cSala").value = texto(o.nome);
   $("cDesc").value = texto(o.descricao);
   tabelaDeCriaturas($("linhasChefe"), linhasDoChefe(), gravarChefe);
+  usarCatalogo($("etapaChefe").querySelector(".duas-colunas"), {
+    tier: () => inc()?.tier ? Number(inc().tier) : null,
+    adicionar: nome => { somarAoBando(linhasDoChefe(), nome); tabelaDeCriaturas($("linhasChefe"), linhasDoChefe(), gravarChefe); gravarChefe(); },
+    usar: usarNoChefe,
+  });
   atualizarChefe();
 }
 function atualizarChefe() {
@@ -1315,6 +1546,7 @@ function mostrarSala() {
     previaSala($("botPrevia"), doBot);
   }
   if (nova) mostrarEditorSala(nova);
+  else usarCatalogo(null);
 }
 function previaSala(caixa, s) {
   caixa.replaceChildren();
@@ -1391,7 +1623,27 @@ function mostrarEditorSala(s) {
   if (fam === "combate") {
     desenharAbasTier(s);
     tabelaDeCriaturas($("linhasSala"), linhasDoTier(s), () => gravarTier(s));
-  }
+    usarCatalogo($("editorSala"), {
+      tier: () => tierSala,
+      adicionar: nome => {
+        const atual = salaAtual();
+        if (!atual) return;
+        somarAoBando(linhasDoTier(atual), nome);
+        tabelaDeCriaturas($("linhasSala"), linhasDoTier(atual), () => gravarTier(atual));
+        gravarTier(atual);
+      },
+      usar: (bando, medida) => {
+        const atual = salaAtual(), t = tierSala, org = orgSalas;
+        if (!atual) return;
+        if (!objeto(atual.monstros_por_tier)) atual.monstros_por_tier = {};
+        atual.monstros_por_tier[String(t)] = bandoDas(bando);
+        linhasCache.delete(`sala|${org}|${atual.id}|${t}`);
+        (medidasSalas[`${org}|${atual.id}`] ||= {})[t] = {assinatura: assinaturaSala(atual, t), resposta: medida};
+        salvarSalas();
+        mostrarEditorSala(atual);
+      },
+    });
+  } else usarCatalogo(null);
   $("sLinhaRecompensa").hidden = !!condicaoDaSala(s);
   $("sRecompensa").value = texto(s.recompensa);
   atualizarEditorSala(s);
@@ -1411,6 +1663,7 @@ function atualizarEditorSala(s) {
     $("recadoSala").textContent = frase;
     $("recadoSala").classList.toggle("invalido", ruim);
     atualizarSimSala();
+    if (alvoCatalogo) atualizarGerador();
   }
   previaSala($("previaSala"), s);
 }
@@ -1647,6 +1900,8 @@ async function iniciar() {
   try {
     C = await api("/api/conteudo");
     (C.criaturas || []).forEach(nome => BESTIARIO.add(nome));
+    prepararCatalogo();
+    desenharCatalogo();
     $("listaCriaturas").replaceChildren(...(C.criaturas || []).map(nome => { const o = document.createElement("option"); o.value = nome; return o; }));
     [["tNome", C.limites.titulo], ["tLore", C.limites.descricao], ["tLoreFinal", C.limites.descricao],
      ["tSala", C.limites.titulo], ["tDesc", C.limites.descricao],
