@@ -748,6 +748,7 @@ async function abrirFicha(nome) {
   fichaAberta = nome;
   desenharCatalogo();
   const caixa = $("kFicha");
+  caixa.hidden = false;
   caixa.replaceChildren(no("p", "legenda", "Carregando a ficha…"));
   let f;
   try { f = await api("/api/ficha", {nome}); } catch (erro) { f = {erro: erro.message}; }
@@ -784,14 +785,20 @@ async function abrirFicha(nome) {
   caixa.append(add);
 }
 /* Põe a bancada embaixo de `onde` e liga o "+" e o "Usar" àquele bando. */
+/* `onde` põe a bancada na coluna da direita do bando aberto. */
 function usarCatalogo(onde, alvo) {
   const cat = $("catalogo");
+  $("editorSala").classList.toggle("largo", !!onde && onde === colocarNaSala);
   if (!onde) { cat.hidden = true; alvoCatalogo = null; return; }
-  if (cat.previousElementSibling !== onde) { onde.after(cat); $("gSaida").replaceChildren(); }
+  const antes = cat.parentElement;
+  onde(cat);
+  if (cat.parentElement !== antes) $("gSaida").replaceChildren();
   cat.hidden = false;
   alvoCatalogo = alvo;
   atualizarGerador();
 }
+const colocarNoChefe = cat => $("etapaChefe").querySelector(".formulario").append(cat);
+const colocarNaSala = cat => $("editorSala").querySelector(".previa-coluna").prepend(cat);
 /* Somar ao bando: a criatura que já está nele ganha mais uma cópia. */
 function somarAoBando(linhas, nome) {
   const ja = linhas.find(m => texto(m.nome).trim() === nome && !temFicha(m));
@@ -1108,7 +1115,7 @@ function mostrarChefe() {
   $("cSala").value = texto(o.nome);
   $("cDesc").value = texto(o.descricao);
   tabelaDeCriaturas($("linhasChefe"), linhasDoChefe(), gravarChefe);
-  usarCatalogo($("etapaChefe").querySelector(".duas-colunas"), {
+  usarCatalogo(colocarNoChefe, {
     tier: () => inc()?.tier ? Number(inc().tier) : null,
     adicionar: nome => { somarAoBando(linhasDoChefe(), nome); tabelaDeCriaturas($("linhasChefe"), linhasDoChefe(), gravarChefe); gravarChefe(); },
     usar: usarNoChefe,
@@ -1623,7 +1630,7 @@ function mostrarEditorSala(s) {
   if (fam === "combate") {
     desenharAbasTier(s);
     tabelaDeCriaturas($("linhasSala"), linhasDoTier(s), () => gravarTier(s));
-    usarCatalogo($("editorSala"), {
+    usarCatalogo(colocarNaSala, {
       tier: () => tierSala,
       adicionar: nome => {
         const atual = salaAtual();

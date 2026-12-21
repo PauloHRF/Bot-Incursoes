@@ -302,7 +302,7 @@
   <!-- A bancada do bestiário: lista com filtros, ficha e gerador. Uma só, que
        muda de lugar para o bando que está aberto — o do chefe ou o da sala. -->
   <details id="catalogo" class="catalogo" open hidden>
-    <summary>Bestiário <span class="legenda">(filtre, veja a ficha, adicione ou gere um bando)</span></summary>
+    <summary>Bestiário <span class="legenda">(clique no nome para ver a ficha, + para adicionar)</span></summary>
     <div class="catalogo-filtros">
       <div class="campo largo"><label for="kBusca">Nome</label><input id="kBusca" type="search" placeholder="Buscar criatura" autocomplete="off"></div>
       <div class="campo"><label for="kTipo">Tipo</label><select id="kTipo"></select></div>
@@ -321,7 +321,7 @@
           <tbody id="kLinhas"></tbody>
         </table>
       </div>
-      <div id="kFicha" class="ficha-criatura"><p class="legenda">Clique no nome de uma criatura para ver a ficha.</p></div>
+      <div id="kFicha" class="ficha-criatura" hidden></div>
     </div>
     <div class="gerador">
       <h4>Gerar bando</h4>

@@ -269,14 +269,13 @@ progress.falta::-moz-progress-bar {background:var(--bad)}
 .proposta>p {font-size:12.5px; line-height:1.5}
 
 /* ---- bancada do bestiário ---- */
-.catalogo {margin-top:16px; border:1px solid var(--line); border-radius:10px; background:var(--paper); padding:12px 16px}
+.catalogo {margin:0; border:1px solid var(--line); border-radius:10px; background:var(--paper); padding:12px 16px}
 .catalogo>summary {cursor:pointer; font-weight:650; font-size:14px}
 .catalogo-filtros {display:flex; flex-wrap:wrap; gap:8px 10px; align-items:end; margin:12px 0 6px}
 .catalogo-filtros .campo {min-width:110px; margin:0}
 .catalogo-filtros .campo.largo {flex:1 1 200px}
-.catalogo-corpo {display:grid; grid-template-columns:minmax(0,3fr) minmax(260px,2fr); gap:14px; align-items:start}
-@media (max-width:900px) {.catalogo-corpo {grid-template-columns:1fr}}
-.catalogo-lista {max-height:380px; overflow:auto; border:1px solid var(--line); border-radius:6px}
+.catalogo-corpo {display:grid; gap:10px}
+.catalogo-lista {max-height:340px; overflow:auto; border:1px solid var(--line); border-radius:6px}
 .tabela-catalogo {width:100%; border-collapse:collapse; font-size:12.5px}
 .tabela-catalogo thead th {position:sticky; top:0; background:var(--soft); text-align:left; padding:4px 6px; border-bottom:1px solid var(--line)}
 .tabela-catalogo thead button {border:0; background:none; font:inherit; font-weight:650; font-size:11px; color:var(--muted); cursor:pointer; padding:0}
@@ -300,3 +299,8 @@ progress.falta::-moz-progress-bar {background:var(--bad)}
 .sugestao.na-faixa {border-color:var(--accent); background:var(--tint)}
 .gerador .linha select {width:auto; min-width:150px}
 .sugestao .botao {justify-self:start}
+.previa-coluna:has(#catalogo:not([hidden])) {position:static}
+.formulario > .catalogo {border:0; border-top:1px solid var(--line); border-radius:0; padding:12px 0 0; margin-top:4px}
+.previa-coluna {display:grid; gap:16px}
+.ficha-criatura {max-height:300px}
+.catalogo-filtros .campo {min-width:90px; flex:1 1 90px}
