@@ -55,6 +55,11 @@ def com_artigo(organizacao: str) -> str:
     artigo = ARTIGO_DA_ORGANIZACAO.get(organizacao)
     return f"{artigo} {organizacao}" if artigo else organizacao
 DIFICULDADES = ("Fácil", "Média", "Difícil")
+# A CD (no tier 1) que a dificuldade dá quando a sala não escreve uma. O
+# Estúdio só pergunta a dificuldade; `cd` escrita à mão ainda manda.
+CD_DA_DIFICULDADE = {"Fácil": 12, "Média": 15, "Difícil": 18}
+# A soma de margens que vence uma sala de teste quando ela não escreve uma.
+ALVO_PADRAO = 10
 
 # A classificação temática da sala, para a dungeon poder pedir só um tipo de
 # lugar. Lista FECHADA de propósito: tema livre em texto tira a sala do sorteio
@@ -385,6 +390,10 @@ class Sala:
     )
     recompensa: Optional[str] = None
     pontos_organizacao: int = 0
+    # O buff que o Evento vencido dá, e o debuff que a Armadilha perdida
+    # deixa. None é o sorteio de sempre.
+    buff: Optional[str] = None
+    debuff: Optional[str] = None
 
     def tema_em_jogo(
         self, pedidos: Sequence[str], rng: Optional[Any] = None
@@ -507,6 +516,8 @@ class Sala:
             "imagem": self.imagem,
             "recompensa": self.recompensa,
             "pontos_organizacao": self.pontos_organizacao,
+            **({"buff": self.buff} if self.buff else {}),
+            **({"debuff": self.debuff} if self.debuff else {}),
             "monstros": [m.para_dict() for m in self.monstros],
             "monstros_por_tier": {
                 str(tier): [m.para_dict() for m in lista]
@@ -645,6 +656,7 @@ class Incursao:
     tier: int = TIER_MAXIMO
     lore_final: Optional[str] = None
     imagem_capa: Optional[str] = None
+    imagem_epilogo: Optional[str] = None
     recompensa_mes: int = 10
     pontos_conclusao: int = 10
     # Quais salas do banco esta incursão sorteia. Vazio = o banco inteiro.
@@ -682,6 +694,7 @@ class Incursao:
             "lore_inicial": self.lore_inicial,
             "lore_final": self.lore_final,
             "imagem_capa": self.imagem_capa,
+            **({"imagem_epilogo": self.imagem_epilogo} if self.imagem_epilogo else {}),
             "recompensa_mes": self.recompensa_mes,
             "pontos_conclusao": self.pontos_conclusao,
             # Só quando há filtro: incursão sem filtro não ganha um campo
@@ -1331,14 +1344,20 @@ def _sala_de_dict(dados: dict[str, Any], onde: str, problemas: list[str]) -> Opt
     if tipo in TIPOS_COM_TESTE:
         if not dificuldade:
             problemas.append(f"{onde}: sala de {tipo} precisa de uma dificuldade.")
-        if cd is None:
-            problemas.append(f"{onde}: sala de {tipo} precisa de uma CD.")
-        if alvo is None or alvo <= 0:
+        elif cd is None:
+            cd = CD_DA_DIFICULDADE[dificuldade]
+        if alvo is None:
+            alvo = ALVO_PADRAO
+        elif alvo <= 0:
             problemas.append(f"{onde}: sala de {tipo} precisa de um alvo_progresso maior que zero.")
         if not pericias:
             problemas.append(f"{onde}: sala de {tipo} precisa de pelo menos uma perícia.")
 
     pontos_sala = _inteiro(dados.get("pontos_organizacao")) or 0
+    buff = _condicao_da_sala(dados, "buff", tipo, "Evento", condicoes.BUFFS, onde, problemas)
+    debuff = _condicao_da_sala(
+        dados, "debuff", tipo, "Armadilha", condicoes.DEBUFFS_DE_ARMADILHA, onde, problemas
+    )
     if pontos_sala < 0:
         problemas.append(f"{onde}: pontos_organizacao não pode ser negativo.")
         pontos_sala = 0
@@ -1414,7 +1433,38 @@ def _sala_de_dict(dados: dict[str, Any], onde: str, problemas: list[str]) -> Opt
         monstros_por_tema=por_tema,
         recompensa=(str(dados.get("recompensa")).strip() or None) if dados.get("recompensa") else None,
         pontos_organizacao=pontos_sala,
+        buff=buff,
+        debuff=debuff,
     )
+
+
+def _condicao_da_sala(
+    dados: dict[str, Any],
+    campo: str,
+    tipo: str,
+    tipo_certo: str,
+    validos: Sequence[str],
+    onde: str,
+    problemas: list[str],
+) -> Optional[str]:
+    """O `buff` do Evento ou o `debuff` da Armadilha. Vazio é sorteio."""
+    bruto = str(dados.get(campo) or "").strip()
+    if not bruto or chave_comparacao(bruto) in ("aleatorio", "sorteio"):
+        return None
+    if tipo != tipo_certo:
+        problemas.append(f"{onde}: só sala de {tipo_certo} tem '{campo}'.")
+        return None
+    achado = next(
+        (c for c in validos
+         if chave_comparacao(c) == chave_comparacao(bruto)
+         or chave_comparacao(condicoes.POR_ID[c].nome) == chave_comparacao(bruto)),
+        None,
+    )
+    if not achado:
+        problemas.append(
+            f"{onde}: {campo} '{bruto}' inválido. Use um de: {', '.join(validos)}, ou deixe vazio para sortear."
+        )
+    return achado
 
 
 def sala_de_dict(dados: dict[str, Any]) -> Sala:
@@ -1564,6 +1614,7 @@ def de_dict(dados: dict[str, Any]) -> Incursao:
         imagem_capa=(str(dados.get("imagem_capa")).strip() or None)
         if dados.get("imagem_capa")
         else None,
+        imagem_epilogo=str(dados.get("imagem_epilogo") or "").strip() or None,
         recompensa_mes=recompensa,
         pontos_conclusao=pontos_conclusao,
     )

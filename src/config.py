@@ -56,3 +56,9 @@ TAMANHO_GRUPO = int(os.getenv("TAMANHO_GRUPO") or 5)
 # Pontos que a Organizacao ganha so por o grupo ter levado a run ate o fim,
 # vitoria ou derrota. Os bonus maiores vem das salas e da conclusao.
 PONTOS_PARTICIPACAO = int(os.getenv("PONTOS_PARTICIPACAO") or 2)
+
+# As imagens padrao do fecho de uma run perdida (o grupo inteiro caiu) e de
+# uma abandonada (o grupo fugiu). Valem para todas as dungeons. URL http(s);
+# vazio, o cartao sai sem imagem.
+IMAGEM_FALHA = os.getenv("IMAGEM_FALHA", "").strip()
+IMAGEM_FUGA = os.getenv("IMAGEM_FUGA", "").strip()

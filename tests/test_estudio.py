@@ -778,7 +778,22 @@ def caso_o_servidor_entrega_os_arquivos_da_interface():
     print("  a interface carrega pelo servidor sem expor outros arquivos: ok")
 
 
+def caso_a_bancada_do_bestiario_tem_catalogo_ficha_e_gerador():
+    c = E.conteudo()
+    nomes = {linha[0] for linha in c["catalogo"]}
+    assert "Behir" in nomes and len(c["catalogo"]) == len(c["criaturas"])
+    behir = next(linha for linha in c["catalogo"] if linha[0] == "Behir")
+    assert behir[1] and behir[2] == "monstrosity" and "habilidade" in behir[5], behir
+    assert "chefe" in c["formatos"] and "horda" in c["formatos"]
+    assert E.ficha({"nome": "Behir"})["ca"] > 0
+    assert "erro" in E.ficha({"nome": "Ninguém"})
+    assert "erro" in E.sugerir({"tier": 1, "formato": "exercito"})
+    assert "erro" in E.sugerir({"tier": 1, "nomes": []})
+    print("  a bancada tem catálogo, ficha e recusa gerador torto: ok")
+
+
 for caso in (
+    caso_a_bancada_do_bestiario_tem_catalogo_ficha_e_gerador,
     caso_o_conteudo_vem_do_codigo,
     caso_cada_tipo_de_sala_tem_familia_e_resumo,
     caso_os_minimos_por_tamanho_saem_da_conta_do_sorteio,
