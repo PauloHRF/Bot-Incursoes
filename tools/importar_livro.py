@@ -51,6 +51,8 @@ from src.motor import media_do_dano  # noqa: E402
 from src.rules import chave_comparacao  # noqa: E402
 
 PASTA = RAIZ / "data" / "criaturas"
+# O Monster Manual 2025 não é um livro a mais: é o bestiário base do bot.
+MM = "xmm"
 
 ATRIBUTOS = {"str": "FOR", "dex": "DES", "con": "CON", "int": "INT", "wis": "SAB", "cha": "CAR"}
 POR_EXTENSO = {
@@ -92,7 +94,6 @@ CD_SEM_TESTE_SOBRE_O_ATAQUE = 12
 
 # Criaturas que o banco não leva, com o porquê.
 PULAR = {
-    "Drow Priestess of Lolth": "já existe no Monster Manual; fica a de lá (decidido em 26/11/2026)",
 }
 
 ALVOS_EM_AREA = 3
@@ -108,6 +109,7 @@ NUM = r"(one|two|three|four|five|six|seven|eight|nine|ten)"
 
 # Multiattack que o texto não diz em número ("tantas mordidas quanto cabeças").
 GOLPES_POR_NOME = {
+    "Hydra": 5,  # "as many Bite attacks as it has heads", e ela tem cinco
     "Aku'mai": 3,  # "Aku'mai has three heads" (traço Tearing the Void)
 }
 
@@ -188,6 +190,8 @@ def condicoes_do_trecho(trecho: str, avisos: list[str], onde: str) -> tuple[list
         limpa = sem_tags(frase)
         if re.match(r"If (?:the target|it) (?:is |has )?already", limpa):
             continue
+        if re.match(r"If .*\breduce[sd]\b.* 0 Hit Points", limpa):
+            break  # só vale para quem já caiu, e o "While Poisoned..." seguinte também
         achadas = re.findall(r"\{@condition (\w+)", frase)
         achadas += re.findall(r"\b(Frightened|Poisoned|Blinded|Paralyzed|Stunned|Incapacitated|"
                               r"Restrained|Unconscious|Petrified|Charmed) condition", frase)
@@ -201,6 +205,9 @@ def condicoes_do_trecho(trecho: str, avisos: list[str], onde: str) -> tuple[list
             debuffs.append("deterioracao")
         if re.search(r"Disadvantage on (?:attack rolls|saving throws)", limpa) and not achadas:
             avisos.append(f"{onde}: desvantagem no livro, que o bot não joga")
+    if debuffs and re.search(r"rolling (?:\{@dice )?1d4|'s choice\)|one of the following effects", trecho):
+        # O livro sorteia ou escolhe UMA: a primeira que não tira a vez.
+        debuffs, vez = debuffs[:1], False
     repete = vez and bool(re.search(r"repeats? the sav", trecho))
     rodadas = (RODADAS_COM_REPETE if repete else 1) if vez else 0
     return debuffs, rodadas, repete
@@ -287,6 +294,27 @@ def ritmo(nome_acao: str) -> dict[str, int]:
     return {"cada": 2}
 
 
+def raios_oculares(acao: dict, multi: str, avisos: list[str]) -> Optional[dict]:
+    """O 'usa Raios Oculares três vezes' do Observador e parentes.
+
+    O livro sorteia um raio por alvo. No bot sai sempre o raio TÍPICO, o de dano
+    mais perto da média de todos, em tantos alvos quantos raios, toda rodada.
+    """
+    vezes = re.search(r"Eye Rays \w*\s?(twice|three times)", sem_tags(multi))
+    if nome_limpo(acao["name"]) != "Eye Rays" or not vezes:
+        return None
+    pedacos = re.split(r"(?=\{@actSave \w+\})", texto(acao.get("entries", [])))[1:]
+    raios = [r for p in pedacos if (r := efeito_de_save(acao["name"], p, avisos, "Eye Rays"))]
+    danos = [media_do_dano(r.get("dano") or "0") for r in raios]
+    media = sum(danos) / len(danos)
+    # Sem os que tiram a vez: sorteados são a minoria, e fixos prenderiam o grupo.
+    raio = min((r for r in raios if r.get("dano") and not r.get("atordoa")),
+               key=lambda r: abs(media_do_dano(r["dano"]) - media))
+    raio.update(alvos=2 if vezes.group(1) == "twice" else 3, cada=1)
+    avisos.append(f"Raios Oculares: de {len(raios)} raios, ficou o típico")
+    return raio
+
+
 # ------------------------------------------------------------------ golpes
 
 def golpe_de_acao(acao: dict, tier: int, avisos: list[str]) -> Optional[dict]:
@@ -370,6 +398,7 @@ def sequencia(multi: Optional[str], golpes: list[dict], avisos: list[str]) -> li
         return [max(golpes, key=_peso)]
     corpo = sem_tags(multi)
     corpo = frases(corpo)[0].lower() if frases(corpo) else corpo.lower()
+    corpo = re.split(rf"\s+or\s+(?={NUM}\s)", corpo)[0]  # "cinco A ou cinco B": a primeira
     por_nome = {g["_chave"]: g for g in golpes}
     nomes = sorted(por_nome, key=len, reverse=True)
     achados: list[tuple[int, list[dict]]] = []
@@ -391,6 +420,8 @@ def sequencia(multi: Optional[str], golpes: list[dict], avisos: list[str]) -> li
     if not achados:
         total = re.search(rf"\b{NUM}\b", corpo)
         principal = next((g for g in golpes if g["_corpo_a_corpo"]), golpes[0])
+        if "eye rays" in corpo:
+            return [principal]  # os raios são a habilidade; ver `raios_oculares`
         avisos.append(f"Multiattack não lido ({corpo[:60]}...): {principal['nome']}")
         return [principal] * (NUMEROS[total.group(1)] if total else 1)
     achados.sort(key=lambda p: p[0])
@@ -407,11 +438,24 @@ def _cr(bruto: Any) -> Optional[str]:
     return None if valor in (None, "None", "Unknown") else str(valor)
 
 
+def papel_do_cr(cr: float) -> list[str]:
+    """O papel no bando, que o livro não dá. O corte segue o que a tabela de
+    fichas do grupo marcava nas criaturas de 2014."""
+    if cr < 1:
+        return ["Minion"]
+    if cr <= 4:
+        return ["Minion", "Âncora"]
+    return ["Âncora", "Boss"] if cr <= 12 else ["Boss", "Solo"]
+
+
 def _tipo(m: dict) -> tuple[str, list[str]]:
     t = m.get("type")
     if isinstance(t, dict):
         tags = [x if isinstance(x, str) else x.get("tag", "") for x in t.get("tags") or []]
-        return t.get("type", ""), tags
+        nome = t.get("type", "")
+        if isinstance(nome, dict):  # "celestial, fey ou fiend", à escolha do mestre
+            nome = nome["choose"][0]
+        return nome, tags
     return t or "", []
 
 
@@ -495,6 +539,10 @@ def converter(m: dict, livro: str) -> tuple[Optional[dict], list[str]]:
                     efeito.update(ritmo(acao["name"]))
                     especiais.append((efeito, origem))
                 continue
+            raio = raios_oculares(acao, multi or "", avisos)
+            if raio:
+                especiais.append((raio, origem))
+                continue
             efeito = efeito_de_save(acao["name"], bruto, avisos, nome_limpo(acao["name"]))
             if efeito:
                 efeito.update(ritmo(acao["name"]))
@@ -574,6 +622,7 @@ def converter(m: dict, livro: str) -> tuple[Optional[dict], list[str]]:
     saida["meta"] = {
         "tipo": tipo,
         "subtipo": tags,
+        "funcao": papel_do_cr(bestiario.cr_de({"cr": cr})),
         "num_acoes": len(ordem),
         "tier": tier,
         "xp": XP_POR_CR.get(cr, 0),
@@ -649,7 +698,7 @@ def previa(entrada: dict, avisos: list[str]) -> str:
 def nomes_ocupados(ignorar: Optional[Path] = None) -> dict[str, str]:
     """Os nomes que já existem: o bestiário de hoje e os outros livros do banco."""
     ocupados: dict[str, str] = {}
-    for c in bestiario.carregar(livros=None):
+    for c in bestiario.carregar(livros=None) if ignorar != bestiario.ARQUIVO else []:
         for n in (c.get("nome_en"), c.get("nome"), c.get("id")):
             if n:
                 ocupados[chave_comparacao(n)] = f"{c['nome_en']} (Monster Manual)"
@@ -675,7 +724,7 @@ def main() -> int:
         sys.stderr.reconfigure(encoding="utf-8")
 
     livro = args.arquivo.stem.replace("bestiary-", "").lower()
-    destino = PASTA / f"{livro}.json"
+    destino = bestiario.ARQUIVO if livro == MM else PASTA / f"{livro}.json"
     fonte = json.loads(args.arquivo.read_text(encoding="utf-8"))["monster"]
     ocupados = nomes_ocupados(ignorar=destino)
 
@@ -720,7 +769,7 @@ def main() -> int:
         for p in problemas:
             print(f"  - {p}", file=sys.stderr)
         return 1
-    PASTA.mkdir(parents=True, exist_ok=True)
+    destino.parent.mkdir(parents=True, exist_ok=True)
     criaturas.sort(key=lambda c: c["nome"])
     destino.write_text(
         json.dumps({"livro": livro.upper(), "criaturas": criaturas}, ensure_ascii=False, indent=1) + "\n",

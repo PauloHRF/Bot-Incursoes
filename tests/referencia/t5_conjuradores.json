@@ -123,7 +123,7 @@
        {
         "inline": false,
         "name": "Inimigos (4 de pé de 4)",
-        "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes\n👹 **Observador 2** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes\n👹 **Nothic 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Nothic 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+        "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▰ · CA 18 · 1 golpes\n👹 **Observador 2** ▰▰▰▰▰▰▰▰ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Nothic 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
        },
        {
         "inline": false,
@@ -250,10 +250,10 @@
     "{\"alvo_id\": 3, \"d20\": 17, \"modificador\": 3, \"nome\": \"Nothic 2\", \"passo\": 4, \"posicao\": 4, \"run_id\": 1, \"tipo\": \"inimigo\"}"
    ],
    "run_inimigos": [
-    "{\"ataque\": 4, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+3\", \"golpes\": \"[{\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"1d6+3\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Olhar Apodrecido\\\", \\\"save\\\": \\\"CON\\\", \\\"cd\\\": 13, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"3d6\\\", \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"perturbacao\\\"], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": false}\", \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 2, \"matilha\": 0, \"nome\": \"Nothic 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 3, \\\"CON\\\": 3, \\\"INT\\\": 1, \\\"SAB\\\": 0, \\\"CAR\\\": -1}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 4, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+3\", \"golpes\": \"[{\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"1d6+3\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Olhar Apodrecido\\\", \\\"save\\\": \\\"CON\\\", \\\"cd\\\": 13, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"3d6\\\", \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"perturbacao\\\"], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": false}\", \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 3, \"matilha\": 0, \"nome\": \"Nothic 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 3, \\\"CON\\\": 3, \\\"INT\\\": 1, \\\"SAB\\\": 0, \\\"CAR\\\": -1}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 5, \"ataques\": 4, \"ca\": 18, \"carregada\": 1, \"dano\": \"4d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Raios Oculares\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 17, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d8\\\", \\\"alvos\\\": 5, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\", \\\"letargia\\\"], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 180, \"hp_max\": 180, \"indice\": 0, \"matilha\": 0, \"nome\": \"Observador 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 0, \\\"DES\\\": 2, \\\"CON\\\": 4, \\\"INT\\\": 8, \\\"SAB\\\": 7, \\\"CAR\\\": 8}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 5, \"ataques\": 4, \"ca\": 18, \"carregada\": 1, \"dano\": \"4d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Raios Oculares\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 17, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d8\\\", \\\"alvos\\\": 5, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\", \\\"letargia\\\"], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 180, \"hp_max\": 180, \"indice\": 1, \"matilha\": 0, \"nome\": \"Observador 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 0, \\\"DES\\\": 2, \\\"CON\\\": 4, \\\"INT\\\": 8, \\\"SAB\\\": 7, \\\"CAR\\\": 8}\", \"saves_vantagem\": \"[]\"}"
+    "{\"ataque\": 5, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d10+3\", \"golpes\": \"[{\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3\\\"}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Olhar Putrefato\\\", \\\"save\\\": \\\"CON\\\", \\\"cd\\\": 13, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d6\\\", \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 2, \"matilha\": 0, \"nome\": \"Nothic 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 3, \\\"CON\\\": 3, \\\"INT\\\": 1, \\\"SAB\\\": 0, \\\"CAR\\\": -1}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 5, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d10+3\", \"golpes\": \"[{\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3\\\"}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Olhar Putrefato\\\", \\\"save\\\": \\\"CON\\\", \\\"cd\\\": 13, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d6\\\", \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 3, \"matilha\": 0, \"nome\": \"Nothic 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 3, \\\"CON\\\": 3, \\\"INT\\\": 1, \\\"SAB\\\": 0, \\\"CAR\\\": -1}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 8, \"ataques\": 1, \"ca\": 18, \"carregada\": 1, \"dano\": \"3d6+3\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 8, \\\"dano\\\": \\\"3d6+3\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Raios Oculares\\\", \\\"save\\\": \\\"SAB\\\", \\\"cd\\\": 16, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"4d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\"], \\\"cada\\\": 1, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 190, \"hp_max\": 190, \"indice\": 0, \"matilha\": 0, \"nome\": \"Observador 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 2, \\\"CON\\\": 9, \\\"INT\\\": 3, \\\"SAB\\\": 7, \\\"CAR\\\": 3}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 8, \"ataques\": 1, \"ca\": 18, \"carregada\": 1, \"dano\": \"3d6+3\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 8, \\\"dano\\\": \\\"3d6+3\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Raios Oculares\\\", \\\"save\\\": \\\"SAB\\\", \\\"cd\\\": 16, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"4d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\"], \\\"cada\\\": 1, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 190, \"hp_max\": 190, \"indice\": 1, \"matilha\": 0, \"nome\": \"Observador 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 2, \\\"CON\\\": 9, \\\"INT\\\": 3, \\\"SAB\\\": 7, \\\"CAR\\\": 3}\", \"saves_vantagem\": \"[]\"}"
    ],
    "run_invocacoes": [],
    "run_mapa": [],
@@ -308,7 +308,7 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes\n👹 **Observador 2** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes\n👹 **Nothic 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Nothic 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▰ · CA 18 · 1 golpes\n👹 **Observador 2** ▰▰▰▰▰▰▰▰ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Nothic 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
@@ -496,7 +496,7 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes\n👹 **Nothic 1** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes\n👹 **Nothic 2** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes\n👹 **Nothic 2** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
@@ -646,7 +646,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":11}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 102,
@@ -656,7 +656,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":11}"
+       "valor": "{\"ameaca\":10}"
       }
      ],
      "-": []
@@ -664,13 +664,13 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 23,
        "hp_max": 45,
        "indice": 2,
@@ -683,13 +683,13 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 23,
        "hp_max": 45,
        "indice": 3,
@@ -702,53 +702,53 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 158,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 168,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 158,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 168,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 45,
        "hp_max": 45,
        "indice": 2,
@@ -761,13 +761,13 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 45,
        "hp_max": 45,
        "indice": 3,
@@ -780,41 +780,41 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 180,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 190,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 180,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 190,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -891,7 +891,7 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes\n👹 **Nothic 1** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes\n👹 **Nothic 2** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes\n👹 **Nothic 2** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
@@ -1030,7 +1030,7 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes\n👹 **Nothic 1** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes\n👹 **Nothic 2** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes\n👹 **Nothic 2** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
@@ -1173,17 +1173,17 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes\n👹 **Nothic 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes\n👹 **Nothic 2** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes\n👹 **Nothic 2** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▱▱ 50/73  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +25 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +7 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▱▱ 52/73"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama105 25% · Mago101 22% · Feiticeiro102 22% · Bruxo103 16% · Druida104 16%"
+         "value": "Xama105 26% · Feiticeiro102 22% · Bruxo103 19% · Mago101 16% · Druida104 16%"
         },
         {
          "inline": false,
@@ -1193,7 +1193,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✨ Xama105 usa **Danca totemica**\n✴️ **Nothic 1** · Olhar Apodrecido em Xama105 · 🎲 16 +5 = **21** vs CD 13 → resistiu\n✴️ **Nothic 2** · Olhar Apodrecido em Bruxo103 · 🎲 17 +5 = **22** vs CD 13 → resistiu\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 16 +5 = **21** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 19 +5 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 2 +6 = **8** vs CD 17 → falhou: **38** de dano, **😨 Medo**, **🐌 Letargia**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 13 +11 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 13 +5 = **18** vs CD 17 → resistiu: **19** de dano (metade)\n🧪 **Druida104** fica com 😨 Medo — -2 em todo save.\n🧪 **Druida104** fica com 🐌 Letargia — -2 de iniciativa."
+         "value": "✨ Feiticeiro102 usa **Burning Hands**\n✨ Mago101 usa **Hold Monster**\n✨ Xama105 usa **Danca totemica**\n↩️ **Nothic 1** · Garra · 🎲 4 +5 = **9** vs CA 20 → errou Xama105\n↩️ **Nothic 1** · Garra · 🎲 16 +5 = **21** vs CA 20 → **13** de dano em Xama105\n↩️ **Nothic 2** · Garra · 💥 **CRITICO!** 🎲 **20** → **15** de dano em Xama105\n↩️ **Nothic 2** · Garra · 🎲 3 +5 = **8** vs CA 20 → errou Xama105\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 19 +12 = **31** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 16 +5 = **21** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 14 +11 = **25** vs CD 16 → resistiu: **8** de dano (metade)"
         }
        ],
        "flags": 0,
@@ -1226,13 +1226,13 @@
         [
          "Nothic 1",
          "2",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ],
         [
          "Nothic 2",
          "3",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ]
        ],
@@ -1298,7 +1298,7 @@
     {
      "mensagem": 1006,
      "como": "nova",
-     "conteudo": "✨ **Arms of Hadar** (CD 19)\n· Observador 1 · 🎲 16 +0 = **16** vs CD 19 → **5** de dano\n· Observador 2 · 🎲 4 +0 = **4** vs CD 19 → **5** de dano\n· Nothic 1 · 🎲 15 +2 = **17** vs CD 19 → **5** de dano\n· Nothic 2 · 🎲 7 +2 = **9** vs CD 19 → **5** de dano",
+     "conteudo": "✨ **Arms of Hadar** (CD 19)\n· Observador 1 · 🎲 14 +3 = **17** vs CD 19 → **11** de dano\n· Observador 2 · 🎲 1 +3 = **4** vs CD 19 → **11** de dano\n· Nothic 1 · 🎲 16 +2 = **18** vs CD 19 → **11** de dano\n· Nothic 2 · 🎲 4 +2 = **6** vs CD 19 → **11** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -1355,18 +1355,6 @@
        "run_id": 1,
        "stacks": 1,
        "user_id": 104
-      },
-      {
-       "condicao": "letargia",
-       "run_id": 1,
-       "stacks": 1,
-       "user_id": 104
-      },
-      {
-       "condicao": "medo",
-       "run_id": 1,
-       "stacks": 1,
-       "user_id": 104
       }
      ],
      "-": []
@@ -1381,7 +1369,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":5}"
       },
       {
        "alvo_id": 105,
@@ -1399,14 +1387,14 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 18,
+       "carregada": 1,
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 12,
        "hp_max": 45,
        "indice": 2,
        "matilha": 0,
@@ -1418,14 +1406,14 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 18,
+       "carregada": 1,
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 12,
        "hp_max": 45,
        "indice": 3,
        "matilha": 0,
@@ -1437,53 +1425,53 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 153,
-       "hp_max": 180,
-       "indice": 1,
-       "matilha": 0,
-       "nome": "Observador 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 153,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 157,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 8,
+       "ataques": 1,
+       "ca": 18,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 157,
+       "hp_max": 190,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Observador 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 23,
        "hp_max": 45,
        "indice": 2,
@@ -1496,13 +1484,13 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 23,
        "hp_max": 45,
        "indice": 3,
@@ -1515,41 +1503,41 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 158,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 168,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 158,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 168,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -1557,31 +1545,7 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 50,
-       "personagem_id": 4,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 104
-      },
-      {
-       "hp_atual": 59,
-       "personagem_id": 2,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 102
-      },
-      {
-       "hp_atual": 63,
-       "personagem_id": 1,
-       "run_id": 1,
-       "thp": 6,
-       "tier": 5,
-       "user_id": 101
-      },
-      {
-       "hp_atual": 69,
+       "hp_atual": 52,
        "personagem_id": 5,
        "run_id": 1,
        "thp": 0,
@@ -1589,12 +1553,36 @@
        "user_id": 105
       },
       {
+       "hp_atual": 63,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 25,
+       "tier": 5,
+       "user_id": 101
+      },
+      {
+       "hp_atual": 63,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 7,
+       "tier": 5,
+       "user_id": 102
+      },
+      {
        "hp_atual": 73,
        "personagem_id": 3,
        "run_id": 1,
-       "thp": 6,
+       "thp": 25,
        "tier": 5,
        "user_id": 103
+      },
+      {
+       "hp_atual": 73,
+       "personagem_id": 4,
+       "run_id": 1,
+       "thp": 7,
+       "tier": 5,
+       "user_id": 104
       }
      ],
      "-": [
@@ -1732,17 +1720,17 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes\n👹 **Nothic 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes\n👹 **Nothic 2** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes\n👹 **Nothic 2** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▱▱ 50/73  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +25 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +7 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▱▱ 52/73"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama105 25% · Mago101 22% · Feiticeiro102 22% · Bruxo103 16% · Druida104 16%"
+         "value": "Xama105 26% · Feiticeiro102 22% · Bruxo103 19% · Mago101 16% · Druida104 16%"
         },
         {
          "inline": false,
@@ -1752,7 +1740,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✨ Xama105 usa **Danca totemica**\n✴️ **Nothic 1** · Olhar Apodrecido em Xama105 · 🎲 16 +5 = **21** vs CD 13 → resistiu\n✴️ **Nothic 2** · Olhar Apodrecido em Bruxo103 · 🎲 17 +5 = **22** vs CD 13 → resistiu\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 16 +5 = **21** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 19 +5 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 2 +6 = **8** vs CD 17 → falhou: **38** de dano, **😨 Medo**, **🐌 Letargia**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 13 +11 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 13 +5 = **18** vs CD 17 → resistiu: **19** de dano (metade)\n🧪 **Druida104** fica com 😨 Medo — -2 em todo save.\n🧪 **Druida104** fica com 🐌 Letargia — -2 de iniciativa."
+         "value": "✨ Feiticeiro102 usa **Burning Hands**\n✨ Mago101 usa **Hold Monster**\n✨ Xama105 usa **Danca totemica**\n↩️ **Nothic 1** · Garra · 🎲 4 +5 = **9** vs CA 20 → errou Xama105\n↩️ **Nothic 1** · Garra · 🎲 16 +5 = **21** vs CA 20 → **13** de dano em Xama105\n↩️ **Nothic 2** · Garra · 💥 **CRITICO!** 🎲 **20** → **15** de dano em Xama105\n↩️ **Nothic 2** · Garra · 🎲 3 +5 = **8** vs CA 20 → errou Xama105\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 19 +12 = **31** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 16 +5 = **21** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 14 +11 = **25** vs CD 16 → resistiu: **8** de dano (metade)"
         }
        ],
        "flags": 0,
@@ -1785,13 +1773,13 @@
         [
          "Nothic 1",
          "2",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ],
         [
          "Nothic 2",
          "3",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ]
        ],
@@ -1854,10 +1842,10 @@
    "quem": 102,
    "faz": "habilidade:haste",
    "alvos": [
-    104
+    105
    ],
    "leu": {
-    "resposta": "✨ **Haste** em **Druida104** — vale por 3 turno(s), ate a rodada 4."
+    "resposta": "✨ **Haste** em **Xama105** — vale por 3 turno(s), ate a rodada 4."
    },
    "canal": [
     {
@@ -1873,27 +1861,27 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Nothic 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Nothic 2** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Nothic 2** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▱▱ 50/73 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +25 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +7 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▱▱ 52/73 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama105 25% · Mago101 22% · Feiticeiro102 22% · Bruxo103 16% · Druida104 16%"
+         "value": "Xama105 26% · Feiticeiro102 22% · Bruxo103 19% · Mago101 16% · Druida104 16%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `28` 🧝 Feiticeiro102\n✅ `25` 🧝 Mago101\n▶️ `24` 🧝 Xama105 — **sua vez de escolher**\n▫️ `23` 👹 Nothic 1 — 😵 perde a vez\n▫️ `20` 👹 Nothic 2 — 😵 perde a vez\n▫️ `17` 🧝 Bruxo103\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2 — 😵 perde a vez"
+         "value": "✅ `28` 🧝 Feiticeiro102\n✅ `25` 🧝 Mago101\n▶️ `24` 🧝 Xama105 — **sua vez de escolher**\n▫️ `23` 👹 Nothic 1 — 😵 perde a vez\n▫️ `20` 👹 Nothic 2 — 😵 perde a vez\n▫️ `17` 🧝 Bruxo103\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✨ Xama105 usa **Danca totemica**\n✴️ **Nothic 1** · Olhar Apodrecido em Xama105 · 🎲 16 +5 = **21** vs CD 13 → resistiu\n✴️ **Nothic 2** · Olhar Apodrecido em Bruxo103 · 🎲 17 +5 = **22** vs CD 13 → resistiu\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 16 +5 = **21** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 19 +5 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 2 +6 = **8** vs CD 17 → falhou: **38** de dano, **😨 Medo**, **🐌 Letargia**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 13 +11 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 13 +5 = **18** vs CD 17 → resistiu: **19** de dano (metade)\n🧪 **Druida104** fica com 😨 Medo — -2 em todo save.\n🧪 **Druida104** fica com 🐌 Letargia — -2 de iniciativa."
+         "value": "✨ Feiticeiro102 usa **Burning Hands**\n✨ Mago101 usa **Hold Monster**\n✨ Xama105 usa **Danca totemica**\n↩️ **Nothic 1** · Garra · 🎲 4 +5 = **9** vs CA 20 → errou Xama105\n↩️ **Nothic 1** · Garra · 🎲 16 +5 = **21** vs CA 20 → **13** de dano em Xama105\n↩️ **Nothic 2** · Garra · 💥 **CRITICO!** 🎲 **20** → **15** de dano em Xama105\n↩️ **Nothic 2** · Garra · 🎲 3 +5 = **8** vs CA 20 → errou Xama105\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 19 +12 = **31** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 16 +5 = **21** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 14 +11 = **25** vs CD 16 → resistiu: **8** de dano (metade)"
         },
         {
          "inline": false,
@@ -1931,13 +1919,13 @@
         [
          "Nothic 1",
          "2",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ],
         [
          "Nothic 2",
          "3",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ]
        ],
@@ -1967,7 +1955,7 @@
     {
      "mensagem": 1009,
      "como": "nova",
-     "conteudo": "✨ Feiticeiro102 usa **Haste** em **Druida104**.",
+     "conteudo": "✨ Feiticeiro102 usa **Haste** em **Xama105**.",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -1976,7 +1964,7 @@
     {
      "mensagem": 1010,
      "como": "nova",
-     "conteudo": "✨ **Sleep** (CD 19)\n· Observador 1 · 🎲 11 +7 = **18** vs CD 19 → **perde a vez**\n· Observador 2 · 🎲 4 +7 = **11** vs CD 19 → **perde a vez**\n· Nothic 1 · 🎲 13 +0 = **13** vs CD 19 → **perde a vez**\n· Nothic 2 · 🎲 18 +0 = **18** vs CD 19 → **perde a vez**",
+     "conteudo": "✨ **Sleep** (CD 19)\n· Observador 1 · 🎲 16 +7 = **23** vs CD 19 → resistiu\n· Observador 2 · 🎲 15 +7 = **22** vs CD 19 → resistiu\n· Nothic 1 · 🎲 14 +0 = **14** vs CD 19 → **perde a vez**\n· Nothic 2 · 🎲 16 +0 = **16** vs CD 19 → **perde a vez**",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2011,26 +1999,6 @@
     "run_efeitos": {
      "+": [
       {
-       "alvo_id": 0,
-       "alvo_tipo": "inimigo",
-       "dono": 101,
-       "efeito": "atordoado",
-       "expira": 3,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"por\": \"Sleep\"}"
-      },
-      {
-       "alvo_id": 1,
-       "alvo_tipo": "inimigo",
-       "dono": 101,
-       "efeito": "atordoado",
-       "expira": 3,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"por\": \"Sleep\"}"
-      },
-      {
        "alvo_id": 101,
        "alvo_tipo": "personagem",
        "dono": null,
@@ -2038,10 +2006,10 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":4}"
+       "valor": "{\"ameaca\":2}"
       },
       {
-       "alvo_id": 104,
+       "alvo_id": 105,
        "alvo_tipo": "personagem",
        "dono": null,
        "efeito": "haste",
@@ -2071,24 +2039,13 @@
        "valor": "{\"por\": \"Sleep\"}"
       }
      ],
-     "-": [
-      {
-       "alvo_id": 0,
-       "alvo_tipo": "inimigo",
-       "dono": 101,
-       "efeito": "atordoado",
-       "expira": 4,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"por\": \"Hold Monster\"}"
-      }
-     ]
+     "-": []
     },
     "run_turnos": {
      "+": [
       {
        "acao": "haste",
-       "alvos": "[104]",
+       "alvos": "[105]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 2,
@@ -2156,27 +2113,27 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Nothic 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Nothic 2** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Nothic 2** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▱▱ 50/73 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +25 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +7 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▱▱ 52/73 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama105 25% · Mago101 22% · Feiticeiro102 22% · Bruxo103 16% · Druida104 16%"
+         "value": "Xama105 26% · Feiticeiro102 22% · Bruxo103 19% · Mago101 16% · Druida104 16%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `28` 🧝 Feiticeiro102\n✅ `25` 🧝 Mago101\n▶️ `24` 🧝 Xama105 — **sua vez de escolher**\n▫️ `23` 👹 Nothic 1 — 😵 perde a vez\n▫️ `20` 👹 Nothic 2 — 😵 perde a vez\n▫️ `17` 🧝 Bruxo103 — ação guardada ⏳\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2 — 😵 perde a vez"
+         "value": "✅ `28` 🧝 Feiticeiro102\n✅ `25` 🧝 Mago101\n▶️ `24` 🧝 Xama105 — **sua vez de escolher**\n▫️ `23` 👹 Nothic 1 — 😵 perde a vez\n▫️ `20` 👹 Nothic 2 — 😵 perde a vez\n▫️ `17` 🧝 Bruxo103 — ação guardada ⏳\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✨ Xama105 usa **Danca totemica**\n✴️ **Nothic 1** · Olhar Apodrecido em Xama105 · 🎲 16 +5 = **21** vs CD 13 → resistiu\n✴️ **Nothic 2** · Olhar Apodrecido em Bruxo103 · 🎲 17 +5 = **22** vs CD 13 → resistiu\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 16 +5 = **21** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 19 +5 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 2 +6 = **8** vs CD 17 → falhou: **38** de dano, **😨 Medo**, **🐌 Letargia**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 13 +11 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 13 +5 = **18** vs CD 17 → resistiu: **19** de dano (metade)\n🧪 **Druida104** fica com 😨 Medo — -2 em todo save.\n🧪 **Druida104** fica com 🐌 Letargia — -2 de iniciativa."
+         "value": "✨ Feiticeiro102 usa **Burning Hands**\n✨ Mago101 usa **Hold Monster**\n✨ Xama105 usa **Danca totemica**\n↩️ **Nothic 1** · Garra · 🎲 4 +5 = **9** vs CA 20 → errou Xama105\n↩️ **Nothic 1** · Garra · 🎲 16 +5 = **21** vs CA 20 → **13** de dano em Xama105\n↩️ **Nothic 2** · Garra · 💥 **CRITICO!** 🎲 **20** → **15** de dano em Xama105\n↩️ **Nothic 2** · Garra · 🎲 3 +5 = **8** vs CA 20 → errou Xama105\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 19 +12 = **31** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 16 +5 = **21** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 14 +11 = **25** vs CD 16 → resistiu: **8** de dano (metade)"
         },
         {
          "inline": false,
@@ -2214,13 +2171,13 @@
         [
          "Nothic 1",
          "2",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ],
         [
          "Nothic 2",
          "3",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ]
        ],
@@ -2304,27 +2261,27 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Nothic 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Nothic 2** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*"
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes\n👹 **Nothic 1** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Nothic 2** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▱▱ 50/73 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +25 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +7 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▱▱ 52/73 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama105 25% · Mago101 22% · Feiticeiro102 22% · Bruxo103 16% · Druida104 16%"
+         "value": "Xama105 26% · Feiticeiro102 22% · Bruxo103 19% · Mago101 16% · Druida104 16%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `28` 🧝 Feiticeiro102\n✅ `25` 🧝 Mago101\n▶️ `24` 🧝 Xama105 — **sua vez de escolher**\n▫️ `23` 👹 Nothic 1 — 😵 perde a vez\n▫️ `20` 👹 Nothic 2 — 😵 perde a vez\n▫️ `17` 🧝 Bruxo103 — ação guardada ⏳\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104 — ação guardada ⏳\n▫️ ` 8` 👹 Observador 2 — 😵 perde a vez"
+         "value": "✅ `28` 🧝 Feiticeiro102\n✅ `25` 🧝 Mago101\n▶️ `24` 🧝 Xama105 — **sua vez de escolher**\n▫️ `23` 👹 Nothic 1 — 😵 perde a vez\n▫️ `20` 👹 Nothic 2 — 😵 perde a vez\n▫️ `17` 🧝 Bruxo103 — ação guardada ⏳\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104 — ação guardada ⏳\n▫️ ` 8` 👹 Observador 2"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✨ Xama105 usa **Danca totemica**\n✴️ **Nothic 1** · Olhar Apodrecido em Xama105 · 🎲 16 +5 = **21** vs CD 13 → resistiu\n✴️ **Nothic 2** · Olhar Apodrecido em Bruxo103 · 🎲 17 +5 = **22** vs CD 13 → resistiu\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 16 +5 = **21** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 19 +5 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 2 +6 = **8** vs CD 17 → falhou: **38** de dano, **😨 Medo**, **🐌 Letargia**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 13 +11 = **24** vs CD 17 → resistiu: **19** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 13 +5 = **18** vs CD 17 → resistiu: **19** de dano (metade)\n🧪 **Druida104** fica com 😨 Medo — -2 em todo save.\n🧪 **Druida104** fica com 🐌 Letargia — -2 de iniciativa."
+         "value": "✨ Feiticeiro102 usa **Burning Hands**\n✨ Mago101 usa **Hold Monster**\n✨ Xama105 usa **Danca totemica**\n↩️ **Nothic 1** · Garra · 🎲 4 +5 = **9** vs CA 20 → errou Xama105\n↩️ **Nothic 1** · Garra · 🎲 16 +5 = **21** vs CA 20 → **13** de dano em Xama105\n↩️ **Nothic 2** · Garra · 💥 **CRITICO!** 🎲 **20** → **15** de dano em Xama105\n↩️ **Nothic 2** · Garra · 🎲 3 +5 = **8** vs CA 20 → errou Xama105\n✨ Bruxo103 usa **Arms of Hadar**\n😵 Observador 1 está atordoado e perde a vez\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 19 +12 = **31** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 16 +5 = **21** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 14 +11 = **25** vs CD 16 → resistiu: **8** de dano (metade)"
         },
         {
          "inline": false,
@@ -2362,13 +2319,13 @@
         [
          "Nothic 1",
          "2",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ],
         [
          "Nothic 2",
          "3",
-         "▰▰▰▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ]
        ],
@@ -2431,7 +2388,7 @@
    "quem": 105,
    "faz": "habilidade:tradicao_espiritual",
    "alvos": [
-    104
+    105
    ],
    "leu": {
     "apagada": true
@@ -2449,28 +2406,28 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (3 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes\n👹 **Observador 2** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n👹 **Nothic 2** ▰▱▱▱▱▱▱▱ · CA 15 · 1 golpes"
+         "name": "Inimigos (2 de pé de 4)",
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▱▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 71/73 +4 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +2 THP 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida104 27% · Xama105 24% · Mago101 19% · Bruxo103 16% · Feiticeiro102 13%"
+         "value": "Druida104 28% · Xama105 25% · Mago101 17% · Bruxo103 17% · Feiticeiro102 14%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "▶️ `28` 🧝 Feiticeiro102 — **sua vez de escolher**\n▫️ `25` 🧝 Mago101\n▫️ `24` 🧝 Xama105\n☠️ `23` ~~Nothic 1~~\n▫️ `20` 👹 Nothic 2\n▫️ `17` 🧝 Bruxo103\n▫️ `17` 👹 Observador 1\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2"
+         "value": "▶️ `28` 🧝 Feiticeiro102 — **sua vez de escolher**\n▫️ `25` 🧝 Mago101\n▫️ `24` 🧝 Xama105\n☠️ `23` ~~Nothic 1~~\n☠️ `20` ~~Nothic 2~~\n▫️ `17` 🧝 Bruxo103\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n😵 Observador 2 está atordoado e perde a vez"
+         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 17 +11 = **28** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 9 +5 = **14** vs CD 16 → falhou: **13** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 19 +5 = **24** vs CD 16 → resistiu: **6** de dano (metade)\n🧪 **Mago101** fica com 😨 Medo — -2 em todo save."
         }
        ],
        "flags": 0,
@@ -2497,13 +2454,7 @@
         [
          "Observador 2",
          "1",
-         "▰▰▰▰▰▰▱▱ · CA 18",
-         false
-        ],
-        [
-         "Nothic 2",
-         "3",
-         "▰▱▱▱▱▱▱▱ · CA 15",
+         "▰▰▰▰▰▱▱▱ · CA 18",
          false
         ]
        ],
@@ -2542,7 +2493,7 @@
     {
      "mensagem": 1009,
      "como": "editada",
-     "conteudo": "✨ Feiticeiro102 usa **Haste** em **Druida104**.",
+     "conteudo": "✨ Feiticeiro102 usa **Haste** em **Xama105**.",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2551,7 +2502,7 @@
     {
      "mensagem": 1010,
      "como": "editada",
-     "conteudo": "✨ **Sleep** (CD 19)\n· Observador 1 · 🎲 11 +7 = **18** vs CD 19 → **perde a vez**\n· Observador 2 · 🎲 4 +7 = **11** vs CD 19 → **perde a vez**\n· Nothic 1 · 🎲 13 +0 = **13** vs CD 19 → **perde a vez**\n· Nothic 2 · 🎲 18 +0 = **18** vs CD 19 → **perde a vez**",
+     "conteudo": "✨ **Sleep** (CD 19)\n· Observador 1 · 🎲 16 +7 = **23** vs CD 19 → resistiu\n· Observador 2 · 🎲 15 +7 = **22** vs CD 19 → resistiu\n· Nothic 1 · 🎲 14 +0 = **14** vs CD 19 → **perde a vez**\n· Nothic 2 · 🎲 16 +0 = **16** vs CD 19 → **perde a vez**",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2560,7 +2511,7 @@
     {
      "mensagem": 1011,
      "como": "nova",
-     "conteudo": "✨ **Tradicao xamanica — espiritual**: Druida104 recupera **21** de HP (71/73) e fica com **4** de THP.",
+     "conteudo": "✨ **Tradicao xamanica — espiritual**: Xama105 recupera **21** de HP (73/73).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2578,7 +2529,7 @@
     {
      "mensagem": 1013,
      "como": "nova",
-     "conteudo": "✨ **Call Lightning** (CD 19)\n· Observador 1 · 🎲 12 +2 = **14** vs CD 19 → **23** de dano\n· Observador 2 · 🎲 9 +2 = **11** vs CD 19 → **23** de dano\n· Nothic 1 · 🎲 15 +3 = **18** vs CD 19 → **23** de dano\n· Nothic 2 · 🎲 17 +3 = **20** vs CD 19 → **11** de dano\n☠️ caem: Nothic 1",
+     "conteudo": "✨ **Call Lightning** (CD 19)\n· Observador 1 · 🎲 18 +2 = **20** vs CD 19 → **15** de dano\n· Observador 2 · 🎲 8 +2 = **10** vs CD 19 → **30** de dano\n· Nothic 1 · 🎲 7 +3 = **10** vs CD 19 → **30** de dano\n· Nothic 2 · 🎲 1 +3 = **4** vs CD 19 → **30** de dano\n☠️ caem: Nothic 1, Nothic 2",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2619,6 +2570,17 @@
       }
      ]
     },
+    "run_condicoes": {
+     "+": [
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 1,
+       "user_id": 101
+      }
+     ],
+     "-": []
+    },
     "run_efeitos": {
      "+": [
       {
@@ -2639,7 +2601,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":9}"
+       "valor": "{\"ameaca\":8}"
       },
       {
        "alvo_id": 105,
@@ -2654,26 +2616,6 @@
      ],
      "-": [
       {
-       "alvo_id": 0,
-       "alvo_tipo": "inimigo",
-       "dono": 101,
-       "efeito": "atordoado",
-       "expira": 3,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"por\": \"Sleep\"}"
-      },
-      {
-       "alvo_id": 1,
-       "alvo_tipo": "inimigo",
-       "dono": 101,
-       "efeito": "atordoado",
-       "expira": 3,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"por\": \"Sleep\"}"
-      },
-      {
        "alvo_id": 101,
        "alvo_tipo": "personagem",
        "dono": null,
@@ -2681,7 +2623,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":11}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 102,
@@ -2691,7 +2633,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":11}"
+       "valor": "{\"ameaca\":10}"
       },
       {
        "alvo_id": 103,
@@ -2701,7 +2643,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":5}"
       },
       {
        "alvo_id": 105,
@@ -2738,13 +2680,13 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "carregada": 1,
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 0,
        "hp_max": 45,
        "indice": 2,
@@ -2757,14 +2699,14 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 7,
+       "carregada": 1,
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 0,
        "hp_max": 45,
        "indice": 3,
        "matilha": 0,
@@ -2776,54 +2718,54 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 130,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 127,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 130,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 142,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 18,
+       "carregada": 1,
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 12,
        "hp_max": 45,
        "indice": 2,
        "matilha": 0,
@@ -2835,14 +2777,14 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 4,
-       "ataques": 1,
+       "ataque": 5,
+       "ataques": 2,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 18,
+       "carregada": 1,
+       "dano": "1d10+3",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}, {\"nome\": \"Garra\", \"ataque\": 5, \"dano\": \"1d10+3\"}]",
+       "habilidade": "{\"nome\": \"Olhar Putrefato\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 12,
        "hp_max": 45,
        "indice": 3,
        "matilha": 0,
@@ -2854,41 +2796,41 @@
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 153,
-       "hp_max": 180,
-       "indice": 1,
-       "matilha": 0,
-       "nome": "Observador 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 153,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 157,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 8,
+       "ataques": 1,
+       "ca": 18,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 157,
+       "hp_max": 190,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Observador 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -2896,38 +2838,54 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 69,
-       "personagem_id": 5,
+       "hp_atual": 63,
+       "personagem_id": 1,
        "run_id": 1,
-       "thp": 5,
+       "thp": 12,
        "tier": 5,
-       "user_id": 105
+       "user_id": 101
       },
       {
-       "hp_atual": 71,
-       "personagem_id": 4,
+       "hp_atual": 63,
+       "personagem_id": 2,
        "run_id": 1,
-       "thp": 4,
+       "thp": 1,
        "tier": 5,
-       "user_id": 104
+       "user_id": 102
+      },
+      {
+       "hp_atual": 73,
+       "personagem_id": 5,
+       "run_id": 1,
+       "thp": 2,
+       "tier": 5,
+       "user_id": 105
       }
      ],
      "-": [
       {
-       "hp_atual": 50,
-       "personagem_id": 4,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 104
-      },
-      {
-       "hp_atual": 69,
+       "hp_atual": 52,
        "personagem_id": 5,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
        "user_id": 105
+      },
+      {
+       "hp_atual": 63,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 25,
+       "tier": 5,
+       "user_id": 101
+      },
+      {
+       "hp_atual": 63,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 7,
+       "tier": 5,
+       "user_id": 102
       }
      ]
     },
@@ -2955,7 +2913,7 @@
       },
       {
        "acao": "tradicao_espiritual",
-       "alvos": "[104]",
+       "alvos": "[105]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 2,
@@ -3022,28 +2980,28 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (3 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes\n👹 **Observador 2** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n👹 **Nothic 2** ▰▱▱▱▱▱▱▱ · CA 15 · 1 golpes"
+         "name": "Inimigos (2 de pé de 4)",
+         "value": "👹 **Observador 1** ▰▰▰▰▰▰▱▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▰▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 71/73 +4 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +2 THP 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida104 27% · Xama105 24% · Mago101 19% · Bruxo103 16% · Feiticeiro102 13%"
+         "value": "Druida104 28% · Xama105 25% · Mago101 17% · Bruxo103 17% · Feiticeiro102 14%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "▶️ `28` 🧝 Feiticeiro102 — **sua vez de escolher**\n▫️ `25` 🧝 Mago101 — ação guardada ⏳\n▫️ `24` 🧝 Xama105\n☠️ `23` ~~Nothic 1~~\n▫️ `20` 👹 Nothic 2\n▫️ `17` 🧝 Bruxo103\n▫️ `17` 👹 Observador 1\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2"
+         "value": "▶️ `28` 🧝 Feiticeiro102 — **sua vez de escolher**\n▫️ `25` 🧝 Mago101 — ação guardada ⏳\n▫️ `24` 🧝 Xama105\n☠️ `23` ~~Nothic 1~~\n☠️ `20` ~~Nothic 2~~\n▫️ `17` 🧝 Bruxo103\n▫️ `17` 👹 Observador 1 — 😵 perde a vez\n▫️ `10` 🧝 Druida104\n▫️ ` 8` 👹 Observador 2"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n😵 Observador 2 está atordoado e perde a vez"
+         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 17 +11 = **28** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 9 +5 = **14** vs CD 16 → falhou: **13** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 19 +5 = **24** vs CD 16 → resistiu: **6** de dano (metade)\n🧪 **Mago101** fica com 😨 Medo — -2 em todo save."
         }
        ],
        "flags": 0,
@@ -3070,13 +3028,7 @@
         [
          "Observador 2",
          "1",
-         "▰▰▰▰▰▰▱▱ · CA 18",
-         false
-        ],
-        [
-         "Nothic 2",
-         "3",
-         "▰▱▱▱▱▱▱▱ · CA 15",
+         "▰▰▰▰▰▱▱▱ · CA 18",
          false
         ]
        ],
@@ -3156,17 +3108,17 @@
         {
          "inline": false,
          "name": "Inimigos (2 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▱▱▱▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "👹 **Observador 1** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 71/73 +4 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +2 THP 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida104 27% · Xama105 24% · Mago101 19% · Bruxo103 16% · Feiticeiro102 13%"
+         "value": "Druida104 28% · Xama105 25% · Mago101 17% · Bruxo103 17% · Feiticeiro102 14%"
         },
         {
          "inline": false,
@@ -3176,7 +3128,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n😵 Observador 2 está atordoado e perde a vez"
+         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 17 +11 = **28** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 9 +5 = **14** vs CD 16 → falhou: **13** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 19 +5 = **24** vs CD 16 → resistiu: **6** de dano (metade)\n🧪 **Mago101** fica com 😨 Medo — -2 em todo save."
         },
         {
          "inline": false,
@@ -3238,7 +3190,7 @@
     {
      "mensagem": 1015,
      "como": "nova",
-     "conteudo": "✨ **Cone of Cold** (CD 19)\n· Observador 1 · 🎲 13 +4 = **17** vs CD 19 → **44** de dano\n· Observador 2 · 🎲 1 +4 = **5** vs CD 19 → **44** de dano\n· Nothic 2 · 🎲 13 +3 = **16** vs CD 19 → **44** de dano\n☠️ caem: Nothic 2",
+     "conteudo": "✨ **Cone of Cold** (CD 19)\n· Observador 1 · 🎲 1 +9 = **10** vs CD 19 → **46** de dano\n· Observador 2 · 🎲 13 +9 = **22** vs CD 19 → **23** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3292,16 +3244,6 @@
        "valor": "{\"por\": \"Hypnotic Pattern\"}"
       },
       {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:3",
-       "expira": 5,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":3}"
-      },
-      {
        "alvo_id": 102,
        "alvo_tipo": "personagem",
        "dono": null,
@@ -3309,127 +3251,100 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":12}"
+       "valor": "{\"ameaca\":8}"
       }
      ],
-     "-": []
+     "-": [
+      {
+       "alvo_id": 0,
+       "alvo_tipo": "inimigo",
+       "dono": 101,
+       "efeito": "atordoado",
+       "expira": 4,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"por\": \"Hold Monster\"}"
+      }
+     ]
     },
     "run_inimigos": {
      "+": [
       {
-       "ataque": 4,
+       "ataque": 8,
        "ataques": 1,
-       "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 0,
-       "hp_max": 45,
-       "indice": 3,
-       "matilha": 0,
-       "nome": "Nothic 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 3, \"INT\": 1, \"SAB\": 0, \"CAR\": -1}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 5,
-       "ataques": 4,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 86,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 104,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 86,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 96,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 4,
+       "ataque": 8,
        "ataques": 1,
-       "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+3",
-       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"1d6+3\"}]",
-       "habilidade": "{\"nome\": \"Olhar Apodrecido\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": \"3d6\", \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"perturbacao\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 7,
-       "hp_max": 45,
-       "indice": 3,
-       "matilha": 0,
-       "nome": "Nothic 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 3, \"INT\": 1, \"SAB\": 0, \"CAR\": -1}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 5,
-       "ataques": 4,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 130,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 127,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 130,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 142,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -3509,17 +3424,17 @@
         {
          "inline": false,
          "name": "Inimigos (2 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▱▱▱▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "👹 **Observador 1** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 71/73 +4 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +2 THP 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida104 27% · Xama105 24% · Mago101 19% · Bruxo103 16% · Feiticeiro102 13%"
+         "value": "Druida104 28% · Xama105 25% · Mago101 17% · Bruxo103 17% · Feiticeiro102 14%"
         },
         {
          "inline": false,
@@ -3529,7 +3444,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n😵 Observador 2 está atordoado e perde a vez"
+         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 17 +11 = **28** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 9 +5 = **14** vs CD 16 → falhou: **13** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 19 +5 = **24** vs CD 16 → resistiu: **6** de dano (metade)\n🧪 **Mago101** fica com 😨 Medo — -2 em todo save."
         },
         {
          "inline": false,
@@ -3641,17 +3556,17 @@
         {
          "inline": false,
          "name": "Inimigos (2 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▰▰▰▱▱▱▱ · CA 18 · 4 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "👹 **Observador 1** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes 😵 *atordoado*\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 59/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 71/73 +4 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 69/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +25 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +7 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +2 THP 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida104 27% · Xama105 24% · Mago101 19% · Bruxo103 16% · Feiticeiro102 13%"
+         "value": "Druida104 28% · Xama105 25% · Mago101 17% · Bruxo103 17% · Feiticeiro102 14%"
         },
         {
          "inline": false,
@@ -3661,7 +3576,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n😵 Observador 2 está atordoado e perde a vez"
+         "value": "✨ Feiticeiro102 usa **Haste**\n✨ Mago101 usa **Sleep**\n✨ Xama105 usa **Tradicao xamanica — espiritual**\n😵 Nothic 1 está atordoado e perde a vez\n😵 Nothic 2 está atordoado e perde a vez\n😵 Observador 1 está atordoado e perde a vez\n✨ Druida104 usa **Call Lightning**\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 17 +11 = **28** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Mago101 · 🎲 9 +5 = **14** vs CD 16 → falhou: **13** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Feiticeiro102 · 🎲 19 +5 = **24** vs CD 16 → resistiu: **6** de dano (metade)\n🧪 **Mago101** fica com 😨 Medo — -2 em todo save."
         },
         {
          "inline": false,
@@ -3773,17 +3688,17 @@
         {
          "inline": false,
          "name": "Inimigos (2 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▱▱▱▱▱▱▱ · CA 18 · 4 golpes\n👹 **Observador 2** ▰▰▰▱▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "👹 **Observador 1** ▰▱▱▱▱▱▱▱ · CA 18 · 1 golpes\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +3 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +20 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +12 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▱ 64/73 💠  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Feiticeiro102 24% · Druida104 24% · Bruxo103 19% · Xama105 19% · Mago101 16%"
+         "value": "Druida104 26% · Feiticeiro102 22% · Bruxo103 20% · Xama105 18% · Mago101 13%"
         },
         {
          "inline": false,
@@ -3793,7 +3708,7 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n↩️ **Observador 2** · Mordida · 🎲 16 +5 = **21** vs CA 21 → **11** de dano em Druida104\n↩️ **Observador 2** · Mordida · 🎲 13 +5 = **18** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 2 +5 = **7** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 8 +5 = **13** vs CA 21 → errou Druida104"
+         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 13 +12 = **25** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 2 +11 = **13** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 8 +11 = **19** vs CD 16 → resistiu: **5** de dano (metade)\n🧪 **Xama105** fica com 😨 Medo — -2 em todo save."
         }
        ],
        "flags": 0,
@@ -3820,7 +3735,7 @@
         [
          "Observador 2",
          "1",
-         "▰▰▰▱▱▱▱▱ · CA 18",
+         "▰▰▰▰▱▱▱▱ · CA 18",
          false
         ]
        ],
@@ -3859,7 +3774,7 @@
     {
      "mensagem": 1015,
      "como": "editada",
-     "conteudo": "✨ **Cone of Cold** (CD 19)\n· Observador 1 · 🎲 13 +4 = **17** vs CD 19 → **44** de dano\n· Observador 2 · 🎲 1 +4 = **5** vs CD 19 → **44** de dano\n· Nothic 2 · 🎲 13 +3 = **16** vs CD 19 → **44** de dano\n☠️ caem: Nothic 2",
+     "conteudo": "✨ **Cone of Cold** (CD 19)\n· Observador 1 · 🎲 1 +9 = **10** vs CD 19 → **46** de dano\n· Observador 2 · 🎲 13 +9 = **22** vs CD 19 → **23** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3886,7 +3801,7 @@
     {
      "mensagem": 1018,
      "como": "nova",
-     "conteudo": "✨ **Synaptic Static** (CD 19)\n· Observador 1 · 🎲 19 +8 = **27** vs CD 19 → **15** de dano\n· Observador 2 · 🎲 18 +8 = **26** vs CD 19 → **15** de dano",
+     "conteudo": "✨ **Synaptic Static** (CD 19)\n· Observador 1 · 🎲 19 +3 = **22** vs CD 19 → **15** de dano\n· Observador 2 · 🎲 18 +3 = **21** vs CD 19 → **15** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3967,6 +3882,17 @@
       }
      ]
     },
+    "run_condicoes": {
+     "+": [
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 1,
+       "user_id": 105
+      }
+     ],
+     "-": []
+    },
     "run_efeitos": {
      "+": [
       {
@@ -4043,16 +3969,6 @@
        "alvo_id": 105,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:3",
-       "expira": 5,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":2}"
-      },
-      {
-       "alvo_id": 105,
-       "alvo_tipo": "personagem",
-       "dono": null,
        "efeito": "guerreiros_ancioes",
        "expira": 5,
        "passo": 4,
@@ -4079,7 +3995,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":4}"
+       "valor": "{\"ameaca\":2}"
       },
       {
        "alvo_id": 102,
@@ -4099,7 +4015,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":9}"
+       "valor": "{\"ameaca\":8}"
       },
       {
        "alvo_id": 105,
@@ -4116,81 +4032,81 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 71,
-       "hp_max": 180,
-       "indice": 1,
-       "matilha": 0,
-       "nome": "Observador 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 20,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 30,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 8,
+       "ataques": 1,
+       "ca": 18,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 89,
+       "hp_max": 190,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Observador 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 86,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 104,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       },
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 86,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 96,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -4198,54 +4114,54 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 63,
-       "personagem_id": 2,
+       "hp_atual": 64,
+       "personagem_id": 5,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 102
+       "user_id": 105
+      },
+      {
+       "hp_atual": 73,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 20,
+       "tier": 5,
+       "user_id": 103
       },
       {
        "hp_atual": 73,
        "personagem_id": 4,
        "run_id": 1,
-       "thp": 3,
+       "thp": 12,
        "tier": 5,
        "user_id": 104
-      },
-      {
-       "hp_atual": 73,
-       "personagem_id": 5,
-       "run_id": 1,
-       "thp": 5,
-       "tier": 5,
-       "user_id": 105
       }
      ],
      "-": [
       {
-       "hp_atual": 59,
-       "personagem_id": 2,
+       "hp_atual": 73,
+       "personagem_id": 3,
        "run_id": 1,
-       "thp": 0,
+       "thp": 25,
        "tier": 5,
-       "user_id": 102
+       "user_id": 103
       },
       {
-       "hp_atual": 69,
-       "personagem_id": 5,
-       "run_id": 1,
-       "thp": 5,
-       "tier": 5,
-       "user_id": 105
-      },
-      {
-       "hp_atual": 71,
+       "hp_atual": 73,
        "personagem_id": 4,
        "run_id": 1,
-       "thp": 4,
+       "thp": 7,
        "tier": 5,
        "user_id": 104
+      },
+      {
+       "hp_atual": 73,
+       "personagem_id": 5,
+       "run_id": 1,
+       "thp": 2,
+       "tier": 5,
+       "user_id": 105
       }
      ]
     },
@@ -4341,17 +4257,17 @@
         {
          "inline": false,
          "name": "Inimigos (2 de pé de 4)",
-         "value": "👹 **Observador 1** ▰▱▱▱▱▱▱▱ · CA 18 · 4 golpes\n👹 **Observador 2** ▰▰▰▱▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "👹 **Observador 1** ▰▱▱▱▱▱▱▱ · CA 18 · 1 golpes\n👹 **Observador 2** ▰▰▰▰▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +3 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +20 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +12 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▱ 64/73 💠  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Feiticeiro102 24% · Druida104 24% · Bruxo103 19% · Xama105 19% · Mago101 16%"
+         "value": "Druida104 26% · Feiticeiro102 22% · Bruxo103 20% · Xama105 18% · Mago101 13%"
         },
         {
          "inline": false,
@@ -4361,7 +4277,7 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n↩️ **Observador 2** · Mordida · 🎲 16 +5 = **21** vs CA 21 → **11** de dano em Druida104\n↩️ **Observador 2** · Mordida · 🎲 13 +5 = **18** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 2 +5 = **7** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 8 +5 = **13** vs CA 21 → errou Druida104"
+         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 13 +12 = **25** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 2 +11 = **13** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 8 +11 = **19** vs CD 16 → resistiu: **5** de dano (metade)\n🧪 **Xama105** fica com 😨 Medo — -2 em todo save."
         }
        ],
        "flags": 0,
@@ -4388,7 +4304,7 @@
         [
          "Observador 2",
          "1",
-         "▰▰▰▱▱▱▱▱ · CA 18",
+         "▰▰▰▰▱▱▱▱ · CA 18",
          false
         ]
        ],
@@ -4440,7 +4356,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **14** +13 = **27** vs CA 18 — acertou Observador 1, **37** de dano.\n⤷ arma 4d10 → **29**\n⤷ passiva +2\n⤷ Guerreiros ancioes 1d6+5 → **6**"
+    "resposta": "⚔️ 🎲 **14** +11 = **25** vs CA 18 — acertou Observador 1, **35** de dano.\n⤷ arma 4d10 → **29**\n⤷ Guerreiros ancioes 1d6+5 → **6**"
    },
    "canal": [
     {
@@ -4456,17 +4372,17 @@
         {
          "inline": false,
          "name": "Inimigos (1 de pé de 4)",
-         "value": "☠️ ~~Observador 1~~ — abatido\n👹 **Observador 2** ▰▱▱▱▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "☠️ ~~Observador 1~~ — abatido\n👹 **Observador 2** ▰▰▱▱▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +3 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +20 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +12 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▱ 64/73 💠  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Feiticeiro102 24% · Druida104 24% · Bruxo103 19% · Xama105 19% · Mago101 16%"
+         "value": "Druida104 26% · Feiticeiro102 22% · Bruxo103 20% · Xama105 18% · Mago101 13%"
         },
         {
          "inline": false,
@@ -4476,12 +4392,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n↩️ **Observador 2** · Mordida · 🎲 16 +5 = **21** vs CA 21 → **11** de dano em Druida104\n↩️ **Observador 2** · Mordida · 🎲 13 +5 = **18** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 2 +5 = **7** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 8 +5 = **13** vs CA 21 → errou Druida104"
+         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 13 +12 = **25** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 2 +11 = **13** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 8 +11 = **19** vs CD 16 → resistiu: **5** de dano (metade)\n🧪 **Xama105** fica com 😨 Medo — -2 em todo save."
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Feiticeiro102 · 🎲 14 +13 = **27** vs CA 18 → **37** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **41** de dano"
+         "value": "⚔️ Feiticeiro102 · 🎲 14 +11 = **25** vs CA 18 → **35** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **39** de dano"
         }
        ],
        "flags": 0,
@@ -4525,10 +4441,10 @@
      "+": [
       {
        "alvo": 0,
-       "bonus": 13,
+       "bonus": 11,
        "ca_alvo": 18,
        "d20": 14,
-       "dano": 37,
+       "dano": 35,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -4538,10 +4454,10 @@
       },
       {
        "alvo": 1,
-       "bonus": 13,
+       "bonus": 11,
        "ca_alvo": 18,
        "d20": 16,
-       "dano": 41,
+       "dano": 39,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -4596,7 +4512,7 @@
        "expira": 6,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":4}"
       }
      ],
      "-": []
@@ -4604,81 +4520,81 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 30,
-       "hp_max": 180,
-       "indice": 1,
-       "matilha": 0,
-       "nome": "Observador 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 0,
-       "hp_max": 180,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 8,
+       "ataques": 1,
+       "ca": 18,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 50,
+       "hp_max": 190,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Observador 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 71,
-       "hp_max": 180,
-       "indice": 1,
-       "matilha": 0,
-       "nome": "Observador 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
        "carregada": 1,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 20,
-       "hp_max": 180,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 30,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 8,
+       "ataques": 1,
+       "ca": 18,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 89,
+       "hp_max": 190,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Observador 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -4726,7 +4642,7 @@
    "quem": 103,
    "faz": "habilidade:healing_light",
    "alvos": [
-    101
+    105
    ],
    "leu": {
     "resposta": "Ação guardada: sai quando a iniciativa chegar em você. Agora é a vez de **Xama105**."
@@ -4745,17 +4661,17 @@
         {
          "inline": false,
          "name": "Inimigos (1 de pé de 4)",
-         "value": "☠️ ~~Observador 1~~ — abatido\n👹 **Observador 2** ▰▱▱▱▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "☠️ ~~Observador 1~~ — abatido\n👹 **Observador 2** ▰▰▱▱▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +3 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +20 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +12 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▱ 64/73 💠  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Feiticeiro102 24% · Druida104 24% · Bruxo103 19% · Xama105 19% · Mago101 16%"
+         "value": "Druida104 26% · Feiticeiro102 22% · Bruxo103 20% · Xama105 18% · Mago101 13%"
         },
         {
          "inline": false,
@@ -4765,12 +4681,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n↩️ **Observador 2** · Mordida · 🎲 16 +5 = **21** vs CA 21 → **11** de dano em Druida104\n↩️ **Observador 2** · Mordida · 🎲 13 +5 = **18** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 2 +5 = **7** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 8 +5 = **13** vs CA 21 → errou Druida104"
+         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 13 +12 = **25** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 2 +11 = **13** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 8 +11 = **19** vs CD 16 → resistiu: **5** de dano (metade)\n🧪 **Xama105** fica com 😨 Medo — -2 em todo save."
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Feiticeiro102 · 🎲 14 +13 = **27** vs CA 18 → **37** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **41** de dano"
+         "value": "⚔️ Feiticeiro102 · 🎲 14 +11 = **25** vs CA 18 → **35** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **39** de dano"
         }
        ],
        "flags": 0,
@@ -4814,7 +4730,7 @@
      "+": [
       {
        "acao": "healing_light",
-       "alvos": "[101]",
+       "alvos": "[105]",
        "passo": 4,
        "resolvida": 0,
        "rodada": 4,
@@ -4861,17 +4777,17 @@
         {
          "inline": false,
          "name": "Inimigos (1 de pé de 4)",
-         "value": "☠️ ~~Observador 1~~ — abatido\n👹 **Observador 2** ▰▱▱▱▱▱▱▱ · CA 18 · 4 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
+         "value": "☠️ ~~Observador 1~~ — abatido\n👹 **Observador 2** ▰▰▱▱▱▱▱▱ · CA 18 · 1 golpes\n☠️ ~~Nothic 1~~ — abatido\n☠️ ~~Nothic 2~~ — abatido"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +3 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +5 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +20 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +12 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▱ 64/73 💠  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Feiticeiro102 24% · Druida104 24% · Bruxo103 19% · Xama105 19% · Mago101 16%"
+         "value": "Druida104 26% · Feiticeiro102 22% · Bruxo103 20% · Xama105 18% · Mago101 13%"
         },
         {
          "inline": false,
@@ -4881,12 +4797,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n↩️ **Observador 2** · Mordida · 🎲 16 +5 = **21** vs CA 21 → **11** de dano em Druida104\n↩️ **Observador 2** · Mordida · 🎲 13 +5 = **18** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 2 +5 = **7** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 8 +5 = **13** vs CA 21 → errou Druida104"
+         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 13 +12 = **25** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 2 +11 = **13** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 8 +11 = **19** vs CD 16 → resistiu: **5** de dano (metade)\n🧪 **Xama105** fica com 😨 Medo — -2 em todo save."
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Feiticeiro102 · 🎲 14 +13 = **27** vs CA 18 → **37** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **41** de dano"
+         "value": "⚔️ Feiticeiro102 · 🎲 14 +11 = **25** vs CA 18 → **35** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **39** de dano"
         }
        ],
        "flags": 0,
@@ -4961,7 +4877,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "💥 🎲 **20** — **CRITICO!** **33** de dano em Observador 2.\n⤷ arma 2d10+5 → **19**\n⤷ passiva +2\n⤷ Guerreiros ancioes 2d6+5 → **12**",
+    "resposta": "💥 🎲 **20** — **CRITICO!** **31** de dano em Observador 2.\n⤷ arma 2d10+5 → **19**\n⤷ Guerreiros ancioes 2d6+5 → **12**\n⚔️ 🎲 **11** +11 = **22** vs CA 18 — acertou Observador 2, **25** de dano.\n⤷ arma 1d10+5 → **14**\n⤷ Guerreiros ancioes 1d6+5 → **11**",
     "apagada": true
    },
    "canal": [
@@ -4983,12 +4899,12 @@
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +3 THP 💠  ✨ 🐌 😨\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +10 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP  😨\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +20 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +12 THP  ✨\n❤️ Xama105 — ▰▰▰▰▰▱ 64/73 +5 THP 💠  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Feiticeiro102 24% · Druida104 24% · Bruxo103 19% · Xama105 19% · Mago101 16%"
+         "value": "Druida104 26% · Feiticeiro102 22% · Bruxo103 20% · Xama105 18% · Mago101 13%"
         },
         {
          "inline": false,
@@ -4998,12 +4914,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n↩️ **Observador 2** · Mordida · 🎲 16 +5 = **21** vs CA 21 → **11** de dano em Druida104\n↩️ **Observador 2** · Mordida · 🎲 13 +5 = **18** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 2 +5 = **7** vs CA 21 → errou Druida104\n↩️ **Observador 2** · Mordida · 🎲 8 +5 = **13** vs CA 21 → errou Druida104"
+         "value": "✨ Feiticeiro102 usa **Cone of Cold**\n✨ Mago101 usa **Hypnotic Pattern**\n✨ Xama105 usa **Guerreiros ancioes**\n✨ Bruxo103 usa **Synaptic Static**\n😵 Observador 1 está atordoado e perde a vez\n💥 **CRITICO!** Druida104 · 🎲 **20** → **34** de dano\n⚔️ Druida104 · 🎲 11 +14 = **25** vs CA 18 → **17** de dano\n✨ Druida104 usa **Wild Shape — Lobo**\n✴️ **Observador 2** · Raios Oculares em Druida104 · 🎲 13 +12 = **25** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador 2** · Raios Oculares em Xama105 · 🎲 2 +11 = **13** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador 2** · Raios Oculares em Bruxo103 · 🎲 8 +11 = **19** vs CD 16 → resistiu: **5** de dano (metade)\n🧪 **Xama105** fica com 😨 Medo — -2 em todo save."
         },
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "⚔️ Feiticeiro102 · 🎲 14 +13 = **27** vs CA 18 → **37** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **41** de dano\n💥 **CRITICO!** Xama105 · 🎲 **20** → **33** de dano"
+         "value": "⚔️ Feiticeiro102 · 🎲 14 +11 = **25** vs CA 18 → **35** de dano\n💥 **CRITICO!** Mago101 · 🎲 **20** → **39** de dano\n💥 **CRITICO!** Xama105 · 🎲 **20** → **31** de dano\n⚔️ Xama105 · 🎲 11 +11 = **22** vs CA 18 → **25** de dano"
         }
        ],
        "flags": 0,
@@ -5035,7 +4951,7 @@
         {
          "inline": false,
          "name": "4 inimigos foram derrotados em 4 rodada(s)",
-         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +6 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +6 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +3 THP 💠\n❤️ Xama105 — ▰▰▰▰▰▰ 73/73 +10 THP"
+         "value": "❤️ Mago101 — ▰▰▰▰▰▰ 63/63 +12 THP\n❤️ Feiticeiro102 — ▰▰▰▰▰▰ 63/63 +1 THP\n❤️ Bruxo103 — ▰▰▰▰▰▰ 73/73 +20 THP\n❤️ Druida104 — ▰▰▰▰▰▰ 73/73 +12 THP\n❤️ Xama105 — ▰▰▰▰▰▱ 64/73 +5 THP 💠"
         },
         {
          "inline": false,
@@ -5217,10 +5133,23 @@
      "+": [
       {
        "alvo": 1,
-       "bonus": 13,
+       "bonus": 11,
+       "ca_alvo": 18,
+       "d20": 11,
+       "dano": 25,
+       "indice": 1,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 105
+      },
+      {
+       "alvo": 1,
+       "bonus": 11,
        "ca_alvo": 18,
        "d20": 20,
-       "dano": 33,
+       "dano": 31,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -5265,7 +5194,7 @@
        "expira": 6,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":4}"
+       "valor": "{\"ameaca\":7}"
       }
      ],
      "-": []
@@ -5273,43 +5202,43 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 0,
-       "hp_max": 180,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 30,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 50,
+       "hp_max": 190,
        "indice": 1,
        "matilha": 0,
        "nome": "Observador 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -5317,20 +5246,20 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 73,
+       "hp_atual": 64,
        "personagem_id": 5,
        "run_id": 1,
-       "thp": 10,
+       "thp": 5,
        "tier": 5,
        "user_id": 105
       }
      ],
      "-": [
       {
-       "hp_atual": 73,
+       "hp_atual": 64,
        "personagem_id": 5,
        "run_id": 1,
-       "thp": 5,
+       "thp": 0,
        "tier": 5,
        "user_id": 105
       }
@@ -5373,7 +5302,7 @@
       },
       {
        "acao": "healing_light",
-       "alvos": "[101]",
+       "alvos": "[105]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 4,
@@ -5395,7 +5324,7 @@
       },
       {
        "acao": "healing_light",
-       "alvos": "[101]",
+       "alvos": "[105]",
        "passo": 4,
        "resolvida": 0,
        "rodada": 4,

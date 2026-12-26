@@ -168,7 +168,7 @@ def caso_o_editor_recebe_o_json_original_sem_expandir_criaturas():
     dados = {
         "organizacao": "Vórtice Oculto", "nota_do_autor": {"versao": 7},
         "salas": [sala_de_combate(id=f"C{n}", monstros=[
-            {"nome": "Aarakocra", "quantidade": 2},
+            {"nome": "Aarakocra Escaramuçador", "quantidade": 2},
         ], anotacao="preservar") for n in range(3)],
     }
     with tempfile.TemporaryDirectory() as pasta:

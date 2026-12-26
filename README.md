@@ -1005,14 +1005,14 @@ contra `data/incursoes/`: a incursão nova sem linha aqui fica vermelho.
 | *A Cobrança de Terça* | 2 | Média | Aliança das Sombras | Homem-Tigre + 4 Homens-Rato |
 | *O Ossuário de Vael* | 2 | Média | Guilda dos Mortos | Múmia + 2 Ogros Zumbi + Carniçal |
 | *O Poço dos Olhos* | 2 | Média | Vórtice Oculto | 2 Nothics + Devorador de Intelecto + *o que estava na água* |
-| *O Segundo Enterro* | 3 | Média | Guilda dos Mortos | 2 Revenantes + 3 Espectros + Carniçal |
-| *Ninho do Behir* | 3 | Média | Guilda dos Mortos | Behir |
+| *O Segundo Enterro* | 3 | Média | Guilda dos Mortos | Revenante do Cemitério + Revenante + 2 Aparições |
+| *Ninho do Behir* | 3 | Média | Guilda dos Mortos | Behir + 2 Rastejantes da Carniça |
 | *A Cripta do Vórtice* | 4 | Média | Vórtice Oculto | Observador + 2 Nothics |
 | *A Brecha de Fogo Pálido* | 4 | Longa | Sentinelas do Alvorecer | Diabo Ósseo + Vrock + 2 Diabos Barbados |
 | *A Maré Sonhadora* | 4 | Longa | Vórtice Oculto | Aboleth |
-| *O Sino de Ferro* | 4 | Longa | Sentinelas do Alvorecer | Golem de Ferro |
-| *A Coroa em Chamas* | 5 | Longa | Sentinelas do Alvorecer | Balor |
-| *O Último Trovão* | 5 | Longa | Vórtice Oculto | Dracolich Azul Adulto |
+| *O Sino de Ferro* | 4 | Longa | Sentinelas do Alvorecer | Golem de Ferro + 2 Armaduras Animadas |
+| *A Coroa em Chamas* | 5 | Longa | Sentinelas do Alvorecer | Balor + 2 Hezrous |
+| *O Último Trovão* | 5 | Longa | Vórtice Oculto | Dracolich + 4 Elementais do Ar |
 
 **Os dez primeiros objetivos medidos** — as cinco incursões mais novas, do *Ninho do
 Behir* em diante, ainda não passaram por esta medição —, com `tools/simular_combate.py`
@@ -1035,7 +1035,11 @@ caminho calibrado cobra.
 | *A Brecha de Fogo Pálido* | 4 | 96% | 62% |
 | *A Cripta do Vórtice* | 4 | 97% | 61% |
 
-*O Segundo Enterro* é a única **feita para ser 50%**, e por isso ela é o contraexemplo da
+**Estes números são de antes do Monster Manual 2025.** Com as fichas novas, os cinco objetivos do
+*Segundo Enterro*, *Ninho do Behir*, *Sino de Ferro*, *Coroa em Chamas* e *Último Trovão*
+foram refeitos para a dificuldade Média do Estúdio (65–80% de vitória, grupo de 5).
+
+Naquela medição, *O Segundo Enterro* é a única **feita para ser 50%**, e por isso ela é o contraexemplo da
 régua: as outras nove são de 78% a 99% chegando intactas. Ela também é a prova de que a
 coluna da esquerda é a que importa — chegando com 65% do HP ela cai para 10%, porque num
 objetivo apertado o HP de entrada decide mais que a formação. Quem for jogá-la precisa
@@ -1123,15 +1127,15 @@ Preenchendo os números, a criatura é a da planilha, feita à mão, mesmo que o
 
 O bestiário junta duas fontes (a lista inteira está em [docs/CRIATURAS.md](docs/CRIATURAS.md)):
 
-- **`data/bestiario.json`, as 385 criaturas do Monster Manual**, de CR 1/8 a 19. Elas
-  saíram de `tools/importar_bestiario.py` e depois foram refeitas pela tabela de fichas
-  do grupo (`tools/importar_fichas.py`) e por `tools/importar_ambientes.py`. **Não rode
-  o `importar_bestiario.py` de novo:** ele reescreve o arquivo inteiro e apaga o `meta` e
-  as condições que vieram das fichas.
+- **`data/bestiario.json`, as 501 criaturas do Monster Manual 2025**, de CR 0 a 30. Elas
+  saem de `tools/importar_livro.py bestiary-xmm.json`, com as regras de "Livros de 2024"
+  abaixo. As de 2014 saíram. **Não rode os importadores antigos** (`importar_bestiario.py`,
+  `importar_fichas.py`, `importar_ambientes.py`): eles são da edição de 2014 e escrevem por
+  cima deste arquivo.
 - **`data/criaturas/<livro>.json`, um arquivo por livro de 2024 do 5etools** (veja
   "Livros de 2024" abaixo).
 
-A conversão original do Monster Manual padronizou assim o que o livro tem a mais do que
+A conversão original, da edição de 2014, padronizou assim o que o livro tem a mais do que
 o bot joga:
 
 | No livro | No bot |
@@ -1155,8 +1159,8 @@ o bot joga:
 | Regeneração | recupera o valor no começo da vez, se estiver de pé e não atordoada |
 | Conjuração, ações lendárias, reações e os outros traits | ficam de fora, anotados no campo `fora` da criatura |
 
-Seis criaturas não entram por não terem nenhum ataque que o bot jogue (Demilich, Sapo,
-Pixie, Tapete Sufocante, Cavalo-Marinho e Guinchador). Os nomes em português seguem a edição
+Duas criaturas não entram por não terem nenhum ataque que o bot jogue (Cavalo-Marinho e
+Guinchador). Os nomes em português seguem a edição
 brasileira da 5e e ficam em `tools/bestiario_traducao.py`; o texto das regras não entra.
 
 #### Livros de 2024

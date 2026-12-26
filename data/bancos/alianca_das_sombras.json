@@ -204,7 +204,30 @@
     "2": [
      {
       "nome": "Doppelganger",
-      "quantidade": 5
+      "quantidade": 4
+     },
+     {
+      "nome": "Kenku",
+      "ca": 13,
+      "ataque": 5,
+      "dano": "1d6+3",
+      "hp": 13,
+      "ataques": 1,
+      "saves": {
+       "FOR": 0,
+       "DES": 3,
+       "CON": 0,
+       "INT": 0,
+       "SAB": 0,
+       "CAR": 0
+      },
+      "golpes": [
+       {
+        "nome": "Espada Curta",
+        "ataque": 5,
+        "dano": "1d6+3"
+       }
+      ]
      }
     ]
    }

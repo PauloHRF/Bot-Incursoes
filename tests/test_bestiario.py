@@ -91,15 +91,17 @@ def caso_sala_so_com_nome():
     lobos = monstro_de({"nome": "Wolf", "quantidade": 3})
     assert [m.nome for m in lobos] == ["Lobo 1", "Lobo 2", "Lobo 3"]
     lobo = lobos[0]
-    assert (lobo.ca, lobo.hp, lobo.ataque) == (13, 11, 4)
+    assert (lobo.ca, lobo.hp, lobo.ataque) == (12, 11, 4)
     assert lobo.matilha and lobo.saves["DES"] == 2, "save que falta sai do atributo"
 
     # volta igual do JSON, com os golpes e o teste da mordida
-    carnical = monstro_de({"nome": "Carniçal"})[0]
-    assert carnical.golpes[0].efeito.debuff == ["letargia"], "a mordida deixa condição"
-    assert carnical.habilidade.atordoa == 2, "as Garras Paralisantes tiram duas rodadas"
-    volta = monstro_de(carnical.para_dict())[0]
-    assert volta.para_dict() == carnical.para_dict()
+    centopeia = monstro_de({"nome": "Centopeia Gigante"})[0]
+    assert centopeia.golpes[0].efeito.debuff == ["envenenado"], "a mordida deixa condição"
+    revenante = monstro_de({"nome": "Revenante"})[0]
+    assert revenante.habilidade.atordoa == 2, "o Olhar Vingativo tira duas rodadas"
+    for criatura in (centopeia, revenante):
+        volta = monstro_de(criatura.para_dict())[0]
+        assert volta.para_dict() == criatura.para_dict()
 
     # criatura que não está no livro e não traz os números
     try:
@@ -112,41 +114,38 @@ def caso_sala_so_com_nome():
 
 
 def caso_golpes_diferentes():
-    dragao = monstro_de({"nome": "Dragão Vermelho Jovem"})[0]
-    inimigo = inimigo_de(dragao)
-    inimigo.habilidade = None  # só os golpes, sem o sopro
+    balor = monstro_de({"nome": "Balor"})[0]
+    inimigo = inimigo_de(balor)
+    inimigo.habilidade = None  # só os golpes
     estado = motor.EstadoCombate([inimigo], 1, [alvo()])
     vez = motor.turno_do_inimigo(inimigo, estado, Dado(10))
-    assert [g.arma for g, _ in vez.golpes] == ["Mordida", "Garra", "Garra"]
-    assert [g.bonus for g, _ in vez.golpes] == [10, 10, 10]
-    # mordida 2d10+6+1d6, garra 2d6+6, com todo dado tirando o máximo até 10
-    assert [g.dano for g, _ in vez.golpes] == [32, 18, 18]
-    print("  o dragão morde e arranha duas vezes, cada golpe com seu dano: ok")
+    assert [g.arma for g, _ in vez.golpes] == ["Chicote de Chamas", "Lâmina de Relâmpago"]
+    assert [g.bonus for g, _ in vez.golpes] == [14, 14]
+    # chicote 3d6+8+5d6, lâmina 3d8+8+4d10, com todo dado tirando o máximo até 10
+    assert [g.dano for g, _ in vez.golpes] == [56, 72]
+    print("  o Balor usa o chicote e a lâmina, cada golpe com seu dano: ok")
 
 
 def caso_teste_no_golpe():
-    carnical = monstro_de({"nome": "Carniçal"})[0]
+    centopeia = monstro_de({"nome": "Centopeia Gigante"})[0]
 
     def so_os_golpes(quem):
-        # Sem isto o carniçal usa as Garras Paralisantes (recarga 5) em vez de
-        # morder, e o teste do golpe nunca sai.
-        inimigo = inimigo_de(carnical)
-        inimigo.habilidade = None
+        inimigo = inimigo_de(centopeia)
         estado = motor.EstadoCombate([inimigo], 1, [quem])
         return motor.turno_do_inimigo(estado.inimigos[0], estado, Dado(5))
 
     heroi = alvo()
-    # d20 = 5: acerta CA 1 e falha o CON CD 12 da mordida
+    # d20 = 5: acerta CA 1 e falha o CON CD 16 da mordida
     vez = so_os_golpes(heroi)
     assert vez.golpes[0][0].acertou
     investida = vez.efeitos_dos_golpes[0]
-    assert investida.do_golpe and investida.debuffs == ["letargia"]
+    assert investida.do_golpe and investida.debuffs == ["envenenado"]
 
     # errou o golpe: não há teste
     armadura = alvo(ca=99)
     vez = so_os_golpes(armadura)
     assert not vez.golpes[0][0].acertou and not vez.investidas
-    print("  a mordida do carniçal só deixa condição quando acerta: ok")
+    print("  a mordida da centopeia só deixa condição quando acerta: ok")
 
 
 def caso_o_documento_das_criaturas_esta_em_dia():
@@ -197,14 +196,14 @@ def caso_o_tier_do_cr_cobre_o_bestiario_inteiro():
 def caso_metade_no_sucesso():
     ankheg = monstro_de({"nome": "Ankheg"})[0]
     efeito = ankheg.habilidade
-    assert efeito.metade and efeito.dano == "3d6" and not efeito.atordoa
+    assert efeito.metade and efeito.dano == "4d6" and not efeito.atordoa
     inimigo = inimigo_de(ankheg)
-    # d20 = 15 passa no DES CD 13: o ácido (3d6 = 18) cai pela metade
+    # d20 = 15 passa no DES CD 12: o ácido (4d6 = 24) cai pela metade
     investida = motor.impor_save(inimigo, efeito, alvo(), Dado(15))
-    assert investida.escapou and investida.dano == 9
-    # quem falha leva inteiro (3d6 com todo dado em 2)
+    assert investida.escapou and investida.dano == 12
+    # quem falha leva inteiro (4d6 com todo dado em 2)
     investida = motor.impor_save(inimigo, efeito, alvo(), Dado(2))
-    assert not investida.escapou and investida.dano == 6
+    assert not investida.escapou and investida.dano == 8
     print("  sucesso no save leva metade do dano: ok")
 
 
@@ -224,10 +223,10 @@ def caso_matilha():
 
 def caso_regeneracao():
     troll = inimigo_de(monstro_de({"nome": "Troll"})[0])
-    assert troll.regeneracao == 10
+    assert troll.regeneracao == 15
     troll.hp_atual = 50
     vez = motor.turno_do_inimigo(troll, motor.EstadoCombate([troll], 1, [alvo()]), Dado(10))
-    assert vez.regenerou == 10 and troll.hp_atual == 60
+    assert vez.regenerou == 15 and troll.hp_atual == 65
     troll.hp_atual = troll.hp_max - 3
     vez = motor.turno_do_inimigo(troll, motor.EstadoCombate([troll], 1, [alvo()]), Dado(10))
     assert vez.regenerou == 3, "não passa do HP máximo"
@@ -248,7 +247,7 @@ async def caso_combate_com_criatura_do_livro():
     canal = FakeCanal(CANAL)
     cog = Incursoes(FakeBot(conn, canal))
     incursao, _ = montar_conteudo(
-        cog, tamanho="Curta", monstro_objetivo={"nome": "Carniçal", "quantidade": 2},
+        cog, tamanho="Curta", monstro_objetivo={"nome": "Centopeia Gigante", "quantidade": 2},
         salas=salas_sem_combate(),
     )
     run_id = await db.criar_run(conn, GUILD, CANAL, incursao.id, JOGADORES[0])
@@ -266,7 +265,7 @@ async def caso_combate_com_criatura_do_livro():
     estado = await cog._estado_combate(run, incursao.objetivo)
     mordida = estado.inimigos[0].golpes[0]
     assert mordida.nome == "Mordida" and mordida.efeito.save == "CON"
-    assert mordida.efeito.debuff == ["letargia"], "a condição sobrevive ao banco"
+    assert mordida.efeito.debuff == ["envenenado"], "a condição sobrevive ao banco"
 
     await atacar_ate_cair(conn, canal, cog, run_id, "OBJ", limite=60)
     final = await db.buscar_run(conn, run_id)

@@ -55,7 +55,7 @@ def caso_os_livros_entram_na_busca():
     do_mm = bestiario.carregar(livros=None)
     livros = sorted(bestiario.PASTA_DOS_LIVROS.glob("*.json"))
     assert livros, "nenhum livro em data/criaturas/"
-    assert len(todas) > len(do_mm) == 385, (len(todas), len(do_mm))
+    assert len(todas) > len(do_mm) == 501, (len(todas), len(do_mm))
     bestiario.recarregar()
     ceifador = bestiario.buscar("Diabo Ceifador")
     assert ceifador and ceifador["nome_en"] == "Harvester Devil"
@@ -212,7 +212,6 @@ def caso_o_que_fica_fora_do_banco():
         "reimpressão": criatura(_copy={"name": "Ankheg", "source": "XMM"}),
         "sem CR": criatura(cr="None", acoes=[SLAM]),
         "invocação": criatura(acoes=[SLAM], hp={"special": "5 + 5 per spell level"}),
-        "repetida do MM": criatura(nome="Drow Priestess of Lolth", acoes=[SLAM]),
         "sem ataque": criatura(acoes=[("Gaze", "It looks around.")]),
     }
     for motivo, m in casos.items():
@@ -220,7 +219,7 @@ def caso_o_que_fica_fora_do_banco():
         assert entrada is None, f"{motivo} não podia entrar"
     entrada, _ = L.converter(criatura(acoes=[SLAM]), "tst")
     assert entrada is not None
-    print("  reimpressão, sem CR, invocação, a Drow do MM e sem ataque ficam de fora: ok")
+    print("  reimpressão, sem CR, invocação e sem ataque ficam de fora: ok")
 
 
 def caso_personagem_nomeado_mantem_o_nome():
@@ -234,7 +233,39 @@ def caso_personagem_nomeado_mantem_o_nome():
     print("  genérica traduzida, personagem com nome intacto: ok")
 
 
+def caso_os_raios_oculares_sao_a_vez_da_criatura():
+    raio = "{@actSave con} {@dc 16}. {@actSaveFail} "
+    entrada, _ = L.converter(criatura(cr="13", acoes=[
+        ("Multiattack", "The beholder uses Eye Rays three times."),
+        ("Bite", "{@atkr m} {@hit 8}, reach 5 ft. {@h}13 ({@damage 3d6 + 3}) Piercing damage."),
+        ("Eye Rays", "Randomly shoots one of: "
+         + raio + "The target has the {@condition Paralyzed|XPHB} condition. "
+         + raio + "14 ({@damage 4d6}) Psychic damage. "
+         + raio + "55 ({@damage 10d10}) Necrotic damage."),
+    ]), "tst")
+    h = entrada["habilidade"]
+    assert (h["dano"], h["alvos"], h["cada"], "atordoa" in h) == ("4d6", 3, 1, False), h
+    assert len(entrada["golpes"]) == 1, "a mordida não vira três"
+    print("  'usa Raios Oculares três vezes' são três alvos por rodada, no raio típico: ok")
+
+
+def caso_condicao_de_quem_caiu_ou_a_escolha():
+    debuffs, vez, _ = L.condicoes_do_trecho(
+        "If this damage reduces the target to 0 {@variantrule Hit Points|XPHB}, it has the "
+        "{@condition Poisoned|XPHB} condition. While {@condition Poisoned|XPHB}, the target "
+        "also has the {@condition Paralyzed|XPHB} condition.", [], "x")
+    assert (debuffs, vez) == ([], 0), "só vale para quem já caiu"
+    debuffs, vez, _ = L.condicoes_do_trecho(
+        "The target has a condition determined by rolling {@dice 1d4}: on a 1, "
+        "{@condition Charmed|XPHB}; on a 2, {@condition Frightened|XPHB}; on a 3, "
+        "{@condition Poisoned|XPHB}.", [], "x")
+    assert (debuffs, vez) == (["medo"], 0), "sorteada é uma só"
+    print("  condição de quem caiu não conta, e a sorteada é uma só: ok")
+
+
 def main():
+    caso_os_raios_oculares_sao_a_vez_da_criatura()
+    caso_condicao_de_quem_caiu_ou_a_escolha()
     caso_os_livros_entram_na_busca()
     caso_nenhum_nome_se_repete_no_bestiario_inteiro()
     caso_toda_criatura_dos_livros_fecha_no_leitor_das_salas()

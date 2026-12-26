@@ -60,7 +60,8 @@
       "nome": "Golem de Pedra"
      },
      {
-      "nome": "Golem de Argila"
+      "nome": "Horror Elmado",
+      "quantidade": 3
      }
     ]
    }
@@ -458,7 +459,7 @@
    "monstros_por_tier": {
     "1": [
      {
-      "nome": "Gnoll",
+      "nome": "Guerreiro Gnoll",
       "quantidade": 4
      }
     ],

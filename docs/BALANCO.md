@@ -13,17 +13,17 @@ O **dano por rodada** sai de `motor.atacar_inimigo`, 20 mil rolagens por
 célula, contra a CA da criatura típica do tier. Não é fórmula: é o que
 acontece na mesa, com 1 natural errando e crítico dobrando dados.
 
-A criatura típica sai do bestiário de 683 (Monster Manual
+A criatura típica sai do bestiário de 799 (Monster Manual
 e livros de `data/criaturas/`) — a mediana da faixa de CR que cada tier
 encontra, não um número escolhido a dedo:
 
 | Tier | CA | Ataque | Dano/rodada |
 |---|---|---|---|
-| T1 | 13 | +4 | 6 |
-| T2 | 14 | +5 | 10 |
-| T3 | 15 | +7 | 14 |
-| T4 | 17 | +9 | 20 |
-| T5 | 19 | +12 | 26 |
+| T1 | 12 | +4 | 6 |
+| T2 | 14 | +5 | 11 |
+| T3 | 16 | +7 | 16 |
+| T4 | 17 | +9 | 22 |
+| T5 | 19 | +13 | 26 |
 
 Cada classe é medida no seu **teto**: as escolhas de tier são resolvidas
 para maximizar o que está sendo medido, porque é o teto que diz se uma
@@ -37,49 +37,49 @@ nota — nunca como "fraca".
 
 | Classe | T1 | T2 | T3 | T4 | T5 |
 |---|---|---|---|---|---|
-| Guerreiro | 6.2 | 9.8 | 19.5 | 21.2 | 23.9 |
-| Bárbaro | 6.5 | 9.1 | 19.6 | 18.3 | 20.9 |
-| Bruxo | 3.8 | 6.2 | 10.3 | 12.7 | 16.7 |
-| Ladino | 6.9 | 9.9 | 12.5 | 14.3 | 16.7 |
-| Feiticeiro | 3.8 | 4.2 | 8.3 | 7.8 | 15.5 |
-| Mago | 3.8 | 4.1 | 8.3 | 14.7 | 14.8 |
-| Artífice | 3.9 | 4.1 | 11.6 | 10.8 | 14.7 |
-| Monge | 4.4 | 5.4 | 12.3 | 12.8 | 14.2 |
-| Xamã | 4.4 | 4.7 | 10.9 | 12.7 | 14.2 |
-| Clérigo | 3.2 | 3.3 | 6.8 | 9.5 | 12.7 |
-| Patrulheiro | 5.5 | 6.2 | 12.3 | 12.8 | 11.8 |
-| Druida | 3.1 | 4.8 | 8.2 | 10.8 | 10.8 |
-| Paladino | 6.2 | 9.0 | 8.9 | 8.4 | 9.0 |
-| Bardo | 2.4 | 2.6 | 5.2 | 4.9 | 7.3 |
+| Guerreiro | 6.7 | 9.8 | 18.2 | 21.2 | 23.9 |
+| Bárbaro | 7.0 | 9.1 | 18.3 | 18.3 | 20.9 |
+| Bruxo | 4.1 | 6.2 | 9.7 | 12.8 | 16.7 |
+| Ladino | 7.3 | 9.9 | 11.5 | 14.3 | 16.7 |
+| Feiticeiro | 4.1 | 4.1 | 7.8 | 7.8 | 15.4 |
+| Mago | 4.1 | 4.1 | 7.8 | 14.8 | 14.7 |
+| Artífice | 4.2 | 4.1 | 10.9 | 10.9 | 14.7 |
+| Monge | 4.8 | 5.4 | 11.5 | 12.8 | 14.2 |
+| Xamã | 4.7 | 4.7 | 10.1 | 12.7 | 14.1 |
+| Clérigo | 3.4 | 3.3 | 6.3 | 9.5 | 12.7 |
+| Patrulheiro | 5.9 | 6.2 | 11.5 | 12.8 | 11.8 |
+| Druida | 3.4 | 4.8 | 7.7 | 10.8 | 10.8 |
+| Paladino | 6.6 | 9.0 | 8.2 | 8.3 | 9.0 |
+| Bardo | 2.6 | 2.6 | 4.9 | 4.9 | 7.3 |
 
 Espalhamento por tier:
 
 | Tier | Piso | Teto | Razão |
 |---|---|---|---|
-| T1 | 2.4 (Bardo) | 6.9 (Ladino) | 2.8x |
+| T1 | 2.6 (Bardo) | 7.3 (Ladino) | 2.8x |
 | T2 | 2.6 (Bardo) | 9.9 (Ladino) | 3.8x |
-| T3 | 5.2 (Bardo) | 19.6 (Bárbaro) | 3.7x |
+| T3 | 4.9 (Bardo) | 18.3 (Bárbaro) | 3.7x |
 | T4 | 4.9 (Bardo) | 21.2 (Guerreiro) | 4.4x |
-| T5 | 7.3 (Bardo) | 23.9 (Guerreiro) | 3.3x |
+| T5 | 7.3 (Bardo) | 23.9 (Guerreiro) | 3.2x |
 
 ## Durabilidade: rodadas de pé sob a criatura de referência
 
 | Classe | T1 | T2 | T3 | T4 | T5 |
 |---|---|---|---|---|---|
-| Guerreiro | 8.7 | 11.1 | 10.2 | 8.3 | 6.5 |
-| Paladino | 8.7 | 9.8 | 9.0 | 7.5 | 6.0 |
-| Bárbaro | 7.7 | 8.6 | 8.2 | 6.9 | 5.7 |
-| Clérigo | 6.3 | 7.8 | 7.1 | 5.9 | 4.7 |
-| Monge | 6.3 | 6.9 | 6.4 | 5.4 | 4.3 |
-| Xamã | 6.3 | 6.9 | 6.4 | 5.4 | 4.3 |
-| Artífice | 7.0 | 6.9 | 6.4 | 5.4 | 4.3 |
-| Druida | 6.3 | 6.2 | 5.8 | 4.9 | 4.0 |
-| Patrulheiro | 6.3 | 6.4 | 6.1 | 4.8 | 4.0 |
-| Ladino | 5.7 | 6.2 | 5.4 | 4.5 | 3.7 |
-| Bruxo | 5.8 | 5.6 | 5.4 | 4.5 | 3.7 |
-| Bardo | 5.8 | 5.3 | 4.9 | 3.9 | 3.2 |
-| Mago | 4.2 | 4.5 | 4.3 | 3.6 | 3.0 |
-| Feiticeiro | 4.2 | 4.5 | 4.3 | 3.6 | 3.0 |
+| Guerreiro | 8.7 | 10.1 | 8.9 | 7.6 | 6.0 |
+| Paladino | 8.7 | 8.9 | 7.9 | 6.8 | 5.5 |
+| Bárbaro | 7.7 | 7.8 | 7.2 | 6.3 | 5.3 |
+| Clérigo | 6.3 | 7.0 | 6.2 | 5.4 | 4.3 |
+| Monge | 6.3 | 6.3 | 5.6 | 4.9 | 4.0 |
+| Xamã | 6.3 | 6.3 | 5.6 | 4.9 | 4.0 |
+| Artífice | 7.0 | 6.3 | 5.6 | 4.9 | 4.0 |
+| Patrulheiro | 6.3 | 5.8 | 5.3 | 4.4 | 3.8 |
+| Druida | 6.3 | 5.6 | 5.1 | 4.5 | 3.7 |
+| Ladino | 5.7 | 5.6 | 4.7 | 4.1 | 3.5 |
+| Bruxo | 5.8 | 5.1 | 4.7 | 4.1 | 3.5 |
+| Bardo | 5.8 | 4.8 | 4.3 | 3.5 | 3.0 |
+| Mago | 4.2 | 4.1 | 3.8 | 3.3 | 2.9 |
+| Feiticeiro | 4.2 | 4.1 | 3.8 | 3.3 | 2.9 |
 
 ## Cura devolvida ao grupo, por masmorra Média (HP)
 
@@ -113,31 +113,31 @@ Espalhamento por tier:
 
 Num grupo de cinco onde os outros quatro estão no piso.
 
-| Classe | Ameaça | Abertura | +5 (rodada média) | +9 (rodada boa) |
+| Classe | Ameaça | Abertura | +5 (rodada média) | +10 (rodada boa) |
 |---|---|---|---|---|
-| Bárbaro | 12 | 38.0% | 42.2% | 44.8% |
-| Guerreiro | 12 | 38.0% | 42.2% | 44.8% |
-| Paladino | 10 | 35.9% | 40.6% | 43.5% |
-| Patrulheiro | 8 | 33.3% | 38.9% | 42.2% |
-| Xamã | 8 | 33.3% | 38.9% | 42.2% |
-| Druida | 8 | 33.3% | 38.9% | 42.2% |
-| Monge | 6 | 30.2% | 37.0% | 40.6% |
-| Clérigo | 6 | 30.2% | 37.0% | 40.6% |
-| Bruxo | 6 | 30.2% | 37.0% | 40.6% |
-| Artífice | 4 | 26.1% | 34.7% | 38.9% |
-| Mago | 4 | 26.1% | 34.7% | 38.9% |
-| Feiticeiro | 4 | 26.1% | 34.7% | 38.9% |
-| Bardo | 4 | 26.1% | 34.7% | 38.9% |
-| Ladino | 2 | 20.0% | 31.9% | 37.0% |
+| Bárbaro | 12 | 38.0% | 42.2% | 45.3% |
+| Guerreiro | 12 | 38.0% | 42.2% | 45.3% |
+| Paladino | 10 | 35.9% | 40.6% | 44.2% |
+| Patrulheiro | 8 | 33.3% | 38.9% | 42.9% |
+| Xamã | 8 | 33.3% | 38.9% | 42.9% |
+| Druida | 8 | 33.3% | 38.9% | 42.9% |
+| Monge | 6 | 30.2% | 37.0% | 41.4% |
+| Clérigo | 6 | 30.2% | 37.0% | 41.4% |
+| Bruxo | 6 | 30.2% | 37.0% | 41.4% |
+| Artífice | 4 | 26.1% | 34.7% | 39.8% |
+| Mago | 4 | 26.1% | 34.7% | 39.8% |
+| Feiticeiro | 4 | 26.1% | 34.7% | 39.8% |
+| Bardo | 4 | 26.1% | 34.7% | 39.8% |
+| Ladino | 2 | 20.0% | 31.9% | 38.0% |
 
 O uniforme seria 20%. A abertura é só a classe; as outras duas
 colunas são a mesma classe depois de uma rodada em que ela moveu HP.
 A ameaça do HP movido vale **uma rodada** e esfria, então a tabela não
 acumula: ela mostra o teto de uma rodada, não o fim do combate.
 
-Os `+5` e `+9` saem da medição de 2026-11-14
-(8135 ações): a ação média move 8.2%
-da poça do lado afetado e a de p90 move 17.2%, que a
+Os `+5` e `+10` saem da medição de 2026-12-19
+(33559 ações): a ação média move 8.8%
+da poça do lado afetado e a de p90 move 17.8%, que a
 escala (55) converte nesses pontos.
 
 > A medição é de um código anterior a este. Rode
@@ -209,32 +209,32 @@ mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.
 |  | Bardo | Inspiracao — na resistencia | 0 | 0 × 4.26 | efeito que esta conta não cobre (reação, vantagem) |
 |  | Bardo | Inspiracao — na pericia | 0 | 0 × 4.26 | efeito que esta conta não cobre (reação, vantagem) |
 
-### Tier 3 — mediana 42 HP-eq, 25 ativas
+### Tier 3 — mediana 43 HP-eq, 25 ativas
 
 |  | Classe | Habilidade | Por masmorra | Conta | De onde vem |
 |---|---|---|---|---|---|
-| >> | Bruxo | Hypnotic Pattern | 259 | 84 × 3.08 | 84 de dano negado (6 turno(s) de criatura) |
-| >> | Bruxo | Hunger of Hadar | 183 | 59 × 3.08 | 17 de dano; 42 de dano negado (3 turno(s) de criatura) |
+| >> | Bruxo | Hypnotic Pattern | 296 | 96 × 3.08 | 96 de dano negado (6 turno(s) de criatura) |
+| >> | Bruxo | Hunger of Hadar | 201 | 65 × 3.08 | 17 de dano; 48 de dano negado (3 turno(s) de criatura) |
 | >> | Xamã | Danca totemica | 131 | 92 × 1.42 | 22 de cura no grupo; 70 de THP |
 | >> | Druida | Call Lightning | 109 | 77 × 1.42 | 77 de dano |
+|  | Bardo | Hypnotic Pattern | 96 | 96 × 1.00 | 96 de dano negado (6 turno(s) de criatura) |
 |  | Bardo | Aid | 96 | 68 × 1.42 | 22 de cura no grupo; 45 de THP |
 |  | Mago | Fireball | 92 | 65 × 1.42 | 65 de dano |
 |  | Feiticeiro | Lightning Bolt | 92 | 65 × 1.42 | 65 de dano |
-|  | Bardo | Hypnotic Pattern | 84 | 84 × 1.00 | 84 de dano negado (6 turno(s) de criatura) |
 |  | Bruxo | Healing Light | 55 | 18 × 3.08 | 18 de cura |
+|  | Mago | Hypnotic Pattern | 48 | 48 × 1.00 | 48 de dano negado (3 turno(s) de criatura) |
+|  | Clérigo | Hypnotic Pattern | 48 | 48 × 1.00 | 48 de dano negado (3 turno(s) de criatura) |
 |  | Clérigo | Mass Healing Word | 48 | 34 × 1.42 | 34 de cura no grupo |
 |  | Guerreiro | Action Surge | 43 | 14 × 3.08 | 14 de golpe a mais |
-|  | Mago | Hypnotic Pattern | 42 | 42 × 1.00 | 42 de dano negado (3 turno(s) de criatura) |
-|  | Clérigo | Hypnotic Pattern | 42 | 42 × 1.00 | 42 de dano negado (3 turno(s) de criatura) |
 |  | Paladino | Golpe Divino | 42 | 14 × 3.08 | 14 de golpe a mais |
+|  | Mago | Fly | 41 | 29 × 1.42 | 29 de mira desviada |
 |  | Druida | Conjure Animals | 40 | 28 × 1.42 | 28 de aliado conjurado |
 |  | Feiticeiro | Grilhoes Planares | 39 | 27 × 1.42 | 14 de dano; 14 sangrando |
-|  | Mago | Fly | 36 | 25 × 1.42 | 25 de mira desviada |
 |  | Feiticeiro | Haste | 28 | 20 × 1.42 | um ataque a mais enquanto dura |
+|  | Monge | Stunning Strike | 23 | 16 × 1.42 | 16 de dano negado (1 turno(s) de criatura) |
 |  | Clérigo | Spirit Guardians | 22 | 22 × 1.00 | 22 de dano |
-|  | Monge | Stunning Strike | 20 | 14 × 1.42 | 14 de dano negado (1 turno(s) de criatura) |
 |  | Druida | Aura of Vitality | 19 | 14 × 1.42 | 14 de regeneração |
-| << | Bardo | Invisibility | 12 | 8 × 1.42 | 8 de mira desviada |
+| << | Bardo | Invisibility | 14 | 10 × 1.42 | 10 de mira desviada |
 | << | Patrulheiro | Rajada do Cacador | 7 | 5 × 1.42 | 5 de golpe a mais |
 | << | Ladino | Furtividade | 0 | 0 × 3.08 | efeito que esta conta não cobre (reação, vantagem) |
 | << | Bárbaro | Reckless Attack | 0 | 0 × 3.08 | efeito que esta conta não cobre (reação, vantagem) |
@@ -290,7 +290,7 @@ frequência, os três escopos encostam. Isto é desenho funcionando.
 |---|---|---|---|---|
 | combate | 18 | 14 | 3.08 | 42 |
 | descanso | 47 | 16 | 1.42 | 23 |
-| incursao | 8 | 39 | 1.00 | 39 |
+| incursao | 8 | 42 | 1.00 | 42 |
 
 ### A mesma magia com disponibilidade diferente
 
@@ -332,7 +332,7 @@ Chance de um grupo de cinco superar a sala, cada um rolando uma vez:
 | Tier | Mod típico | Base 12 | Base 15 | Base 18 |
 |---|---|---|---|---|
 | T1 | +5 | CD 12 · 91% | CD 15 · 69% | CD 18 · 29% |
-| T2 | +7 | CD 14 · 90% | CD 17 · 68% | CD 20 · 29% |
+| T2 | +7 | CD 14 · 91% | CD 17 · 69% | CD 20 · 29% |
 | T3 | +8 | CD 15 · 91% | CD 18 · 69% | CD 21 · 29% |
 | T4 | +10 | CD 17 · 91% | CD 20 · 68% | CD 23 · 29% |
 | T5 | +11 | CD 18 · 91% | CD 21 · 68% | CD 24 · 29% |
