@@ -225,7 +225,8 @@ recusado pelo validador, de propósito: aceito em silêncio, ele tiraria a sala
 do sorteio sem ninguém notar.
 
 **Marque todos os temas em que a sala cabe, e não o "principal".** O tema é
-etiqueta, não gaveta. A conta obriga: o maior banco tem 13 salas utilizáveis e
+etiqueta, não gaveta. Os bancos têm 120 salas sorteáveis cada um, mas não por
+tema igual: há guilda com menos de dez salas de `agua` ou de `sagrado`, e
 uma Longa atravessa 7 — 9 para oferecer 3 portas em toda parada, porque o
 sorteio nunca repete sala. Tema que dividisse o banco em gavetas não daria uma
 Longa em gaveta nenhuma. Uma sala com dois ou três temas conta nos três pools.

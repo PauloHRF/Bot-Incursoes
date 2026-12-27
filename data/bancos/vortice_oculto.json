@@ -422,6 +422,2109 @@
      }
     ]
    }
+  },
+  {
+   "id": "VO15",
+   "nome": "Escada sem Fim",
+   "tipo": "Armadilha",
+   "descricao": "A escada desce vinte degraus e chega ao topo dela mesma. Alguém arranhou a parede a cada volta, e a contagem para no número noventa e um.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Intuição"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO16",
+   "nome": "Chuva Invertida",
+   "tipo": "Armadilha",
+   "descricao": "As gotas saem das poças e sobem até o teto, onde já se formou um lago. Ele balança a cada passo do grupo e parece pensar em voltar ao normal.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "arcano",
+    "agua"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "VO17",
+   "nome": "Gravidade Emprestada",
+   "tipo": "Armadilha",
+   "descricao": "Na metade do corredor o chão passa a ser a parede, e depois passa a ser o teto. As botas de uma expedição antiga estão espalhadas pelos três, com alguns ossos.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Atletismo"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "VO18",
+   "nome": "Runas Famintas",
+   "tipo": "Armadilha",
+   "descricao": "As runas do piso perderam letras com o tempo e tentam completar a frase com o que estiver à mão. Um nome serve. Um dedo também serve, conforme a gramática.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "VO19",
+   "nome": "Vidro Cantante",
+   "tipo": "Armadilha",
+   "descricao": "Colunas de vidro vibram com qualquer som, e cada uma devolve a nota mais aguda. Há um tom que faz todas calarem. Há outro que faz todas quebrarem, e são vizinhos.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Furtividade",
+    "Atuação"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "VO20",
+   "nome": "Jardim de Esporos",
+   "tipo": "Armadilha",
+   "descricao": "Os cogumelos brilham de azul e se viram para acompanhar quem passa. Quando um deles espirra, os outros respondem, e o ar da caverna fica bonito e muito difícil de respirar.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Medicina"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "VO21",
+   "nome": "Fenda Dentada",
+   "tipo": "Armadilha",
+   "descricao": "A fenda abre e fecha no ritmo de uma mastigação lenta. Do outro lado há luz, do lado de cá há migalhas de armadura, e a pedra em volta está úmida.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Percepção"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "VO22",
+   "nome": "Lago de Mercúrio",
+   "tipo": "Armadilha",
+   "descricao": "O lago é liso como espelho, e as pedras boiam nele. Dá para atravessar de pedra em pedra, prendendo a respiração, porque o vapor faz esquecer qual era a próxima.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Atletismo"
+   ],
+   "temas": [
+    "arcano",
+    "agua"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "VO23",
+   "nome": "Teia Prismática",
+   "tipo": "Armadilha",
+   "descricao": "Fios coloridos cruzam a galeria, finos como cabelo. Cada cor faz uma coisa diferente a quem encosta, e o explorador que anotou quais eram ainda está preso no violeta.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Percepção"
+   ],
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO24",
+   "nome": "Sala do Segundo Perdido",
+   "tipo": "Armadilha",
+   "descricao": "De vez em quando a sala repete o último segundo. A pedra que caiu cai de novo, e quem já tinha desviado precisa desviar outra vez, do mesmo lugar.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Acrobacia"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO25",
+   "nome": "Tentáculos do Poço",
+   "tipo": "Armadilha",
+   "descricao": "O poço no meio da câmara tem um palmo de borda para passar. Ventosas do tamanho de moedas tateiam a pedra, com calma, e contam quantas pessoas estão na fila.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Furtividade"
+   ],
+   "temas": [
+    "agua",
+    "escuridao"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO26",
+   "nome": "Areia que Lembra",
+   "tipo": "Armadilha",
+   "descricao": "A areia guarda a pegada de todos que passaram e afunda onde eles afundaram. As trilhas são muitas. A que chega ao outro lado é a de alguém que andava de costas.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Sobrevivência",
+    "História"
+   ],
+   "temas": [
+    "natureza",
+    "arcano"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO27",
+   "nome": "Farol Cego",
+   "tipo": "Armadilha",
+   "descricao": "Um facho de escuridão gira no alto da câmara, como farol, e apaga o que toca. Quem é tocado continua ali, no mesmo lugar, mas demora um pouco a ter certeza disso.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Percepção",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "VO28",
+   "nome": "Pêndulo de Pedra",
+   "tipo": "Armadilha",
+   "descricao": "Um bloco do tamanho de uma casa balança de parede a parede, sem corda nenhuma. Ele nunca encosta. O vento que ele faz, no entanto, já juntou uma coleção num dos cantos.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "VO29",
+   "nome": "Ímã do Abismo",
+   "tipo": "Armadilha",
+   "descricao": "O metal do grupo começa a puxar para o lado, primeiro as fivelas, depois as espadas. O poço de onde vem a força está cercado de armaduras vazias, amassadas para dentro.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "VO30",
+   "nome": "Nuvem de Ideias",
+   "tipo": "Armadilha",
+   "descricao": "Uma névoa rosada flutua no corredor e pensa em voz alta, na cabeça dos outros. As ideias são ótimas, chegam todas juntas, e nenhuma delas é sobre onde pôr o pé.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intuição",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "VO31",
+   "nome": "Cristais Carregados",
+   "tipo": "Armadilha",
+   "descricao": "Os cristais acumulam o raio das tempestades de cima e o devolvem ao primeiro que faz sombra. Os que estalam estão cheios. Os que ficaram em silêncio estão mais cheios ainda.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Percepção"
+   ],
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "VO32",
+   "nome": "Ponte Imaginária",
+   "tipo": "Armadilha",
+   "descricao": "A ponte existe enquanto se acredita nela, e funciona muito bem até a metade. Há uma placa na metade, com letra trêmula, em que alguém escreveu a pergunta errada.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "VO33",
+   "nome": "Maré de Olhos",
+   "tipo": "Armadilha",
+   "descricao": "A água da gruta está cheia de olhos abertos, que piscam em ondas. Eles não machucam. Só olham, e alguma coisa maior, em outro lugar, vê o que eles veem.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Furtividade",
+    "Intimidação"
+   ],
+   "temas": [
+    "escuridao",
+    "agua"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "VO34",
+   "nome": "Portas Permutadas",
+   "tipo": "Armadilha",
+   "descricao": "Sete portas, e todas levam a esta sala, por lados diferentes. O grupo já se viu de costas duas vezes. Uma das portas range, e as outras seis imitam o rangido.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "VO35",
+   "nome": "Fungo Hipnótico",
+   "tipo": "Armadilha",
+   "descricao": "O fungo pulsa devagar, no ritmo de um coração sossegado. Há esqueletos sentados em volta, encostados uns nos outros, com cara de quem só ia descansar um minuto.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Intuição"
+   ],
+   "temas": [
+    "natureza",
+    "escuridao"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO36",
+   "nome": "Selo Vazante",
+   "tipo": "Armadilha",
+   "descricao": "O selo da porta está rachado, e o que escorre dele tem cor de fim de tarde. Onde pinga, a pedra envelhece. A única passagem fica por baixo, e pinga sem parar.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Religião",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "sagrado"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "VO37",
+   "nome": "Pressão do Fundo",
+   "tipo": "Armadilha",
+   "descricao": "O túnel submerso é curto, mas a água nele pesa como se houvesse um oceano em cima. Os ouvidos estalam, a luz encolhe, e alguma coisa grande passa do outro lado da rocha.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Medicina"
+   ],
+   "temas": [
+    "agua"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO38",
+   "nome": "Biblioteca Hostil",
+   "tipo": "Armadilha",
+   "descricao": "Os livros voam em bando e atacam quem dobra página. A bibliotecária foi embora e deixou uma lista de regras na porta, com as consequências ilustradas em cores.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "História"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "VO39",
+   "nome": "Raio de Sol Preso",
+   "tipo": "Armadilha",
+   "descricao": "Um raio de sol ficou preso entre os espelhos quando a câmara foi selada, e há mil anos corre de um para o outro. Ele ficou fino, ficou rápido e corta pedra.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Percepção"
+   ],
+   "temas": [
+    "arcano",
+    "sagrado"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "VO40",
+   "nome": "Sombra Pegajosa",
+   "tipo": "Armadilha",
+   "descricao": "As sombras desta gruta grudam. Quem anda na luz passa, e a luz disponível é um fio que vem do teto e se move com as nuvens lá de fora.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Furtividade",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "escuridao"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "VO41",
+   "nome": "Coro de Estática",
+   "tipo": "Armadilha",
+   "descricao": "O ar arrepia os cabelos, os dentes doem, e um chiado no fundo da câmara quase forma palavras. Os que pararam para entender estão em pé até hoje, com o ouvido na parede.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Medicina"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "VO42",
+   "nome": "Expedição Congelada",
+   "tipo": "Evento",
+   "descricao": "Cinco exploradores estão parados no meio de um passo, com a tocha acesa e a frase na boca. Um deles tem o mapa aberto na mão. Dá para ler, se ninguém esbarrar no tempo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "VO43",
+   "nome": "A Pergunta da Esfinge",
+   "tipo": "Evento",
+   "descricao": "A esfinge guarda uma porta que já caiu e continua no posto, por orgulho. Ela gastou todas as charadas boas. Aceita uma nova como pagamento, desde que não saiba a resposta.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Intuição",
+    "Religião"
+   ],
+   "temas": [
+    "arcano",
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "VO44",
+   "nome": "Voz do Outro Lado",
+   "tipo": "Evento",
+   "descricao": "Uma voz atravessa a fenda e pergunta se aí também está escuro. Ela parece assustada, parece jovem e tem o mesmo nome de alguém do grupo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Persuasão"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "VO45",
+   "nome": "Mercador Planar",
+   "tipo": "Evento",
+   "descricao": "Ele montou a barraca na dobra entre dois mundos e aceita moeda, botão ou lembrança repetida. Jura que a mercadoria não tem defeito, com três das cinco mãos no peito.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Persuasão",
+    "Enganação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "VO46",
+   "nome": "Cristal Professor",
+   "tipo": "Evento",
+   "descricao": "O cristal foi mestre de uma escola que afundou e continua dando aula para as cadeiras. Fica comovido com a chegada de alunos. A prova é oral e começa agora.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "História"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "VO47",
+   "nome": "Aquário de Estrelas",
+   "tipo": "Evento",
+   "descricao": "As estrelas nadam num tanque da altura da parede e se juntam no vidro quando o grupo chega. Uma delas está fraca, no fundo. As outras abrem espaço e esperam.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "agua"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "VO48",
+   "nome": "O Clone Educado",
+   "tipo": "Evento",
+   "descricao": "Um membro do grupo encontra a si mesmo sentado numa pedra, comendo uma maçã. O outro é mais calmo, dá bons conselhos e gostaria de saber quem vai embora com quem.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Atuação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "VO49",
+   "nome": "Conclave de Myconids",
+   "tipo": "Evento",
+   "descricao": "Eles conversam por esporos e discutem há onze anos se devem dizer olá. A chegada do grupo é uma moção de urgência. Quem respirar fundo ganha direito a voto.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Persuasão"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "VO50",
+   "nome": "Mesa Posta no Vazio",
+   "tipo": "Evento",
+   "descricao": "Uma mesa de banquete flutua no escuro, com pratos quentes e cadeiras puxadas. Os lugares estão marcados com os nomes do grupo, e o cardápio lembra a infância de cada um.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Medicina"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "VO51",
+   "nome": "Medidor de Fendas",
+   "tipo": "Evento",
+   "descricao": "Os instrumentos do Vórtice foram abandonados ligados, e as agulhas apontam para lugares que não existem. Falta calibrar um deles. O manual está ao lado, escrito de dentro para fora.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Arcanismo",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "VO52",
+   "nome": "Dragãozinho Curioso",
+   "tipo": "Evento",
+   "descricao": "Um pseudodragão segue o grupo e rouba uma coisa de cada um, por ordem de brilho. Ele conhece os túneis todos e devolve os objetos em troca de carinho atrás do chifre.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Persuasão"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "VO53",
+   "nome": "Tribunal dos Reflexos",
+   "tipo": "Evento",
+   "descricao": "Os reflexos do grupo formaram um júri, e o réu é quem está deste lado do vidro. As acusações são pequenas, exatas e um pouco humilhantes. A defesa tem três minutos.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Persuasão",
+    "Intuição"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "VO54",
+   "nome": "Piscina da Memória",
+   "tipo": "Evento",
+   "descricao": "Quem mergulha a mão na piscina perde uma lembrança e fica com o que estava embaixo dela. A água está cheia de aniversários. Alguém deixou uma concha ao lado, para medir a dose.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Intuição"
+   ],
+   "temas": [
+    "agua",
+    "arcano"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "VO55",
+   "nome": "O Último Cartógrafo",
+   "tipo": "Evento",
+   "descricao": "Ele mapeia cavernas que mudam de lugar e está na página nove mil. Só quer que alguém confirme, em voz alta, que a sala onde estão é esta. Ele não aceita a primeira resposta.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "VO56",
+   "nome": "Ovo no Altar",
+   "tipo": "Evento",
+   "descricao": "O ovo está quente, rachado, e bate por dentro no compasso de um hino. Os que o adoravam foram embora antes de nascer. O que está dentro parece aflito, e não parece grande.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Natureza",
+    "Religião"
+   ],
+   "temas": [
+    "natureza",
+    "arcano"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "VO57",
+   "nome": "Sonho Compartilhado",
+   "tipo": "Evento",
+   "descricao": "O grupo adormece de pé e acorda no mesmo sonho, numa cidade que nenhum deles conhece. Todos lá os conhecem. Uma festa os espera, e a saída fica atrás do bolo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Atuação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "VO58",
+   "nome": "Tempestade em Garrafa",
+   "tipo": "Evento",
+   "descricao": "A garrafa tem uma tempestade dentro, com raios e um naufrágio minúsculo. A rolha está cedendo. Abrir do jeito certo dá um bom vento nas costas, e o jeito certo é devagar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "VO59",
+   "nome": "Pastor de Pedras",
+   "tipo": "Evento",
+   "descricao": "O velho pastoreia rochas, que andam um palmo por ano, e uma delas se perdeu. Ele a descreve com muito carinho. O grupo passou por ela na entrada e talvez tenha sentado em cima.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Natureza"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "VO60",
+   "nome": "Coro de Aberrações",
+   "tipo": "Evento",
+   "descricao": "Coisas com boca demais ensaiam uma canção que aprenderam ouvindo mineiros morrerem. Não querem briga. Querem saber como termina o refrão, e se estão no tom.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atuação",
+    "Intimidação"
+   ],
+   "temas": [
+    "escuridao"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "VO61",
+   "nome": "Debate dos Dois Magos",
+   "tipo": "Evento",
+   "descricao": "Eles discutem sobre a natureza do vórtice há três séculos, e o vórtice já engoliu a casa. Os argumentos são excelentes. Falta um terceiro que diga que os dois têm razão.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Persuasão"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "VO62",
+   "nome": "A Porta que Sonha",
+   "tipo": "Evento",
+   "descricao": "A porta está dormindo e murmura os nomes de quem passou por ela. Acordá-la com susto fecha tudo por um século. Acordá-la com uma cantiga funciona melhor, dizem as marcas.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Religião"
+   ],
+   "temas": [
+    "arcano",
+    "sagrado"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "VO63",
+   "nome": "Náufragos do Éter",
+   "tipo": "Evento",
+   "descricao": "Um barco encalhou na caverna, a mil léguas de qualquer mar, e a tripulação ainda bombeia a água que não existe. Eles racionam biscoito. Dividem, mesmo assim, com quem ajuda na bomba.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Sobrevivência",
+    "Medicina"
+   ],
+   "temas": [
+    "arcano",
+    "agua"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "VO64",
+   "nome": "Engenho de Previsões",
+   "tipo": "Evento",
+   "descricao": "A máquina ocupa a câmara inteira e cospe tiras de papel com o que vai acontecer. Está atrasada: as tiras de agora falam do mês passado. Um dente da engrenagem maior está torto.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "VO65",
+   "nome": "Vaga-lumes Falantes",
+   "tipo": "Evento",
+   "descricao": "Os vaga-lumes piscam em código e estão contando uma piada longa. Quem entende o ritmo descobre que a piada é sobre o caminho da direita, e que o final não é engraçado.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Percepção"
+   ],
+   "temas": [
+    "natureza",
+    "escuridao"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "VO66",
+   "nome": "Oferta do Aboleth",
+   "tipo": "Evento",
+   "descricao": "A voz é gentil, molhada e vem de dentro da cabeça. Ela oferece descanso em troca de quase nada, e mostra como os outros aceitaram. Eles acenam do fundo, sincronizados.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intimidação",
+    "Intuição"
+   ],
+   "temas": [
+    "agua",
+    "escuridao"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "VO67",
+   "nome": "Lua Portátil",
+   "tipo": "Evento",
+   "descricao": "Uma lua do tamanho de uma carroça gira no centro da gruta e puxa a água, os cabelos e o humor de todos. Falta uma fase. O altar embaixo dela tem um encaixe vazio.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "VO68",
+   "nome": "O Homem de Cabeça para Baixo",
+   "tipo": "Evento",
+   "descricao": "Ele mora no teto, com mesa, cama e uma chaleira, e acha que o grupo é que está errado. Oferece chá. Conhece um atalho excelente, para quem tiver coragem de soltar o chão.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Persuasão",
+    "Acrobacia"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "VO69",
+   "nome": "Gema Suspensa",
+   "tipo": "Tesouro",
+   "descricao": "A gema flutua no centro da câmara, e o ar em volta dela é grosso como mel. O último a tentar ainda está lá, a um palmo dela, envelhecendo devagar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Acrobacia"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Uma safira que não aceita encostar no chão."
+  },
+  {
+   "id": "VO70",
+   "nome": "Livro Acorrentado",
+   "tipo": "Tesouro",
+   "descricao": "O livro puxa a corrente quando alguém chega e rosna quando alguém recua. O dono o alimentava com tinta. O tinteiro está vazio, e as páginas estão muito magras.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Intimidação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Três feitiços escritos por alguém que se arrependeu."
+  },
+  {
+   "id": "VO71",
+   "nome": "Ovo de Obsidiana",
+   "tipo": "Tesouro",
+   "descricao": "O ninho é de cristal quebrado, e todos os ovos parecem iguais. Um deles está frio, e é o verdadeiro. A mãe, segundo o tamanho do ninho, já devia ter voltado.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Percepção"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "recompensa": "Um ovo de vidro negro com luz por dentro."
+  },
+  {
+   "id": "VO72",
+   "nome": "Bolsa sem Fundo",
+   "tipo": "Tesouro",
+   "descricao": "A bolsa está no chão, aberta, e há uma corda entrando nela. A corda está esticada. Do outro lado alguém puxa duas vezes, espera e puxa de novo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "O que o dono anterior conseguiu alcançar antes de sumir."
+  },
+  {
+   "id": "VO73",
+   "nome": "Astrolábio Partido",
+   "tipo": "Tesouro",
+   "descricao": "O instrumento está aberto na mesa do observatório, e as peças que faltam foram guardadas em sete gavetas. As gavetas mudam de ordem quando ninguém está olhando.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Um astrolábio que marca o céu de outro lugar."
+  },
+  {
+   "id": "VO74",
+   "nome": "Pérola do Abismo",
+   "tipo": "Tesouro",
+   "descricao": "A ostra tem dois metros e está aberta, como um convite. A pérola descansa no meio. Há outras coisas descansando em volta dela, e quase todas tinham mãos.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Natureza"
+   ],
+   "temas": [
+    "agua",
+    "escuridao"
+   ],
+   "recompensa": "Uma pérola negra que faz barulho de mar."
+  },
+  {
+   "id": "VO75",
+   "nome": "Cofre Transparente",
+   "tipo": "Tesouro",
+   "descricao": "O cofre é de vidro inquebrável, e dá para ver tudo: as moedas, a chave dele e o último ladrão. A fechadura fica do lado de dentro, por um erro que virou método.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Prestidigitação",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "O conteúdo, que sempre esteve à vista."
+  },
+  {
+   "id": "VO76",
+   "nome": "Raiz Prateada",
+   "tipo": "Tesouro",
+   "descricao": "A árvore da gruta bebeu de um veio de minério e floresceu em metal. As raízes finas se quebram com jeito. As grossas se defendem, e já aprenderam com quem veio antes.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "recompensa": "Uma raiz que vale o peso em prata, porque é prata."
+  },
+  {
+   "id": "VO77",
+   "nome": "Laboratório do Exilado",
+   "tipo": "Tesouro",
+   "descricao": "O alquimista foi expulso do Vórtice e continuou o trabalho aqui. Os frascos bons estão marcados com uma caveira e os ruins com um sorriso, porque ele detestava visitas.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Medicina"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Um frasco com etiqueta otimista."
+  },
+  {
+   "id": "VO78",
+   "nome": "Trono Vazio",
+   "tipo": "Tesouro",
+   "descricao": "O trono espera por alguém e oferece coisas a quem se aproxima. O cetro está encostado no braço direito. Sentar não é necessário, mas a sala insiste muito nesse ponto.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Intuição"
+   ],
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "recompensa": "Um cetro que lembra como se manda."
+  },
+  {
+   "id": "VO79",
+   "nome": "Coração do Meteoro",
+   "tipo": "Tesouro",
+   "descricao": "A pedra caiu do céu, furou a montanha e ainda está quente. O núcleo aparece numa rachadura do tamanho de um braço. A rachadura abre e fecha, como quem respira.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Natureza",
+    "Atletismo"
+   ],
+   "temas": [
+    "natureza",
+    "arcano"
+   ],
+   "recompensa": "Um núcleo de metal que cantarola."
+  },
+  {
+   "id": "VO80",
+   "nome": "Arca dos Afogados",
+   "tipo": "Tesouro",
+   "descricao": "A arca está presa no fundo da gruta alagada, com uma corrente e muitas algas. O ar dentro dela é antigo e serve para uma respiração. A corrente tem nó de marinheiro.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "agua"
+   ],
+   "recompensa": "Uma bússola que aponta para o que se perdeu."
+  },
+  {
+   "id": "VO81",
+   "nome": "Espelho de Bolso",
+   "tipo": "Tesouro",
+   "descricao": "Entre os cem espelhos caídos no chão, só um reflete a sala como ela é. Os outros foram mais criativos, e um deles já resolveu quem não vai sair.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Intuição"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "recompensa": "Um espelhinho que mostra o que está atrás da porta."
+  },
+  {
+   "id": "VO82",
+   "nome": "Mochila da Expedição",
+   "tipo": "Tesouro",
+   "descricao": "A mochila está encostada na parede, arrumada, com o nome bordado. O dono a deixou para passar por um buraco estreito. As botas ficaram também, lado a lado, com as meias dentro.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "escuridao"
+   ],
+   "recompensa": "Corda boa, tinta boa e um diário interrompido."
+  },
+  {
+   "id": "VO83",
+   "nome": "Cubo Impossível",
+   "tipo": "Tesouro",
+   "descricao": "O cubo muda de forma na mão de quem mexe e, por três vezes, quase se abriu. Dentro há outro cubo. Um bilhete ao lado diz para parar no quinto, sublinhado.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Um cubo de latão com mais lados do que deveria."
+  },
+  {
+   "id": "VO84",
+   "nome": "Escamas da Naga",
+   "tipo": "Tesouro",
+   "descricao": "A naga troca de pele uma vez por século e guarda a antiga no templo, dobrada. Ela é vaidosa e contou as escamas. A sentinela que faz a conta está cochilando.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado",
+    "natureza"
+   ],
+   "recompensa": "Um punhado de escamas trocadas, que ainda brilham."
+  },
+  {
+   "id": "VO85",
+   "nome": "Arquivo do Vórtice",
+   "tipo": "Tesouro",
+   "descricao": "O Vórtice arquiva o que não consegue explicar e guarda aqui o que preferiu não tentar. As fichas estão em ordem de medo. A última gaveta tem marcas de unha, por dentro.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Um relatório com metade das linhas cobertas."
+  },
+  {
+   "id": "VO86",
+   "nome": "Jarra de Vento",
+   "tipo": "Tesouro",
+   "descricao": "São nove jarras, cada uma com um vento, e os rótulos se apagaram. Uma delas tem brisa. Em outra há um furacão, que está ouvindo a conversa com interesse.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "recompensa": "Uma jarra de barro que assobia quando chove."
+  },
+  {
+   "id": "VO87",
+   "nome": "Dente do Observador",
+   "tipo": "Tesouro",
+   "descricao": "A carcaça do observador encolheu com os anos, mas os olhos menores ainda se mexem durante o sono. O dente está solto. A raiz passa muito perto do nervo do olho central.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Medicina",
+    "Furtividade"
+   ],
+   "temas": [
+    "escuridao"
+   ],
+   "recompensa": "Um dente do tamanho de um punhal, já afiado."
+  },
+  {
+   "id": "VO88",
+   "nome": "Relicário do Selo",
+   "tipo": "Tesouro",
+   "descricao": "Os primeiros guardiões esconderam uma lasca do selo para o caso de precisarem refazê-lo. O relicário reconhece intenções e anda desconfiado, porque a última visita também dizia ter vindo ajudar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Arcanismo"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "recompensa": "Uma lasca de selo, embrulhada em oração."
+  },
+  {
+   "id": "VO89",
+   "nome": "Tear de Luz",
+   "tipo": "Tesouro",
+   "descricao": "O tear funciona sozinho e tece a luz que entra por uma fresta. O pano some quando é olhado de frente. Quem o corta precisa olhar para outra coisa, e ser convincente.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Atuação"
+   ],
+   "temas": [
+    "arcano",
+    "sagrado"
+   ],
+   "recompensa": "Um palmo de tecido feito de amanhecer."
+  },
+  {
+   "id": "VO90",
+   "nome": "Moeda Quântica",
+   "tipo": "Tesouro",
+   "descricao": "A moeda gira em pé sobre a mesa há séculos e só para quando alguém aposta. A placa diz que a casa nunca perdeu. A casa, pelo que se vê, também nunca foi paga.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "Enganação"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Uma moeda que caiu dos dois lados."
+  },
+  {
+   "id": "VO91",
+   "nome": "Fóssil no Âmbar",
+   "tipo": "Tesouro",
+   "descricao": "O bloco de âmbar é da altura de uma pessoa, e há um bom pedaço já solto na base. Alguma coisa dentro do bloco maior mudou de posição desde o último desenho.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Percepção"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "recompensa": "Um bicho sem nome, inteiro, com cara de surpresa."
+  },
+  {
+   "id": "VO92",
+   "nome": "Chave de Osso",
+   "tipo": "Tesouro",
+   "descricao": "A chave está na boca de um crânio, que a segura com os dentes e finge que não. Ele aceita trocar por uma verdade. Reconhece na hora as verdades fáceis.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "recompensa": "Uma chave que serve em portas que ainda não existem."
+  },
+  {
+   "id": "VO93",
+   "nome": "Sala dos Pesos",
+   "tipo": "Tesouro",
+   "descricao": "As balanças enchem as prateleiras, e a porta só abre quando todas se equilibram. Falta um peso no conjunto. O ladrão que o levou aparece na conta, em ossos, no último prato.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "Atletismo"
+   ],
+   "temas": [
+    "fortaleza",
+    "arcano"
+   ],
+   "recompensa": "Um peso de ouro que pesa menos do que deveria."
+  },
+  {
+   "id": "VO94",
+   "nome": "Aljava do Caçador de Fendas",
+   "tipo": "Tesouro",
+   "descricao": "O caçador montou tocaia aqui e esperou a coisa sair da fenda. Ela saiu por outra. A aljava está pendurada no prego, com uma flecha só, e a corda do arco ainda está quente.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Sobrevivência",
+    "Percepção"
+   ],
+   "temas": [
+    "escuridao"
+   ],
+   "recompensa": "Uma flecha que já sabe onde vai cair."
+  },
+  {
+   "id": "VO95",
+   "nome": "Tesouro de Mentira",
+   "tipo": "Tesouro",
+   "descricao": "O ouro ocupa a sala inteira e desaparece quando alguém duvida dele. É uma ilusão bem-feita e um pouco carente. Uma das moedas é real, e foi ela que ensinou as outras.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Investigação"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "recompensa": "A única moeda de verdade na pilha."
+  },
+  {
+   "id": "VO96",
+   "nome": "Boia do Além",
+   "tipo": "Tesouro",
+   "descricao": "Um naufrágio de outro mundo está preso no teto da gruta, com o casco para cima. A lanterna da popa continua acesa. Algas pendem dela como cabelo, e alguma delas é cabelo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Percepção"
+   ],
+   "temas": [
+    "agua",
+    "arcano"
+   ],
+   "recompensa": "Uma lanterna de navio que ilumina debaixo d'água."
+  },
+  {
+   "id": "VO97",
+   "nome": "Filhotes do Vazio",
+   "tipo": "Combate",
+   "descricao": "A fenda deixou escapar uma ninhada, e as cascas ainda estão moles no chão. O que nasceu tem dentes antes de ter olhos, e já se virou para o som das botas.",
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Manto Negro",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Grick",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Slaad Vermelho",
+      "quantidade": 2
+     },
+     {
+      "nome": "Grick",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO98",
+   "nome": "Pescadores Kuo-toa",
+   "tipo": "Combate",
+   "descricao": "Eles rezam para uma estátua de lagosta que esculpiram na semana passada. A deusa pediu um sacrifício, com voz de sacerdote, e as redes já estão nas mãos de todos.",
+   "temas": [
+    "agua",
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Chicote Kuo-toa"
+     },
+     {
+      "nome": "Kuo-toa",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Chicote Kuo-toa",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Monitor Kuo-toa"
+     },
+     {
+      "nome": "Arquissacerdote Kuo-toa",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO99",
+   "nome": "Cardume Cego",
+   "tipo": "Combate",
+   "descricao": "O lago subterrâneo não tem peixe pequeno, porque os grandes já resolveram isso. Eles não enxergam. Não precisam: o coração do grupo faz barulho demais na água parada.",
+   "temas": [
+    "agua"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Polvo Gigante"
+     },
+     {
+      "nome": "Caranguejo Gigante",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Polvo Gigante",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Tubarão Gigante",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO100",
+   "nome": "Colônia de Fungos",
+   "tipo": "Combate",
+   "descricao": "A colônia cresceu em cima de uma expedição inteira e aprendeu a usar as pernas dela. As lanternas ainda balançam nos cintos, e os capacetes têm chapéu de cogumelo.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Servo de Esporos Myconid",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Myconid Soberano",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Monte Cambaleante",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO101",
+   "nome": "Enxame Cristalino",
+   "tipo": "Combate",
+   "descricao": "Os cristais do teto se soltam aos poucos e não chegam a cair. Abrem as asas, ou os olhos, ou o que quer que tenham, e a câmara inteira começa a tilintar.",
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Mephit de Gelo",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Mephit de Gelo",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Galeb Duhr",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO102",
+   "nome": "Patrulha Astral",
+   "tipo": "Combate",
+   "descricao": "A patrulha atravessou a fenda em formação, atrás de um inimigo antigo. Eles pedem documentos num idioma extinto e interpretam a resposta como confissão.",
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Monge Githzerai"
+     },
+     {
+      "nome": "Soldado de Infantaria",
+      "quantidade": 2
+     }
+    ],
+    "2": [
+     {
+      "nome": "Guerreiro Githyanki"
+     },
+     {
+      "nome": "Monge Githzerai"
+     }
+    ],
+    "4": [
+     {
+      "nome": "Zerth Githzerai"
+     },
+     {
+      "nome": "Monge Githzerai",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO103",
+   "nome": "Guardas Mecânicos",
+   "tipo": "Combate",
+   "descricao": "As engrenagens da sala giram há milênios, e quem cuida delas é do mesmo material. O grupo não consta na lista de peças. O procedimento, nesses casos, é a remoção.",
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Monodrone"
+     },
+     {
+      "nome": "Duodrone",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Pentadrone",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Horror Elmado",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO104",
+   "nome": "Ninho de Perfuradores",
+   "tipo": "Combate",
+   "descricao": "As estalactites desta caverna são bonitas, regulares e um pouco numerosas demais. Uma pinga. A gota tem cheiro de carne, e as outras se inclinam para olhar.",
+   "temas": [
+    "escuridao",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Perfurador",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Grick",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Laçador",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO105",
+   "nome": "Cultistas da Espiral",
+   "tipo": "Combate",
+   "descricao": "Eles andam em espiral há dias, e o sulco no chão já bate no tornozelo. Quando o grupo entra, o passo não muda. A espiral só ganha um novo centro.",
+   "temas": [
+    "arcano",
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Fanático do Culto"
+     },
+     {
+      "nome": "Cultista",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Fanático do Culto",
+      "quantidade": 4
+     }
+    ],
+    "4": [
+     {
+      "nome": "Cultista Aberrante",
+      "quantidade": 2
+     },
+     {
+      "nome": "Fanático do Culto",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO106",
+   "nome": "Bibliotecário Faminto",
+   "tipo": "Combate",
+   "descricao": "O encarregado do acervo lê os livros e depois lê os leitores, com um olho só para cada coisa. As estantes estão em perfeita ordem, e os ossos também, por autor.",
+   "temas": [
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Nothic"
+     },
+     {
+      "nome": "Vassoura Animada",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Nothic",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Espectador"
+     },
+     {
+      "nome": "Zumbi Beholder",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO107",
+   "nome": "Crias da Umbra",
+   "tipo": "Combate",
+   "descricao": "A luz entra na sala e não volta. O que está ali dentro se move contra a parede, sem fazer som, e a única pista é o pedaço de escuridão que fica mais perto.",
+   "temas": [
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Sombra",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Demônio das Sombras"
+     },
+     {
+      "nome": "Sombra",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Andarilho das Sombras Umbragen"
+     },
+     {
+      "nome": "Demônio das Sombras",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO108",
+   "nome": "Formigueiro de Ankhegs",
+   "tipo": "Combate",
+   "descricao": "Os túneis são redondos, lisos e recentes, e a terra das paredes ainda está úmida de saliva. Alguma coisa estala no escuro, e outra responde atrás do grupo.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Enxame de Insetos",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Horror Gancho"
+     },
+     {
+      "nome": "Ankheg"
+     }
+    ],
+    "4": [
+     {
+      "nome": "Horror Gancho",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO109",
+   "nome": "Devoradores de Mentes",
+   "tipo": "Combate",
+   "descricao": "Os escravos cegos farejam o ar e apontam. O pensamento que chega depois não é de ninguém do grupo, é educado, e pergunta qual deles prefere ser o primeiro.",
+   "temas": [
+    "escuridao",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Nothic"
+     },
+     {
+      "nome": "Grimlock",
+      "quantidade": 2
+     }
+    ],
+    "2": [
+     {
+      "nome": "Nothic"
+     },
+     {
+      "nome": "Devorador de Intelecto",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Devorador de Intelecto"
+     },
+     {
+      "nome": "Devorador de Mentes",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO110",
+   "nome": "Aranhas de Fase",
+   "tipo": "Combate",
+   "descricao": "As teias começam numa parede e terminam em outro plano. O casulo do canto pede socorro, pisca e some. As donas da casa aparecem no lugar onde ele estava.",
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Aranha-Lobo Gigante",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Aranha de Fase",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Drider"
+     },
+     {
+      "nome": "Aranha de Fase",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO111",
+   "nome": "Elementais em Fuga",
+   "tipo": "Combate",
+   "descricao": "O vórtice arrancou estas coisas do lugar delas e as deixou aqui, zonzas e furiosas. Elas brigam entre si quando o grupo entra. Fazem as pazes em um instante.",
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Mephit de Vapor",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Estranho da Água",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Elemental da Terra",
+      "quantidade": 2
+     },
+     {
+      "nome": "Estranho da Água",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO112",
+   "nome": "Lareira do Selo",
+   "tipo": "Combate",
+   "descricao": "O fedor chega primeiro e já é uma forma de ataque. Eles montaram casa em volta do selo e o tratam como lareira, e ninguém tira a lareira dos outros em paz.",
+   "temas": [
+    "escuridao",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Quaggoth"
+     },
+     {
+      "nome": "Troglodita",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Quaggoth",
+      "quantidade": 4
+     }
+    ],
+    "4": [
+     {
+      "nome": "Thonot Quaggoth",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO113",
+   "nome": "Beco sem Saída Dimensional",
+   "tipo": "Combate",
+   "descricao": "O corredor termina numa parede, e a parede está três passos à esquerda de onde parece. As coisas que caçam aqui também estão. As garras acertam antes de o olho entender.",
+   "temas": [
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Cão Intermitente",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Fera Deslocadora",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Fera Deslocadora",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO114",
+   "nome": "Vigias de Muitos Olhos",
+   "tipo": "Combate",
+   "descricao": "Alguém os contratou para vigiar o tesouro por cem anos, e o tesouro foi roubado no segundo. Eles continuam cumprindo. Estão entediados, são pontuais e têm olho sobrando para todos.",
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Espectador",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Nothic"
+     },
+     {
+      "nome": "Espectador",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Espectador"
+     },
+     {
+      "nome": "Zumbi Beholder",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO115",
+   "nome": "Slaads do Lamaçal",
+   "tipo": "Combate",
+   "descricao": "O pântano entrou pela fenda e trouxe os donos. Coaxam em conjunto, param em conjunto, e um deles arrota uma fivela de cinto antes de saltar.",
+   "temas": [
+    "agua",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Guerreiro Bullywug",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Sapo Gigante",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Slaad Vermelho",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO116",
+   "nome": "Duelo de Autômatos",
+   "tipo": "Combate",
+   "descricao": "A arena foi construída para testar máquinas, e o teste nunca foi desligado. As vencedoras do último turno estão de pé, com partes das outras. O placar gira e abre uma vaga.",
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Espada Voadora",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Pentadrone",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Golem de Carne",
+      "quantidade": 2
+     },
+     {
+      "nome": "Horror Elmado",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO117",
+   "nome": "Dragonetes do Vórtice",
+   "tipo": "Combate",
+   "descricao": "O ninho foi montado com moedas, relatórios e botas de cartógrafo. As escamas brilham da cor da fenda, e a ninhada disputa quem vai cuspir primeiro no que acabou de entrar.",
+   "temas": [
+    "natureza",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Kobold Alado",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Filhote de Dragão Branco"
+     },
+     {
+      "nome": "Kobold Alado",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Dragão das Sombras Juvenil",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO118",
+   "nome": "Fantasmas da Expedição",
+   "tipo": "Combate",
+   "descricao": "A expedição de resgate morreu procurando a primeira, e as duas agora dividem o acampamento. A fogueira queima sem calor. Eles acham que o grupo é a terceira, e abrem espaço.",
+   "temas": [
+    "escuridao",
+    "cripta"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Sombra",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Aparição"
+     },
+     {
+      "nome": "Espectro",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Aparição",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO119",
+   "nome": "Gosmas da Fonte",
+   "tipo": "Combate",
+   "descricao": "A fonte jorra alguma coisa que não é água, e o tanque já transbordou faz tempo. A poça levanta a cabeça que acabou de inventar. Outras poças, em volta, copiam a ideia.",
+   "temas": [
+    "agua",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Gosma Cinzenta",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Gosma Cinzenta Psíquica",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Pudim Negro",
+      "quantidade": 2
+     },
+     {
+      "nome": "Otyugh",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO120",
+   "nome": "Feras de Outro Lugar",
+   "tipo": "Combate",
+   "descricao": "O bosque atravessou a fenda inteiro, com árvores, neblina e quem mandava nele. Há penas no chão, e pelos, e escamas, e o grupo demora a entender que são do mesmo bicho.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Bico-de-Machado",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Urso-Coruja",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Urso-Coruja Primevo"
+     },
+     {
+      "nome": "Urso-Coruja",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "VO121",
+   "nome": "Catedral dos Mantos",
+   "tipo": "Combate",
+   "descricao": "Capas de couro pendem das vigas da nave, dobradas com capricho. O altar está limpo, os bancos estão ocupados por ossos sentados, e uma das capas se abre para respirar.",
+   "temas": [
+    "sagrado",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Manto Negro",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Grell",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Espreitador Manto",
+      "quantidade": 6
+     }
+    ]
+   }
   }
  ]
 }
