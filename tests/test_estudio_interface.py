@@ -341,10 +341,10 @@ class Interface(unittest.TestCase):
         # A dungeon de tier 5 do Vórtice luta o bando do tier 4: o caminho diz.
         expect(self.page.locator(".queda").first).to_contain_text("usa o do tier 4")
 
-        self.page.locator('#fichasCaminho [data-valor="agua"]').click()
+        self.page.locator('#fichasCaminho [data-valor="cripta"]').click()
         expect(self.page.locator("#notaCaminho")).to_contain_text("faltam")
-        self.assertEqual(self.incursao()["filtro"], {"temas": ["agua"]})
-        self.page.locator('#fichasCaminho [data-valor="agua"]').click()
+        self.assertEqual(self.incursao()["filtro"], {"temas": ["cripta"]})
+        self.page.locator('#fichasCaminho [data-valor="cripta"]').click()
         expect(self.page.locator("#notaCaminho")).not_to_contain_text("faltam")
         self.assertNotIn("filtro", self.incursao(), "filtro vazio ficou no arquivo")
 
@@ -436,15 +436,16 @@ class Interface(unittest.TestCase):
         O caminho as conta, marcadas como "suas", e a revisão diz que o
         arquivo de salas tem de ir antes — sem ele, o bot recusa a dungeon.
         """
+        # Três de cripta no banco mais quatro novas: as 7 que a Média pede.
         novas = [{"id": f"VO-N{n}", "nome": f"Poça {n}", "tipo": "Evento", "descricao": "Água.",
-                  "temas": ["agua"], "dificuldade": "Média", "cd": 13, "alvo_progresso": 3,
-                  "pericias": ["Atletismo"]} for n in range(1, 4)]
+                  "temas": ["cripta"], "dificuldade": "Média", "cd": 13, "alvo_progresso": 3,
+                  "pericias": ["Atletismo"]} for n in range(1, 5)]
         self.page.evaluate("s => { salasLocais['Vórtice Oculto'] = s; guardar(); }", novas)
         self.nova_dungeon(tier="2")
         self.chefe_com("Behir")
         self.etapa("Caminho")
-        self.page.locator('#fichasCaminho [data-valor="agua"]').click()
-        expect(self.page.locator(".marca-nova")).to_have_count(3)
+        self.page.locator('#fichasCaminho [data-valor="cripta"]').click()
+        expect(self.page.locator(".marca-nova")).to_have_count(4)
         expect(self.page.locator("#notaCaminho")).not_to_contain_text("faltam")
         self.etapa("Revisar")
         expect(self.page.locator("#saidaRevisar")).to_contain_text("ANTES desta dungeon")
