@@ -247,7 +247,7 @@ function normalizarChefe(i) {
 function incursaoEmBranco() {
   return {
     id: "", nome: "", organizacao: "", tamanho: "Média", tier: null,
-    lore_inicial: "", lore_final: "", recompensa_mes: 10, pontos_conclusao: 10, imagem_capa: null,
+    lore_inicial: "", lore_final: "", recompensa_mes: 10, imagem_capa: null, imagem_epilogo: null,
     objetivo: {id: "OBJ", nome: "", tipo: "Combate", descricao: "", monstros: []},
   };
 }
@@ -462,8 +462,8 @@ function mostrarDungeon() {
   $("dLore").value = texto(i.lore_inicial);
   $("dLoreFinal").value = texto(i.lore_final);
   $("dRecompensa").value = i.recompensa_mes ?? "";
-  $("dPontos").value = i.pontos_conclusao ?? "";
   $("dCapa").value = texto(i.imagem_capa);
+  $("dImgEpilogo").value = texto(i.imagem_epilogo);
   atualizarDungeon();
 }
 function contar(alvo, quantos, aviso, teto) {
@@ -528,10 +528,10 @@ function previaDungeon() {
   caixa.append(no("h3", "", titulo));
   caixa.append(no("p", corpo ? "" : "vazio-previa", corpo || "Escreva o texto à esquerda."));
   if (campos.children.length) caixa.append(campos);
-  const capa = texto(i.imagem_capa).trim();
-  if (abaPrevia !== "epilogo" && /^https?:\/\//.test(capa)) {
+  const capa = texto(abaPrevia === "epilogo" ? i.imagem_epilogo : i.imagem_capa).trim();
+  if (/^https?:\/\//.test(capa)) {
     const img = document.createElement("img");
-    img.src = capa; img.alt = "Capa da dungeon"; img.className = "capa";
+    img.src = capa; img.alt = abaPrevia === "epilogo" ? "Imagem do epílogo" : "Capa da dungeon"; img.className = "capa";
     img.addEventListener("error", () => { img.replaceWith(no("p", "legenda", "A imagem não abriu. Confira o endereço.")); });
     caixa.append(img);
   }
@@ -551,8 +551,8 @@ campoDaDungeon("dTamanho", (i, v) => { i.tamanho = v; }, "change");
 campoDaDungeon("dLore", (i, v) => { i.lore_inicial = v; });
 campoDaDungeon("dLoreFinal", (i, v) => { i.lore_final = v; });
 campoDaDungeon("dRecompensa", i => { i.recompensa_mes = numero("dRecompensa"); });
-campoDaDungeon("dPontos", i => { i.pontos_conclusao = numero("dPontos"); });
 campoDaDungeon("dCapa", (i, v) => { i.imagem_capa = v.trim() || null; });
+campoDaDungeon("dImgEpilogo", (i, v) => { i.imagem_epilogo = v.trim() || null; });
 document.querySelectorAll("[data-previa]").forEach(b => b.addEventListener("click", () => {
   abaPrevia = b.dataset.previa; previaDungeon();
 }));
@@ -610,6 +610,7 @@ function tabelaDeCriaturas(corpo, linhas, gravar) {
         return;
       }
       linhas[i].nome = v;
+      cr.textContent = temFicha(linhas[i]) ? "—" : crDe(v);
       gravar();
     });
     nome.append(campo);
@@ -618,6 +619,8 @@ function tabelaDeCriaturas(corpo, linhas, gravar) {
       marca.title = "Esta criatura tem números escritos no arquivo. Trocar para um nome do bestiário usa os números do livro.";
       nome.append(marca);
     }
+    const cr = no("td", "n cr", temFicha(m) ? "—" : crDe(m.nome));
+    cr.title = temFicha(m) ? "Ficha própria: os números são os do arquivo" : "CR do livro";
     const quantas = no("td", "n");
     const q = document.createElement("input");
     q.type = "number"; q.min = "1"; q.max = String(C.limites.inimigos);
@@ -630,7 +633,7 @@ function tabelaDeCriaturas(corpo, linhas, gravar) {
     tirar.type = "button"; tirar.setAttribute("aria-label", `Remover ${texto(m.nome) || "criatura"}`);
     tirar.addEventListener("click", () => { linhas.splice(i, 1); tabelaDeCriaturas(corpo, linhas, gravar); gravar(); });
     fora.append(tirar);
-    tr.append(nome, quantas, fora);
+    tr.append(nome, cr, quantas, fora);
     corpo.append(tr);
   });
 }
@@ -640,6 +643,235 @@ function novaLinha(corpo, linhas, gravar) {
   const campos = corpo.querySelectorAll('input[type="text"]');
   campos[campos.length - 1]?.focus();
 }
+
+/* ------------------------------------------------ bancada do bestiário
+
+   A lista do bestiário com filtros e ordenação, a ficha de quem se clica e o
+   gerador. É uma só: `usarCatalogo` a põe embaixo do bando aberto (o do
+   chefe ou o de uma sala) e diz onde o "+" e o "Usar" escrevem. */
+
+const TIPOS_PT = {aberration: "Aberração", beast: "Fera", celestial: "Celestial", construct: "Constructo",
+  dragon: "Dragão", elemental: "Elemental", fey: "Fada", fiend: "Corruptor", giant: "Gigante",
+  humanoid: "Humanoide", monstrosity: "Monstruosidade", ooze: "Gosma", plant: "Planta", undead: "Morto-vivo"};
+const AMBIENTES_PT = {arctic: "Ártico", coastal: "Litoral", desert: "Deserto", forest: "Floresta",
+  grassland: "Planície", hill: "Colina", mountain: "Montanha", swamp: "Pântano", underdark: "Subterrâneo",
+  underwater: "Submerso", urban: "Urbano"};
+const MARCAS_PT = {habilidade: "Com habilidade especial", atordoa: "Que atordoa", condicao: "Que deixa condição",
+  area: "Que acerta vários alvos", matilha: "Com Táticas de Matilha", regeneracao: "Com Regeneração"};
+const SAVES_PT = {FOR: "FOR", DES: "DES", CON: "CON", INT: "INT", SAB: "SAB", CAR: "CAR", ATK: "ataque"};
+const CATALOGO = new Map();   // nome -> {nome, cr, crn, tipo, funcao, ambientes, marcas}
+let alvoCatalogo = null;      // {tier(), adicionar(nome), usar(bando, medida)}
+let ordemCatalogo = {campo: "nome", sobe: true}, fichaAberta = "";
+
+function crNumero(cr) {
+  const t = texto(cr);
+  if (t.includes("/")) { const [a, b] = t.split("/").map(Number); return a / b; }
+  return Number(t) || 0;
+}
+function crDe(nome) { return CATALOGO.get(texto(nome).trim())?.cr ?? ""; }
+function prepararCatalogo() {
+  (C.catalogo || []).forEach(([nome, cr, tipo, funcao, ambientes, marcas]) => {
+    CATALOGO.set(nome, {nome, cr, crn: crNumero(cr), tipo, funcao, ambientes, marcas});
+  });
+  const todos = [...CATALOGO.values()];
+  const crs = [...new Set(todos.map(c => c.cr))].sort((a, b) => crNumero(a) - crNumero(b));
+  const tipos = [...new Set(todos.map(c => c.tipo).filter(Boolean))].sort((a, b) => (TIPOS_PT[a] || a).localeCompare(TIPOS_PT[b] || b));
+  const funcoes = [...new Set(todos.flatMap(c => c.funcao))].sort();
+  preencher($("kTipo"), [["", "Todos"], ...tipos.map(t => [t, TIPOS_PT[t] || t])], "");
+  preencher($("kCrMin"), [["", "—"], ...crs.map(c => [c, c])], "");
+  preencher($("kCrMax"), [["", "—"], ...crs.map(c => [c, c])], "");
+  preencher($("kFuncao"), [["", "Todos"], ...funcoes.map(f => [f, f])], "");
+  preencher($("kAmbiente"), [["", "Todos"], ...Object.keys(AMBIENTES_PT).map(a => [a, AMBIENTES_PT[a]])], "");
+  preencher($("kMarca"), [["", "Qualquer"], ...Object.entries(MARCAS_PT)], "");
+  preencher($("gDif"), Object.keys(C.dificuldades_de_combate).map(d => [d, C.rotulos_de_combate[d] || d]), "media");
+  preencher($("gFormato"), Object.entries(C.formatos || {}), "chefe");
+}
+function filtrosAtivos() {
+  return ["kBusca", "kTipo", "kCrMin", "kCrMax", "kFuncao", "kAmbiente", "kMarca"].some(id => $(id).value);
+}
+function criaturasFiltradas() {
+  const busca = normalizar($("kBusca").value.trim()), tipo = $("kTipo").value, funcao = $("kFuncao").value;
+  const amb = $("kAmbiente").value, marca = $("kMarca").value;
+  const lo = $("kCrMin").value ? crNumero($("kCrMin").value) : -1, hi = $("kCrMax").value ? crNumero($("kCrMax").value) : 1e9;
+  const lista = [...CATALOGO.values()].filter(c =>
+    (!busca || normalizar(c.nome).includes(busca)) && (!tipo || c.tipo === tipo)
+    && c.crn >= lo && c.crn <= hi && (!funcao || c.funcao.includes(funcao))
+    && (!amb || c.ambientes.includes(amb)) && (!marca || c.marcas.includes(marca)));
+  const {campo, sobe} = ordemCatalogo, sinal = sobe ? 1 : -1;
+  const chaveDe = c => campo === "cr" ? c.crn : campo === "tipo" ? (TIPOS_PT[c.tipo] || c.tipo) : c.nome;
+  return lista.sort((a, b) => {
+    const x = chaveDe(a), y = chaveDe(b);
+    const d = typeof x === "number" ? x - y : x.localeCompare(y);
+    return (d || a.nome.localeCompare(b.nome)) * sinal;
+  });
+}
+function desenharCatalogo() {
+  const lista = criaturasFiltradas(), corpo = $("kLinhas");
+  $("kConta").textContent = `${lista.length} de ${CATALOGO.size} criaturas.`;
+  document.querySelectorAll("[data-ordem]").forEach(b => {
+    if (b.dataset.ordem === ordemCatalogo.campo) b.setAttribute("aria-sort", ordemCatalogo.sobe ? "ascending" : "descending");
+    else b.removeAttribute("aria-sort");
+    b.textContent = b.textContent.replace(/ [▲▼]$/, "") + (b.dataset.ordem === ordemCatalogo.campo ? (ordemCatalogo.sobe ? " ▲" : " ▼") : "");
+  });
+  corpo.replaceChildren(...lista.map(c => {
+    const tr = no("tr");
+    if (c.nome === fichaAberta) tr.setAttribute("aria-selected", "true");
+    const mais = no("button", "botao pequena mais", "+");
+    mais.type = "button"; mais.title = `Adicionar ${c.nome} ao bando`;
+    mais.setAttribute("aria-label", `Adicionar ${c.nome}`);
+    mais.addEventListener("click", () => alvoCatalogo?.adicionar(c.nome));
+    const nome = no("button", "nome-criatura", c.nome);
+    nome.type = "button";
+    nome.addEventListener("click", () => abrirFicha(c.nome));
+    const tdMais = no("td"), tdNome = no("td");
+    tdMais.append(mais); tdNome.append(nome);
+    tr.append(tdMais, tdNome, no("td", "", TIPOS_PT[c.tipo] || c.tipo), no("td", "n", c.cr));
+    return tr;
+  }));
+}
+function textoDoEfeito(e) {
+  if (!e) return "";
+  const partes = [];
+  if (e.save) partes.push(e.save === "ATK" ? "ataque" : `${SAVES_PT[e.save] || e.save}${e.cd ? ` CD ${e.cd}` : ""}`);
+  if (e.dano) partes.push(e.dano + (e.tipo ? ` ${e.tipo}` : ""));
+  if (e.alvos > 1) partes.push(`${e.alvos} alvos`);
+  if (e.atordoa) partes.push(`atordoa ${e.atordoa} rodada(s)`);
+  const debuffs = [].concat(e.debuff || []);
+  const nomes = new Map([...(C.debuffs_de_armadilha || []), ...(C.buffs || [])].map(([id, nome]) => [id, nome]));
+  if (debuffs.length) partes.push(debuffs.map(d => nomes.get(d) || d).join(", "));
+  if (e.recarga) partes.push(`recarga ${e.recarga}–6`);
+  else if (e.cada) partes.push(`a cada ${e.cada} rodadas`);
+  if (e.metade) partes.push("metade no save");
+  return partes.join(" · ");
+}
+async function abrirFicha(nome) {
+  fichaAberta = nome;
+  desenharCatalogo();
+  const caixa = $("kFicha");
+  caixa.hidden = false;
+  caixa.replaceChildren(no("p", "legenda", "Carregando a ficha…"));
+  let f;
+  try { f = await api("/api/ficha", {nome}); } catch (erro) { f = {erro: erro.message}; }
+  if (fichaAberta !== nome) return;
+  caixa.replaceChildren();
+  if (f.erro) { caixa.append(no("p", "aviso-inline", f.erro)); return; }
+  const meta = f.meta || {};
+  caixa.append(no("h5", "", f.nome));
+  caixa.append(no("p", "legenda", [f.nome_en !== f.nome ? f.nome_en : "", TIPOS_PT[meta.tipo] || meta.tipo,
+    (meta.funcao || []).join(", "), (meta.ambientes || []).map(a => AMBIENTES_PT[a] || a).join(", ")].filter(Boolean).join(" · ")));
+  const numeros = no("div", "numeros");
+  numeros.append(campoDiscord("CR", f.cr), campoDiscord("CA", f.ca), campoDiscord("HP", f.hp));
+  caixa.append(numeros);
+  if ((f.golpes || []).length) {
+    caixa.append(no("strong", "", "Golpes por rodada"));
+    const ul = no("ul");
+    f.golpes.forEach(g => ul.append(no("li", "",
+      `${g.nome}: +${g.ataque}, ${g.dano}${g.tipo ? ` ${g.tipo}` : ""}${g.efeito ? ` — ${textoDoEfeito(g.efeito)}` : ""}`)));
+    caixa.append(ul);
+  }
+  if (f.habilidade?.nome) {
+    caixa.append(no("strong", "", `Habilidade: ${f.habilidade.nome}`));
+    caixa.append(no("p", "", textoDoEfeito(f.habilidade)));
+  }
+  const extras = [];
+  if (objeto(f.saves)) extras.push("Saves: " + Object.entries(f.saves).map(([k, v]) => `${k} ${v >= 0 ? "+" : ""}${v}`).join(", "));
+  if (f.matilha) extras.push("Táticas de Matilha");
+  if (f.regeneracao) extras.push(`Regeneração ${f.regeneracao}`);
+  extras.forEach(e => caixa.append(no("p", "legenda", e)));
+  if (f.fora) caixa.append(no("p", "legenda", `Do livro, fora do bot: ${f.fora}`));
+  const add = no("button", "botao pequena", `+ Adicionar ao bando`);
+  add.type = "button";
+  add.addEventListener("click", () => alvoCatalogo?.adicionar(nome));
+  caixa.append(add);
+}
+/* Põe a bancada embaixo de `onde` e liga o "+" e o "Usar" àquele bando. */
+/* `onde` põe a bancada na coluna da direita do bando aberto. */
+function usarCatalogo(onde, alvo) {
+  const cat = $("catalogo");
+  $("editorSala").classList.toggle("largo", !!onde && onde === colocarNaSala);
+  if (!onde) { cat.hidden = true; alvoCatalogo = null; return; }
+  const antes = cat.parentElement;
+  onde(cat);
+  if (cat.parentElement !== antes) $("gSaida").replaceChildren();
+  cat.hidden = false;
+  alvoCatalogo = alvo;
+  atualizarGerador();
+}
+const colocarNoChefe = cat => $("etapaChefe").querySelector(".formulario").append(cat);
+const colocarNaSala = cat => $("editorSala").querySelector(".previa-coluna").prepend(cat);
+/* Somar ao bando: a criatura que já está nele ganha mais uma cópia. */
+function somarAoBando(linhas, nome) {
+  const ja = linhas.find(m => texto(m.nome).trim() === nome && !temFicha(m));
+  if (ja) ja.quantidade = (Number(ja.quantidade) || 1) + 1;
+  else linhas.push({nome, quantidade: 1});
+  aviso(`${nome} no bando.`);
+}
+function atualizarGerador() {
+  const tier = alvoCatalogo?.tier();
+  const motivo = C.falta_para_simular || (!tier ? "Escolha o tier para gerar." : "");
+  $("btGerar").disabled = simulando || !!motivo;
+  const n = filtrosAtivos() ? criaturasFiltradas().length : CATALOGO.size;
+  $("gNota").textContent = motivo || `Procura no tier ${tier}, entre ${filtrosAtivos() ? `as ${n} criaturas da lista` : "todo o bestiário"}, simulando. Leva de um a seis minutos (a Horda é a mais lenta).`;
+}
+async function gerar() {
+  if (simulando || !alvoCatalogo) return;
+  const tier = alvoCatalogo.tier(), alvo = alvoCatalogo;
+  if (!tier) return;
+  const dificuldade = $("gDif").value, formato = $("gFormato").value;
+  const pedido = {tier, dificuldade, formato, quantas: 2, repeticoes: REPETICOES};
+  if (filtrosAtivos()) pedido.nomes = criaturasFiltradas().map(c => c.nome);
+  const saida = $("gSaida");
+  saida.replaceChildren();
+  simulando = true;
+  atualizarBotoesDeSimular();
+  const botao = $("btGerar"), rotulo = botao.textContent;
+  botao.textContent = "Gerando…";
+  try {
+    const r = await comAndamento("/api/sugerir", pedido, botao.parentElement);
+    if (r.cancelado) { aviso("Geração cancelada."); return; }
+    if (r.erro) { saida.append(no("p", "aviso-inline", r.erro)); return; }
+    if (!r.sugestoes.length) { saida.append(no("p", "aviso-inline", "Não achei bando nesse formato. Afrouxe os filtros ou troque o formato.")); return; }
+    if (!r.sugestoes.some(x => x.medida.medidas[0]?.dificuldade === dificuldade)) {
+      saida.append(no("p", "legenda", `Nenhuma caiu dentro de ${r.rotulo}: estas são as mais perto.`));
+    }
+    r.sugestoes.forEach(sug => {
+      const med = sug.medida.medidas[0] || {};
+      const caixa = no("div", "sugestao" + (med.dificuldade === dificuldade ? " na-faixa" : ""));
+      caixa.append(no("p", "", sug.bando.map(m => `${m.quantidade || 1}× ${m.nome} (CR ${crDe(m.nome)})`).join(" + ")));
+      const topo = no("div", "medida-topo");
+      topo.append(no("b", "taxa-grande", pct(med.taxa)), no("span", "", "de vitórias com 5 jogadores"),
+        no("span", `veredito${med.dificuldade ? "" : " sem-faixa"}`, med.rotulo || ""));
+      caixa.append(topo, escala(med.taxa));
+      const usar = no("button", "botao principal pequena", "Usar este bando");
+      usar.type = "button";
+      usar.addEventListener("click", () => {
+        alvo.usar(sug.bando.map(m => ({...m})), sug.medida);
+        saida.replaceChildren();
+        aviso("Bando trocado pelo gerado.");
+      });
+      caixa.append(usar);
+      saida.append(caixa);
+    });
+  } catch (erro) {
+    saida.replaceChildren(no("p", "aviso-inline", `Não foi possível gerar: ${erro.message}`));
+  } finally {
+    simulando = false;
+    botao.textContent = rotulo;
+    atualizarBotoesDeSimular();
+  }
+}
+["kBusca", "kTipo", "kCrMin", "kCrMax", "kFuncao", "kAmbiente", "kMarca"].forEach(id =>
+  $(id).addEventListener(id === "kBusca" ? "input" : "change", () => { desenharCatalogo(); atualizarGerador(); }));
+$("kLimpar").addEventListener("click", () => {
+  ["kBusca", "kTipo", "kCrMin", "kCrMax", "kFuncao", "kAmbiente", "kMarca"].forEach(id => { $(id).value = ""; });
+  desenharCatalogo(); atualizarGerador();
+});
+document.querySelectorAll("[data-ordem]").forEach(b => b.addEventListener("click", () => {
+  const campo = b.dataset.ordem;
+  ordemCatalogo = {campo, sobe: ordemCatalogo.campo === campo ? !ordemCatalogo.sobe : true};
+  desenharCatalogo();
+}));
+$("btGerar").addEventListener("click", gerar);
 
 /* ---------------------------------------------------------- simulação
 
@@ -784,6 +1016,7 @@ function desenharProposta(caixa, r, aoUsar) {
   caixa.append(bloco);
 }
 function atualizarBotoesDeSimular() {
+  if (alvoCatalogo) atualizarGerador();
   if (parte === "Dungeons" && etapa === "Chefe" && rascunho()) atualizarSimulacao();
   if (parte === "Salas" && salaAberta?.origem === "nova" && salaAtual()) atualizarSimSala();
   document.querySelectorAll(".simular-caminho").forEach(b => {
@@ -882,6 +1115,11 @@ function mostrarChefe() {
   $("cSala").value = texto(o.nome);
   $("cDesc").value = texto(o.descricao);
   tabelaDeCriaturas($("linhasChefe"), linhasDoChefe(), gravarChefe);
+  usarCatalogo(colocarNoChefe, {
+    tier: () => inc()?.tier ? Number(inc().tier) : null,
+    adicionar: nome => { somarAoBando(linhasDoChefe(), nome); tabelaDeCriaturas($("linhasChefe"), linhasDoChefe(), gravarChefe); gravarChefe(); },
+    usar: usarNoChefe,
+  });
   atualizarChefe();
 }
 function atualizarChefe() {
@@ -1108,6 +1346,9 @@ function arquivo() {
   const i = copiar(inc());
   if (!texto(i.lore_final).trim()) delete i.lore_final;
   if (!texto(i.imagem_capa).trim()) delete i.imagem_capa;
+  if (!texto(i.imagem_epilogo).trim()) delete i.imagem_epilogo;
+  // A pontuação da Organização não é mais escolha do autor: o bot decide.
+  delete i.pontos_conclusao;
   return {
     formato: C.formato.nome, versao: C.formato.versao,
     organizacao: texto(i.organizacao), incursao: i, salas: [],
@@ -1160,7 +1401,7 @@ function mostrarRevisao() {
   linhaDoResumo("Simulação do chefe", !m ? "ainda não simulado"
     : m.assinatura !== assinatura() ? `desatualizada (${pct(medida?.taxa)} antes da última mudança)`
     : `${pct(medida?.taxa)} de vitórias com 5 jogadores · ${medida?.rotulo || ""}`, "Chefe");
-  linhaDoResumo("Recompensa", `${i.recompensa_mes ?? 0} MEs por pessoa · ${i.pontos_conclusao ?? 10} pontos para a Organização`);
+  linhaDoResumo("Recompensa", `${i.recompensa_mes ?? 0} MEs por pessoa`);
   linhaDoResumo("Textos", `abertura com ${texto(i.lore_inicial).length} caracteres · ${texto(i.lore_final).trim() ? `epílogo com ${texto(i.lore_final).length}` : "sem epílogo"}`, "Dungeon");
   mostrarMudancas();
   $("btBaixar").textContent = "↓ Baixar arquivo";
@@ -1177,8 +1418,8 @@ const CAMPOS_DA_REVISAO = [
   ["Nome", i => i.nome, "curto"], ["Organização", i => i.organizacao, "curto"],
   ["Tier", i => i.tier, "curto"], ["Tamanho", i => i.tamanho, "curto"],
   ["Lore de abertura", i => i.lore_inicial, "longo"], ["Epílogo", i => i.lore_final, "longo"],
-  ["Recompensa (MEs)", i => i.recompensa_mes, "curto"], ["Pontos", i => i.pontos_conclusao, "curto"],
-  ["Imagem de capa", i => i.imagem_capa, "curto"],
+  ["Recompensa (MEs)", i => i.recompensa_mes, "curto"],
+  ["Imagem de capa", i => i.imagem_capa, "curto"], ["Imagem do epílogo", i => i.imagem_epilogo, "curto"],
   ["Nome da sala do chefe", i => i.objetivo?.nome, "curto"],
   ["Texto da sala do chefe", i => i.objetivo?.descricao, "longo"],
   ["Criaturas do chefe", i => bandoEmTexto(i.objetivo?.monstros), "curto"],
@@ -1312,6 +1553,7 @@ function mostrarSala() {
     previaSala($("botPrevia"), doBot);
   }
   if (nova) mostrarEditorSala(nova);
+  else usarCatalogo(null);
 }
 function previaSala(caixa, s) {
   caixa.replaceChildren();
@@ -1324,12 +1566,33 @@ function previaSala(caixa, s) {
     if (!Object.keys(porTier).length && (s.monstros || []).length) campos.append(campoDiscord("Criaturas", bandoEmTexto(s.monstros), false));
   } else {
     if (s.dificuldade) campos.append(campoDiscord("Dificuldade", s.dificuldade));
-    if (s.cd != null) campos.append(campoDiscord("CD (tier 1)", s.cd));
-    if (s.alvo_progresso != null) campos.append(campoDiscord("Sucessos", s.alvo_progresso));
+    const cond = condicaoDaSala(s);
+    if (cond) campos.append(campoDiscord(cond.rotulo, nomeDaCondicao(cond.lista, s[cond.campo])));
     if ((s.pericias || []).length) campos.append(campoDiscord("Perícias", s.pericias.join(", "), false));
   }
-  if (s.recompensa) campos.append(campoDiscord("Recompensa", s.recompensa, false));
+  if (s.recompensa && !condicaoDaSala(s)) campos.append(campoDiscord("Recompensa", s.recompensa, false));
   if (campos.children.length) caixa.append(campos);
+}
+/* Evento escolhe o buff que dá; Armadilha, o debuff que deixa. Vazio é o
+   sorteio do bot. Os outros tipos não escolhem condição. */
+function condicaoDaSala(s) {
+  if (s.tipo === "Evento") return {campo: "buff", rotulo: "Buff ao vencer", lista: C.buffs};
+  if (s.tipo === "Armadilha") return {campo: "debuff", rotulo: "Debuff ao falhar", lista: C.debuffs_de_armadilha};
+  return null;
+}
+function nomeDaCondicao(lista, id) {
+  return (lista.find(c => c[0] === id) || [null, "Aleatório"])[1];
+}
+/* A sala que sai para o arquivo: sem o que o bot decide sozinho. A CD sai
+   da dificuldade, os sucessos são os do bot, os pontos também. */
+function salaParaArquivo(s) {
+  const c = copiar(s);
+  delete c.cd; delete c.alvo_progresso; delete c.pontos_organizacao;
+  if (c.tipo !== "Evento") delete c.buff;
+  if (c.tipo !== "Armadilha") delete c.debuff;
+  if (condicaoDaSala(c)) delete c.recompensa;
+  ["buff", "debuff", "recompensa"].forEach(k => { if (!c[k]) delete c[k]; });
+  return c;
 }
 
 function mostrarEditorSala(s) {
@@ -1350,8 +1613,12 @@ function mostrarEditorSala(s) {
   $("sBlocoCombate").hidden = fam !== "combate";
   if (fam === "teste") {
     preencher($("sDif"), C.dificuldades.map(d => [d, d]), s.dificuldade || C.dificuldades[1]);
-    $("sCd").value = s.cd ?? "";
-    $("sAlvo").value = s.alvo_progresso ?? "";
+    const cond = condicaoDaSala(s);
+    $("sCampoCondicao").hidden = !cond;
+    if (cond) {
+      $("sRotuloCondicao").textContent = cond.rotulo;
+      preencher($("sCondicao"), [["", "Aleatório"], ...cond.lista.map(([id, nome, efeito]) => [id, `${nome} — ${efeito}`])], s[cond.campo] || "");
+    }
     const pericias = Array.isArray(s.pericias) ? s.pericias : [];
     fichas("sPericias", C.pericias, pericias, (pericia, ligar) => {
       const atual = new Set(pericias);
@@ -1363,9 +1630,29 @@ function mostrarEditorSala(s) {
   if (fam === "combate") {
     desenharAbasTier(s);
     tabelaDeCriaturas($("linhasSala"), linhasDoTier(s), () => gravarTier(s));
-  }
+    usarCatalogo(colocarNaSala, {
+      tier: () => tierSala,
+      adicionar: nome => {
+        const atual = salaAtual();
+        if (!atual) return;
+        somarAoBando(linhasDoTier(atual), nome);
+        tabelaDeCriaturas($("linhasSala"), linhasDoTier(atual), () => gravarTier(atual));
+        gravarTier(atual);
+      },
+      usar: (bando, medida) => {
+        const atual = salaAtual(), t = tierSala, org = orgSalas;
+        if (!atual) return;
+        if (!objeto(atual.monstros_por_tier)) atual.monstros_por_tier = {};
+        atual.monstros_por_tier[String(t)] = bandoDas(bando);
+        linhasCache.delete(`sala|${org}|${atual.id}|${t}`);
+        (medidasSalas[`${org}|${atual.id}`] ||= {})[t] = {assinatura: assinaturaSala(atual, t), resposta: medida};
+        salvarSalas();
+        mostrarEditorSala(atual);
+      },
+    });
+  } else usarCatalogo(null);
+  $("sLinhaRecompensa").hidden = !!condicaoDaSala(s);
   $("sRecompensa").value = texto(s.recompensa);
-  $("sPontos").value = s.pontos_organizacao ?? "";
   atualizarEditorSala(s);
 }
 function atualizarEditorSala(s) {
@@ -1373,14 +1660,17 @@ function atualizarEditorSala(s) {
   contar("sNomeConta", texto(s.nome).length, L.aviso_titulo, L.titulo);
   contar("sDescConta", texto(s.descricao).length, L.aviso_descricao, L.descricao);
   const desconto = (C.tipos_de_sala.find(t => t.id === s.tipo) || {}).desconto_cd || 0;
-  $("sDicaCd").textContent = desconto && s.cd
-    ? `Na mesa: ${Math.max(1, s.cd - desconto)} (−${desconto}). O tier soma o ajuste dele.` : "O tier soma o ajuste dele.";
+  const cd = C.cd_da_dificuldade[s.dificuldade];
+  $("sDicaCd").textContent = !cd ? "" : desconto
+    ? `CD ${Math.max(1, cd - desconto)} no tier 1 (${cd} − ${desconto} da Armadilha). O tier soma o ajuste dele.`
+    : `CD ${cd} no tier 1. O tier soma o ajuste dele.`;
   if (familiaDe(s.tipo) === "combate") {
     const bando = (s.monstros_por_tier || {})[String(tierSala)] || [];
     const [frase, ruim] = recadoDoBando(bando, `Sem bando no tier ${tierSala}.`);
     $("recadoSala").textContent = frase;
     $("recadoSala").classList.toggle("invalido", ruim);
     atualizarSimSala();
+    if (alvoCatalogo) atualizarGerador();
   }
   previaSala($("previaSala"), s);
 }
@@ -1436,16 +1726,17 @@ function gravarTier(s) {
 function trocarTipoSala(s, tipo) {
   s.tipo = tipo;
   if (familiaDe(tipo) === "combate") {
-    s.dificuldade = null; s.cd = null; s.alvo_progresso = null; s.pericias = [];
+    s.dificuldade = null; s.pericias = [];
     if (!objeto(s.monstros_por_tier)) s.monstros_por_tier = {};
     tierSala = tierInicial(s);
   } else {
     delete s.monstros; delete s.monstros_por_tier; delete s.monstros_por_tema;
     s.dificuldade ||= C.dificuldades[1];
-    if (s.cd == null) s.cd = 13;
-    if (s.alvo_progresso == null) s.alvo_progresso = 3;
     if (!Array.isArray(s.pericias)) s.pericias = [];
   }
+  delete s.cd; delete s.alvo_progresso;
+  if (tipo !== "Evento") delete s.buff;
+  if (tipo !== "Armadilha") delete s.debuff;
   linhasCache.clear();
 }
 function campoDaSala(id, aplicar, evento = "input") {
@@ -1460,10 +1751,8 @@ function campoDaSala(id, aplicar, evento = "input") {
 campoDaSala("sNome", (s, v) => { s.nome = v; listarSalas(); });
 campoDaSala("sDesc", (s, v) => { s.descricao = v; });
 campoDaSala("sDif", (s, v) => { s.dificuldade = v; }, "change");
-campoDaSala("sCd", s => { s.cd = numero("sCd"); });
-campoDaSala("sAlvo", s => { s.alvo_progresso = numero("sAlvo"); });
+campoDaSala("sCondicao", (s, v) => { const cond = condicaoDaSala(s); if (cond) s[cond.campo] = v || null; }, "change");
 campoDaSala("sRecompensa", (s, v) => { s.recompensa = v.trim() || null; });
-campoDaSala("sPontos", s => { s.pontos_organizacao = numero("sPontos") ?? 0; });
 $("sTipo").addEventListener("change", () => {
   const s = salaAtual();
   if (!s) return;
@@ -1518,8 +1807,7 @@ $("btSimularSala").addEventListener("click", async () => {
 function novaSala() {
   const s = {
     id: novoIdDeSala(orgSalas), nome: "", tipo: C.sala_nova.teste, descricao: "", temas: [],
-    dificuldade: C.dificuldades[1], cd: 13, alvo_progresso: 3, pericias: [],
-    recompensa: null, pontos_organizacao: 2,
+    dificuldade: C.dificuldades[1], pericias: [], recompensa: null,
   };
   locais(orgSalas).push(s);
   salvarSalas();
@@ -1528,7 +1816,7 @@ function novaSala() {
 function copiarSalaDoBot() {
   const original = salasDoBot(orgSalas).find(s => s.id === salaAberta?.id);
   if (!original) return;
-  const s = copiar(original);
+  const s = salaParaArquivo(original);
   s.id = novoIdDeSala(orgSalas);
   s.nome = `${texto(original.nome)} (cópia)`;
   locais(orgSalas).push(s);
@@ -1550,7 +1838,7 @@ function apagarSala() {
    qualquer dungeon que conte com elas — sem elas no bot, a dungeon que
    depende delas é recusada. */
 function pacoteDeSalas(org) {
-  return {formato: C.formato.nome, versao: C.formato.versao, organizacao: org, salas: copiar(locais(org))};
+  return {formato: C.formato.nome, versao: C.formato.versao, organizacao: org, salas: locais(org).map(salaParaArquivo)};
 }
 function nomeArquivoSalas(org) { return `salas_${slug(org)}.json`; }
 function agendarConferenciaSalas() {
@@ -1619,6 +1907,8 @@ async function iniciar() {
   try {
     C = await api("/api/conteudo");
     (C.criaturas || []).forEach(nome => BESTIARIO.add(nome));
+    prepararCatalogo();
+    desenharCatalogo();
     $("listaCriaturas").replaceChildren(...(C.criaturas || []).map(nome => { const o = document.createElement("option"); o.value = nome; return o; }));
     [["tNome", C.limites.titulo], ["tLore", C.limites.descricao], ["tLoreFinal", C.limites.descricao],
      ["tSala", C.limites.titulo], ["tDesc", C.limites.descricao],

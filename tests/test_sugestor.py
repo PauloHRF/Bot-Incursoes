@@ -454,7 +454,38 @@ def caso_as_faixas_estao_declaradas_como_proposta():
     print("  as faixas são crescentes e declaradas como proposta: ok")
 
 
+def caso_o_formato_fixa_a_forma_e_busca_o_cr():
+    """Chefe é uma cópia, Horda o teto, e Chefe com lacaios leva três de um
+    lacaio mais fraco. A taxa cai com a força, e a busca acha o que serve."""
+    achadas = [{"nome": f"C{n}", "cr": str(n), "hp": 10 * n, "ca": 12,
+                "golpes": [{"ataque": 5, "dano": f"{n}d6"}],
+                "meta": {"funcao": ["Minion"] if n < 3 else []}}
+               for n in range(1, 11)]
+    faixa = S.FAIXAS_DE_VITORIA["media"]
+
+    def taxa(nome, q):
+        return 1.0 - 0.08 * int(nome.split("+")[0][1:])
+
+    sorteio = random.Random(1)
+    with SimuladorFalso(taxa):
+        chefe = S.procurar_no_formato(achadas, "chefe", faixa, None, 4, 7, sorteio, 2)
+    assert chefe and all(len(c["bando"]) == 1 and c["bando"][0]["quantidade"] == 1 for c in chefe), chefe
+    assert chefe[0]["veredito"] == "serve" and chefe[0]["bando"][0]["nome"] in ("C3", "C4"), chefe
+
+    with SimuladorFalso(taxa):
+        horda = S.procurar_no_formato(achadas, "horda", faixa, None, 4, 7, sorteio, 1)
+    assert horda[0]["bando"][0]["quantidade"] == I.MAX_INIMIGOS, horda
+
+    with SimuladorFalso(taxa):
+        lacaios = S.procurar_no_formato(achadas, "chefe_com_lacaios", faixa, None, 4, 7, sorteio, 1)
+    ancora, lacaio = lacaios[0]["bando"]
+    assert ancora["quantidade"] == 1 and lacaio["quantidade"] == S.LACAIOS_DO_CHEFE, lacaios
+    assert int(ancora["nome"][1:]) > int(lacaio["nome"][1:]), "o lacaio tem de ser mais fraco que o chefe"
+    print("  o formato fixa a forma do bando e a busca acha o CR: ok")
+
+
 for caso in (
+    caso_o_formato_fixa_a_forma_e_busca_o_cr,
     caso_a_janela_de_cr_se_estende_na_direcao_da_dificuldade,
     caso_a_janela_dos_extremos_nao_estoura,
     caso_o_nivel_segue_o_tier,

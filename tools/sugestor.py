@@ -32,7 +32,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from src import bestiario, classes, incursoes as I  # noqa: E402
+from src import bestiario, classes, incursoes as I, motor  # noqa: E402
 from src.rules import TIER_MAXIMO  # noqa: E402
 from tools.simulacao import grupos, medidor, regua  # noqa: E402
 
@@ -91,6 +91,142 @@ def nivel_do_tier(tier: int) -> int:
     return max(1, min(10, tier * 2))
 
 
+# Os formatos do gerador do Estúdio. "qualquer" é a busca livre de sempre
+# (`procurar_composicoes`); os outros fixam a FORMA do bando e procuram só a
+# criatura, por bisseção no CR.
+FORMATOS = {
+    "qualquer": "Qualquer formato",
+    "chefe": "Chefe",
+    "chefe_com_lacaios": "Chefe com lacaios",
+    "dupla": "Dupla",
+    "trio": "Trio",
+    "horda": "Horda",
+}
+QUANTIDADE_DO_FORMATO = {"chefe": 1, "dupla": 2, "trio": 3, "horda": I.MAX_INIMIGOS}
+LACAIOS_DO_CHEFE = 3
+# Quantas criaturas vizinhas a busca por formato prova depois da bisseção.
+VIZINHOS_NA_BUSCA = 6
+
+# Chamado a cada medição, devolve o aviso de andamento dela (ou None). Global
+# porque a busca passa por meia dúzia de funções que não o levam adiante.
+# ponytail: um por processo — o Estúdio roda uma busca por vez.
+aviso_da_busca = None
+
+
+def janela_do_formato(tier: int, dificuldade: str, formato: str) -> tuple[float, float]:
+    """A janela de CR de cada formato: um chefe sozinho vem de cima do tier, a
+    horda de baixo. A bisseção acha o ponto dentro dela."""
+    lo, hi = janela_de_cr(tier, dificuldade)
+    if formato == "horda":
+        return (0.0, bestiario.FAIXAS_DE_CR.get(tier + 1, bestiario.FAIXAS_DE_CR[TIER_MAXIMO])[1])
+    if formato in QUANTIDADE_DO_FORMATO or formato == "chefe_com_lacaios":
+        topo = bestiario.FAIXAS_DE_CR.get(tier + 2, bestiario.FAIXAS_DE_CR[TIER_MAXIMO])[1]
+        return (bestiario.FAIXAS_DE_CR.get(tier - 1, (0.0, 0.0))[0], topo)
+    return (lo, hi)
+
+
+def poder(c: dict[str, Any]) -> float:
+    """Força estimada da ficha: dano médio por rodada × vida efetiva, na raiz.
+
+    É só para ORDENAR a busca, e por isso não precisa ser exata. O CR ordena
+    mal no motor do bot — duas criaturas de CR 3 caem dos dois lados de uma
+    faixa —, e a bisseção num eixo torto passa por cima do que serve.
+    """
+    dpr = sum(
+        motor.media_do_dano(str(g.get("dano") or "0"))
+        * motor.chance_de_acerto(int(g.get("ataque") or 0), 16)
+        for g in c.get("golpes") or []
+    )
+    hab = c.get("habilidade") or {}
+    if hab.get("dano"):
+        ritmo = (7 - int(hab["recarga"])) / 6 if hab.get("recarga") else 1 / int(hab.get("cada") or 2)
+        dpr += motor.media_do_dano(str(hab["dano"])) * int(hab.get("alvos") or 1) * ritmo
+    hp = float(c.get("hp") or 1) / motor.chance_de_acerto(7, int(c.get("ca") or 10))
+    return (max(dpr, 0.5) * hp) ** 0.5
+
+
+def procurar_no_formato(
+    achadas: list[dict[str, Any]], formato: str, faixa, classe: Optional[str],
+    nivel: int, semente: Any, sorteio: random.Random, quantas: int,
+) -> list[dict[str, Any]]:
+    """Bandos daquele formato que caem na faixa, por bisseção no CR.
+
+    Com a forma fixa (1, 2, 3 ou 6 cópias, ou um chefe com três lacaios), a
+    taxa de vitória só cai quando o CR sobe: a lista ordenada por CR se busca
+    como `procurar_composicoes` busca a quantidade.
+    """
+    por_cr = sorted(achadas, key=poder)
+    if formato == "chefe_com_lacaios":
+        fracas = por_cr[: max(1, len(por_cr) // 3)]
+        minions = [c for c in fracas if "Minion" in (c.get("meta") or {}).get("funcao", [])]
+        lacaio = sorteio.choice(minions or fracas)
+        por_cr = [c for c in por_cr if poder(c) > poder(lacaio)]
+
+        def montar(c):
+            return [{"nome": c["nome"], "quantidade": 1},
+                    {"nome": lacaio["nome"], "quantidade": LACAIOS_DO_CHEFE}]
+    else:
+        q = QUANTIDADE_DO_FORMATO[formato]
+
+        def montar(c):
+            return [{"nome": c["nome"], "quantidade": q}]
+
+    if not por_cr:
+        return []
+    piso, teto = faixa
+    medidas: dict[int, dict[str, Any]] = {}
+
+    def provar(i: int) -> Optional[dict[str, Any]]:
+        if i not in medidas:
+            bando = montar(por_cr[i])
+            monstros = [m for p in bando for m in _monstros(p["nome"], p["quantidade"])]
+            taxa = medir_bando(monstros, classe, nivel, 5, CONFRONTOS_DA_BUSCA, semente)
+            if taxa is None:
+                return None
+            medidas[i] = {
+                "bando": bando, "taxa_da_busca": taxa,
+                "veredito": "serve" if piso <= taxa <= teto else ("fraca" if taxa > teto else "forte"),
+            }
+        return medidas[i]
+
+    menor, maior, centro = 0, len(por_cr) - 1, None
+    while menor <= maior:
+        meio = (menor + maior) // 2
+        achada = provar(meio)
+        if achada is None:
+            menor = meio + 1
+        elif achada["veredito"] == "serve":
+            centro = meio
+            break
+        elif achada["veredito"] == "fraca":
+            menor = meio + 1
+        else:
+            maior = meio - 1
+
+    meio_da_faixa = (piso + teto) / 2
+    if centro is None and medidas:
+        # O CR não ordena a força direito — duas criaturas de CR 3 podem estar
+        # dos dois lados da faixa —, então a bisseção às vezes passa por cima
+        # dela. Os vizinhos do ponto mais perto costumam cair dentro.
+        centro = min(medidas, key=lambda i: abs(medidas[i]["taxa_da_busca"] - meio_da_faixa))
+    if centro is not None:
+        # Vizinhos no CR: outras criaturas que também servem, para escolher
+        # pela ficção. Com teto de medições, porque cada uma custa segundos.
+        extras = 0
+        for passo in range(1, len(por_cr)):
+            if (sum(m["veredito"] == "serve" for m in medidas.values()) >= quantas
+                    or extras >= VIZINHOS_NA_BUSCA):
+                break
+            for i in (centro - passo, centro + passo):
+                if 0 <= i < len(por_cr) and i not in medidas:
+                    provar(i)
+                    extras += 1
+    return sorted(
+        medidas.values(),
+        key=lambda m: (m["veredito"] != "serve", abs(m["taxa_da_busca"] - meio_da_faixa)),
+    )[:quantas]
+
+
 def _monstros(nome: str, quantidade: int) -> list:
     """O bando, pelo mesmo caminho que o conteúdo usa para chamar pelo nome."""
     return I.monstros_de_criatura(
@@ -117,6 +253,8 @@ def medir_bando(
     """
     if not monstros:
         return None
+    if aviso is None and aviso_da_busca:
+        aviso = aviso_da_busca()
     return medidor.medir(
         monstros, tamanho=tamanho, nivel=nivel, classe=classe,
         repeticoes=confrontos, semente=semente,

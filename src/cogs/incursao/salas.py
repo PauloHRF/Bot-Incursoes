@@ -463,7 +463,7 @@ class Salas:
             await self._castigo_de_armadilha(run, sala, resolucao, desfecho)
         elif sala.tipo == "Evento":
             if resolucao.superada:
-                await self._premio_de_evento(run, desfecho)
+                await self._premio_de_evento(run, desfecho, sala.buff)
             elif resolucao.quem_falhou:
                 await self._castigo_de_evento(run, resolucao, desfecho)
         elif sala.tipo == "Tesouro" and not resolucao.superada:
@@ -523,7 +523,7 @@ class Salas:
         encararam = self._quem_encarou(resolucao)
         if not encararam:
             return
-        debuff = consequencias.debuff_da_armadilha()
+        debuff = sala.debuff or consequencias.debuff_da_armadilha()
         hps: dict[int, int] = {}
         nomes: list[str] = []
         caiu = consequencias.CondicaoAplicada(debuff)
@@ -547,14 +547,20 @@ class Salas:
             desfecho.condicao = caiu
 
     async def _premio_de_evento(
-        self, run: dict[str, Any], desfecho: consequencias.Desfecho
+        self,
+        run: dict[str, Any],
+        desfecho: consequencias.Desfecho,
+        buff: Optional[str] = None,
     ) -> None:
-        """O Evento vencido dá uma coisa só: um buff, a Cura ou a Graça."""
+        """O Evento vencido dá uma coisa só: um buff, a Cura ou a Graça.
+
+        A sala que escreve `buff` dá aquele; sem ele, sorteia.
+        """
         carregadas = await db.condicoes_da_run(self.bot.db, run["id"])
         combatentes = await self._combatentes(run)
         machucados = [c for c in combatentes if c.hp_atual < c.hp_max]
         sujos = consequencias.sortear_para_limpar(carregadas, (condicoes.DEBUFF,))
-        premio = consequencias.premio_do_evento(
+        premio = buff or consequencias.premio_do_evento(
             tem_debuff=bool(sujos), tem_machucado=bool(machucados)
         )
 

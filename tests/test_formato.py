@@ -384,7 +384,26 @@ def caso_o_documento_nao_mente_sobre_o_que_e_recusado():
     print("  o documento nao mente sobre o que e recusado: ok")
 
 
+def caso_a_sala_do_estudio_so_diz_a_dificuldade():
+    base = {"id": "X1", "nome": "X", "descricao": "x", "pericias": ["Atletismo"]}
+    for dif, cd in (("Fácil", 12), ("Média", 15), ("Difícil", 18)):
+        s = I.sala_de_dict({**base, "tipo": "Evento", "dificuldade": dif})
+        assert (s.cd, s.alvo_progresso, s.buff) == (cd, 10, None), (dif, s.cd)
+    assert I.sala_de_dict({**base, "tipo": "Evento", "dificuldade": "Média", "cd": 9}).cd == 9
+    assert I.sala_de_dict({**base, "tipo": "Evento", "dificuldade": "Média", "buff": "Benção"}).buff == "bencao"
+    assert I.sala_de_dict({**base, "tipo": "Armadilha", "dificuldade": "Média", "debuff": "medo"}).debuff == "medo"
+    for errado in ({"tipo": "Evento", "buff": "medo"}, {"tipo": "Evento", "debuff": "medo"},
+                   {"tipo": "Armadilha", "debuff": "exaustao"}):
+        try:
+            I.sala_de_dict({**base, "dificuldade": "Média", **errado})
+        except I.ErroDeValidacao:
+            continue
+        raise AssertionError(f"aceitou {errado}")
+    print("  a sala do estudio so diz a dificuldade, e escolhe buff/debuff: ok")
+
+
 def main():
+    caso_a_sala_do_estudio_so_diz_a_dificuldade()
     caso_os_exemplos_do_documento_sao_validos()
     caso_as_listas_do_documento_sao_as_do_codigo()
     caso_os_limites_documentados_sao_os_de_verdade()

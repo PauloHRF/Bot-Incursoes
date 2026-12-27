@@ -83,6 +83,7 @@ Exemplo mínimo que carrega — tudo que não está aqui é opcional:
 | `lore_final` | não | o epílogo, lido quando o grupo conclui |
 | `pontos_conclusao` | não (`10`) | pontos para a Organização ao concluir |
 | `imagem_capa` | não | URL da imagem do cartão de abertura |
+| `imagem_epilogo` | não | URL da imagem do cartão do epílogo |
 | `filtro` | não | quais salas do banco esta incursão sorteia (abaixo) |
 
 ### `filtro` — escolher as salas do caminho
@@ -158,11 +159,9 @@ A mesma estrutura serve para o `objetivo` da incursão e para cada item de
   "tipo": "Armadilha",
   "descricao": "O que o grupo lê ao entrar.",
   "dificuldade": "Média",
-  "cd": 13,
-  "alvo_progresso": 8,
   "pericias": ["Acrobacia", "Percepção"],
   "temas": ["fortaleza", "arcano"],
-  "pontos_organizacao": 2
+  "debuff": "medo"
 }
 ```
 
@@ -173,8 +172,8 @@ A mesma estrutura serve para o `objetivo` da incursão e para cada item de
 | `tipo` | **sim** | `Combate`, `Armadilha`, `Evento`, `Tesouro` |
 | `descricao` | **sim** | o texto que o grupo lê |
 | `dificuldade` | sim, se tem teste | `Fácil`, `Média`, `Difícil` |
-| `cd` | sim, se tem teste | número: a CD **no tier 1** (ver abaixo) |
-| `alvo_progresso` | sim, se tem teste | número > 0: a soma de margens que vence a sala |
+| `cd` | não (pela dificuldade) | número: a CD **no tier 1** (ver abaixo). Sem ela: Fácil 12, Média 15, Difícil 18 |
+| `alvo_progresso` | não (`10`) | número > 0: a soma de margens que vence a sala |
 | `pericias` | sim, se tem teste | uma ou mais das 18 (abaixo). Cada jogador rola a melhor que tiver |
 | `temas` | não | em que lugares a sala cabe (abaixo). Vazio = cabe em qualquer um |
 | `monstros` | sim, se `Combate` | lista de criaturas, no máximo 6 |
@@ -182,6 +181,8 @@ A mesma estrutura serve para o `objetivo` da incursão e para cada item de
 | `monstros_por_tema` | não | o bando que cada tema encontra (abaixo) |
 | `pontos_organizacao` | não (`0`) | pontos ao vencer esta sala |
 | `recompensa` | não | texto solto, só mostrado no cartão |
+| `buff` | não, só `Evento` | o buff que o Evento vencido dá (`sustento`, `bencao`, `orientacao`, `coragem`, `purificado`, `rapidez`). Sem ele, sorteia |
+| `debuff` | não, só `Armadilha` | o debuff que a Armadilha perdida deixa (um dos debuffs de armadilha). Sem ele, sorteia |
 | `imagem` | não | URL |
 
 "Tem teste" são os tipos **Armadilha**, **Evento** e **Tesouro**: a sala se

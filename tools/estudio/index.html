@@ -89,8 +89,8 @@
             </div>
             <div class="form-linha tres">
               <div class="campo"><label for="dRecompensa">Recompensa <span class="legenda">(MEs por pessoa)</span></label><input id="dRecompensa" type="number" min="0" step="1"></div>
-              <div class="campo"><label for="dPontos">Pontos para a Organização</label><input id="dPontos" type="number" min="0" step="1"></div>
               <div class="campo"><label for="dCapa">Imagem de capa <span class="legenda">(URL, opcional)</span></label><input id="dCapa" type="url" spellcheck="false"></div>
+              <div class="campo"><label for="dImgEpilogo">Imagem do epílogo <span class="legenda">(URL, opcional)</span></label><input id="dImgEpilogo" type="url" spellcheck="false"></div>
             </div>
           </div>
           <aside class="previa-coluna" aria-label="Prévia no Discord">
@@ -125,7 +125,7 @@
             <fieldset class="bloco">
               <legend>Criaturas do chefe</legend>
               <table class="tabela-criaturas">
-                <thead><tr><th>criatura</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
+                <thead><tr><th>criatura</th><th class="n">CR</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
                 <tbody id="linhasChefe"></tbody>
               </table>
               <div class="linha"><button id="btCriatura" class="botao pequena" type="button">+ Criatura</button><span id="recadoChefe" class="legenda"></span></div>
@@ -252,9 +252,8 @@
             <fieldset id="sBlocoTeste" class="bloco">
               <legend>Teste</legend>
               <div class="form-linha tres">
-                <div class="campo"><label for="sDif">Dificuldade</label><select id="sDif"></select></div>
-                <div class="campo"><label for="sCd">CD <span class="legenda">(no tier 1)</span></label><input id="sCd" type="number" min="1" max="40" step="1"><p class="legenda" id="sDicaCd"></p></div>
-                <div class="campo"><label for="sAlvo">Sucessos necessários</label><input id="sAlvo" type="number" min="1" max="99" step="1"></div>
+                <div class="campo"><label for="sDif">Dificuldade</label><select id="sDif"></select><p class="legenda" id="sDicaCd"></p></div>
+                <div class="campo" id="sCampoCondicao"><label for="sCondicao" id="sRotuloCondicao">Buff</label><select id="sCondicao"></select></div>
               </div>
               <div class="campo"><span class="rotulo">Perícias aceitas</span><div id="sPericias" class="fichas" role="group" aria-label="Perícias da sala"></div></div>
             </fieldset>
@@ -264,7 +263,7 @@
               <p class="legenda" id="sTiersUsados"></p>
               <div id="abasTier" class="abas-tier" role="tablist" aria-label="Tier do bando"></div>
               <table class="tabela-criaturas">
-                <thead><tr><th>criatura</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
+                <thead><tr><th>criatura</th><th class="n">CR</th><th class="n">quantas</th><th><span class="sr-only">remover</span></th></tr></thead>
                 <tbody id="linhasSala"></tbody>
               </table>
               <div class="linha"><button id="btCriaturaSala" class="botao pequena" type="button">+ Criatura</button><span id="recadoSala" class="legenda"></span></div>
@@ -277,9 +276,8 @@
               </div>
             </fieldset>
 
-            <div class="form-linha tres">
+            <div class="form-linha tres" id="sLinhaRecompensa">
               <div class="campo"><label for="sRecompensa">Recompensa <span class="legenda">(texto do cartão, opcional)</span></label><input id="sRecompensa" type="text"></div>
-              <div class="campo"><label for="sPontos">Pontos para a Organização</label><input id="sPontos" type="number" min="0" max="99" step="1"></div>
             </div>
             <div class="linha fim"><button id="btApagarSala" class="botao discreto pequena perigo" type="button">Apagar esta sala</button></div>
           </div>
@@ -300,6 +298,42 @@
   </div>
 
   <datalist id="listaCriaturas"></datalist>
+
+  <!-- A bancada do bestiário: lista com filtros, ficha e gerador. Uma só, que
+       muda de lugar para o bando que está aberto — o do chefe ou o da sala. -->
+  <details id="catalogo" class="catalogo" open hidden>
+    <summary>Bestiário <span class="legenda">(clique no nome para ver a ficha, + para adicionar)</span></summary>
+    <div class="catalogo-filtros">
+      <div class="campo largo"><label for="kBusca">Nome</label><input id="kBusca" type="search" placeholder="Buscar criatura" autocomplete="off"></div>
+      <div class="campo"><label for="kTipo">Tipo</label><select id="kTipo"></select></div>
+      <div class="campo"><label for="kCrMin">CR de</label><select id="kCrMin"></select></div>
+      <div class="campo"><label for="kCrMax">até</label><select id="kCrMax"></select></div>
+      <div class="campo"><label for="kFuncao">Papel</label><select id="kFuncao"></select></div>
+      <div class="campo"><label for="kAmbiente">Ambiente</label><select id="kAmbiente"></select></div>
+      <div class="campo"><label for="kMarca">Habilidade</label><select id="kMarca"></select></div>
+      <button id="kLimpar" class="botao discreto pequena" type="button">Limpar filtros</button>
+    </div>
+    <p id="kConta" class="legenda"></p>
+    <div class="catalogo-corpo">
+      <div class="catalogo-lista">
+        <table class="tabela-catalogo">
+          <thead><tr><th><span class="sr-only">adicionar</span></th><th><button type="button" data-ordem="nome">Nome</button></th><th><button type="button" data-ordem="tipo">Tipo</button></th><th class="n"><button type="button" data-ordem="cr">CR</button></th></tr></thead>
+          <tbody id="kLinhas"></tbody>
+        </table>
+      </div>
+      <div id="kFicha" class="ficha-criatura" hidden></div>
+    </div>
+    <div class="gerador">
+      <h4>Gerar bando</h4>
+      <div class="linha">
+        <label class="sr-only" for="gDif">Dificuldade</label><select id="gDif"></select>
+        <label class="sr-only" for="gFormato">Formato</label><select id="gFormato"></select>
+        <button id="btGerar" class="botao principal pequena" type="button">Gerar</button>
+      </div>
+      <p id="gNota" class="legenda"></p>
+      <div id="gSaida"></div>
+    </div>
+  </details>
   <footer>Os rascunhos ficam neste navegador. Baixe os arquivos para guardar o trabalho e para enviar.</footer>
 </div>
 <div id="toast" role="status" class="toast" hidden></div>
