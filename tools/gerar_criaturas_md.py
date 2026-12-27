@@ -158,7 +158,7 @@ def documento() -> str:
         "de como isso funciona está em [mecanicas/bestiario.md](mecanicas/bestiario.md);",
         "aqui estão as fichas.",
         "",
-        f"{len(do_mm)} são do *Monster Manual* (`data/bestiario.json`) e "
+        f"{len(do_mm)} são do *Monster Manual* 2025 (`data/bestiario.json`) e "
         f"{len(criaturas) - len(do_mm)} dos",
         "livros de 2024 (`data/criaturas/`, uma por livro, com o livro nas notas).",
         "",

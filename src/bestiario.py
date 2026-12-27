@@ -2,10 +2,10 @@
 
 São duas fontes, lidas juntas:
 
-- `data/bestiario.json`, as 385 do Monster Manual. Saiu de
-  `tools/importar_fichas.py` (a tabela de fichas do grupo) mais
-  `tools/importar_ambientes.py`; rodar `importar_bestiario.py` de novo apagaria
-  o `meta` e as condições delas.
+- `data/bestiario.json`, as 501 do Monster Manual 2025, que sai de
+  `tools/importar_livro.py bestiary-xmm.json`. As de 2014 saíram em
+  dezembro de 2026, e os importadores antigos (`importar_bestiario.py`,
+  `importar_fichas.py`) as trariam de volta por cima: não os rode.
 - `data/criaturas/<livro>.json`, um arquivo por livro 2024 do 5etools, que sai
   de `tools/importar_livro.py`. Os importadores do Monster Manual não tocam
   nessa pasta, e tirar um livro é apagar o arquivo dele.
@@ -66,8 +66,8 @@ def ambientes_de(criatura: dict[str, Any]) -> list[str]:
     """Os ambientes daquela criatura. Lista vazia quer dizer algo.
 
     Vazia NÃO é dado faltando: o livro não dá bioma a quem não é nativo de
-    bioma nenhum — demônio, golem, celestial. São 70 das 385 do Monster
-    Manual, e elas formam o balde "de lugar nenhum", que serve a qualquer
+    bioma nenhum — demônio, golem, celestial. No Monster
+    Manual, elas formam o balde "de lugar nenhum", que serve a qualquer
     ambiente escolhido. Um demônio cabe numa cripta tão bem quanto numa
     floresta. Nos livros de 2024 o plano ("planar, nine hells") e o "any"
     também caem aqui; quem o livro deixou sem ambiente por descuido recebe
@@ -99,7 +99,7 @@ def candidatas(
     O AMBIENTE tem uma regra que não é óbvia. Criatura sem ambiente nenhum
     entra em TODO ambiente pedido, porque a lista vazia não é dado faltando —
     o livro não prende a bioma quem não é nativo de bioma: demônio, golem,
-    celestial. São 70 das 385 do Monster Manual, e sem essa regra uma cripta
+    celestial. Sem essa regra, uma cripta
     ou um templo não acharia quase nada.
 
     O TIER vira faixa de CR por `FAIXAS_DE_CR`, que é a mesma tabela que

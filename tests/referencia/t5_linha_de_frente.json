@@ -112,7 +112,7 @@
        {
         "inline": false,
         "name": "Inimigos (6 de pé de 6)",
-        "value": "👹 **Troll 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+        "value": "👹 **Troll 1** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
        },
        {
         "inline": false,
@@ -253,12 +253,12 @@
     "{\"alvo_id\": 5, \"d20\": 18, \"modificador\": 1, \"nome\": \"Cão Infernal 3\", \"passo\": 4, \"posicao\": 3, \"run_id\": 1, \"tipo\": \"inimigo\"}"
    ],
    "run_inimigos": [
-    "{\"ataque\": 5, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d8+3+2d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+2d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Sopro de Fogo\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 12, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"6d6\\\", \\\"alvos\\\": 2, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 3, \"matilha\": 1, \"nome\": \"Cão Infernal 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 1, \\\"CON\\\": 2, \\\"INT\\\": -2, \\\"SAB\\\": 1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 5, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d8+3+2d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+2d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Sopro de Fogo\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 12, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"6d6\\\", \\\"alvos\\\": 2, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 4, \"matilha\": 1, \"nome\": \"Cão Infernal 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 1, \\\"CON\\\": 2, \\\"INT\\\": -2, \\\"SAB\\\": 1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 5, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d8+3+2d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+2d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Sopro de Fogo\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 12, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"6d6\\\", \\\"alvos\\\": 2, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 5, \"matilha\": 1, \"nome\": \"Cão Infernal 3\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 1, \\\"CON\\\": 2, \\\"INT\\\": -2, \\\"SAB\\\": 1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 7, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+4\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"1d6+4\\\", \\\"efeito\\\": {\\\"nome\\\": \\\"Mordida\\\", \\\"save\\\": \\\"SAB\\\", \\\"cd\\\": 14, \\\"texto\\\": \\\"\\\", \\\"dano\\\": null, \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\"], \\\"cada\\\": 2, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": false}}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Golpe Poderoso\\\", \\\"save\\\": \\\"ATK\\\", \\\"cd\\\": 0, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"4d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": false}\", \"hp_atual\": 84, \"hp_max\": 84, \"indice\": 0, \"matilha\": 0, \"nome\": \"Troll 1\", \"passo\": 4, \"regeneracao\": 10, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 4, \\\"DES\\\": 1, \\\"CON\\\": 5, \\\"INT\\\": -2, \\\"SAB\\\": -1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 7, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+4\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"1d6+4\\\", \\\"efeito\\\": {\\\"nome\\\": \\\"Mordida\\\", \\\"save\\\": \\\"SAB\\\", \\\"cd\\\": 14, \\\"texto\\\": \\\"\\\", \\\"dano\\\": null, \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\"], \\\"cada\\\": 2, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": false}}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Golpe Poderoso\\\", \\\"save\\\": \\\"ATK\\\", \\\"cd\\\": 0, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"4d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": false}\", \"hp_atual\": 84, \"hp_max\": 84, \"indice\": 1, \"matilha\": 0, \"nome\": \"Troll 2\", \"passo\": 4, \"regeneracao\": 10, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 4, \\\"DES\\\": 1, \\\"CON\\\": 5, \\\"INT\\\": -2, \\\"SAB\\\": -1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 7, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+4\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"1d6+4\\\", \\\"efeito\\\": {\\\"nome\\\": \\\"Mordida\\\", \\\"save\\\": \\\"SAB\\\", \\\"cd\\\": 14, \\\"texto\\\": \\\"\\\", \\\"dano\\\": null, \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\"], \\\"cada\\\": 2, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": false}}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Golpe Poderoso\\\", \\\"save\\\": \\\"ATK\\\", \\\"cd\\\": 0, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"4d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": false}\", \"hp_atual\": 84, \"hp_max\": 84, \"indice\": 2, \"matilha\": 0, \"nome\": \"Troll 3\", \"passo\": 4, \"regeneracao\": 10, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 4, \\\"DES\\\": 1, \\\"CON\\\": 5, \\\"INT\\\": -2, \\\"SAB\\\": -1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}"
+    "{\"ataque\": 5, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d8+3+1d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+1d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+1d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Sopro de Fogo\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 12, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 58, \"hp_max\": 58, \"indice\": 3, \"matilha\": 1, \"nome\": \"Cão Infernal 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 1, \\\"CON\\\": 2, \\\"INT\\\": -2, \\\"SAB\\\": 1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 5, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d8+3+1d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+1d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+1d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Sopro de Fogo\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 12, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 58, \"hp_max\": 58, \"indice\": 4, \"matilha\": 1, \"nome\": \"Cão Infernal 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 1, \\\"CON\\\": 2, \\\"INT\\\": -2, \\\"SAB\\\": 1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 5, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d8+3+1d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+1d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d8+3+1d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Sopro de Fogo\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 12, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 58, \"hp_max\": 58, \"indice\": 5, \"matilha\": 1, \"nome\": \"Cão Infernal 3\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 1, \\\"CON\\\": 2, \\\"INT\\\": -2, \\\"SAB\\\": 1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 7, \"ataques\": 3, \"ca\": 15, \"carregada\": 1, \"dano\": \"2d6+4\", \"golpes\": \"[{\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}, {\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}, {\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}]\", \"habilidade\": null, \"hp_atual\": 94, \"hp_max\": 94, \"indice\": 0, \"matilha\": 0, \"nome\": \"Troll 1\", \"passo\": 4, \"regeneracao\": 15, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 4, \\\"DES\\\": 1, \\\"CON\\\": 5, \\\"INT\\\": -2, \\\"SAB\\\": -1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 7, \"ataques\": 3, \"ca\": 15, \"carregada\": 1, \"dano\": \"2d6+4\", \"golpes\": \"[{\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}, {\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}, {\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}]\", \"habilidade\": null, \"hp_atual\": 94, \"hp_max\": 94, \"indice\": 1, \"matilha\": 0, \"nome\": \"Troll 2\", \"passo\": 4, \"regeneracao\": 15, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 4, \\\"DES\\\": 1, \\\"CON\\\": 5, \\\"INT\\\": -2, \\\"SAB\\\": -1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 7, \"ataques\": 3, \"ca\": 15, \"carregada\": 1, \"dano\": \"2d6+4\", \"golpes\": \"[{\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}, {\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}, {\\\"nome\\\": \\\"Dilacerar\\\", \\\"ataque\\\": 7, \\\"dano\\\": \\\"2d6+4\\\"}]\", \"habilidade\": null, \"hp_atual\": 94, \"hp_max\": 94, \"indice\": 2, \"matilha\": 0, \"nome\": \"Troll 3\", \"passo\": 4, \"regeneracao\": 15, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 4, \\\"DES\\\": 1, \\\"CON\\\": 5, \\\"INT\\\": -2, \\\"SAB\\\": -1, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}"
    ],
    "run_invocacoes": [],
    "run_mapa": [],
@@ -313,7 +313,7 @@
         {
          "inline": false,
          "name": "Inimigos (6 de pé de 6)",
-         "value": "👹 **Troll 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "👹 **Troll 1** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
@@ -510,7 +510,7 @@
         {
          "inline": false,
          "name": "Inimigos (6 de pé de 6)",
-         "value": "👹 **Troll 1** ▰▰▰▰▰▱▱▱ · CA 15 · 2 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "👹 **Troll 1** ▰▰▰▰▰▱▱▱ · CA 15 · 3 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
@@ -684,7 +684,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 101,
@@ -703,19 +703,19 @@
      "+": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 51,
-       "hp_max": 84,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 61,
+       "hp_max": 94,
        "indice": 0,
        "matilha": 0,
        "nome": "Troll 1",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -724,19 +724,19 @@
      "-": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 84,
-       "hp_max": 84,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 94,
+       "hp_max": 94,
        "indice": 0,
        "matilha": 0,
        "nome": "Troll 1",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -794,12 +794,12 @@
         {
          "inline": false,
          "name": "Inimigos (6 de pé de 6)",
-         "value": "👹 **Troll 1** ▰▰▰▰▰▱▱▱ · CA 15 · 2 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "👹 **Troll 1** ▰▰▰▰▰▱▱▱ · CA 15 · 3 golpes\n👹 **Troll 2** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 97/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▰ 93/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▱ 60/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▱ 94/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 84/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▱ 62/71"
         },
         {
          "inline": false,
@@ -814,7 +814,7 @@
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "✨ Bardo105 usa **Healing Word**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **20** de dano\n⚔️ Barbaro101 · 🎲 9 +11 = **20** vs CA 15 → **13** de dano\n✨ Barbaro101 usa **Rage**\n✴️ **Cão Infernal 3** · Sopro de Fogo em Bardo105 · 🎲 17 +11 = **28** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 3** · Sopro de Fogo em Barbaro101 · 🎲 13 +5 = **18** vs CD 12 → resistiu: **6** de dano (metade)"
+         "value": "✨ Bardo105 usa **Healing Word**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **20** de dano\n⚔️ Barbaro101 · 🎲 9 +11 = **20** vs CA 15 → **13** de dano\n✨ Barbaro101 usa **Rage**\n✴️ **Cão Infernal 3** · Sopro de Fogo em Bardo105 · 🎲 1 +11 = **12** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 3** · Sopro de Fogo em Barbaro101 · 🎲 6 +5 = **11** vs CD 12 → falhou: **9** de dano\n✴️ **Cão Infernal 3** · Sopro de Fogo em Guerreiro102 · 🎲 14 +5 = **19** vs CD 12 → resistiu: **9** de dano (metade)"
         }
        ],
        "flags": 0,
@@ -958,14 +958,14 @@
      "+": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 5,
        "matilha": 1,
        "nome": "Cão Infernal 3",
@@ -979,14 +979,14 @@
      "-": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 5,
        "matilha": 1,
        "nome": "Cão Infernal 3",
@@ -1001,7 +1001,7 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 60,
+       "hp_atual": 62,
        "personagem_id": 5,
        "run_id": 1,
        "thp": 0,
@@ -1009,7 +1009,15 @@
        "user_id": 105
       },
       {
-       "hp_atual": 97,
+       "hp_atual": 84,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 102
+      },
+      {
+       "hp_atual": 94,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -1033,6 +1041,14 @@
        "thp": 0,
        "tier": 5,
        "user_id": 105
+      },
+      {
+       "hp_atual": 93,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 102
       }
      ]
     },
@@ -1114,7 +1130,7 @@
     0
    ],
    "leu": {
-    "resposta": "✨ **Action Mastery**\n💢 🎲 **1 natural** — erro critico, o golpe passa longe.\n⚔️ 🎲 **6** +12 = **18** vs CA 15 — acertou Troll 1, **17** de dano.\n⚔️ 🎲 **15** +12 = **27** vs CA 15 — acertou Troll 1, **15** de dano.\n⚔️ 🎲 **10** +12 = **22** vs CA 15 — acertou Troll 1, **18** de dano.\n⚔️ 🎲 **16** +12 = **28** vs CA 15 — acertou Troll 1, **15** de dano.\n⚔️ 🎲 **13** +12 = **25** vs CA 15 — acertou Troll 2, **20** de dano."
+    "resposta": "✨ **Action Mastery**\n⚔️ 🎲 **15** +12 = **27** vs CA 15 — acertou Troll 1, **15** de dano.\n⚔️ 🎲 **10** +12 = **22** vs CA 15 — acertou Troll 1, **18** de dano.\n⚔️ 🎲 **16** +12 = **28** vs CA 15 — acertou Troll 1, **15** de dano.\n⚔️ 🎲 **13** +12 = **25** vs CA 15 — acertou Troll 1, **20** de dano.\n⚔️ 🎲 **13** +12 = **25** vs CA 15 — acertou Troll 2, **12** de dano.\n⚔️ 🎲 **15** +12 = **27** vs CA 15 — acertou Troll 2, **12** de dano."
    },
    "canal": [
     {
@@ -1130,12 +1146,12 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▰▱ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▰▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▱ 89/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▱▱ 61/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 81/93\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▱▱ 48/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▱ 86/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 84/93\n❤️ Paladino103 — ▰▰▰▰▱▱ 63/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 64/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▱ 62/71"
         },
         {
          "inline": false,
@@ -1150,7 +1166,7 @@
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "…\n⚔️ Guerreiro102 · 🎲 16 +12 = **28** vs CA 15 → **15** de dano\n⚔️ Guerreiro102 · 🎲 13 +12 = **25** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Mastery**\n✴️ **Troll 3** · Golpe Poderoso em Paladino103 · 🎲 3 +7 = **10** vs CA 21 → errou\n✴️ **Troll 3** · Golpe Poderoso em Barbaro101 · 🎲 4 +7 = **11** vs CA 19 → errou\n✴️ **Troll 3** · Golpe Poderoso em Bardo105 · 🎲 5 +7 = **12** vs CA 16 → errou\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 7 +5 = **12** vs CD 12 → resistiu: **12** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Bardo105 · 🎲 19 +11 = **30** vs CD 12 → resistiu: **12** de dano (metade)\n🩹 **Troll 2** regenera **10** HP\n✴️ **Troll 2** · Golpe Poderoso em Barbaro101 · 🎲 19 +7 = **26** vs CA 19 → **8** de dano\n✴️ **Troll 2** · Golpe Poderoso em Clerigo104 · 🎲 11 +7 = **18** vs CA 21 → errou\n✴️ **Troll 2** · Golpe Poderoso em Guerreiro102 · 🎲 20 +7 = **27** vs CA 21 → **crítico!** **32** de dano"
+         "value": "…\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **12** de dano\n✨ Guerreiro102 usa **Action Mastery**\n↩️ **Troll 3** · Dilacerar · 🎲 5 +7 = **12** vs CA 19 → errou Barbaro101\n↩️ **Troll 3** · Dilacerar · 🎲 10 +7 = **17** vs CA 19 → errou Barbaro101\n↩️ **Troll 3** · Dilacerar · 🎲 17 +7 = **24** vs CA 19 → **4** de dano em Barbaro101\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 19 +5 = **24** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 11 +6 = **17** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Barbaro101 · 🎲 15 +5 = **20** vs CD 12 → resistiu: **4** de dano (metade)\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 🎲 11 +7 = **18** vs CA 21 → errou Paladino103\n↩️ **Troll 2** · Dilacerar · 💥 **CRITICO!** 🎲 **20** → **21** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 5 +7 = **12** vs CA 21 → errou Paladino103"
         }
        ],
        "flags": 0,
@@ -1239,9 +1255,9 @@
        "alvo": 0,
        "bonus": 12,
        "ca_alvo": 15,
-       "d20": 1,
-       "dano": 0,
-       "indice": 0,
+       "d20": 10,
+       "dano": 18,
+       "indice": 1,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -1252,8 +1268,8 @@
        "alvo": 0,
        "bonus": 12,
        "ca_alvo": 15,
-       "d20": 10,
-       "dano": 18,
+       "d20": 13,
+       "dano": 20,
        "indice": 3,
        "origem": "habilidade",
        "passo": 4,
@@ -1267,7 +1283,7 @@
        "ca_alvo": 15,
        "d20": 15,
        "dano": 15,
-       "indice": 2,
+       "indice": 0,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -1280,20 +1296,7 @@
        "ca_alvo": 15,
        "d20": 16,
        "dano": 15,
-       "indice": 4,
-       "origem": "habilidade",
-       "passo": 4,
-       "rodada": 1,
-       "run_id": 1,
-       "user_id": 102
-      },
-      {
-       "alvo": 0,
-       "bonus": 12,
-       "ca_alvo": 15,
-       "d20": 6,
-       "dano": 17,
-       "indice": 1,
+       "indice": 2,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -1305,7 +1308,20 @@
        "bonus": 12,
        "ca_alvo": 15,
        "d20": 13,
-       "dano": 20,
+       "dano": 12,
+       "indice": 4,
+       "origem": "habilidade",
+       "passo": 4,
+       "rodada": 1,
+       "run_id": 1,
+       "user_id": 102
+      },
+      {
+       "alvo": 1,
+       "bonus": 12,
+       "ca_alvo": 15,
+       "d20": 15,
+       "dano": 12,
        "indice": 5,
        "origem": "habilidade",
        "passo": 4,
@@ -1359,14 +1375,14 @@
      "+": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 4,
        "matilha": 1,
        "nome": "Cão Infernal 2",
@@ -1378,57 +1394,38 @@
       },
       {
        "ataque": 7,
-       "ataques": 2,
-       "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 74,
-       "hp_max": 84,
-       "indice": 1,
-       "matilha": 0,
-       "nome": "Troll 2",
-       "passo": 4,
-       "regeneracao": 10,
-       "run_id": 1,
-       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 7,
-       "ataques": 2,
-       "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 84,
-       "hp_max": 84,
-       "indice": 2,
-       "matilha": 0,
-       "nome": "Troll 3",
-       "passo": 4,
-       "regeneracao": 10,
-       "run_id": 1,
-       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
        "hp_atual": 0,
-       "hp_max": 84,
+       "hp_max": 94,
        "indice": 0,
        "matilha": 0,
        "nome": "Troll 1",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
+       "run_id": 1,
+       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 7,
+       "ataques": 3,
+       "ca": 15,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 85,
+       "hp_max": 94,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Troll 2",
+       "passo": 4,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -1437,14 +1434,14 @@
      "-": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 4,
        "matilha": 1,
        "nome": "Cão Infernal 2",
@@ -1456,57 +1453,38 @@
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 51,
-       "hp_max": 84,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 61,
+       "hp_max": 94,
        "indice": 0,
        "matilha": 0,
        "nome": "Troll 1",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 84,
-       "hp_max": 84,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 94,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
-       "run_id": 1,
-       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 7,
-       "ataques": 2,
-       "ca": 15,
-       "carregada": 1,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 84,
-       "hp_max": 84,
-       "indice": 2,
-       "matilha": 0,
-       "nome": "Troll 3",
-       "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -1516,23 +1494,7 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 48,
-       "personagem_id": 5,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 105
-      },
-      {
-       "hp_atual": 61,
-       "personagem_id": 2,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 102
-      },
-      {
-       "hp_atual": 81,
+       "hp_atual": 63,
        "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
@@ -1540,7 +1502,15 @@
        "user_id": 103
       },
       {
-       "hp_atual": 89,
+       "hp_atual": 64,
+       "personagem_id": 4,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 104
+      },
+      {
+       "hp_atual": 86,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -1550,20 +1520,12 @@
      ],
      "-": [
       {
-       "hp_atual": 60,
-       "personagem_id": 5,
+       "hp_atual": 73,
+       "personagem_id": 4,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 105
-      },
-      {
-       "hp_atual": 93,
-       "personagem_id": 2,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 102
+       "user_id": 104
       },
       {
        "hp_atual": 93,
@@ -1574,7 +1536,7 @@
        "user_id": 103
       },
       {
-       "hp_atual": 97,
+       "hp_atual": 94,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -1635,12 +1597,12 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▰▱ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▰▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▱ 89/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▱▱ 61/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 85/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▱ 60/73  ✨\n❤️ Bardo105 — ▰▰▰▱▱▱ 35/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▱ 86/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 73/93\n❤️ Paladino103 — ▰▰▰▱▱▱ 45/93 💠\n❤️ Clerigo104 — ▰▰▰▰▱▱ 53/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▱ 62/71"
         },
         {
          "inline": false,
@@ -1655,7 +1617,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✴️ **Troll 3** · Golpe Poderoso em Barbaro101 · 🎲 4 +7 = **11** vs CA 19 → errou\n✴️ **Troll 3** · Golpe Poderoso em Bardo105 · 🎲 5 +7 = **12** vs CA 16 → errou\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 7 +5 = **12** vs CD 12 → resistiu: **12** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Bardo105 · 🎲 19 +11 = **30** vs CD 12 → resistiu: **12** de dano (metade)\n🩹 **Troll 2** regenera **10** HP\n✴️ **Troll 2** · Golpe Poderoso em Barbaro101 · 🎲 19 +7 = **26** vs CA 19 → **8** de dano\n✴️ **Troll 2** · Golpe Poderoso em Clerigo104 · 🎲 11 +7 = **18** vs CA 21 → errou\n✴️ **Troll 2** · Golpe Poderoso em Guerreiro102 · 🎲 20 +7 = **27** vs CA 21 → **crítico!** **32** de dano\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 13 +6 = **19** vs CD 12 → resistiu: **13** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Bardo105 · 🎲 4 +11 = **15** vs CD 12 → resistiu: **13** de dano (metade)"
+         "value": "…\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 19 +5 = **24** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 11 +6 = **17** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Barbaro101 · 🎲 15 +5 = **20** vs CD 12 → resistiu: **4** de dano (metade)\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 🎲 11 +7 = **18** vs CA 21 → errou Paladino103\n↩️ **Troll 2** · Dilacerar · 💥 **CRITICO!** 🎲 **20** → **21** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 5 +7 = **12** vs CA 21 → errou Paladino103\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 10 +6 = **16** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Guerreiro102 · 🎲 13 +5 = **18** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Paladino103 · 🎲 4 +5 = **9** vs CD 12 → falhou: **22** de dano"
         }
        ],
        "flags": 0,
@@ -1835,14 +1797,14 @@
      "+": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 3,
        "matilha": 1,
        "nome": "Cão Infernal 1",
@@ -1856,14 +1818,14 @@
      "-": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 3,
        "matilha": 1,
        "nome": "Cão Infernal 1",
@@ -1878,15 +1840,15 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 35,
-       "personagem_id": 5,
+       "hp_atual": 45,
+       "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 105
+       "user_id": 103
       },
       {
-       "hp_atual": 60,
+       "hp_atual": 53,
        "personagem_id": 4,
        "run_id": 1,
        "thp": 0,
@@ -1894,25 +1856,25 @@
        "user_id": 104
       },
       {
-       "hp_atual": 85,
-       "personagem_id": 3,
+       "hp_atual": 73,
+       "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 103
+       "user_id": 102
       }
      ],
      "-": [
       {
-       "hp_atual": 48,
-       "personagem_id": 5,
+       "hp_atual": 63,
+       "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 105
+       "user_id": 103
       },
       {
-       "hp_atual": 73,
+       "hp_atual": 64,
        "personagem_id": 4,
        "run_id": 1,
        "thp": 0,
@@ -1920,12 +1882,12 @@
        "user_id": 104
       },
       {
-       "hp_atual": 81,
-       "personagem_id": 3,
+       "hp_atual": 84,
+       "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 103
+       "user_id": 102
       }
      ]
     },
@@ -1980,12 +1942,12 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▰▱ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▰▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▰ 93/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▱ 59/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▰ 93/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 77/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
@@ -2000,7 +1962,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✴️ **Troll 3** · Golpe Poderoso em Barbaro101 · 🎲 4 +7 = **11** vs CA 19 → errou\n✴️ **Troll 3** · Golpe Poderoso em Bardo105 · 🎲 5 +7 = **12** vs CA 16 → errou\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 7 +5 = **12** vs CD 12 → resistiu: **12** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Bardo105 · 🎲 19 +11 = **30** vs CD 12 → resistiu: **12** de dano (metade)\n🩹 **Troll 2** regenera **10** HP\n✴️ **Troll 2** · Golpe Poderoso em Barbaro101 · 🎲 19 +7 = **26** vs CA 19 → **8** de dano\n✴️ **Troll 2** · Golpe Poderoso em Clerigo104 · 🎲 11 +7 = **18** vs CA 21 → errou\n✴️ **Troll 2** · Golpe Poderoso em Guerreiro102 · 🎲 20 +7 = **27** vs CA 21 → **crítico!** **32** de dano\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 13 +6 = **19** vs CD 12 → resistiu: **13** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Bardo105 · 🎲 4 +11 = **15** vs CD 12 → resistiu: **13** de dano (metade)"
+         "value": "…\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 19 +5 = **24** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 11 +6 = **17** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Barbaro101 · 🎲 15 +5 = **20** vs CD 12 → resistiu: **4** de dano (metade)\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 🎲 11 +7 = **18** vs CA 21 → errou Paladino103\n↩️ **Troll 2** · Dilacerar · 💥 **CRITICO!** 🎲 **20** → **21** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 5 +7 = **12** vs CA 21 → errou Paladino103\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 10 +6 = **16** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Guerreiro102 · 🎲 13 +5 = **18** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Paladino103 · 🎲 4 +5 = **9** vs CD 12 → falhou: **22** de dano"
         },
         {
          "inline": false,
@@ -2138,7 +2100,7 @@
        "user_id": 101
       },
       {
-       "hp_atual": 59,
+       "hp_atual": 71,
        "personagem_id": 5,
        "run_id": 1,
        "thp": 0,
@@ -2154,33 +2116,33 @@
        "user_id": 104
       },
       {
+       "hp_atual": 77,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
+      },
+      {
        "hp_atual": 93,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
        "user_id": 102
-      },
+      }
+     ],
+     "-": [
       {
-       "hp_atual": 93,
+       "hp_atual": 45,
        "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
        "user_id": 103
-      }
-     ],
-     "-": [
-      {
-       "hp_atual": 35,
-       "personagem_id": 5,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 105
       },
       {
-       "hp_atual": 60,
+       "hp_atual": 53,
        "personagem_id": 4,
        "run_id": 1,
        "thp": 0,
@@ -2188,7 +2150,15 @@
        "user_id": 104
       },
       {
-       "hp_atual": 61,
+       "hp_atual": 62,
+       "personagem_id": 5,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 105
+      },
+      {
+       "hp_atual": 73,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
@@ -2196,15 +2166,7 @@
        "user_id": 102
       },
       {
-       "hp_atual": 85,
-       "personagem_id": 3,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 5,
-       "user_id": 103
-      },
-      {
-       "hp_atual": 89,
+       "hp_atual": 86,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -2264,12 +2226,12 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▱▱▱▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▰ 93/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▱ 59/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▰ 93/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 77/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
@@ -2284,7 +2246,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✴️ **Troll 3** · Golpe Poderoso em Barbaro101 · 🎲 4 +7 = **11** vs CA 19 → errou\n✴️ **Troll 3** · Golpe Poderoso em Bardo105 · 🎲 5 +7 = **12** vs CA 16 → errou\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 7 +5 = **12** vs CD 12 → resistiu: **12** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Bardo105 · 🎲 19 +11 = **30** vs CD 12 → resistiu: **12** de dano (metade)\n🩹 **Troll 2** regenera **10** HP\n✴️ **Troll 2** · Golpe Poderoso em Barbaro101 · 🎲 19 +7 = **26** vs CA 19 → **8** de dano\n✴️ **Troll 2** · Golpe Poderoso em Clerigo104 · 🎲 11 +7 = **18** vs CA 21 → errou\n✴️ **Troll 2** · Golpe Poderoso em Guerreiro102 · 🎲 20 +7 = **27** vs CA 21 → **crítico!** **32** de dano\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 13 +6 = **19** vs CD 12 → resistiu: **13** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Bardo105 · 🎲 4 +11 = **15** vs CD 12 → resistiu: **13** de dano (metade)"
+         "value": "…\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 19 +5 = **24** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 11 +6 = **17** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Barbaro101 · 🎲 15 +5 = **20** vs CD 12 → resistiu: **4** de dano (metade)\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 🎲 11 +7 = **18** vs CA 21 → errou Paladino103\n↩️ **Troll 2** · Dilacerar · 💥 **CRITICO!** 🎲 **20** → **21** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 5 +7 = **12** vs CA 21 → errou Paladino103\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 10 +6 = **16** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Guerreiro102 · 🎲 13 +5 = **18** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Paladino103 · 🎲 4 +5 = **9** vs CD 12 → falhou: **22** de dano"
         },
         {
          "inline": false,
@@ -2428,7 +2390,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":4}"
       }
      ],
      "-": []
@@ -2437,19 +2399,19 @@
      "+": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 40,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 51,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -2458,19 +2420,19 @@
      "-": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 74,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 85,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -2499,7 +2461,7 @@
    "quem": 104,
    "faz": "habilidade:cure_wounds",
    "alvos": [
-    105
+    103
    ],
    "leu": {
     "apagada": true
@@ -2518,7 +2480,7 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▱▱▱▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
@@ -2538,12 +2500,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✴️ **Troll 3** · Golpe Poderoso em Barbaro101 · 🎲 4 +7 = **11** vs CA 19 → errou\n✴️ **Troll 3** · Golpe Poderoso em Bardo105 · 🎲 5 +7 = **12** vs CA 16 → errou\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 7 +5 = **12** vs CD 12 → resistiu: **12** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Bardo105 · 🎲 19 +11 = **30** vs CD 12 → resistiu: **12** de dano (metade)\n🩹 **Troll 2** regenera **10** HP\n✴️ **Troll 2** · Golpe Poderoso em Barbaro101 · 🎲 19 +7 = **26** vs CA 19 → **8** de dano\n✴️ **Troll 2** · Golpe Poderoso em Clerigo104 · 🎲 11 +7 = **18** vs CA 21 → errou\n✴️ **Troll 2** · Golpe Poderoso em Guerreiro102 · 🎲 20 +7 = **27** vs CA 21 → **crítico!** **32** de dano\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 13 +6 = **19** vs CD 12 → resistiu: **13** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Bardo105 · 🎲 4 +11 = **15** vs CD 12 → resistiu: **13** de dano (metade)"
+         "value": "…\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 19 +5 = **24** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 11 +6 = **17** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Barbaro101 · 🎲 15 +5 = **20** vs CD 12 → resistiu: **4** de dano (metade)\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 🎲 11 +7 = **18** vs CA 21 → errou Paladino103\n↩️ **Troll 2** · Dilacerar · 💥 **CRITICO!** 🎲 **20** → **21** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 5 +7 = **12** vs CA 21 → errou Paladino103\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 10 +6 = **16** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Guerreiro102 · 🎲 13 +5 = **18** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Paladino103 · 🎲 4 +5 = **9** vs CD 12 → falhou: **22** de dano"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102"
+         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102"
         }
        ],
        "flags": 0,
@@ -2618,7 +2580,7 @@
     {
      "mensagem": 1010,
      "como": "nova",
-     "conteudo": "✨ **Cure Wounds**: Bardo105 recupera **12** de HP (71/71).",
+     "conteudo": "✨ **Cure Wounds**: Paladino103 recupera **16** de HP (93/93).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2668,22 +2630,22 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 71,
-       "personagem_id": 5,
+       "hp_atual": 93,
+       "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 105
+       "user_id": 103
       }
      ],
      "-": [
       {
-       "hp_atual": 59,
-       "personagem_id": 5,
+       "hp_atual": 77,
+       "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
-       "user_id": 105
+       "user_id": 103
       }
      ]
     },
@@ -2691,7 +2653,7 @@
      "+": [
       {
        "acao": "cure_wounds",
-       "alvos": "[105]",
+       "alvos": "[103]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 2,
@@ -2738,12 +2700,12 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▱▱▱ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▱▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▱▱ 66/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
@@ -2758,12 +2720,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n✴️ **Troll 3** · Golpe Poderoso em Barbaro101 · 🎲 4 +7 = **11** vs CA 19 → errou\n✴️ **Troll 3** · Golpe Poderoso em Bardo105 · 🎲 5 +7 = **12** vs CA 16 → errou\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 7 +5 = **12** vs CD 12 → resistiu: **12** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Bardo105 · 🎲 19 +11 = **30** vs CD 12 → resistiu: **12** de dano (metade)\n🩹 **Troll 2** regenera **10** HP\n✴️ **Troll 2** · Golpe Poderoso em Barbaro101 · 🎲 19 +7 = **26** vs CA 19 → **8** de dano\n✴️ **Troll 2** · Golpe Poderoso em Clerigo104 · 🎲 11 +7 = **18** vs CA 21 → errou\n✴️ **Troll 2** · Golpe Poderoso em Guerreiro102 · 🎲 20 +7 = **27** vs CA 21 → **crítico!** **32** de dano\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 13 +6 = **19** vs CD 12 → resistiu: **13** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Bardo105 · 🎲 4 +11 = **15** vs CD 12 → resistiu: **13** de dano (metade)"
+         "value": "…\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 19 +5 = **24** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 11 +6 = **17** vs CD 12 → resistiu: **9** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Barbaro101 · 🎲 15 +5 = **20** vs CD 12 → resistiu: **4** de dano (metade)\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 🎲 11 +7 = **18** vs CA 21 → errou Paladino103\n↩️ **Troll 2** · Dilacerar · 💥 **CRITICO!** 🎲 **20** → **21** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 5 +7 = **12** vs CA 21 → errou Paladino103\n✨ Paladino103 usa **Avatar da Luz**\n✴️ **Cão Infernal 1** · Sopro de Fogo em Clerigo104 · 🎲 10 +6 = **16** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Guerreiro102 · 🎲 13 +5 = **18** vs CD 12 → resistiu: **11** de dano (metade)\n✴️ **Cão Infernal 1** · Sopro de Fogo em Paladino103 · 🎲 4 +5 = **9** vs CD 12 → falhou: **22** de dano"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n✨ Guerreiro102 usa **Second Wind**\n↩️ **Troll 3** · Mordida · 🎲 10 +7 = **17** vs CA 21 → errou Clerigo104\n↩️ **Troll 3** · Garra · 🎲 12 +7 = **19** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 2** · Mordida · 🎲 17 +5 = **22** vs CA 21 → **18** de dano em Guerreiro102\n🩹 **Troll 2** regenera **10** HP\n↩️ **Troll 2** · Mordida · 🎲 3 +7 = **10** vs CA 23 → errou Paladino103\n↩️ **Troll 2** · Garra · 🎲 6 +7 = **13** vs CA 23 → errou Paladino103"
+         "value": "…\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n✨ Guerreiro102 usa **Second Wind**\n↩️ **Troll 3** · Dilacerar · 🎲 12 +7 = **19** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 9 +6 = **15** vs CD 12 → resistiu: **8** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Guerreiro102 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 💢 🎲 **1** → erro critico, Paladino103 escapa\n↩️ **Troll 2** · Dilacerar · 🎲 18 +7 = **25** vs CA 23 → **10** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 9 +7 = **16** vs CA 23 → errou Paladino103"
         }
        ],
        "flags": 0,
@@ -2784,7 +2746,7 @@
         [
          "Troll 2",
          "1",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -2874,19 +2836,19 @@
      "+": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 50,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 66,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -2895,19 +2857,19 @@
      "-": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 40,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 51,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -2917,7 +2879,23 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 75,
+       "hp_atual": 65,
+       "personagem_id": 4,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 104
+      },
+      {
+       "hp_atual": 66,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
+      },
+      {
+       "hp_atual": 76,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
@@ -2927,12 +2905,28 @@
      ],
      "-": [
       {
+       "hp_atual": 73,
+       "personagem_id": 4,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 104
+      },
+      {
        "hp_atual": 93,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 5,
        "user_id": 102
+      },
+      {
+       "hp_atual": 93,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
       }
      ]
     },
@@ -2988,12 +2982,12 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▱▱▱ · CA 15 · 2 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▱▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 70/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
@@ -3008,7 +3002,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n✨ Guerreiro102 usa **Second Wind**\n↩️ **Troll 3** · Mordida · 🎲 10 +7 = **17** vs CA 21 → errou Clerigo104\n↩️ **Troll 3** · Garra · 🎲 12 +7 = **19** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 2** · Mordida · 🎲 17 +5 = **22** vs CA 21 → **18** de dano em Guerreiro102\n🩹 **Troll 2** regenera **10** HP\n↩️ **Troll 2** · Mordida · 🎲 3 +7 = **10** vs CA 23 → errou Paladino103\n↩️ **Troll 2** · Garra · 🎲 6 +7 = **13** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 11 +5 = **16** vs CA 21 → errou Guerreiro102"
+         "value": "…\n↩️ **Troll 3** · Dilacerar · 🎲 12 +7 = **19** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 9 +6 = **15** vs CD 12 → resistiu: **8** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Guerreiro102 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 💢 🎲 **1** → erro critico, Paladino103 escapa\n↩️ **Troll 2** · Dilacerar · 🎲 18 +7 = **25** vs CA 23 → **10** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 9 +7 = **16** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104"
         }
        ],
        "flags": 0,
@@ -3029,7 +3023,7 @@
         [
          "Troll 2",
          "1",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -3101,7 +3095,7 @@
     {
      "mensagem": 1010,
      "como": "editada",
-     "conteudo": "✨ **Cure Wounds**: Bardo105 recupera **12** de HP (71/71).",
+     "conteudo": "✨ **Cure Wounds**: Paladino103 recupera **16** de HP (93/93).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3198,7 +3192,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 102,
@@ -3209,6 +3203,28 @@
        "passo": 4,
        "run_id": 1,
        "valor": "{\"ameaca\":10}"
+      }
+     ]
+    },
+    "run_participantes": {
+     "+": [
+      {
+       "hp_atual": 70,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
+      }
+     ],
+     "-": [
+      {
+       "hp_atual": 66,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
       }
      ]
     },
@@ -3251,12 +3267,12 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes 😵 *atordoado*"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▰▰▰▰▱▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes 😵 *atordoado*\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 70/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
@@ -3266,12 +3282,12 @@
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `23` 🧝 Bardo105\n▶️ `23` 🧝 Barbaro101 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n▫️ `16` 👹 Troll 3 — 😵 perde a vez\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n▫️ `14` 👹 Troll 2 — 😵 perde a vez\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
+         "value": "✅ `23` 🧝 Bardo105\n▶️ `23` 🧝 Barbaro101 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n▫️ `16` 👹 Troll 3 — 😵 perde a vez\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n▫️ `14` 👹 Troll 2\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n✨ Guerreiro102 usa **Second Wind**\n↩️ **Troll 3** · Mordida · 🎲 10 +7 = **17** vs CA 21 → errou Clerigo104\n↩️ **Troll 3** · Garra · 🎲 12 +7 = **19** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 2** · Mordida · 🎲 17 +5 = **22** vs CA 21 → **18** de dano em Guerreiro102\n🩹 **Troll 2** regenera **10** HP\n↩️ **Troll 2** · Mordida · 🎲 3 +7 = **10** vs CA 23 → errou Paladino103\n↩️ **Troll 2** · Garra · 🎲 6 +7 = **13** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 11 +5 = **16** vs CA 21 → errou Guerreiro102"
+         "value": "…\n↩️ **Troll 3** · Dilacerar · 🎲 12 +7 = **19** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 9 +6 = **15** vs CD 12 → resistiu: **8** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Guerreiro102 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 💢 🎲 **1** → erro critico, Paladino103 escapa\n↩️ **Troll 2** · Dilacerar · 🎲 18 +7 = **25** vs CA 23 → **10** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 9 +7 = **16** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104"
         },
         {
          "inline": false,
@@ -3297,7 +3313,7 @@
         [
          "Troll 2",
          "1",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -3351,7 +3367,7 @@
     {
      "mensagem": 1014,
      "como": "nova",
-     "conteudo": "✨ **Hypnotic Pattern** (CD 19)\n· Troll 2 · 🎲 18 -1 = **17** vs CD 19 → **perde a vez**\n· Troll 3 · 🎲 9 -1 = **8** vs CD 19 → **perde a vez**\n· Cão Infernal 1 · 🎲 12 +1 = **13** vs CD 19 → **perde a vez**\n· Cão Infernal 2 · 🎲 9 +1 = **10** vs CD 19 → **perde a vez**\n· Cão Infernal 3 · 🎲 16 +1 = **17** vs CD 19 → **perde a vez**",
+     "conteudo": "✨ **Hypnotic Pattern** (CD 19)\n· Troll 2 · 🎲 20 -1 = **19** vs CD 19 → resistiu\n· Troll 3 · 🎲 12 -1 = **11** vs CD 19 → **perde a vez**\n· Cão Infernal 1 · 🎲 6 +1 = **7** vs CD 19 → **perde a vez**\n· Cão Infernal 2 · 🎲 13 +1 = **14** vs CD 19 → **perde a vez**\n· Cão Infernal 3 · 🎲 6 +1 = **7** vs CD 19 → **perde a vez**",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3386,16 +3402,6 @@
     "run_efeitos": {
      "+": [
       {
-       "alvo_id": 1,
-       "alvo_tipo": "inimigo",
-       "dono": 105,
-       "efeito": "atordoado",
-       "expira": 5,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"por\": \"Hypnotic Pattern\"}"
-      },
-      {
        "alvo_id": 105,
        "alvo_tipo": "personagem",
        "dono": null,
@@ -3403,7 +3409,7 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":7}"
+       "valor": "{\"ameaca\":8}"
       },
       {
        "alvo_id": 2,
@@ -3496,7 +3502,7 @@
    "faz": "habilidade:reckless_attack",
    "alvos": [],
    "leu": {
-    "resposta": "✨ **Reckless Attack** — vale por 1 turno(s), ate a rodada 3.\n⚔️ 🎲 **17** +11 = **28** vs CA 15 — acertou Troll 2, **18** de dano.\n⤷ arma 1d12+9 → **16**\n⤷ passiva +2\n⚔️ 🎲 **15** +11 = **26** vs CA 15 — acertou Troll 2, **21** de dano.\n⤷ arma 1d12+9 → **19**\n⤷ passiva +2"
+    "resposta": "✨ **Reckless Attack** — vale por 1 turno(s), ate a rodada 3.\n⚔️ 🎲 **8** +11 = **19** vs CA 15 — acertou Troll 2, **12** de dano.\n⤷ arma 1d12+9 → **10**\n⤷ passiva +2\n💥 🎲 **20** — **CRITICO!** **25** de dano em Troll 2.\n⤷ arma 2d12+9 → **23**\n⤷ passiva +2"
    },
    "canal": [
     {
@@ -3512,32 +3518,32 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▱▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes 😵 *atordoado*"
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▰▱▱▱▱▱▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▰ · CA 15 · 3 golpes 😵 *atordoado*\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️🎯❗\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️🎯❗\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 70/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Barbaro101 26%❗ · Bardo105 22% · Guerreiro102 19% · Paladino103 17% · Clerigo104 15%"
+         "value": "Barbaro101 26%❗ · Bardo105 22% · Guerreiro102 19% · Paladino103 17% · Clerigo104 16%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n▶️ `20` 🧝 Clerigo104 — **sua vez de escolher**\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n▫️ `16` 👹 Troll 3 — 😵 perde a vez\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n▫️ `14` 👹 Troll 2 — 😵 perde a vez\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
+         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n▶️ `20` 🧝 Clerigo104 — **sua vez de escolher**\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n▫️ `16` 👹 Troll 3 — 😵 perde a vez\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n▫️ `14` 👹 Troll 2\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n✨ Guerreiro102 usa **Second Wind**\n↩️ **Troll 3** · Mordida · 🎲 10 +7 = **17** vs CA 21 → errou Clerigo104\n↩️ **Troll 3** · Garra · 🎲 12 +7 = **19** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 2** · Mordida · 🎲 17 +5 = **22** vs CA 21 → **18** de dano em Guerreiro102\n🩹 **Troll 2** regenera **10** HP\n↩️ **Troll 2** · Mordida · 🎲 3 +7 = **10** vs CA 23 → errou Paladino103\n↩️ **Troll 2** · Garra · 🎲 6 +7 = **13** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 11 +5 = **16** vs CA 21 → errou Guerreiro102"
+         "value": "…\n↩️ **Troll 3** · Dilacerar · 🎲 12 +7 = **19** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 9 +6 = **15** vs CD 12 → resistiu: **8** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Guerreiro102 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 💢 🎲 **1** → erro critico, Paladino103 escapa\n↩️ **Troll 2** · Dilacerar · 🎲 18 +7 = **25** vs CA 23 → **10** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 9 +7 = **16** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **18** de dano\n⚔️ Barbaro101 · 🎲 15 +11 = **26** vs CA 15 → **21** de dano\n✨ Barbaro101 usa **Reckless Attack**"
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**"
         }
        ],
        "flags": 0,
@@ -3558,7 +3564,7 @@
         [
          "Troll 2",
          "1",
-         "▰▱▱▱▱▱▱▱ · CA 15",
+         "▰▰▱▱▱▱▱▱ · CA 15",
          false
         ],
         [
@@ -3626,8 +3632,8 @@
        "alvo": 1,
        "bonus": 11,
        "ca_alvo": 15,
-       "d20": 15,
-       "dano": 21,
+       "d20": 20,
+       "dano": 25,
        "indice": 1,
        "origem": "habilidade",
        "passo": 4,
@@ -3639,8 +3645,8 @@
        "alvo": 1,
        "bonus": 11,
        "ca_alvo": 15,
-       "d20": 17,
-       "dano": 18,
+       "d20": 8,
+       "dano": 12,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -3685,7 +3691,7 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":6}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 101,
@@ -3704,19 +3710,19 @@
      "+": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 11,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 29,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -3725,19 +3731,19 @@
      "-": [
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 50,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 66,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -3794,33 +3800,33 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (4 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n👹 **Troll 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 1** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*"
+         "name": "Inimigos (5 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n👹 **Troll 2** ▰▱▱▱▱▱▱▱ · CA 15 · 3 golpes\n👹 **Troll 3** ▰▰▰▰▰▰▰▱ · CA 15 · 3 golpes 😵 *atordoado*\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️🎯❗\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️🎯❗\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 70/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Barbaro101 26%❗ · Bardo105 22% · Guerreiro102 19% · Paladino103 17% · Clerigo104 15%"
+         "value": "Barbaro101 26%❗ · Bardo105 22% · Guerreiro102 19% · Paladino103 17% · Clerigo104 16%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n✅ `20` 🧝 Clerigo104\n✅ `19` 👹 Cão Infernal 3 — 😵 perdeu a vez\n▶️ `16` 🧝 Guerreiro102 — **sua vez de escolher**\n▫️ `16` 👹 Troll 3 — 😵 perde a vez\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
+         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n✅ `20` 🧝 Clerigo104\n✅ `19` 👹 Cão Infernal 3 — 😵 perdeu a vez\n▶️ `16` 🧝 Guerreiro102 — **sua vez de escolher**\n▫️ `16` 👹 Troll 3 — 😵 perde a vez\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n▫️ `14` 👹 Troll 2\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n✨ Guerreiro102 usa **Second Wind**\n↩️ **Troll 3** · Mordida · 🎲 10 +7 = **17** vs CA 21 → errou Clerigo104\n↩️ **Troll 3** · Garra · 🎲 12 +7 = **19** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 2** · Mordida · 🎲 17 +5 = **22** vs CA 21 → **18** de dano em Guerreiro102\n🩹 **Troll 2** regenera **10** HP\n↩️ **Troll 2** · Mordida · 🎲 3 +7 = **10** vs CA 23 → errou Paladino103\n↩️ **Troll 2** · Garra · 🎲 6 +7 = **13** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 11 +5 = **16** vs CA 21 → errou Guerreiro102"
+         "value": "…\n↩️ **Troll 3** · Dilacerar · 🎲 12 +7 = **19** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 9 +6 = **15** vs CD 12 → resistiu: **8** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Guerreiro102 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 💢 🎲 **1** → erro critico, Paladino103 escapa\n↩️ **Troll 2** · Dilacerar · 🎲 18 +7 = **25** vs CA 23 → **10** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 9 +7 = **16** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **18** de dano\n⚔️ Barbaro101 · 🎲 15 +11 = **26** vs CA 15 → **21** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez"
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez"
         }
        ],
        "flags": 0,
@@ -3839,27 +3845,33 @@
        ],
        "opcoes": [
         [
+         "Troll 2",
+         "1",
+         "▰▱▱▱▱▱▱▱ · CA 15",
+         false
+        ],
+        [
          "Troll 3",
          "2",
-         "▰▰▰▰▰▰▱▱ · CA 15",
+         "▰▰▰▰▰▰▰▱ · CA 15",
          false
         ],
         [
          "Cão Infernal 1",
          "3",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
          "Cão Infernal 2",
          "4",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
          "Cão Infernal 3",
          "5",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ]
        ],
@@ -3889,7 +3901,7 @@
     {
      "mensagem": 1016,
      "como": "nova",
-     "conteudo": "✨ **Spirit Guardians** (CD 19)\n· Troll 2 · 🎲 6 -1 = **5** vs CD 19 → **16** de dano\n· Troll 3 · 🎲 8 -1 = **7** vs CD 19 → **16** de dano\n· Cão Infernal 1 · 🎲 5 +1 = **6** vs CD 19 → **16** de dano\n· Cão Infernal 2 · 🎲 2 +1 = **3** vs CD 19 → **16** de dano\n· Cão Infernal 3 · 🎲 6 +1 = **7** vs CD 19 → **16** de dano\n☠️ caem: Troll 2",
+     "conteudo": "✨ **Spirit Guardians** (CD 19)\n· Troll 2 · 🎲 19 -1 = **18** vs CD 19 → **12** de dano\n· Troll 3 · 🎲 18 -1 = **17** vs CD 19 → **12** de dano\n· Cão Infernal 1 · 🎲 14 +1 = **15** vs CD 19 → **12** de dano\n· Cão Infernal 2 · 🎲 17 +1 = **18** vs CD 19 → **12** de dano\n· Cão Infernal 3 · 🎲 12 +1 = **13** vs CD 19 → **12** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3931,7 +3943,7 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":11}"
+       "valor": "{\"ameaca\":7}"
       }
      ],
      "-": []
@@ -3940,14 +3952,14 @@
      "+": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 29,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 46,
+       "hp_max": 58,
        "indice": 3,
        "matilha": 1,
        "nome": "Cão Infernal 1",
@@ -3959,14 +3971,14 @@
       },
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 29,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 46,
+       "hp_max": 58,
        "indice": 4,
        "matilha": 1,
        "nome": "Cão Infernal 2",
@@ -3978,14 +3990,14 @@
       },
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 29,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 46,
+       "hp_max": 58,
        "indice": 5,
        "matilha": 1,
        "nome": "Cão Infernal 3",
@@ -3997,38 +4009,38 @@
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 0,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 17,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 68,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 82,
+       "hp_max": 94,
        "indice": 2,
        "matilha": 0,
        "nome": "Troll 3",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -4037,14 +4049,14 @@
      "-": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 3,
        "matilha": 1,
        "nome": "Cão Infernal 1",
@@ -4056,14 +4068,14 @@
       },
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 4,
        "matilha": 1,
        "nome": "Cão Infernal 2",
@@ -4075,14 +4087,14 @@
       },
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 45,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 58,
+       "hp_max": 58,
        "indice": 5,
        "matilha": 1,
        "nome": "Cão Infernal 3",
@@ -4094,38 +4106,38 @@
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 11,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 29,
+       "hp_max": 94,
        "indice": 1,
        "matilha": 0,
        "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 84,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 94,
+       "hp_max": 94,
        "indice": 2,
        "matilha": 0,
        "nome": "Troll 3",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -4166,10 +4178,10 @@
    "quem": 102,
    "faz": "habilidade:action_surge",
    "alvos": [
-    2
+    1
    ],
    "leu": {
-    "resposta": "✨ **Action Surge**\n💥 🎲 **20** — **CRITICO!** **14** de dano em Troll 3.\n⚔️ 🎲 **14** +12 = **26** vs CA 15 — acertou Troll 3, **13** de dano.\n💥 🎲 **19** — **CRITICO!** **26** de dano em Troll 3.\n⚔️ 🎲 **17** +12 = **29** vs CA 15 — acertou Troll 3, **16** de dano.\n⚔️ 🎲 **8** +12 = **20** vs CA 15 — acertou Cão Infernal 1, **11** de dano.\n⚔️ 🎲 **15** +12 = **27** vs CA 15 — acertou Cão Infernal 1, **20** de dano."
+    "resposta": "✨ **Action Surge**\n⚔️ 🎲 **8** +12 = **20** vs CA 15 — acertou Troll 2, **11** de dano.\n⚔️ 🎲 **15** +12 = **27** vs CA 15 — acertou Troll 2, **20** de dano.\n⚔️ 🎲 **7** +12 = **19** vs CA 15 — acertou Troll 3, **18** de dano.\n⚔️ 🎲 **16** +12 = **28** vs CA 15 — acertou Troll 3, **17** de dano.\n⚔️ 🎲 **5** +12 = **17** vs CA 15 — acertou Troll 3, **19** de dano.\n⚔️ 🎲 **14** +12 = **26** vs CA 15 — acertou Troll 3, **20** de dano."
    },
    "canal": [
     {
@@ -4184,33 +4196,33 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (2 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n👹 **Cão Infernal 2** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*"
+         "name": "Inimigos (4 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n👹 **Troll 3** ▰▱▱▱▱▱▱▱ · CA 15 · 3 golpes 😵 *atordoado*\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️🎯❗\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103 🛡️🎯❗\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 70/93 💠\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Barbaro101 26%❗ · Bardo105 22% · Guerreiro102 19% · Paladino103 17% · Clerigo104 15%"
+         "value": "Barbaro101 26%❗ · Bardo105 22% · Guerreiro102 19% · Paladino103 17% · Clerigo104 16%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n✅ `20` 🧝 Clerigo104\n✅ `19` 👹 Cão Infernal 3 — 😵 perdeu a vez\n✅ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n✅ `15` 👹 Cão Infernal 2 — 😵 perdeu a vez\n☠️ `14` ~~Troll 2~~\n▶️ `10` 🧝 Paladino103 — **sua vez de escolher**\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n✅ `20` 🧝 Clerigo104\n✅ `19` 👹 Cão Infernal 3 — 😵 perdeu a vez\n✅ `16` 🧝 Guerreiro102\n✅ `16` 👹 Troll 3 — 😵 perdeu a vez\n✅ `15` 👹 Cão Infernal 2 — 😵 perdeu a vez\n☠️ `14` ~~Troll 2~~\n▶️ `10` 🧝 Paladino103 — **sua vez de escolher**\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Bardo105 usa **Mass Cure Wounds**\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **12** de dano\n⚔️ Barbaro101 · 🎲 19 +11 = **30** vs CA 15 → **22** de dano\n✨ Clerigo104 usa **Cure Wounds**\n↩️ **Cão Infernal 3** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Guerreiro102\n✨ Guerreiro102 usa **Second Wind**\n↩️ **Troll 3** · Mordida · 🎲 10 +7 = **17** vs CA 21 → errou Clerigo104\n↩️ **Troll 3** · Garra · 🎲 12 +7 = **19** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 2** · Mordida · 🎲 17 +5 = **22** vs CA 21 → **18** de dano em Guerreiro102\n🩹 **Troll 2** regenera **10** HP\n↩️ **Troll 2** · Mordida · 🎲 3 +7 = **10** vs CA 23 → errou Paladino103\n↩️ **Troll 2** · Garra · 🎲 6 +7 = **13** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 11 +5 = **16** vs CA 21 → errou Guerreiro102"
+         "value": "…\n↩️ **Troll 3** · Dilacerar · 🎲 12 +7 = **19** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n↩️ **Troll 3** · Dilacerar · 🎲 6 +7 = **13** vs CA 21 → errou Guerreiro102\n✴️ **Cão Infernal 2** · Sopro de Fogo em Paladino103 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n✴️ **Cão Infernal 2** · Sopro de Fogo em Clerigo104 · 🎲 9 +6 = **15** vs CD 12 → resistiu: **8** de dano (metade)\n✴️ **Cão Infernal 2** · Sopro de Fogo em Guerreiro102 · 🎲 6 +5 = **11** vs CD 12 → falhou: **17** de dano\n🩹 **Troll 2** regenera **15** HP\n↩️ **Troll 2** · Dilacerar · 💢 🎲 **1** → erro critico, Paladino103 escapa\n↩️ **Troll 2** · Dilacerar · 🎲 18 +7 = **25** vs CA 23 → **10** de dano em Paladino103\n↩️ **Troll 2** · Dilacerar · 🎲 9 +7 = **16** vs CA 23 → errou Paladino103\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104\n↩️ **Cão Infernal 1** · Mordida · 🎲 15 +5 = **20** vs CA 21 → errou Clerigo104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **18** de dano\n⚔️ Barbaro101 · 🎲 15 +11 = **26** vs CA 15 → **21** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **14** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **13** de dano\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **26** de dano\n⚔️ Guerreiro102 · 🎲 17 +12 = **29** vs CA 15 → **16** de dano\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Cão Infernal 2 está atordoado e perde a vez"
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n⚔️ Guerreiro102 · 🎲 7 +12 = **19** vs CA 15 → **18** de dano\n⚔️ Guerreiro102 · 🎲 16 +12 = **28** vs CA 15 → **17** de dano\n⚔️ Guerreiro102 · 🎲 5 +12 = **17** vs CA 15 → **19** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Troll 3 está atordoado e perde a vez\n😵 Cão Infernal 2 está atordoado e perde a vez"
         }
        ],
        "flags": 0,
@@ -4229,15 +4241,27 @@
        ],
        "opcoes": [
         [
+         "Troll 3",
+         "2",
+         "▰▱▱▱▱▱▱▱ · CA 15",
+         false
+        ],
+        [
+         "Cão Infernal 1",
+         "3",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ],
+        [
          "Cão Infernal 2",
          "4",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
          "Cão Infernal 3",
          "5",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ]
        ],
@@ -4278,12 +4302,25 @@
     "run_ataques": {
      "+": [
       {
-       "alvo": 2,
+       "alvo": 1,
        "bonus": 12,
        "ca_alvo": 15,
-       "d20": 14,
-       "dano": 13,
+       "d20": 15,
+       "dano": 20,
        "indice": 1,
+       "origem": "habilidade",
+       "passo": 4,
+       "rodada": 3,
+       "run_id": 1,
+       "user_id": 102
+      },
+      {
+       "alvo": 1,
+       "bonus": 12,
+       "ca_alvo": 15,
+       "d20": 8,
+       "dano": 11,
+       "indice": 0,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 3,
@@ -4294,8 +4331,21 @@
        "alvo": 2,
        "bonus": 12,
        "ca_alvo": 15,
-       "d20": 17,
-       "dano": 16,
+       "d20": 14,
+       "dano": 20,
+       "indice": 5,
+       "origem": "habilidade",
+       "passo": 4,
+       "rodada": 3,
+       "run_id": 1,
+       "user_id": 102
+      },
+      {
+       "alvo": 2,
+       "bonus": 12,
+       "ca_alvo": 15,
+       "d20": 16,
+       "dano": 17,
        "indice": 3,
        "origem": "habilidade",
        "passo": 4,
@@ -4307,9 +4357,9 @@
        "alvo": 2,
        "bonus": 12,
        "ca_alvo": 15,
-       "d20": 19,
-       "dano": 26,
-       "indice": 2,
+       "d20": 5,
+       "dano": 19,
+       "indice": 4,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 3,
@@ -4320,35 +4370,9 @@
        "alvo": 2,
        "bonus": 12,
        "ca_alvo": 15,
-       "d20": 20,
-       "dano": 14,
-       "indice": 0,
-       "origem": "habilidade",
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "user_id": 102
-      },
-      {
-       "alvo": 3,
-       "bonus": 12,
-       "ca_alvo": 15,
-       "d20": 15,
-       "dano": 20,
-       "indice": 5,
-       "origem": "habilidade",
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "user_id": 102
-      },
-      {
-       "alvo": 3,
-       "bonus": 12,
-       "ca_alvo": 15,
-       "d20": 8,
-       "dano": 11,
-       "indice": 4,
+       "d20": 7,
+       "dano": 18,
+       "indice": 2,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 3,
@@ -4392,7 +4416,7 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":14}"
+       "valor": "{\"ameaca\":11}"
       }
      ],
      "-": []
@@ -4400,39 +4424,39 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 5,
-       "ataques": 1,
+       "ataque": 7,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
        "hp_atual": 0,
-       "hp_max": 45,
-       "indice": 3,
-       "matilha": 1,
-       "nome": "Cão Infernal 1",
+       "hp_max": 94,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 0,
+       "regeneracao": 15,
        "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 0,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 8,
+       "hp_max": 94,
        "indice": 2,
        "matilha": 0,
        "nome": "Troll 3",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -4440,39 +4464,39 @@
      ],
      "-": [
       {
-       "ataque": 5,
-       "ataques": 1,
+       "ataque": 7,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 29,
-       "hp_max": 45,
-       "indice": 3,
-       "matilha": 1,
-       "nome": "Cão Infernal 1",
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 17,
+       "hp_max": 94,
+       "indice": 1,
+       "matilha": 0,
+       "nome": "Troll 2",
        "passo": 4,
-       "regeneracao": 0,
+       "regeneracao": 15,
        "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
       },
       {
        "ataque": 7,
-       "ataques": 2,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d6+4",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 7, \"dano\": \"1d6+4\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"SAB\", \"cd\": 14, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Garra\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
-       "habilidade": "{\"nome\": \"Golpe Poderoso\", \"save\": \"ATK\", \"cd\": 0, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 68,
-       "hp_max": 84,
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 82,
+       "hp_max": 94,
        "indice": 2,
        "matilha": 0,
        "nome": "Troll 3",
        "passo": 4,
-       "regeneracao": 10,
+       "regeneracao": 15,
        "run_id": 1,
        "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
@@ -4483,7 +4507,7 @@
      "+": [
       {
        "acao": "action_surge",
-       "alvos": "[2]",
+       "alvos": "[1]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 3,
@@ -4513,10 +4537,10 @@
    "quem": 103,
    "faz": "habilidade:golpe_divino",
    "alvos": [
-    4
+    2
    ],
    "leu": {
-    "resposta": "✨ **Golpe Divino**\n⚔️ 🎲 **7** +11 = **18** vs CA 15 — acertou Cão Infernal 2, **41** de dano.\n⤷ arma 1d8+7 → **15**\n⤷ passiva +8\n⤷ Golpe Divino 3d8 → **18**",
+    "resposta": "✨ **Golpe Divino**\n⚔️ 🎲 **4** +11 = **15** vs CA 15 — acertou Troll 3, **34** de dano.\n⤷ arma 1d8+7 → **8**\n⤷ passiva +8\n⤷ Golpe Divino 3d8 → **18**",
     "apagada": true
    },
    "canal": [
@@ -4532,28 +4556,28 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (1 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n☠️ ~~Cão Infernal 2~~ — abatido\n👹 **Cão Infernal 3** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*"
+         "name": "Inimigos (3 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n👹 **Cão Infernal 1** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 74/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 20% · Paladino103 18% · Bardo105 16%"
+         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 19% · Bardo105 18% · Paladino103 17%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "▶️ `23` 🧝 Bardo105 — **sua vez de escolher**\n▫️ `23` 🧝 Barbaro101\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n☠️ `15` ~~Cão Infernal 2~~\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+         "value": "▶️ `23` 🧝 Bardo105 — **sua vez de escolher**\n▫️ `23` 🧝 Barbaro101\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **18** de dano\n⚔️ Barbaro101 · 🎲 15 +11 = **26** vs CA 15 → **21** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **14** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **13** de dano\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **26** de dano\n⚔️ Guerreiro102 · 🎲 17 +12 = **29** vs CA 15 → **16** de dano\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 7 +11 = **18** vs CA 15 → **41** de dano\n✨ Paladino103 usa **Golpe Divino**"
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n⚔️ Guerreiro102 · 🎲 7 +12 = **19** vs CA 15 → **18** de dano\n⚔️ Guerreiro102 · 🎲 16 +12 = **28** vs CA 15 → **17** de dano\n⚔️ Guerreiro102 · 🎲 5 +12 = **17** vs CA 15 → **19** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Troll 3 está atordoado e perde a vez\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 4 +11 = **15** vs CA 15 → **34** de dano\n✨ Paladino103 usa **Golpe Divino**\n😵 Cão Infernal 1 está atordoado e perde a vez"
         }
        ],
        "flags": 0,
@@ -4564,10 +4588,32 @@
      ],
      "view": [
       {
-       "botao": "Atacar",
-       "id": "inc:atacar:1:OBJ",
-       "estilo": "ButtonStyle.danger",
-       "emoji": "⚔️",
+       "menu": "Atacar quem?",
+       "id": "inc:alvo:1:OBJ",
+       "valores": [
+        1,
+        1
+       ],
+       "opcoes": [
+        [
+         "Cão Infernal 1",
+         "3",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ],
+        [
+         "Cão Infernal 2",
+         "4",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ],
+        [
+         "Cão Infernal 3",
+         "5",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ]
+       ],
        "desligado": false,
        "linha": null
       },
@@ -4603,7 +4649,7 @@
     {
      "mensagem": 1014,
      "como": "editada",
-     "conteudo": "✨ **Hypnotic Pattern** (CD 19)\n· Troll 2 · 🎲 18 -1 = **17** vs CD 19 → **perde a vez**\n· Troll 3 · 🎲 9 -1 = **8** vs CD 19 → **perde a vez**\n· Cão Infernal 1 · 🎲 12 +1 = **13** vs CD 19 → **perde a vez**\n· Cão Infernal 2 · 🎲 9 +1 = **10** vs CD 19 → **perde a vez**\n· Cão Infernal 3 · 🎲 16 +1 = **17** vs CD 19 → **perde a vez**",
+     "conteudo": "✨ **Hypnotic Pattern** (CD 19)\n· Troll 2 · 🎲 20 -1 = **19** vs CD 19 → resistiu\n· Troll 3 · 🎲 12 -1 = **11** vs CD 19 → **perde a vez**\n· Cão Infernal 1 · 🎲 6 +1 = **7** vs CD 19 → **perde a vez**\n· Cão Infernal 2 · 🎲 13 +1 = **14** vs CD 19 → **perde a vez**\n· Cão Infernal 3 · 🎲 6 +1 = **7** vs CD 19 → **perde a vez**",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -4621,7 +4667,7 @@
     {
      "mensagem": 1016,
      "como": "editada",
-     "conteudo": "✨ **Spirit Guardians** (CD 19)\n· Troll 2 · 🎲 6 -1 = **5** vs CD 19 → **16** de dano\n· Troll 3 · 🎲 8 -1 = **7** vs CD 19 → **16** de dano\n· Cão Infernal 1 · 🎲 5 +1 = **6** vs CD 19 → **16** de dano\n· Cão Infernal 2 · 🎲 2 +1 = **3** vs CD 19 → **16** de dano\n· Cão Infernal 3 · 🎲 6 +1 = **7** vs CD 19 → **16** de dano\n☠️ caem: Troll 2",
+     "conteudo": "✨ **Spirit Guardians** (CD 19)\n· Troll 2 · 🎲 19 -1 = **18** vs CD 19 → **12** de dano\n· Troll 3 · 🎲 18 -1 = **17** vs CD 19 → **12** de dano\n· Cão Infernal 1 · 🎲 14 +1 = **15** vs CD 19 → **12** de dano\n· Cão Infernal 2 · 🎲 17 +1 = **18** vs CD 19 → **12** de dano\n· Cão Infernal 3 · 🎲 12 +1 = **13** vs CD 19 → **12** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -4659,11 +4705,11 @@
     "run_ataques": {
      "+": [
       {
-       "alvo": 4,
+       "alvo": 2,
        "bonus": 11,
        "ca_alvo": 15,
-       "d20": 7,
-       "dano": 41,
+       "d20": 4,
+       "dano": 34,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -4708,7 +4754,7 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":4}"
+       "valor": "{\"ameaca\":1}"
       }
      ],
      "-": [
@@ -4720,7 +4766,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 101,
@@ -4787,44 +4833,66 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 5,
-       "ataques": 1,
+       "ataque": 7,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
        "hp_atual": 0,
-       "hp_max": 45,
-       "indice": 4,
-       "matilha": 1,
-       "nome": "Cão Infernal 2",
+       "hp_max": 94,
+       "indice": 2,
+       "matilha": 0,
+       "nome": "Troll 3",
        "passo": 4,
-       "regeneracao": 0,
+       "regeneracao": 15,
        "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 5,
-       "ataques": 1,
+       "ataque": 7,
+       "ataques": 3,
        "ca": 15,
-       "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 29,
-       "hp_max": 45,
-       "indice": 4,
-       "matilha": 1,
-       "nome": "Cão Infernal 2",
+       "carregada": 1,
+       "dano": "2d6+4",
+       "golpes": "[{\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Dilacerar\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
+       "habilidade": null,
+       "hp_atual": 8,
+       "hp_max": 94,
+       "indice": 2,
+       "matilha": 0,
+       "nome": "Troll 3",
        "passo": 4,
-       "regeneracao": 0,
+       "regeneracao": 15,
        "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves": "{\"FOR\": 4, \"DES\": 1, \"CON\": 5, \"INT\": -2, \"SAB\": -1, \"CAR\": -2}",
        "saves_vantagem": "[]"
+      }
+     ]
+    },
+    "run_participantes": {
+     "+": [
+      {
+       "hp_atual": 74,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
+      }
+     ],
+     "-": [
+      {
+       "hp_atual": 70,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
       }
      ]
     },
@@ -4832,7 +4900,7 @@
      "+": [
       {
        "acao": "golpe_divino",
-       "alvos": "[4]",
+       "alvos": "[2]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 3,
@@ -4863,7 +4931,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **17** +11 = **28** vs CA 15 — acertou Cão Infernal 3, **10** de dano."
+    "resposta": "💥 🎲 **20** — **CRITICO!** **16** de dano em Cão Infernal 1."
    },
    "canal": [
     {
@@ -4878,33 +4946,33 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (1 de pé de 6)",
-         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n☠️ ~~Cão Infernal 2~~ — abatido\n👹 **Cão Infernal 3** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes 😵 *atordoado*"
+         "name": "Inimigos (3 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n👹 **Cão Infernal 1** ▰▰▰▰▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 74/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 20% · Paladino103 18% · Bardo105 16%"
+         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 19% · Bardo105 18% · Paladino103 17%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `23` 🧝 Bardo105\n▶️ `23` 🧝 Barbaro101 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n☠️ `15` ~~Cão Infernal 2~~\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+         "value": "✅ `23` 🧝 Bardo105\n▶️ `23` 🧝 Barbaro101 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n▫️ ` 8` 👹 Cão Infernal 1 — 😵 perde a vez\n☠️ ` 5` ~~Troll 1~~"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **18** de dano\n⚔️ Barbaro101 · 🎲 15 +11 = **26** vs CA 15 → **21** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **14** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **13** de dano\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **26** de dano\n⚔️ Guerreiro102 · 🎲 17 +12 = **29** vs CA 15 → **16** de dano\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 7 +11 = **18** vs CA 15 → **41** de dano\n✨ Paladino103 usa **Golpe Divino**"
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n⚔️ Guerreiro102 · 🎲 7 +12 = **19** vs CA 15 → **18** de dano\n⚔️ Guerreiro102 · 🎲 16 +12 = **28** vs CA 15 → **17** de dano\n⚔️ Guerreiro102 · 🎲 5 +12 = **17** vs CA 15 → **19** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Troll 3 está atordoado e perde a vez\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 4 +11 = **15** vs CA 15 → **34** de dano\n✨ Paladino103 usa **Golpe Divino**\n😵 Cão Infernal 1 está atordoado e perde a vez"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Bardo105 · 🎲 17 +11 = **28** vs CA 15 → **10** de dano"
+         "value": "💥 **CRITICO!** Bardo105 · 🎲 **20** → **16** de dano"
         }
        ],
        "flags": 0,
@@ -4915,10 +4983,32 @@
      ],
      "view": [
       {
-       "botao": "Atacar",
-       "id": "inc:atacar:1:OBJ",
-       "estilo": "ButtonStyle.danger",
-       "emoji": "⚔️",
+       "menu": "Atacar quem?",
+       "id": "inc:alvo:1:OBJ",
+       "valores": [
+        1,
+        1
+       ],
+       "opcoes": [
+        [
+         "Cão Infernal 1",
+         "3",
+         "▰▰▰▰▱▱▱▱ · CA 15",
+         false
+        ],
+        [
+         "Cão Infernal 2",
+         "4",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ],
+        [
+         "Cão Infernal 3",
+         "5",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ]
+       ],
        "desligado": false,
        "linha": null
       },
@@ -4947,11 +5037,11 @@
     "run_ataques": {
      "+": [
       {
-       "alvo": 5,
+       "alvo": 3,
        "bonus": 11,
        "ca_alvo": 15,
-       "d20": 17,
-       "dano": 10,
+       "d20": 20,
+       "dano": 16,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -4996,7 +5086,7 @@
        "expira": 6,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":1}"
+       "valor": "{\"ameaca\":2}"
       }
      ],
      "-": []
@@ -5005,17 +5095,17 @@
      "+": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 19,
-       "hp_max": 45,
-       "indice": 5,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 30,
+       "hp_max": 58,
+       "indice": 3,
        "matilha": 1,
-       "nome": "Cão Infernal 3",
+       "nome": "Cão Infernal 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
@@ -5026,17 +5116,17 @@
      "-": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 29,
-       "hp_max": 45,
-       "indice": 5,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 46,
+       "hp_max": 58,
+       "indice": 3,
        "matilha": 1,
-       "nome": "Cão Infernal 3",
+       "nome": "Cão Infernal 1",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
@@ -5068,7 +5158,1189 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **17** +11 = **28** vs CA 15 — acertou Cão Infernal 3, **10** de dano.\n⚔️ 🎲 **11** +11 = **22** vs CA 15 — acertou Cão Infernal 3, **14** de dano.",
+    "resposta": "⚔️ 🎲 **5** +11 = **16** vs CA 15 — acertou Cão Infernal 1, **21** de dano.\n⚔️ 🎲 **14** +11 = **25** vs CA 15 — acertou Cão Infernal 1, **18** de dano."
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (2 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n👹 **Cão Infernal 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 74/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 19% · Bardo105 18% · Paladino103 17%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n▶️ `20` 🧝 Clerigo104 — **sua vez de escolher**\n▫️ `19` 👹 Cão Infernal 3 — 😵 perde a vez\n▫️ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 3",
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n⚔️ Guerreiro102 · 🎲 7 +12 = **19** vs CA 15 → **18** de dano\n⚔️ Guerreiro102 · 🎲 16 +12 = **28** vs CA 15 → **17** de dano\n⚔️ Guerreiro102 · 🎲 5 +12 = **17** vs CA 15 → **19** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Troll 3 está atordoado e perde a vez\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 4 +11 = **15** vs CA 15 → **34** de dano\n✨ Paladino103 usa **Golpe Divino**\n😵 Cão Infernal 1 está atordoado e perde a vez"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4 (em andamento)",
+         "value": "💥 **CRITICO!** Bardo105 · 🎲 **20** → **16** de dano\n⚔️ Barbaro101 · 🎲 5 +11 = **16** vs CA 15 → **21** de dano\n⚔️ Barbaro101 · 🎲 14 +11 = **25** vs CA 15 → **18** de dano"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 4"
+      }
+     ],
+     "view": [
+      {
+       "menu": "Atacar quem?",
+       "id": "inc:alvo:1:OBJ",
+       "valores": [
+        1,
+        1
+       ],
+       "opcoes": [
+        [
+         "Cão Infernal 2",
+         "4",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ],
+        [
+         "Cão Infernal 3",
+         "5",
+         "▰▰▰▰▰▰▱▱ · CA 15",
+         false
+        ]
+       ],
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_ataques": {
+     "+": [
+      {
+       "alvo": 3,
+       "bonus": 11,
+       "ca_alvo": 15,
+       "d20": 14,
+       "dano": 18,
+       "indice": 1,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 101
+      },
+      {
+       "alvo": 3,
+       "bonus": 11,
+       "ca_alvo": 15,
+       "d20": 5,
+       "dano": 21,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 101
+      }
+     ],
+     "-": []
+    },
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 2,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 1,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_efeitos": {
+     "+": [
+      {
+       "alvo_id": 101,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":4}"
+      }
+     ],
+     "-": []
+    },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 0,
+       "hp_max": 58,
+       "indice": 3,
+       "matilha": 1,
+       "nome": "Cão Infernal 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 30,
+       "hp_max": 58,
+       "indice": 3,
+       "matilha": 1,
+       "nome": "Cão Infernal 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ]
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 4,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 101
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 4,
+   "quem": 104,
+   "faz": "habilidade:flame_strike",
+   "alvos": [],
+   "leu": {
+    "apagada": true
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (2 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n👹 **Cão Infernal 2** ▰▱▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*\n👹 **Cão Infernal 3** ▰▱▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 74/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 19% · Bardo105 18% · Paladino103 17%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n✅ `20` 🧝 Clerigo104\n✅ `19` 👹 Cão Infernal 3 — 😵 perdeu a vez\n▶️ `16` 🧝 Guerreiro102 — **sua vez de escolher**\n☠️ `16` ~~Troll 3~~\n▫️ `15` 👹 Cão Infernal 2 — 😵 perde a vez\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 3",
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n⚔️ Guerreiro102 · 🎲 7 +12 = **19** vs CA 15 → **18** de dano\n⚔️ Guerreiro102 · 🎲 16 +12 = **28** vs CA 15 → **17** de dano\n⚔️ Guerreiro102 · 🎲 5 +12 = **17** vs CA 15 → **19** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Troll 3 está atordoado e perde a vez\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 4 +11 = **15** vs CA 15 → **34** de dano\n✨ Paladino103 usa **Golpe Divino**\n😵 Cão Infernal 1 está atordoado e perde a vez"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4 (em andamento)",
+         "value": "💥 **CRITICO!** Bardo105 · 🎲 **20** → **16** de dano\n⚔️ Barbaro101 · 🎲 5 +11 = **16** vs CA 15 → **21** de dano\n⚔️ Barbaro101 · 🎲 14 +11 = **25** vs CA 15 → **18** de dano\n✨ Clerigo104 usa **Flame Strike**\n😵 Cão Infernal 3 está atordoado e perde a vez"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 4"
+      }
+     ],
+     "view": [
+      {
+       "menu": "Atacar quem?",
+       "id": "inc:alvo:1:OBJ",
+       "valores": [
+        1,
+        1
+       ],
+       "opcoes": [
+        [
+         "Cão Infernal 2",
+         "4",
+         "▰▱▱▱▱▱▱▱ · CA 15",
+         false
+        ],
+        [
+         "Cão Infernal 3",
+         "5",
+         "▰▱▱▱▱▱▱▱ · CA 15",
+         false
+        ]
+       ],
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    },
+    {
+     "mensagem": 1020,
+     "como": "nova",
+     "conteudo": "✨ **Flame Strike** (CD 19)\n· Cão Infernal 2 · 🎲 1 +1 = **2** vs CD 19 → **38** de dano\n· Cão Infernal 3 · 🎲 4 +1 = **5** vs CD 19 → **38** de dano",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 4,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 2,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_efeitos": {
+     "+": [
+      {
+       "alvo_id": 104,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":9}"
+      }
+     ],
+     "-": []
+    },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 8,
+       "hp_max": 58,
+       "indice": 4,
+       "matilha": 1,
+       "nome": "Cão Infernal 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 8,
+       "hp_max": 58,
+       "indice": 5,
+       "matilha": 1,
+       "nome": "Cão Infernal 3",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 46,
+       "hp_max": 58,
+       "indice": 4,
+       "matilha": 1,
+       "nome": "Cão Infernal 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 46,
+       "hp_max": 58,
+       "indice": 5,
+       "matilha": 1,
+       "nome": "Cão Infernal 3",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ]
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "flame_strike",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 4,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 104
+      }
+     ],
+     "-": []
+    },
+    "run_usos": {
+     "+": [
+      {
+       "chave": "incursao",
+       "habilidade": "flame_strike",
+       "run_id": 1,
+       "user_id": 104,
+       "usos": 1
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 4,
+   "quem": 102,
+   "faz": "ataque",
+   "alvos": [],
+   "leu": {
+    "resposta": "⚔️ 🎲 **14** +12 = **26** vs CA 15 — acertou Cão Infernal 2, **14** de dano.\n💢 🎲 **1 natural** — erro critico, o golpe passa longe."
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (1 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n☠️ ~~Cão Infernal 2~~ — abatido\n👹 **Cão Infernal 3** ▰▱▱▱▱▱▱▱ · CA 15 · 2 golpes 😵 *atordoado*"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▱ 74/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 19% · Bardo105 18% · Paladino103 17%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "✅ `23` 🧝 Bardo105\n✅ `23` 🧝 Barbaro101\n✅ `20` 🧝 Clerigo104\n✅ `19` 👹 Cão Infernal 3 — 😵 perdeu a vez\n✅ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n☠️ `15` ~~Cão Infernal 2~~\n☠️ `14` ~~Troll 2~~\n▶️ `10` 🧝 Paladino103 — **sua vez de escolher**\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 3",
+         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 8 +11 = **19** vs CA 15 → **12** de dano\n💥 **CRITICO!** Barbaro101 · 🎲 **20** → **25** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n⚔️ Guerreiro102 · 🎲 7 +12 = **19** vs CA 15 → **18** de dano\n⚔️ Guerreiro102 · 🎲 16 +12 = **28** vs CA 15 → **17** de dano\n⚔️ Guerreiro102 · 🎲 5 +12 = **17** vs CA 15 → **19** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Troll 3 está atordoado e perde a vez\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 4 +11 = **15** vs CA 15 → **34** de dano\n✨ Paladino103 usa **Golpe Divino**\n😵 Cão Infernal 1 está atordoado e perde a vez"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4 (em andamento)",
+         "value": "💥 **CRITICO!** Bardo105 · 🎲 **20** → **16** de dano\n⚔️ Barbaro101 · 🎲 5 +11 = **16** vs CA 15 → **21** de dano\n⚔️ Barbaro101 · 🎲 14 +11 = **25** vs CA 15 → **18** de dano\n✨ Clerigo104 usa **Flame Strike**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **14** de dano\n💢 Guerreiro102 · 🎲 **1** → erro critico, passa longe"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 4"
+      }
+     ],
+     "view": [
+      {
+       "botao": "Atacar",
+       "id": "inc:atacar:1:OBJ",
+       "estilo": "ButtonStyle.danger",
+       "emoji": "⚔️",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_ataques": {
+     "+": [
+      {
+       "alvo": 4,
+       "bonus": 12,
+       "ca_alvo": 15,
+       "d20": 14,
+       "dano": 14,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 102
+      },
+      {
+       "alvo": 5,
+       "bonus": 12,
+       "ca_alvo": 15,
+       "d20": 1,
+       "dano": 0,
+       "indice": 1,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 102
+      }
+     ],
+     "-": []
+    },
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 8,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 4,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_efeitos": {
+     "+": [
+      {
+       "alvo_id": 102,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":1}"
+      }
+     ],
+     "-": []
+    },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 0,
+       "hp_max": 58,
+       "indice": 4,
+       "matilha": 1,
+       "nome": "Cão Infernal 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 0,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 8,
+       "hp_max": 58,
+       "indice": 4,
+       "matilha": 1,
+       "nome": "Cão Infernal 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 1, \"CON\": 2, \"INT\": -2, \"SAB\": 1, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ]
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 4,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 102
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 4,
+   "quem": 103,
+   "faz": "habilidade:cura_pelas_maos",
+   "alvos": [
+    103
+   ],
+   "leu": {
+    "apagada": true
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (1 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n☠️ ~~Cão Infernal 2~~ — abatido\n👹 **Cão Infernal 3** ▰▱▱▱▱▱▱▱ · CA 15 · 2 golpes"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Barbaro101 23% · Clerigo104 22% · Guerreiro102 21% · Paladino103 20% · Bardo105 14%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "▶️ `23` 🧝 Bardo105 — **sua vez de escolher**\n▫️ `23` 🧝 Barbaro101\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3\n▫️ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n☠️ `15` ~~Cão Infernal 2~~\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4",
+         "value": "💥 **CRITICO!** Bardo105 · 🎲 **20** → **16** de dano\n⚔️ Barbaro101 · 🎲 5 +11 = **16** vs CA 15 → **21** de dano\n⚔️ Barbaro101 · 🎲 14 +11 = **25** vs CA 15 → **18** de dano\n✨ Clerigo104 usa **Flame Strike**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **14** de dano\n💢 Guerreiro102 · 🎲 **1** → erro critico, passa longe\n✨ Paladino103 usa **Cura pelas Maos**"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 5"
+      }
+     ],
+     "view": [
+      {
+       "botao": "Atacar",
+       "id": "inc:atacar:1:OBJ",
+       "estilo": "ButtonStyle.danger",
+       "emoji": "⚔️",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    },
+    {
+     "mensagem": 1019,
+     "como": "editada",
+     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1020,
+     "como": "editada",
+     "conteudo": "✨ **Flame Strike** (CD 19)\n· Cão Infernal 2 · 🎲 1 +1 = **2** vs CD 19 → **38** de dano\n· Cão Infernal 3 · 🎲 4 +1 = **5** vs CD 19 → **38** de dano",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1021,
+     "como": "nova",
+     "conteudo": "✨ **Cura pelas Maos**: Paladino103 recupera **19** de HP (93/93).",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1022,
+     "como": "nova",
+     "conteudo": "⚔️ **Rodada 5** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 0,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 8,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_efeitos": {
+     "+": [
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":2}"
+      }
+     ],
+     "-": [
+      {
+       "alvo_id": 101,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":4}"
+      },
+      {
+       "alvo_id": 102,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":11}"
+      },
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":1}"
+      },
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "pocao_dano",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"dano_extra\": 1}"
+      },
+      {
+       "alvo_id": 104,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":7}"
+      },
+      {
+       "alvo_id": 105,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":8}"
+      },
+      {
+       "alvo_id": 2,
+       "alvo_tipo": "inimigo",
+       "dono": 105,
+       "efeito": "atordoado",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"por\": \"Hypnotic Pattern\"}"
+      },
+      {
+       "alvo_id": 3,
+       "alvo_tipo": "inimigo",
+       "dono": 105,
+       "efeito": "atordoado",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"por\": \"Hypnotic Pattern\"}"
+      },
+      {
+       "alvo_id": 4,
+       "alvo_tipo": "inimigo",
+       "dono": 105,
+       "efeito": "atordoado",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"por\": \"Hypnotic Pattern\"}"
+      },
+      {
+       "alvo_id": 5,
+       "alvo_tipo": "inimigo",
+       "dono": 105,
+       "efeito": "atordoado",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"por\": \"Hypnotic Pattern\"}"
+      }
+     ]
+    },
+    "run_participantes": {
+     "+": [
+      {
+       "hp_atual": 93,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
+      }
+     ],
+     "-": [
+      {
+       "hp_atual": 74,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 5,
+       "user_id": 103
+      }
+     ]
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "cura_pelas_maos",
+       "alvos": "[103]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 4,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 103
+      }
+     ],
+     "-": []
+    },
+    "run_usos": {
+     "+": [
+      {
+       "chave": "descanso:0",
+       "habilidade": "cura_pelas_maos",
+       "run_id": 1,
+       "user_id": 103,
+       "usos": 1
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 5,
+   "quem": 105,
+   "faz": "ataque",
+   "alvos": [],
+   "leu": {
+    "resposta": "💢 🎲 **1 natural** — erro critico, o golpe passa longe."
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (1 de pé de 6)",
+         "value": "☠️ ~~Troll 1~~ — abatido\n☠️ ~~Troll 2~~ — abatido\n☠️ ~~Troll 3~~ — abatido\n☠️ ~~Cão Infernal 1~~ — abatido\n☠️ ~~Cão Infernal 2~~ — abatido\n👹 **Cão Infernal 3** ▰▱▱▱▱▱▱▱ · CA 15 · 2 golpes"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Barbaro101 23% · Clerigo104 22% · Guerreiro102 21% · Paladino103 20% · Bardo105 14%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "✅ `23` 🧝 Bardo105\n▶️ `23` 🧝 Barbaro101 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo104\n▫️ `19` 👹 Cão Infernal 3\n▫️ `16` 🧝 Guerreiro102\n☠️ `16` ~~Troll 3~~\n☠️ `15` ~~Cão Infernal 2~~\n☠️ `14` ~~Troll 2~~\n▫️ `10` 🧝 Paladino103\n☠️ ` 8` ~~Cão Infernal 1~~\n☠️ ` 5` ~~Troll 1~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4",
+         "value": "💥 **CRITICO!** Bardo105 · 🎲 **20** → **16** de dano\n⚔️ Barbaro101 · 🎲 5 +11 = **16** vs CA 15 → **21** de dano\n⚔️ Barbaro101 · 🎲 14 +11 = **25** vs CA 15 → **18** de dano\n✨ Clerigo104 usa **Flame Strike**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **14** de dano\n💢 Guerreiro102 · 🎲 **1** → erro critico, passa longe\n✨ Paladino103 usa **Cura pelas Maos**"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 5 (em andamento)",
+         "value": "💢 Bardo105 · 🎲 **1** → erro critico, passa longe"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 5"
+      }
+     ],
+     "view": [
+      {
+       "botao": "Atacar",
+       "id": "inc:atacar:1:OBJ",
+       "estilo": "ButtonStyle.danger",
+       "emoji": "⚔️",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_ataques": {
+     "+": [
+      {
+       "alvo": 5,
+       "bonus": 11,
+       "ca_alvo": 15,
+       "d20": 1,
+       "dano": 0,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "user_id": 105
+      }
+     ],
+     "-": []
+    },
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 1,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 0,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 5,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 105
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 5,
+   "quem": 101,
+   "faz": "habilidade:brutal_strike",
+   "alvos": [],
+   "leu": {
+    "resposta": "**Brutal Strike** so vale com a outra habilidade ligada."
+   },
+   "canal": [],
+   "banco": {}
+  },
+  {
+   "rodada": 5,
+   "quem": 101,
+   "faz": "ataque",
+   "alvos": [],
+   "leu": {
+    "resposta": "⚔️ 🎲 **17** +11 = **28** vs CA 15 — acertou Cão Infernal 3, **21** de dano.",
     "apagada": true
    },
    "canal": [
@@ -5090,12 +6362,12 @@
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73  ✨\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro102 25% · Barbaro101 21% · Clerigo104 20% · Paladino103 18% · Bardo105 16%"
+         "value": "Barbaro101 23% · Clerigo104 22% · Guerreiro102 21% · Paladino103 20% · Bardo105 14%"
         },
         {
          "inline": false,
@@ -5104,19 +6376,19 @@
         },
         {
          "inline": false,
-         "name": "Rodada 3",
-         "value": "✨ Bardo105 usa **Hypnotic Pattern**\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **18** de dano\n⚔️ Barbaro101 · 🎲 15 +11 = **26** vs CA 15 → **21** de dano\n✨ Barbaro101 usa **Reckless Attack**\n✨ Clerigo104 usa **Spirit Guardians**\n😵 Cão Infernal 3 está atordoado e perde a vez\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **14** de dano\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **13** de dano\n💥 **CRITICO!** Guerreiro102 · 🎲 **20** → **26** de dano\n⚔️ Guerreiro102 · 🎲 17 +12 = **29** vs CA 15 → **16** de dano\n⚔️ Guerreiro102 · 🎲 8 +12 = **20** vs CA 15 → **11** de dano\n⚔️ Guerreiro102 · 🎲 15 +12 = **27** vs CA 15 → **20** de dano\n✨ Guerreiro102 usa **Action Surge**\n😵 Cão Infernal 2 está atordoado e perde a vez\n⚔️ Paladino103 · 🎲 7 +11 = **18** vs CA 15 → **41** de dano\n✨ Paladino103 usa **Golpe Divino**"
+         "name": "Rodada 4",
+         "value": "💥 **CRITICO!** Bardo105 · 🎲 **20** → **16** de dano\n⚔️ Barbaro101 · 🎲 5 +11 = **16** vs CA 15 → **21** de dano\n⚔️ Barbaro101 · 🎲 14 +11 = **25** vs CA 15 → **18** de dano\n✨ Clerigo104 usa **Flame Strike**\n😵 Cão Infernal 3 está atordoado e perde a vez\n⚔️ Guerreiro102 · 🎲 14 +12 = **26** vs CA 15 → **14** de dano\n💢 Guerreiro102 · 🎲 **1** → erro critico, passa longe\n✨ Paladino103 usa **Cura pelas Maos**"
         },
         {
          "inline": false,
-         "name": "Rodada 4",
-         "value": "⚔️ Bardo105 · 🎲 17 +11 = **28** vs CA 15 → **10** de dano\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **10** de dano\n⚔️ Barbaro101 · 🎲 11 +11 = **22** vs CA 15 → **14** de dano"
+         "name": "Rodada 5",
+         "value": "💢 Bardo105 · 🎲 **1** → erro critico, passa longe\n⚔️ Barbaro101 · 🎲 17 +11 = **28** vs CA 15 → **21** de dano"
         }
        ],
        "flags": 0,
        "color": 10038562,
        "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 4"
+       "title": "🏁 Sala OBJ — rodada 5"
       }
      ],
      "view": null,
@@ -5124,16 +6396,16 @@
      "apagada": false
     },
     {
-     "mensagem": 1019,
+     "mensagem": 1022,
      "como": "editada",
-     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
+     "conteudo": "⚔️ **Rodada 5** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
      "embeds": [],
      "view": null,
      "arquivo": null,
      "apagada": true
     },
     {
-     "mensagem": 1020,
+     "mensagem": 1023,
      "como": "nova",
      "conteudo": null,
      "embeds": [
@@ -5141,8 +6413,8 @@
        "fields": [
         {
          "inline": false,
-         "name": "6 inimigos foram derrotados em 4 rodada(s)",
-         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 75/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▰ 73/73\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
+         "name": "6 inimigos foram derrotados em 5 rodada(s)",
+         "value": "❤️ Barbaro101 — ▰▰▰▰▰▰ 103/103\n❤️ Guerreiro102 — ▰▰▰▰▰▱ 76/93\n❤️ Paladino103 — ▰▰▰▰▰▰ 93/93\n❤️ Clerigo104 — ▰▰▰▰▰▱ 65/73\n❤️ Bardo105 — ▰▰▰▰▰▰ 71/71"
         },
         {
          "inline": false,
@@ -5172,7 +6444,7 @@
      "apagada": false
     },
     {
-     "mensagem": 1021,
+     "mensagem": 1024,
      "como": "nova",
      "conteudo": null,
      "embeds": [
@@ -5326,25 +6598,12 @@
        "alvo": 5,
        "bonus": 11,
        "ca_alvo": 15,
-       "d20": 11,
-       "dano": 14,
-       "indice": 1,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 4,
-       "run_id": 1,
-       "user_id": 101
-      },
-      {
-       "alvo": 5,
-       "bonus": 11,
-       "ca_alvo": 15,
        "d20": 17,
-       "dano": 10,
+       "dano": 21,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "user_id": 101
       }
@@ -5356,7 +6615,7 @@
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "sala_id": "OBJ",
        "vez": 2,
@@ -5367,7 +6626,7 @@
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "sala_id": "OBJ",
        "vez": 1,
@@ -5381,11 +6640,11 @@
        "alvo_id": 101,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:4",
-       "expira": 6,
+       "efeito": "ameaca_rodada:5",
+       "expira": 7,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":3}"
+       "valor": "{\"ameaca\":1}"
       }
      ],
      "-": []
@@ -5394,14 +6653,14 @@
      "+": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
        "hp_atual": 0,
-       "hp_max": 45,
+       "hp_max": 58,
        "indice": 5,
        "matilha": 1,
        "nome": "Cão Infernal 3",
@@ -5415,14 +6674,14 @@
      "-": [
       {
        "ataque": 5,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 0,
-       "dano": "1d8+3+2d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+2d6\"}]",
-       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"6d6\", \"alvos\": 2, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 19,
-       "hp_max": 45,
+       "dano": "1d8+3+1d6",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d8+3+1d6\"}]",
+       "habilidade": "{\"nome\": \"Sopro de Fogo\", \"save\": \"DES\", \"cd\": 12, \"texto\": \"\", \"dano\": \"5d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 8,
+       "hp_max": 58,
        "indice": 5,
        "matilha": 1,
        "nome": "Cão Infernal 3",
@@ -5454,7 +6713,7 @@
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "substituto": null,
        "user_id": 101

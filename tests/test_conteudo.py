@@ -723,16 +723,16 @@ def caso_a_planilha_com_tema_separa_por_ponto_e_virgula():
 
 
 def caso_o_bestiario_tem_ambiente():
-    # Os números fixos são os do Monster Manual: a importação de ambiente
-    # casou 385 de 385, e um número que muda aqui é importação que saiu torta.
+    # Os números fixos são os do Monster Manual 2025: um número que muda aqui é
+    # importação que saiu torta.
     # Os livros de 2024 crescem a cada revisão, então eles entram só na
     # cobrança de que ninguém fica sem o campo.
     do_mm = bestiario.carregar(livros=None)
-    assert len(do_mm) == 385, len(do_mm)
+    assert len(do_mm) == 501, len(do_mm)
     com = [c for c in do_mm if bestiario.ambientes_de(c)]
     nenhures = [c for c in do_mm if bestiario.de_lugar_nenhum(c)]
-    assert len(com) == 315, len(com)
-    assert len(nenhures) == 70, len(nenhures)
+    assert len(com) == 372, len(com)
+    assert len(nenhures) == 129, len(nenhures)
 
     criaturas = bestiario.carregar()
     assert len(criaturas) > len(do_mm), "os livros de data/criaturas/ não entraram"

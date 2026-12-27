@@ -342,7 +342,7 @@ def caso_sugerir_recusa_pedido_torto():
     assert "erro" in S.sugerir(dificuldade="impossivel")
     assert "erro" in S.sugerir(tier=9)
     assert "erro" in S.sugerir(classe="padeiro")
-    vazio = S.sugerir(tier=1, tipo="celestial", ambiente="underwater")
+    vazio = S.sugerir(tier=1, tipo="ooze", ambiente="underwater")
     assert "erro" in vazio and vazio.get("dica"), vazio
     print("  sugerir recusa dificuldade, tier, classe e filtro impossível: ok")
 

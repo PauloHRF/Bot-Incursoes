@@ -112,7 +112,7 @@
        {
         "inline": false,
         "name": "Inimigos (5 de pé de 5)",
-        "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+        "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
        },
        {
         "inline": false,
@@ -127,12 +127,12 @@
        {
         "inline": false,
         "name": "Iniciativa",
-        "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+        "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
        },
        {
         "inline": false,
         "name": "Rodada 1 (em andamento)",
-        "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103"
+        "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 1** · Mordida · 🎲 7 +5 = **12** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 2 +5 = **7** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103"
        }
       ],
       "flags": 0,
@@ -171,13 +171,13 @@
        [
         "Aranha de Fase 1",
         "3",
-        "▰▰▰▰▰▰▰▰ · CA 13",
+        "▰▰▰▰▰▰▰▰ · CA 14",
         false
        ],
        [
         "Aranha de Fase 2",
         "4",
-        "▰▰▰▰▰▰▰▰ · CA 13",
+        "▰▰▰▰▰▰▰▰ · CA 14",
         false
        ]
       ],
@@ -232,7 +232,7 @@
    "pontos_lancamentos": [],
    "run_ataques": [],
    "run_combate": [
-    "{\"decaiu\": 0, \"passo\": 4, \"rodada\": 1, \"run_id\": 1, \"sala_id\": \"OBJ\", \"vez\": 1, \"vez_desde\": \"<relogio>\"}"
+    "{\"decaiu\": 0, \"passo\": 4, \"rodada\": 1, \"run_id\": 1, \"sala_id\": \"OBJ\", \"vez\": 2, \"vez_desde\": \"<relogio>\"}"
    ],
    "run_condicoes": [],
    "run_descansos": [],
@@ -243,18 +243,18 @@
     "{\"alvo_id\": 101, \"d20\": 13, \"modificador\": 4, \"nome\": \"Guerreiro101\", \"passo\": 4, \"posicao\": 6, \"run_id\": 1, \"tipo\": \"personagem\"}",
     "{\"alvo_id\": 102, \"d20\": 16, \"modificador\": 4, \"nome\": \"Clerigo102\", \"passo\": 4, \"posicao\": 3, \"run_id\": 1, \"tipo\": \"personagem\"}",
     "{\"alvo_id\": 103, \"d20\": 11, \"modificador\": 8, \"nome\": \"Ladino103\", \"passo\": 4, \"posicao\": 4, \"run_id\": 1, \"tipo\": \"personagem\"}",
-    "{\"alvo_id\": 104, \"d20\": 13, \"modificador\": 8, \"nome\": \"Feiticeiro104\", \"passo\": 4, \"posicao\": 1, \"run_id\": 1, \"tipo\": \"personagem\"}",
+    "{\"alvo_id\": 104, \"d20\": 13, \"modificador\": 8, \"nome\": \"Feiticeiro104\", \"passo\": 4, \"posicao\": 2, \"run_id\": 1, \"tipo\": \"personagem\"}",
     "{\"alvo_id\": 105, \"d20\": 13, \"modificador\": 4, \"nome\": \"Druida105\", \"passo\": 4, \"posicao\": 5, \"run_id\": 1, \"tipo\": \"personagem\"}",
     "{\"alvo_id\": 2, \"d20\": 5, \"modificador\": 0, \"nome\": \"Gárgula 3\", \"passo\": 4, \"posicao\": 9, \"run_id\": 1, \"tipo\": \"inimigo\"}",
-    "{\"alvo_id\": 3, \"d20\": 20, \"modificador\": 2, \"nome\": \"Aranha de Fase 1\", \"passo\": 4, \"posicao\": 0, \"run_id\": 1, \"tipo\": \"inimigo\"}",
-    "{\"alvo_id\": 4, \"d20\": 19, \"modificador\": 2, \"nome\": \"Aranha de Fase 2\", \"passo\": 4, \"posicao\": 2, \"run_id\": 1, \"tipo\": \"inimigo\"}"
+    "{\"alvo_id\": 3, \"d20\": 20, \"modificador\": 3, \"nome\": \"Aranha de Fase 1\", \"passo\": 4, \"posicao\": 0, \"run_id\": 1, \"tipo\": \"inimigo\"}",
+    "{\"alvo_id\": 4, \"d20\": 19, \"modificador\": 3, \"nome\": \"Aranha de Fase 2\", \"passo\": 4, \"posicao\": 1, \"run_id\": 1, \"tipo\": \"inimigo\"}"
    ],
    "run_inimigos": [
-    "{\"ataque\": 4, \"ataques\": 1, \"ca\": 13, \"carregada\": 1, \"dano\": \"1d10+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"1d10+2\\\", \\\"efeito\\\": {\\\"nome\\\": \\\"Mordida\\\", \\\"save\\\": \\\"CON\\\", \\\"cd\\\": 13, \\\"texto\\\": \\\"\\\", \\\"dano\\\": null, \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"envenenado\\\"], \\\"cada\\\": 2, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": false}}]\", \"habilidade\": null, \"hp_atual\": 32, \"hp_max\": 32, \"indice\": 3, \"matilha\": 0, \"nome\": \"Aranha de Fase 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 2, \\\"CON\\\": 1, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 4, \"ataques\": 1, \"ca\": 13, \"carregada\": 1, \"dano\": \"1d10+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"1d10+2\\\", \\\"efeito\\\": {\\\"nome\\\": \\\"Mordida\\\", \\\"save\\\": \\\"CON\\\", \\\"cd\\\": 13, \\\"texto\\\": \\\"\\\", \\\"dano\\\": null, \\\"alvos\\\": 1, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"envenenado\\\"], \\\"cada\\\": 2, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": false}}]\", \"habilidade\": null, \"hp_atual\": 32, \"hp_max\": 32, \"indice\": 4, \"matilha\": 0, \"nome\": \"Aranha de Fase 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 2, \\\"CON\\\": 1, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 4, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"1d6+2\\\"}]\", \"habilidade\": null, \"hp_atual\": 52, \"hp_max\": 52, \"indice\": 0, \"matilha\": 0, \"nome\": \"Gárgula 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 0, \\\"CON\\\": 3, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 4, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"1d6+2\\\"}]\", \"habilidade\": null, \"hp_atual\": 52, \"hp_max\": 52, \"indice\": 1, \"matilha\": 0, \"nome\": \"Gárgula 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 0, \\\"CON\\\": 3, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
-    "{\"ataque\": 4, \"ataques\": 1, \"ca\": 15, \"carregada\": 1, \"dano\": \"1d6+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"1d6+2\\\"}]\", \"habilidade\": null, \"hp_atual\": 52, \"hp_max\": 52, \"indice\": 2, \"matilha\": 0, \"nome\": \"Gárgula 3\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 0, \\\"CON\\\": 3, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}"
+    "{\"ataque\": 4, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"2d4+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"2d4+2\\\"}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"2d4+2\\\"}]\", \"habilidade\": null, \"hp_atual\": 67, \"hp_max\": 67, \"indice\": 0, \"matilha\": 0, \"nome\": \"Gárgula 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 0, \\\"CON\\\": 3, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 4, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"2d4+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"2d4+2\\\"}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"2d4+2\\\"}]\", \"habilidade\": null, \"hp_atual\": 67, \"hp_max\": 67, \"indice\": 1, \"matilha\": 0, \"nome\": \"Gárgula 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 0, \\\"CON\\\": 3, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 4, \"ataques\": 2, \"ca\": 15, \"carregada\": 1, \"dano\": \"2d4+2\", \"golpes\": \"[{\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"2d4+2\\\"}, {\\\"nome\\\": \\\"Garra\\\", \\\"ataque\\\": 4, \\\"dano\\\": \\\"2d4+2\\\"}]\", \"habilidade\": null, \"hp_atual\": 67, \"hp_max\": 67, \"indice\": 2, \"matilha\": 0, \"nome\": \"Gárgula 3\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 0, \\\"CON\\\": 3, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 5, \"ataques\": 2, \"ca\": 14, \"carregada\": 1, \"dano\": \"1d10+3+2d8\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3+2d8\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3+2d8\\\"}]\", \"habilidade\": null, \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 3, \"matilha\": 0, \"nome\": \"Aranha de Fase 1\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 3, \\\"CON\\\": 1, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}",
+    "{\"ataque\": 5, \"ataques\": 2, \"ca\": 14, \"carregada\": 1, \"dano\": \"1d10+3+2d8\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3+2d8\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"1d10+3+2d8\\\"}]\", \"habilidade\": null, \"hp_atual\": 45, \"hp_max\": 45, \"indice\": 4, \"matilha\": 0, \"nome\": \"Aranha de Fase 2\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 2, \\\"DES\\\": 3, \\\"CON\\\": 1, \\\"INT\\\": -2, \\\"SAB\\\": 0, \\\"CAR\\\": -2}\", \"saves_vantagem\": \"[]\"}"
    ],
    "run_invocacoes": [],
    "run_mapa": [],
@@ -309,7 +309,7 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
@@ -324,12 +324,12 @@
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 1** · Mordida · 🎲 7 +5 = **12** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 2 +5 = **7** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103"
         }
        ],
        "flags": 0,
@@ -368,13 +368,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -509,7 +509,7 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
@@ -524,12 +524,12 @@
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 1** · Mordida · 🎲 7 +5 = **12** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 2 +5 = **7** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103"
         }
        ],
        "flags": 0,
@@ -568,13 +568,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -656,7 +656,7 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
@@ -671,12 +671,12 @@
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 1** · Mordida · 🎲 7 +5 = **12** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 2 +5 = **7** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103"
         }
        ],
        "flags": 0,
@@ -715,13 +715,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -801,7 +801,7 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
@@ -816,12 +816,12 @@
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n✅ `21` 🧝 Feiticeiro104\n✅ `21` 👹 Aranha de Fase 2\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n✅ `21` 🧝 Feiticeiro104\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 12 +4 = **16** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Cure Wounds**\n💨 Ladino103 · 🎲 2 +7 = **9** vs CA 15 → errou\n✨ Ladino103 usa **Furtividade**"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 1** · Mordida · 🎲 7 +5 = **12** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 2 +5 = **7** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n✨ Clerigo102 usa **Cure Wounds**\n⚔️ Ladino103 · 🎲 12 +7 = **19** vs CA 15 → **15** de dano\n✨ Ladino103 usa **Furtividade**"
         }
        ],
        "flags": 0,
@@ -842,7 +842,7 @@
         [
          "Gárgula 1",
          "0",
-         "▰▰▰▰▰▰▰▰ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -860,13 +860,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -944,8 +944,8 @@
        "alvo": 0,
        "bonus": 7,
        "ca_alvo": 15,
-       "d20": 2,
-       "dano": 0,
+       "d20": 12,
+       "dano": 15,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -975,7 +975,7 @@
        "rodada": 1,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ]
@@ -1002,9 +1002,63 @@
        "passo": 4,
        "run_id": 1,
        "valor": "{\"desde\": 2}"
+      },
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:1",
+       "expira": 3,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":3}"
       }
      ],
      "-": []
+    },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 4,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 1,
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
+       "habilidade": null,
+       "hp_atual": 52,
+       "hp_max": 67,
+       "indice": 0,
+       "matilha": 0,
+       "nome": "Gárgula 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 4,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 1,
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
+       "habilidade": null,
+       "hp_atual": 67,
+       "hp_max": 67,
+       "indice": 0,
+       "matilha": 0,
+       "nome": "Gárgula 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ]
     },
     "run_turnos": {
      "+": [
@@ -1086,32 +1140,32 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 55/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▰ 45/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▱▱▱ 32/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▱▱ 31/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 35% · Druida105 21% · Clerigo102 18% · Feiticeiro104 15% · Ladino103 11%"
+         "value": "Guerreiro101 30% · Druida105 21% · Clerigo102 18% · Ladino103 16% · Feiticeiro104 15%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 12 +4 = **16** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Cure Wounds**\n💨 Ladino103 · 🎲 2 +7 = **9** vs CA 15 → errou\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 10 +9 = **19** vs CA 15 → **12** de dano\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 19 +9 = **28** vs CA 15 → **8** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 1** · Mordida · 💢 🎲 **1** → erro critico, Druida105 escapa\n↩️ **Gárgula 3** · Mordida · 🎲 18 +4 = **22** vs CA 19 → **7** de dano em Guerreiro101"
+         "value": "…\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n✨ Clerigo102 usa **Cure Wounds**\n⚔️ Ladino103 · 🎲 12 +7 = **19** vs CA 15 → **15** de dano\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 18 +9 = **27** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n💢 Guerreiro101 · 🎲 **1** → erro critico, passa longe\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Garra · 🎲 18 +4 = **22** vs CA 17 → **6** de dano em Druida105\n↩️ **Gárgula 2** · Garra · 🎲 10 +4 = **14** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 🎲 11 +4 = **15** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 💥 **CRITICO!** 🎲 **20** → **12** de dano em Druida105\n↩️ **Gárgula 3** · Garra · 🎲 10 +4 = **14** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 3** · Garra · 🎲 8 +4 = **12** vs CA 19 → errou Clerigo102"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101"
         }
        ],
        "flags": 0,
@@ -1150,13 +1204,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -1254,9 +1308,9 @@
        "alvo": 0,
        "bonus": 9,
        "ca_alvo": 15,
-       "d20": 10,
-       "dano": 12,
-       "indice": 0,
+       "d20": 1,
+       "dano": 0,
+       "indice": 2,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -1269,7 +1323,7 @@
        "ca_alvo": 15,
        "d20": 14,
        "dano": 15,
-       "indice": 3,
+       "indice": 1,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -1280,9 +1334,9 @@
        "alvo": 0,
        "bonus": 9,
        "ca_alvo": 15,
-       "d20": 19,
-       "dano": 8,
-       "indice": 2,
+       "d20": 18,
+       "dano": 10,
+       "indice": 0,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -1295,7 +1349,7 @@
        "ca_alvo": 15,
        "d20": 3,
        "dano": 0,
-       "indice": 1,
+       "indice": 3,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -1313,7 +1367,7 @@
        "rodada": 2,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ],
@@ -1339,7 +1393,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":9}"
+       "valor": "{\"ameaca\":5}"
       },
       {
        "alvo_id": 101,
@@ -1398,14 +1452,14 @@
      "+": [
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 17,
-       "hp_max": 52,
+       "hp_atual": 27,
+       "hp_max": 67,
        "indice": 0,
        "matilha": 0,
        "nome": "Gárgula 1",
@@ -1419,14 +1473,14 @@
      "-": [
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
        "hp_atual": 52,
-       "hp_max": 52,
+       "hp_max": 67,
        "indice": 0,
        "matilha": 0,
        "nome": "Gárgula 1",
@@ -1441,7 +1495,15 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 55,
+       "hp_atual": 31,
+       "personagem_id": 5,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 105
+      },
+      {
+       "hp_atual": 32,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -1450,6 +1512,14 @@
       }
      ],
      "-": [
+      {
+       "hp_atual": 45,
+       "personagem_id": 5,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 105
+      },
       {
        "hp_atual": 57,
        "personagem_id": 1,
@@ -1532,32 +1602,32 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 55/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▰ 45/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▱▱▱ 32/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▱▱ 31/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 35% · Druida105 21% · Clerigo102 18% · Feiticeiro104 15% · Ladino103 11%"
+         "value": "Guerreiro101 30% · Druida105 21% · Clerigo102 18% · Ladino103 16% · Feiticeiro104 15%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 12 +4 = **16** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Cure Wounds**\n💨 Ladino103 · 🎲 2 +7 = **9** vs CA 15 → errou\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 10 +9 = **19** vs CA 15 → **12** de dano\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 19 +9 = **28** vs CA 15 → **8** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 1** · Mordida · 💢 🎲 **1** → erro critico, Druida105 escapa\n↩️ **Gárgula 3** · Mordida · 🎲 18 +4 = **22** vs CA 19 → **7** de dano em Guerreiro101"
+         "value": "…\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n✨ Clerigo102 usa **Cure Wounds**\n⚔️ Ladino103 · 🎲 12 +7 = **19** vs CA 15 → **15** de dano\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 18 +9 = **27** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n💢 Guerreiro101 · 🎲 **1** → erro critico, passa longe\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Garra · 🎲 18 +4 = **22** vs CA 17 → **6** de dano em Druida105\n↩️ **Gárgula 2** · Garra · 🎲 10 +4 = **14** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 🎲 11 +4 = **15** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 💥 **CRITICO!** 🎲 **20** → **12** de dano em Druida105\n↩️ **Gárgula 3** · Garra · 🎲 10 +4 = **14** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 3** · Garra · 🎲 8 +4 = **12** vs CA 19 → errou Clerigo102"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101"
         }
        ],
        "flags": 0,
@@ -1596,13 +1666,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -1670,32 +1740,32 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 55/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▰ 45/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▱▱▱ 32/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▱▱ 31/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 35% · Druida105 21% · Clerigo102 18% · Feiticeiro104 15% · Ladino103 11%"
+         "value": "Guerreiro101 30% · Druida105 21% · Clerigo102 18% · Ladino103 16% · Feiticeiro104 15%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 12 +4 = **16** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Cure Wounds**\n💨 Ladino103 · 🎲 2 +7 = **9** vs CA 15 → errou\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 10 +9 = **19** vs CA 15 → **12** de dano\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 19 +9 = **28** vs CA 15 → **8** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 1** · Mordida · 💢 🎲 **1** → erro critico, Druida105 escapa\n↩️ **Gárgula 3** · Mordida · 🎲 18 +4 = **22** vs CA 19 → **7** de dano em Guerreiro101"
+         "value": "…\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n✨ Clerigo102 usa **Cure Wounds**\n⚔️ Ladino103 · 🎲 12 +7 = **19** vs CA 15 → **15** de dano\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 18 +9 = **27** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n💢 Guerreiro101 · 🎲 **1** → erro critico, passa longe\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Garra · 🎲 18 +4 = **22** vs CA 17 → **6** de dano em Druida105\n↩️ **Gárgula 2** · Garra · 🎲 10 +4 = **14** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 🎲 11 +4 = **15** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 💥 **CRITICO!** 🎲 **20** → **12** de dano em Druida105\n↩️ **Gárgula 3** · Garra · 🎲 10 +4 = **14** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 3** · Garra · 🎲 8 +4 = **12** vs CA 19 → errou Clerigo102"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101"
         }
        ],
        "flags": 0,
@@ -1734,13 +1804,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -1808,32 +1878,32 @@
         {
          "inline": false,
          "name": "Inimigos (5 de pé de 5)",
-         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "👹 **Gárgula 1** ▰▰▰▱▱▱▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 55/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▰ 45/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▱▱▱ 32/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▱▱ 31/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 35% · Druida105 21% · Clerigo102 18% · Feiticeiro104 15% · Ladino103 11%"
+         "value": "Guerreiro101 30% · Druida105 21% · Clerigo102 18% · Ladino103 16% · Feiticeiro104 15%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n▫️ ` 9` 👹 Gárgula 1\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 12 +4 = **16** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Cure Wounds**\n💨 Ladino103 · 🎲 2 +7 = **9** vs CA 15 → errou\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 10 +9 = **19** vs CA 15 → **12** de dano\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 19 +9 = **28** vs CA 15 → **8** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 1** · Mordida · 💢 🎲 **1** → erro critico, Druida105 escapa\n↩️ **Gárgula 3** · Mordida · 🎲 18 +4 = **22** vs CA 19 → **7** de dano em Guerreiro101"
+         "value": "…\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n✨ Clerigo102 usa **Cure Wounds**\n⚔️ Ladino103 · 🎲 12 +7 = **19** vs CA 15 → **15** de dano\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 18 +9 = **27** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n💢 Guerreiro101 · 🎲 **1** → erro critico, passa longe\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Garra · 🎲 18 +4 = **22** vs CA 17 → **6** de dano em Druida105\n↩️ **Gárgula 2** · Garra · 🎲 10 +4 = **14** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 🎲 11 +4 = **15** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 💥 **CRITICO!** 🎲 **20** → **12** de dano em Druida105\n↩️ **Gárgula 3** · Garra · 🎲 10 +4 = **14** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 3** · Garra · 🎲 8 +4 = **12** vs CA 19 → errou Clerigo102"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101"
         }
        ],
        "flags": 0,
@@ -1872,13 +1942,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -1964,32 +2034,32 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▱ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▰▰▰▱ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 55/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 37/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▰ 45/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▱▱▱ 32/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 39/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▱▱ 31/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 35% · Druida105 21% · Clerigo102 18% · Feiticeiro104 15% · Ladino103 11%"
+         "value": "Guerreiro101 30% · Druida105 21% · Clerigo102 18% · Ladino103 16% · Feiticeiro104 15%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n✅ `21` 🧝 Feiticeiro104\n✅ `21` 👹 Aranha de Fase 2\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n✅ `21` 🧝 Feiticeiro104\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +4 = **14** vs CA 16 → errou Ladino103\n↩️ **Aranha de Fase 2** · Mordida · 🎲 12 +4 = **16** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Cure Wounds**\n💨 Ladino103 · 🎲 2 +7 = **9** vs CA 15 → errou\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 10 +9 = **19** vs CA 15 → **12** de dano\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 19 +9 = **28** vs CA 15 → **8** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 1** · Mordida · 💢 🎲 **1** → erro critico, Druida105 escapa\n↩️ **Gárgula 3** · Mordida · 🎲 18 +4 = **22** vs CA 19 → **7** de dano em Guerreiro101"
+         "value": "…\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 16 → errou Ladino103\n✨ Clerigo102 usa **Cure Wounds**\n⚔️ Ladino103 · 🎲 12 +7 = **19** vs CA 15 → **15** de dano\n✨ Ladino103 usa **Furtividade**\n✨ Druida105 usa **Aura of Vitality**\n⚔️ Guerreiro101 · 🎲 18 +9 = **27** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 15 → **15** de dano\n💢 Guerreiro101 · 🎲 **1** → erro critico, passa longe\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n✨ Guerreiro101 usa **Action Surge**\n↩️ **Gárgula 2** · Garra · 🎲 18 +4 = **22** vs CA 17 → **6** de dano em Druida105\n↩️ **Gárgula 2** · Garra · 🎲 10 +4 = **14** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 🎲 11 +4 = **15** vs CA 17 → errou Druida105\n↩️ **Gárgula 1** · Garra · 💥 **CRITICO!** 🎲 **20** → **12** de dano em Druida105\n↩️ **Gárgula 3** · Garra · 🎲 10 +4 = **14** vs CA 19 → errou Clerigo102\n↩️ **Gárgula 3** · Garra · 🎲 8 +4 = **12** vs CA 19 → errou Clerigo102"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105\n✨ Feiticeiro104 usa **Chromatic Orb**\n↩️ **Aranha de Fase 2** · Mordida · 🎲 19 +4 = **23** vs CA 16 → **8** de dano em Ladino103\n✴️ **Aranha de Fase 2** · Mordida em Ladino103 · 🎲 10 +4 = **14** vs CD 13 → resistiu\n💨 Clerigo102 · 🎲 6 +8 = **14** vs CA 15 → errou\n⚔️ Clerigo102 · 🎲 10 +8 = **18** vs CA 15 → **7** de dano"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101\n✨ Feiticeiro104 usa **Chromatic Orb**\n💢 Clerigo102 · 🎲 **1** → erro critico, passa longe\n⚔️ Clerigo102 · 🎲 7 +8 = **15** vs CA 15 → **6** de dano"
         }
        ],
        "flags": 0,
@@ -2022,13 +2092,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -2058,7 +2128,7 @@
     {
      "mensagem": 1009,
      "como": "nova",
-     "conteudo": "✨ **Chromatic Orb** (CD 16)\n· Gárgula 1 → **24** de dano\n☠️ caem: Gárgula 1",
+     "conteudo": "✨ **Chromatic Orb** (CD 16)\n· Gárgula 1 → **32** de dano\n☠️ caem: Gárgula 1",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2081,9 +2151,9 @@
        "alvo": 1,
        "bonus": 8,
        "ca_alvo": 15,
-       "d20": 10,
-       "dano": 7,
-       "indice": 1,
+       "d20": 1,
+       "dano": 0,
+       "indice": 0,
        "origem": "turno",
        "passo": 4,
        "rodada": 2,
@@ -2094,9 +2164,9 @@
        "alvo": 1,
        "bonus": 8,
        "ca_alvo": 15,
-       "d20": 6,
-       "dano": 0,
-       "indice": 0,
+       "d20": 7,
+       "dano": 6,
+       "indice": 1,
        "origem": "turno",
        "passo": 4,
        "rodada": 2,
@@ -2125,7 +2195,7 @@
        "rodada": 2,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ]
@@ -2140,7 +2210,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":1}"
       },
       {
        "alvo_id": 103,
@@ -2160,7 +2230,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":4}"
+       "valor": "{\"ameaca\":5}"
       }
      ],
      "-": []
@@ -2169,14 +2239,14 @@
      "+": [
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
        "hp_atual": 0,
-       "hp_max": 52,
+       "hp_max": 67,
        "indice": 0,
        "matilha": 0,
        "nome": "Gárgula 1",
@@ -2188,14 +2258,14 @@
       },
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 45,
-       "hp_max": 52,
+       "hp_atual": 61,
+       "hp_max": 67,
        "indice": 1,
        "matilha": 0,
        "nome": "Gárgula 2",
@@ -2209,14 +2279,14 @@
      "-": [
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 17,
-       "hp_max": 52,
+       "hp_atual": 27,
+       "hp_max": 67,
        "indice": 0,
        "matilha": 0,
        "nome": "Gárgula 1",
@@ -2228,14 +2298,14 @@
       },
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 52,
-       "hp_max": 52,
+       "hp_atual": 67,
+       "hp_max": 67,
        "indice": 1,
        "matilha": 0,
        "nome": "Gárgula 2",
@@ -2244,28 +2314,6 @@
        "run_id": 1,
        "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
        "saves_vantagem": "[]"
-      }
-     ]
-    },
-    "run_participantes": {
-     "+": [
-      {
-       "hp_atual": 37,
-       "personagem_id": 3,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 103
-      }
-     ],
-     "-": [
-      {
-       "hp_atual": 45,
-       "personagem_id": 3,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 103
       }
      ]
     },
@@ -2345,7 +2393,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "💨 🎲 **3** +8 = **11** vs CA 15 — errou Gárgula 2.",
+    "resposta": "⚔️ 🎲 **15** +8 = **23** vs CA 15 — acertou Gárgula 2, **7** de dano.",
     "apagada": true
    },
    "canal": [
@@ -2362,32 +2410,32 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 41/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 35/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 36/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▱▱ 37/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 38/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 30/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 35/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 30% · Clerigo102 20% · Feiticeiro104 20% · Druida105 20% · Ladino103 10%"
+         "value": "Guerreiro101 26% · Feiticeiro104 22% · Druida105 22% · Clerigo102 20% · Ladino103 10%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105\n✨ Feiticeiro104 usa **Chromatic Orb**\n↩️ **Aranha de Fase 2** · Mordida · 🎲 19 +4 = **23** vs CA 16 → **8** de dano em Ladino103\n✴️ **Aranha de Fase 2** · Mordida em Ladino103 · 🎲 10 +4 = **14** vs CD 13 → resistiu\n💨 Clerigo102 · 🎲 6 +8 = **14** vs CA 15 → errou\n⚔️ Clerigo102 · 🎲 10 +8 = **18** vs CA 15 → **7** de dano\n💨 Druida105 · 🎲 3 +8 = **11** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 9 +9 = **18** vs CA 15 → **7** de dano\n⚔️ Guerreiro101 · 🎲 11 +9 = **20** vs CA 15 → **15** de dano\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 15 → **7** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Mordida · 🎲 3 +4 = **7** vs CA 15 → errou Feiticeiro104"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101\n✨ Feiticeiro104 usa **Chromatic Orb**\n💢 Clerigo102 · 🎲 **1** → erro critico, passa longe\n⚔️ Clerigo102 · 🎲 7 +8 = **15** vs CA 15 → **6** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **7** de dano\n💨 Guerreiro101 · 🎲 5 +9 = **14** vs CA 15 → errou\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **6** de dano em Ladino103\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **5** de dano em Ladino103\n↩️ **Gárgula 3** · Garra · 🎲 16 +4 = **20** vs CA 15 → **6** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Garra · 🎲 17 +4 = **21** vs CA 15 → **6** de dano em Feiticeiro104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -2408,7 +2456,7 @@
         [
          "Gárgula 2",
          "1",
-         "▰▰▰▰▱▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -2420,13 +2468,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -2465,7 +2513,7 @@
     {
      "mensagem": 1009,
      "como": "editada",
-     "conteudo": "✨ **Chromatic Orb** (CD 16)\n· Gárgula 1 → **24** de dano\n☠️ caem: Gárgula 1",
+     "conteudo": "✨ **Chromatic Orb** (CD 16)\n· Gárgula 1 → **32** de dano\n☠️ caem: Gárgula 1",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2497,8 +2545,8 @@
        "alvo": 1,
        "bonus": 8,
        "ca_alvo": 15,
-       "d20": 3,
-       "dano": 0,
+       "d20": 15,
+       "dano": 7,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -2510,8 +2558,8 @@
        "alvo": 1,
        "bonus": 9,
        "ca_alvo": 15,
-       "d20": 11,
-       "dano": 15,
+       "d20": 3,
+       "dano": 0,
        "indice": 1,
        "origem": "turno",
        "passo": 4,
@@ -2523,8 +2571,8 @@
        "alvo": 1,
        "bonus": 9,
        "ca_alvo": 15,
-       "d20": 9,
-       "dano": 7,
+       "d20": 5,
+       "dano": 0,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -2543,7 +2591,7 @@
        "rodada": 3,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ],
@@ -2562,14 +2610,14 @@
     "run_efeitos": {
      "+": [
       {
-       "alvo_id": 101,
+       "alvo_id": 105,
        "alvo_tipo": "personagem",
        "dono": null,
        "efeito": "ameaca_rodada:2",
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":6}"
+       "valor": "{\"ameaca\":1}"
       }
      ],
      "-": [
@@ -2581,7 +2629,17 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":9}"
+       "valor": "{\"ameaca\":5}"
+      },
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:1",
+       "expira": 3,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":3}"
       }
      ]
     },
@@ -2589,14 +2647,14 @@
      "+": [
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 23,
-       "hp_max": 52,
+       "hp_atual": 54,
+       "hp_max": 67,
        "indice": 1,
        "matilha": 0,
        "nome": "Gárgula 2",
@@ -2610,14 +2668,14 @@
      "-": [
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 45,
-       "hp_max": 52,
+       "hp_atual": 61,
+       "hp_max": 67,
        "indice": 1,
        "matilha": 0,
        "nome": "Gárgula 2",
@@ -2632,7 +2690,7 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 35,
+       "hp_atual": 30,
        "personagem_id": 4,
        "run_id": 1,
        "thp": 0,
@@ -2640,7 +2698,7 @@
        "user_id": 104
       },
       {
-       "hp_atual": 36,
+       "hp_atual": 35,
        "personagem_id": 5,
        "run_id": 1,
        "thp": 0,
@@ -2648,30 +2706,38 @@
        "user_id": 105
       },
       {
-       "hp_atual": 41,
-       "personagem_id": 3,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 103
-      },
-      {
-       "hp_atual": 57,
+       "hp_atual": 37,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
        "tier": 3,
        "user_id": 101
-      }
-     ],
-     "-": [
+      },
       {
-       "hp_atual": 37,
+       "hp_atual": 38,
        "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
        "tier": 3,
        "user_id": 103
+      }
+     ],
+     "-": [
+      {
+       "hp_atual": 31,
+       "personagem_id": 5,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 105
+      },
+      {
+       "hp_atual": 32,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 101
       },
       {
        "hp_atual": 39,
@@ -2683,19 +2749,11 @@
       },
       {
        "hp_atual": 45,
-       "personagem_id": 5,
+       "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
        "tier": 3,
-       "user_id": 105
-      },
-      {
-       "hp_atual": 55,
-       "personagem_id": 1,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 101
+       "user_id": 103
       }
      ]
     },
@@ -2759,32 +2817,32 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 41/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 35/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 36/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▱▱ 37/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 38/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 30/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 35/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 30% · Clerigo102 20% · Feiticeiro104 20% · Druida105 20% · Ladino103 10%"
+         "value": "Guerreiro101 26% · Feiticeiro104 22% · Druida105 22% · Clerigo102 20% · Ladino103 10%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105\n✨ Feiticeiro104 usa **Chromatic Orb**\n↩️ **Aranha de Fase 2** · Mordida · 🎲 19 +4 = **23** vs CA 16 → **8** de dano em Ladino103\n✴️ **Aranha de Fase 2** · Mordida em Ladino103 · 🎲 10 +4 = **14** vs CD 13 → resistiu\n💨 Clerigo102 · 🎲 6 +8 = **14** vs CA 15 → errou\n⚔️ Clerigo102 · 🎲 10 +8 = **18** vs CA 15 → **7** de dano\n💨 Druida105 · 🎲 3 +8 = **11** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 9 +9 = **18** vs CA 15 → **7** de dano\n⚔️ Guerreiro101 · 🎲 11 +9 = **20** vs CA 15 → **15** de dano\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 15 → **7** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Mordida · 🎲 3 +4 = **7** vs CA 15 → errou Feiticeiro104"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101\n✨ Feiticeiro104 usa **Chromatic Orb**\n💢 Clerigo102 · 🎲 **1** → erro critico, passa longe\n⚔️ Clerigo102 · 🎲 7 +8 = **15** vs CA 15 → **6** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **7** de dano\n💨 Guerreiro101 · 🎲 5 +9 = **14** vs CA 15 → errou\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **6** de dano em Ladino103\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **5** de dano em Ladino103\n↩️ **Gárgula 3** · Garra · 🎲 16 +4 = **20** vs CA 15 → **6** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Garra · 🎲 17 +4 = **21** vs CA 15 → **6** de dano em Feiticeiro104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -2805,7 +2863,7 @@
         [
          "Gárgula 2",
          "1",
-         "▰▰▰▰▱▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -2817,13 +2875,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -2903,32 +2961,32 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 41/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 35/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 36/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▱▱ 37/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 38/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 30/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 35/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 30% · Clerigo102 20% · Feiticeiro104 20% · Druida105 20% · Ladino103 10%"
+         "value": "Guerreiro101 26% · Feiticeiro104 22% · Druida105 22% · Clerigo102 20% · Ladino103 10%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105\n✨ Feiticeiro104 usa **Chromatic Orb**\n↩️ **Aranha de Fase 2** · Mordida · 🎲 19 +4 = **23** vs CA 16 → **8** de dano em Ladino103\n✴️ **Aranha de Fase 2** · Mordida em Ladino103 · 🎲 10 +4 = **14** vs CD 13 → resistiu\n💨 Clerigo102 · 🎲 6 +8 = **14** vs CA 15 → errou\n⚔️ Clerigo102 · 🎲 10 +8 = **18** vs CA 15 → **7** de dano\n💨 Druida105 · 🎲 3 +8 = **11** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 9 +9 = **18** vs CA 15 → **7** de dano\n⚔️ Guerreiro101 · 🎲 11 +9 = **20** vs CA 15 → **15** de dano\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 15 → **7** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Mordida · 🎲 3 +4 = **7** vs CA 15 → errou Feiticeiro104"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101\n✨ Feiticeiro104 usa **Chromatic Orb**\n💢 Clerigo102 · 🎲 **1** → erro critico, passa longe\n⚔️ Clerigo102 · 🎲 7 +8 = **15** vs CA 15 → **6** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **7** de dano\n💨 Guerreiro101 · 🎲 5 +9 = **14** vs CA 15 → errou\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **6** de dano em Ladino103\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **5** de dano em Ladino103\n↩️ **Gárgula 3** · Garra · 🎲 16 +4 = **20** vs CA 15 → **6** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Garra · 🎲 17 +4 = **21** vs CA 15 → **6** de dano em Feiticeiro104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -2949,7 +3007,7 @@
         [
          "Gárgula 2",
          "1",
-         "▰▰▰▰▱▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -2961,13 +3019,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -3047,32 +3105,32 @@
         {
          "inline": false,
          "name": "Inimigos (4 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▱▱▱▱ · CA 15 · 1 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n👹 **Gárgula 2** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Gárgula 3** ▰▰▰▰▰▰▰▰ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▰▰ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 41/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 35/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 36/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▱▱ 37/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 38/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 30/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 35/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 30% · Clerigo102 20% · Feiticeiro104 20% · Druida105 20% · Ladino103 10%"
+         "value": "Guerreiro101 26% · Feiticeiro104 22% · Druida105 22% · Clerigo102 20% · Ladino103 10%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n▫️ `16` 👹 Gárgula 2\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105\n✨ Feiticeiro104 usa **Chromatic Orb**\n↩️ **Aranha de Fase 2** · Mordida · 🎲 19 +4 = **23** vs CA 16 → **8** de dano em Ladino103\n✴️ **Aranha de Fase 2** · Mordida em Ladino103 · 🎲 10 +4 = **14** vs CD 13 → resistiu\n💨 Clerigo102 · 🎲 6 +8 = **14** vs CA 15 → errou\n⚔️ Clerigo102 · 🎲 10 +8 = **18** vs CA 15 → **7** de dano\n💨 Druida105 · 🎲 3 +8 = **11** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 9 +9 = **18** vs CA 15 → **7** de dano\n⚔️ Guerreiro101 · 🎲 11 +9 = **20** vs CA 15 → **15** de dano\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 15 → **7** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Mordida · 🎲 3 +4 = **7** vs CA 15 → errou Feiticeiro104"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101\n✨ Feiticeiro104 usa **Chromatic Orb**\n💢 Clerigo102 · 🎲 **1** → erro critico, passa longe\n⚔️ Clerigo102 · 🎲 7 +8 = **15** vs CA 15 → **6** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **7** de dano\n💨 Guerreiro101 · 🎲 5 +9 = **14** vs CA 15 → errou\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **6** de dano em Ladino103\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **5** de dano em Ladino103\n↩️ **Gárgula 3** · Garra · 🎲 16 +4 = **20** vs CA 15 → **6** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Garra · 🎲 17 +4 = **21** vs CA 15 → **6** de dano em Feiticeiro104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -3093,7 +3151,7 @@
         [
          "Gárgula 2",
          "1",
-         "▰▰▰▰▱▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
@@ -3105,13 +3163,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▰▰ · CA 13",
+         "▰▰▰▰▰▰▰▰ · CA 14",
          false
         ]
        ],
@@ -3163,7 +3221,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **13** +9 = **22** vs CA 15 — acertou Gárgula 2, **9** de dano."
+    "resposta": "⚔️ 🎲 **9** +9 = **18** vs CA 15 — acertou Gárgula 2, **13** de dano."
    },
    "canal": [
     {
@@ -3179,32 +3237,32 @@
         {
          "inline": false,
          "name": "Inimigos (3 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▰▱▱ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 41/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 35/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 36/45 💠"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▱▱ 37/57 💠\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45 💠\n❤️ Ladino103 — ▰▰▰▰▰▱ 38/45 💠\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 30/39 💠  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 35/45 💠"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Guerreiro101 30% · Clerigo102 20% · Feiticeiro104 20% · Druida105 20% · Ladino103 10%"
+         "value": "Guerreiro101 26% · Feiticeiro104 22% · Druida105 22% · Clerigo102 20% · Ladino103 10%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n✅ `21` 🧝 Feiticeiro104\n✅ `21` 👹 Aranha de Fase 2\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n✅ `21` 🧝 Feiticeiro104\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Druida105\n✨ Feiticeiro104 usa **Chromatic Orb**\n↩️ **Aranha de Fase 2** · Mordida · 🎲 19 +4 = **23** vs CA 16 → **8** de dano em Ladino103\n✴️ **Aranha de Fase 2** · Mordida em Ladino103 · 🎲 10 +4 = **14** vs CD 13 → resistiu\n💨 Clerigo102 · 🎲 6 +8 = **14** vs CA 15 → errou\n⚔️ Clerigo102 · 🎲 10 +8 = **18** vs CA 15 → **7** de dano\n💨 Druida105 · 🎲 3 +8 = **11** vs CA 15 → errou\n⚔️ Guerreiro101 · 🎲 9 +9 = **18** vs CA 15 → **7** de dano\n⚔️ Guerreiro101 · 🎲 11 +9 = **20** vs CA 15 → **15** de dano\n↩️ **Gárgula 2** · Mordida · 🎲 14 +4 = **18** vs CA 15 → **7** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Mordida · 🎲 3 +4 = **7** vs CA 15 → errou Feiticeiro104"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 3 +5 = **8** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 1** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 11 +5 = **16** vs CA 19 → errou Guerreiro101\n↩️ **Aranha de Fase 2** · Mordida · 🎲 18 +5 = **23** vs CA 19 → **25** de dano em Guerreiro101\n✨ Feiticeiro104 usa **Chromatic Orb**\n💢 Clerigo102 · 🎲 **1** → erro critico, passa longe\n⚔️ Clerigo102 · 🎲 7 +8 = **15** vs CA 15 → **6** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **7** de dano\n💨 Guerreiro101 · 🎲 5 +9 = **14** vs CA 15 → errou\n💨 Guerreiro101 · 🎲 3 +9 = **12** vs CA 15 → errou\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **6** de dano em Ladino103\n↩️ **Gárgula 2** · Garra · 🎲 15 +4 = **19** vs CA 16 → **5** de dano em Ladino103\n↩️ **Gárgula 3** · Garra · 🎲 16 +4 = **20** vs CA 15 → **6** de dano em Feiticeiro104\n↩️ **Gárgula 3** · Garra · 🎲 17 +4 = **21** vs CA 15 → **6** de dano em Feiticeiro104"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu\n⚔️ Feiticeiro104 · 🎲 13 +9 = **22** vs CA 15 → **9** de dano\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +4 = **13** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 15 +7 = **22** vs CA 15 → **19** de dano"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105\n⚔️ Feiticeiro104 · 🎲 9 +9 = **18** vs CA 15 → **13** de dano\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 13 +7 = **20** vs CA 15 → **28** de dano"
         }
        ],
        "flags": 0,
@@ -3231,13 +3289,13 @@
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ]
        ],
@@ -3267,7 +3325,7 @@
     {
      "mensagem": 1012,
      "como": "nova",
-     "conteudo": "✨ **Spirit Guardians** (CD 16)\n· Gárgula 2 · 🎲 11 +0 = **11** vs CD 16 → **10** de dano\n· Gárgula 3 · 🎲 5 +0 = **5** vs CD 16 → **10** de dano\n· Aranha de Fase 1 · 🎲 3 +0 = **3** vs CD 16 → **10** de dano\n· Aranha de Fase 2 · 🎲 10 +0 = **10** vs CD 16 → **10** de dano",
+     "conteudo": "✨ **Spirit Guardians** (CD 16)\n· Gárgula 2 · 🎲 4 +0 = **4** vs CD 16 → **16** de dano\n· Gárgula 3 · 🎲 5 +0 = **5** vs CD 16 → **16** de dano\n· Aranha de Fase 1 · 🎲 12 +0 = **12** vs CD 16 → **16** de dano\n· Aranha de Fase 2 · 🎲 14 +0 = **14** vs CD 16 → **16** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3281,8 +3339,8 @@
        "alvo": 1,
        "bonus": 7,
        "ca_alvo": 15,
-       "d20": 15,
-       "dano": 19,
+       "d20": 13,
+       "dano": 28,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -3294,8 +3352,8 @@
        "alvo": 1,
        "bonus": 9,
        "ca_alvo": 15,
-       "d20": 13,
-       "dano": 9,
+       "d20": 9,
+       "dano": 13,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -3325,7 +3383,7 @@
        "rodada": 3,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ]
@@ -3340,7 +3398,7 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":10}"
+       "valor": "{\"ameaca\":12}"
       },
       {
        "alvo_id": 104,
@@ -3359,52 +3417,14 @@
      "+": [
       {
        "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 22,
-       "hp_max": 32,
-       "indice": 3,
-       "matilha": 0,
-       "nome": "Aranha de Fase 1",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 22,
-       "hp_max": 32,
-       "indice": 4,
-       "matilha": 0,
-       "nome": "Aranha de Fase 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
        "hp_atual": 0,
-       "hp_max": 52,
+       "hp_max": 67,
        "indice": 1,
        "matilha": 0,
        "nome": "Gárgula 2",
@@ -3416,14 +3436,14 @@
       },
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 42,
-       "hp_max": 52,
+       "hp_atual": 51,
+       "hp_max": 67,
        "indice": 2,
        "matilha": 0,
        "nome": "Gárgula 3",
@@ -3431,58 +3451,58 @@
        "regeneracao": 0,
        "run_id": 1,
        "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 29,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 29,
+       "hp_max": 45,
+       "indice": 4,
+       "matilha": 0,
+       "nome": "Aranha de Fase 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
        "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 32,
-       "hp_max": 32,
-       "indice": 3,
-       "matilha": 0,
-       "nome": "Aranha de Fase 1",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 32,
-       "hp_max": 32,
-       "indice": 4,
-       "matilha": 0,
-       "nome": "Aranha de Fase 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 23,
-       "hp_max": 52,
+       "hp_atual": 54,
+       "hp_max": 67,
        "indice": 1,
        "matilha": 0,
        "nome": "Gárgula 2",
@@ -3494,14 +3514,14 @@
       },
       {
        "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 52,
-       "hp_max": 52,
+       "hp_atual": 67,
+       "hp_max": 67,
        "indice": 2,
        "matilha": 0,
        "nome": "Gárgula 3",
@@ -3509,6 +3529,44 @@
        "regeneracao": 0,
        "run_id": 1,
        "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 45,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 45,
+       "hp_max": 45,
+       "indice": 4,
+       "matilha": 0,
+       "nome": "Aranha de Fase 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
        "saves_vantagem": "[]"
       }
      ]
@@ -3577,7 +3635,7 @@
    "faz": "habilidade:forma_urso",
    "alvos": [],
    "leu": {
-    "resposta": "🐾 **Wild Shape — Urso**: Druida105 vira **Urso** — dano 2d10+5, +3 de CA, +4 de ameaca, 15 de vida temporaria. Por 3 rodadas.\n⚔️ 🎲 **15** +8 = **23** vs CA 15 — acertou Gárgula 3, **10** de dano.",
+    "resposta": "🐾 **Wild Shape — Urso**: Druida105 vira **Urso** — dano 2d10+5, +3 de CA, +4 de ameaca, 15 de vida temporaria. Por 3 rodadas.\n💨 🎲 **6** +8 = **14** vs CA 15 — errou Gárgula 3.",
     "apagada": true
    },
    "canal": [
@@ -3594,32 +3652,32 @@
         {
          "inline": false,
          "name": "Inimigos (3 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▱ 50/57  🤢\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 38/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 40/45 +10 THP 💠❗"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n❤️ Clerigo102 — ▰▰▰▰▱▱ 28/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 33/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida105 27%❗ · Clerigo102 26% · Guerreiro101 22% · Feiticeiro104 16% · Ladino103 9%"
+         "value": "Clerigo102 26% · Guerreiro101 25% · Druida105 25%❗ · Feiticeiro104 15% · Ladino103 9%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu\n⚔️ Feiticeiro104 · 🎲 13 +9 = **22** vs CA 15 → **9** de dano\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +4 = **13** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 15 +7 = **22** vs CA 15 → **19** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **10** de dano\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Mordida · 🎲 16 +4 = **20** vs CA 20 → **5** de dano em Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105\n⚔️ Feiticeiro104 · 🎲 9 +9 = **18** vs CA 15 → **13** de dano\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 13 +7 = **20** vs CA 15 → **28** de dano\n💨 Druida105 · 🎲 6 +8 = **14** vs CA 15 → errou\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Garra · 🎲 4 +4 = **8** vs CA 20 → errou Druida105\n↩️ **Gárgula 3** · Garra · 🎲 14 +4 = **18** vs CA 20 → errou Druida105"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 17 +4 = **21** vs CA 19 → **7** de dano em Guerreiro101\n✴️ **Aranha de Fase 1** · Mordida em Guerreiro101 · 🎲 4 +8 = **12** vs CD 13 → falhou: **🤢 Envenenado**\n🧪 **Guerreiro101** fica com 🤢 Envenenado — -1 nos ataques e nos testes de perícia."
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -3640,19 +3698,19 @@
         [
          "Gárgula 3",
          "2",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ]
        ],
@@ -3691,7 +3749,7 @@
     {
      "mensagem": 1012,
      "como": "editada",
-     "conteudo": "✨ **Spirit Guardians** (CD 16)\n· Gárgula 2 · 🎲 11 +0 = **11** vs CD 16 → **10** de dano\n· Gárgula 3 · 🎲 5 +0 = **5** vs CD 16 → **10** de dano\n· Aranha de Fase 1 · 🎲 3 +0 = **3** vs CD 16 → **10** de dano\n· Aranha de Fase 2 · 🎲 10 +0 = **10** vs CD 16 → **10** de dano",
+     "conteudo": "✨ **Spirit Guardians** (CD 16)\n· Gárgula 2 · 🎲 4 +0 = **4** vs CD 16 → **16** de dano\n· Gárgula 3 · 🎲 5 +0 = **5** vs CD 16 → **16** de dano\n· Aranha de Fase 1 · 🎲 12 +0 = **12** vs CD 16 → **16** de dano\n· Aranha de Fase 2 · 🎲 14 +0 = **14** vs CD 16 → **16** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3709,7 +3767,7 @@
     {
      "mensagem": 1014,
      "como": "nova",
-     "conteudo": "✨ **Second Wind**: Guerreiro101 nao recupera nada (ja esta cheio, ou caido).",
+     "conteudo": "✨ **Second Wind**: Guerreiro101 recupera **17** de HP (54/57).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -3732,8 +3790,8 @@
        "alvo": 2,
        "bonus": 8,
        "ca_alvo": 15,
-       "d20": 15,
-       "dano": 10,
+       "d20": 6,
+       "dano": 0,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -3752,7 +3810,7 @@
        "rodada": 4,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ],
@@ -3768,19 +3826,18 @@
       }
      ]
     },
-    "run_condicoes": {
-     "+": [
-      {
-       "condicao": "envenenado",
-       "run_id": 1,
-       "stacks": 1,
-       "user_id": 101
-      }
-     ],
-     "-": []
-    },
     "run_efeitos": {
      "+": [
+      {
+       "alvo_id": 101,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":4}"
+      },
       {
        "alvo_id": 105,
        "alvo_tipo": "personagem",
@@ -3789,7 +3846,7 @@
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":6}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 105,
@@ -3803,16 +3860,6 @@
       }
      ],
      "-": [
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:2",
-       "expira": 4,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":6}"
-      },
       {
        "alvo_id": 101,
        "alvo_tipo": "personagem",
@@ -3831,7 +3878,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":1}"
       },
       {
        "alvo_id": 102,
@@ -3871,7 +3918,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":4}"
+       "valor": "{\"ameaca\":5}"
       },
       {
        "alvo_id": 104,
@@ -3887,6 +3934,16 @@
        "alvo_id": 105,
        "alvo_tipo": "personagem",
        "dono": null,
+       "efeito": "ameaca_rodada:2",
+       "expira": 4,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":1}"
+      },
+      {
+       "alvo_id": 105,
+       "alvo_tipo": "personagem",
+       "dono": null,
        "efeito": "aura_of_vitality",
        "expira": 4,
        "passo": 4,
@@ -3895,54 +3952,18 @@
       }
      ]
     },
-    "run_inimigos": {
-     "+": [
-      {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 15,
-       "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
-       "habilidade": null,
-       "hp_atual": 32,
-       "hp_max": 52,
-       "indice": 2,
-       "matilha": 0,
-       "nome": "Gárgula 3",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      }
-     ],
-     "-": [
-      {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 15,
-       "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
-       "habilidade": null,
-       "hp_atual": 42,
-       "hp_max": 52,
-       "indice": 2,
-       "matilha": 0,
-       "nome": "Gárgula 3",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      }
-     ]
-    },
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 38,
+       "hp_atual": 28,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 102
+      },
+      {
+       "hp_atual": 33,
        "personagem_id": 4,
        "run_id": 1,
        "thp": 0,
@@ -3950,49 +3971,15 @@
        "user_id": 104
       },
       {
-       "hp_atual": 40,
+       "hp_atual": 39,
        "personagem_id": 5,
        "run_id": 1,
-       "thp": 10,
+       "thp": 15,
        "tier": 3,
        "user_id": 105
       },
       {
-       "hp_atual": 45,
-       "personagem_id": 3,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 103
-      },
-      {
-       "hp_atual": 50,
-       "personagem_id": 1,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 101
-      }
-     ],
-     "-": [
-      {
-       "hp_atual": 35,
-       "personagem_id": 4,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 104
-      },
-      {
-       "hp_atual": 36,
-       "personagem_id": 5,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 3,
-       "user_id": 105
-      },
-      {
-       "hp_atual": 41,
+       "hp_atual": 42,
        "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
@@ -4006,6 +3993,48 @@
        "thp": 0,
        "tier": 3,
        "user_id": 101
+      }
+     ],
+     "-": [
+      {
+       "hp_atual": 30,
+       "personagem_id": 4,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 104
+      },
+      {
+       "hp_atual": 35,
+       "personagem_id": 5,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 105
+      },
+      {
+       "hp_atual": 37,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 101
+      },
+      {
+       "hp_atual": 38,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 103
+      },
+      {
+       "hp_atual": 45,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 102
       }
      ]
     },
@@ -4081,32 +4110,32 @@
         {
          "inline": false,
          "name": "Inimigos (3 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▱ 50/57  🤢\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 38/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 40/45 +10 THP 💠❗"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n❤️ Clerigo102 — ▰▰▰▰▱▱ 28/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 33/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida105 27%❗ · Clerigo102 26% · Guerreiro101 22% · Feiticeiro104 16% · Ladino103 9%"
+         "value": "Clerigo102 26% · Guerreiro101 25% · Druida105 25%❗ · Feiticeiro104 15% · Ladino103 9%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu\n⚔️ Feiticeiro104 · 🎲 13 +9 = **22** vs CA 15 → **9** de dano\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +4 = **13** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 15 +7 = **22** vs CA 15 → **19** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **10** de dano\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Mordida · 🎲 16 +4 = **20** vs CA 20 → **5** de dano em Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105\n⚔️ Feiticeiro104 · 🎲 9 +9 = **18** vs CA 15 → **13** de dano\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 13 +7 = **20** vs CA 15 → **28** de dano\n💨 Druida105 · 🎲 6 +8 = **14** vs CA 15 → errou\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Garra · 🎲 4 +4 = **8** vs CA 20 → errou Druida105\n↩️ **Gárgula 3** · Garra · 🎲 14 +4 = **18** vs CA 20 → errou Druida105"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 17 +4 = **21** vs CA 19 → **7** de dano em Guerreiro101\n✴️ **Aranha de Fase 1** · Mordida em Guerreiro101 · 🎲 4 +8 = **12** vs CD 13 → falhou: **🤢 Envenenado**\n🧪 **Guerreiro101** fica com 🤢 Envenenado — -1 nos ataques e nos testes de perícia."
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -4127,19 +4156,19 @@
         [
          "Gárgula 3",
          "2",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ]
        ],
@@ -4207,32 +4236,32 @@
         {
          "inline": false,
          "name": "Inimigos (3 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▱ 50/57  🤢\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 38/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 40/45 +10 THP 💠❗"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n❤️ Clerigo102 — ▰▰▰▰▱▱ 28/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 33/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida105 27%❗ · Clerigo102 26% · Guerreiro101 22% · Feiticeiro104 16% · Ladino103 9%"
+         "value": "Clerigo102 26% · Guerreiro101 25% · Druida105 25%❗ · Feiticeiro104 15% · Ladino103 9%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu\n⚔️ Feiticeiro104 · 🎲 13 +9 = **22** vs CA 15 → **9** de dano\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +4 = **13** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 15 +7 = **22** vs CA 15 → **19** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **10** de dano\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Mordida · 🎲 16 +4 = **20** vs CA 20 → **5** de dano em Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105\n⚔️ Feiticeiro104 · 🎲 9 +9 = **18** vs CA 15 → **13** de dano\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 13 +7 = **20** vs CA 15 → **28** de dano\n💨 Druida105 · 🎲 6 +8 = **14** vs CA 15 → errou\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Garra · 🎲 4 +4 = **8** vs CA 20 → errou Druida105\n↩️ **Gárgula 3** · Garra · 🎲 14 +4 = **18** vs CA 20 → errou Druida105"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 17 +4 = **21** vs CA 19 → **7** de dano em Guerreiro101\n✴️ **Aranha de Fase 1** · Mordida em Guerreiro101 · 🎲 4 +8 = **12** vs CD 13 → falhou: **🤢 Envenenado**\n🧪 **Guerreiro101** fica com 🤢 Envenenado — -1 nos ataques e nos testes de perícia."
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -4253,19 +4282,19 @@
         [
          "Gárgula 3",
          "2",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ]
        ],
@@ -4335,32 +4364,32 @@
         {
          "inline": false,
          "name": "Inimigos (3 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▱▱▱ · CA 15 · 1 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▰▱▱ · CA 13 · 1 golpes"
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▰▰▰▰▱▱ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▰▰▰▱▱▱ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▱ 50/57  🤢\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 38/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 40/45 +10 THP 💠❗"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n❤️ Clerigo102 — ▰▰▰▰▱▱ 28/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 33/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida105 27%❗ · Clerigo102 26% · Guerreiro101 22% · Feiticeiro104 16% · Ladino103 9%"
+         "value": "Clerigo102 26% · Guerreiro101 25% · Druida105 25%❗ · Feiticeiro104 15% · Ladino103 9%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `21` 👹 Aranha de Fase 2\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n▶️ `21` 🧝 Feiticeiro104 — **sua vez de escolher**\n▫️ `20` 🧝 Clerigo102 — ação guardada ⏳\n▫️ `19` 🧝 Ladino103 — ação guardada ⏳\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu\n⚔️ Feiticeiro104 · 🎲 13 +9 = **22** vs CA 15 → **9** de dano\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +4 = **13** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 15 +7 = **22** vs CA 15 → **19** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **10** de dano\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Mordida · 🎲 16 +4 = **20** vs CA 20 → **5** de dano em Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105\n⚔️ Feiticeiro104 · 🎲 9 +9 = **18** vs CA 15 → **13** de dano\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 13 +7 = **20** vs CA 15 → **28** de dano\n💨 Druida105 · 🎲 6 +8 = **14** vs CA 15 → errou\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Garra · 🎲 4 +4 = **8** vs CA 20 → errou Druida105\n↩️ **Gárgula 3** · Garra · 🎲 14 +4 = **18** vs CA 20 → errou Druida105"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 17 +4 = **21** vs CA 19 → **7** de dano em Guerreiro101\n✴️ **Aranha de Fase 1** · Mordida em Guerreiro101 · 🎲 4 +8 = **12** vs CD 13 → falhou: **🤢 Envenenado**\n🧪 **Guerreiro101** fica com 🤢 Envenenado — -1 nos ataques e nos testes de perícia."
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105"
         }
        ],
        "flags": 0,
@@ -4381,19 +4410,19 @@
         [
          "Gárgula 3",
          "2",
-         "▰▰▰▰▰▱▱▱ · CA 15",
+         "▰▰▰▰▰▰▱▱ · CA 15",
          false
         ],
         [
          "Aranha de Fase 1",
          "3",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ],
         [
          "Aranha de Fase 2",
          "4",
-         "▰▰▰▰▰▰▱▱ · CA 13",
+         "▰▰▰▰▰▱▱▱ · CA 14",
          false
         ]
        ],
@@ -4472,33 +4501,33 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (1 de pé de 5)",
-         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n☠️ ~~Gárgula 3~~ — abatido\n👹 **Aranha de Fase 1** ▰▰▱▱▱▱▱▱ · CA 13 · 1 golpes\n☠️ ~~Aranha de Fase 2~~ — abatido"
+         "name": "Inimigos (3 de pé de 5)",
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n👹 **Gárgula 3** ▰▰▱▱▱▱▱▱ · CA 15 · 2 golpes\n👹 **Aranha de Fase 1** ▰▰▱▱▱▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▱▱▱▱▱▱ · CA 14 · 2 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▱ 50/57  🤢\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 38/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 40/45 +10 THP 💠❗"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n❤️ Clerigo102 — ▰▰▰▰▱▱ 28/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▱ 33/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida105 27%❗ · Clerigo102 26% · Guerreiro101 22% · Feiticeiro104 16% · Ladino103 9%"
+         "value": "Clerigo102 26% · Guerreiro101 25% · Druida105 25%❗ · Feiticeiro104 15% · Ladino103 9%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Aranha de Fase 1\n✅ `21` 🧝 Feiticeiro104\n☠️ `21` ~~Aranha de Fase 2~~\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n☠️ ` 5` ~~Gárgula 3~~"
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n✅ `21` 🧝 Feiticeiro104\n✅ `20` 🧝 Clerigo102\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n▫️ ` 5` 👹 Gárgula 3"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu\n⚔️ Feiticeiro104 · 🎲 13 +9 = **22** vs CA 15 → **9** de dano\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +4 = **13** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 15 +7 = **22** vs CA 15 → **19** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **10** de dano\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Mordida · 🎲 16 +4 = **20** vs CA 20 → **5** de dano em Druida105"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 10 +5 = **15** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 6 +5 = **11** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 3 +5 = **8** vs CA 17 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Druida105\n⚔️ Feiticeiro104 · 🎲 9 +9 = **18** vs CA 15 → **13** de dano\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 13 +7 = **20** vs CA 15 → **28** de dano\n💨 Druida105 · 🎲 6 +8 = **14** vs CA 15 → errou\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Garra · 🎲 4 +4 = **8** vs CA 20 → errou Druida105\n↩️ **Gárgula 3** · Garra · 🎲 14 +4 = **18** vs CA 20 → errou Druida105"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 17 +4 = **21** vs CA 19 → **7** de dano em Guerreiro101\n✴️ **Aranha de Fase 1** · Mordida em Guerreiro101 · 🎲 4 +8 = **12** vs CD 13 → falhou: **🤢 Envenenado**\n🧪 **Guerreiro101** fica com 🤢 Envenenado — -1 nos ataques e nos testes de perícia.\n✨ Feiticeiro104 usa **Lightning Bolt**\n⚔️ Clerigo102 · 🎲 19 +8 = **27** vs CA 15 → **4** de dano\n💨 Ladino103 · 🎲 5 +7 = **12** vs CA 13 → errou\n✨ Ladino103 usa **Marca Fatal**"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105\n✨ Feiticeiro104 usa **Lightning Bolt**\n⚔️ Clerigo102 · 🎲 19 +8 = **27** vs CA 15 → **15** de dano\n💢 Ladino103 · 🎲 **1** → erro critico, passa longe\n✨ Ladino103 usa **Marca Fatal**"
         }
        ],
        "flags": 0,
@@ -4509,10 +4538,32 @@
      ],
      "view": [
       {
-       "botao": "Atacar",
-       "id": "inc:atacar:1:OBJ",
-       "estilo": "ButtonStyle.danger",
-       "emoji": "⚔️",
+       "menu": "Atacar quem?",
+       "id": "inc:alvo:1:OBJ",
+       "valores": [
+        1,
+        1
+       ],
+       "opcoes": [
+        [
+         "Gárgula 3",
+         "2",
+         "▰▰▱▱▱▱▱▱ · CA 15",
+         false
+        ],
+        [
+         "Aranha de Fase 1",
+         "3",
+         "▰▰▱▱▱▱▱▱ · CA 14",
+         false
+        ],
+        [
+         "Aranha de Fase 2",
+         "4",
+         "▰▰▱▱▱▱▱▱ · CA 14",
+         false
+        ]
+       ],
        "desligado": false,
        "linha": null
       },
@@ -4539,7 +4590,7 @@
     {
      "mensagem": 1016,
      "como": "nova",
-     "conteudo": "✨ **Lightning Bolt** (CD 16)\n· Gárgula 3 · 🎲 15 +0 = **15** vs CD 16 → **30** de dano\n· Aranha de Fase 1 · 🎲 16 +2 = **18** vs CD 16 → **15** de dano\n· Aranha de Fase 2 · 🎲 11 +2 = **13** vs CD 16 → **30** de dano\n☠️ caem: Aranha de Fase 2",
+     "conteudo": "✨ **Lightning Bolt** (CD 16)\n· Gárgula 3 · 🎲 16 +0 = **16** vs CD 16 → **16** de dano\n· Aranha de Fase 1 · 🎲 20 +3 = **23** vs CD 16 → **16** de dano\n· Aranha de Fase 2 · 🎲 17 +3 = **20** vs CD 16 → **16** de dano",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -4560,22 +4611,9 @@
      "+": [
       {
        "alvo": 2,
-       "bonus": 8,
-       "ca_alvo": 15,
-       "d20": 19,
-       "dano": 4,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 4,
-       "run_id": 1,
-       "user_id": 102
-      },
-      {
-       "alvo": 3,
        "bonus": 7,
-       "ca_alvo": 13,
-       "d20": 5,
+       "ca_alvo": 15,
+       "d20": 1,
        "dano": 0,
        "indice": 0,
        "origem": "habilidade",
@@ -4583,6 +4621,19 @@
        "rodada": 4,
        "run_id": 1,
        "user_id": 103
+      },
+      {
+       "alvo": 2,
+       "bonus": 8,
+       "ca_alvo": 15,
+       "d20": 19,
+       "dano": 15,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 102
       }
      ],
      "-": []
@@ -4606,13 +4657,23 @@
        "rodada": 4,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ]
     },
     "run_efeitos": {
      "+": [
+      {
+       "alvo_id": 102,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":3}"
+      },
       {
        "alvo_id": 104,
        "alvo_tipo": "personagem",
@@ -4621,7 +4682,7 @@
        "expira": 6,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":17}"
+       "valor": "{\"ameaca\":9}"
       }
      ],
      "-": []
@@ -4630,52 +4691,14 @@
      "+": [
       {
        "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 0,
-       "hp_max": 32,
-       "indice": 4,
-       "matilha": 0,
-       "nome": "Aranha de Fase 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 7,
-       "hp_max": 32,
-       "indice": 3,
-       "matilha": 0,
-       "nome": "Aranha de Fase 1",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 0,
-       "hp_max": 52,
+       "hp_atual": 20,
+       "hp_max": 67,
        "indice": 2,
        "matilha": 0,
        "nome": "Gárgula 3",
@@ -4683,58 +4706,58 @@
        "regeneracao": 0,
        "run_id": 1,
        "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 13,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 13,
+       "hp_max": 45,
+       "indice": 4,
+       "matilha": 0,
+       "nome": "Aranha de Fase 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
        "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 22,
-       "hp_max": 32,
-       "indice": 3,
-       "matilha": 0,
-       "nome": "Aranha de Fase 1",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
-       "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": null,
-       "hp_atual": 22,
-       "hp_max": 32,
-       "indice": 4,
-       "matilha": 0,
-       "nome": "Aranha de Fase 2",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
-       "saves_vantagem": "[]"
-      },
-      {
-       "ataque": 4,
-       "ataques": 1,
+       "ataques": 2,
        "ca": 15,
        "carregada": 1,
-       "dano": "1d6+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d6+2\"}]",
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
        "habilidade": null,
-       "hp_atual": 32,
-       "hp_max": 52,
+       "hp_atual": 51,
+       "hp_max": 67,
        "indice": 2,
        "matilha": 0,
        "nome": "Gárgula 3",
@@ -4742,6 +4765,44 @@
        "regeneracao": 0,
        "run_id": 1,
        "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 29,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 29,
+       "hp_max": 45,
+       "indice": 4,
+       "matilha": 0,
+       "nome": "Aranha de Fase 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
        "saves_vantagem": "[]"
       }
      ]
@@ -4822,7 +4883,784 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **12** +8 = **20** vs CA 13 — acertou Aranha de Fase 1, **19** de dano.",
+    "resposta": "⚔️ 🎲 **12** +8 = **20** vs CA 15 — acertou Gárgula 3, **17** de dano.",
+    "apagada": true
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (2 de pé de 5)",
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n☠️ ~~Gárgula 3~~ — abatido\n👹 **Aranha de Fase 1** ▰▱▱▱▱▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▱▱▱▱▱▱ · CA 14 · 2 golpes"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n⚰️ ~~Clerigo102~~ — caído\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n⚰️ ~~Feiticeiro104~~ — caído\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Druida105 43%❗ · Guerreiro101 41% · Ladino103 16%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n⚰️ `21` ~~Feiticeiro104~~\n⚰️ `20` ~~Clerigo102~~\n▶️ `19` 🧝 Ladino103 — **sua vez de escolher**\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n☠️ ` 5` ~~Gárgula 3~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4",
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105\n✨ Feiticeiro104 usa **Lightning Bolt**\n⚔️ Clerigo102 · 🎲 19 +8 = **27** vs CA 15 → **15** de dano\n💢 Ladino103 · 🎲 **1** → erro critico, passa longe\n✨ Ladino103 usa **Marca Fatal**\n⚔️ Druida105 · 🎲 12 +8 = **20** vs CA 15 → **17** de dano\n⚔️ Guerreiro101 · 🎲 6 +9 = **15** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 14 → **7** de dano"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 5 (em andamento)",
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 18 +5 = **23** vs CA 15 → **20** de dano em Feiticeiro104\n↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +5 = **21** vs CA 15 → **21** de dano em Feiticeiro104\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 💥 **CRITICO!** 🎲 **20** → **35** de dano em Clerigo102"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 5"
+      }
+     ],
+     "view": [
+      {
+       "menu": "Atacar quem?",
+       "id": "inc:alvo:1:OBJ",
+       "valores": [
+        1,
+        1
+       ],
+       "opcoes": [
+        [
+         "Aranha de Fase 1",
+         "3",
+         "▰▱▱▱▱▱▱▱ · CA 14",
+         false
+        ],
+        [
+         "Aranha de Fase 2",
+         "4",
+         "▰▰▱▱▱▱▱▱ · CA 14",
+         false
+        ]
+       ],
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    },
+    {
+     "mensagem": 1015,
+     "como": "editada",
+     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1016,
+     "como": "editada",
+     "conteudo": "✨ **Lightning Bolt** (CD 16)\n· Gárgula 3 · 🎲 16 +0 = **16** vs CD 16 → **16** de dano\n· Aranha de Fase 1 · 🎲 20 +3 = **23** vs CD 16 → **16** de dano\n· Aranha de Fase 2 · 🎲 17 +3 = **20** vs CD 16 → **16** de dano",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1017,
+     "como": "editada",
+     "conteudo": "✨ Ladino103 usa **Marca Fatal**.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1018,
+     "como": "nova",
+     "conteudo": "⚔️ **Rodada 5** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_ataques": {
+     "+": [
+      {
+       "alvo": 2,
+       "bonus": 8,
+       "ca_alvo": 15,
+       "d20": 12,
+       "dano": 17,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 105
+      },
+      {
+       "alvo": 2,
+       "bonus": 9,
+       "ca_alvo": 15,
+       "d20": 6,
+       "dano": 10,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 101
+      },
+      {
+       "alvo": 3,
+       "bonus": 9,
+       "ca_alvo": 14,
+       "d20": 14,
+       "dano": 7,
+       "indice": 1,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "user_id": 101
+      }
+     ],
+     "-": []
+    },
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 4,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 4,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 5,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_efeitos": {
+     "+": [
+      {
+       "alvo_id": 101,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":2}"
+      },
+      {
+       "alvo_id": 105,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":3}"
+      }
+     ],
+     "-": [
+      {
+       "alvo_id": 101,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":4}"
+      },
+      {
+       "alvo_id": 102,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":12}"
+      },
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": 103,
+       "efeito": "furtividade",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"desde\": 2}"
+      },
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "pocao_dano",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"dano_extra\": 1}"
+      },
+      {
+       "alvo_id": 104,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":2}"
+      },
+      {
+       "alvo_id": 105,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":4}"
+      }
+     ]
+    },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 4,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 1,
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
+       "habilidade": null,
+       "hp_atual": 0,
+       "hp_max": 67,
+       "indice": 2,
+       "matilha": 0,
+       "nome": "Gárgula 3",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 6,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 4,
+       "ataques": 2,
+       "ca": 15,
+       "carregada": 1,
+       "dano": "2d4+2",
+       "golpes": "[{\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}, {\"nome\": \"Garra\", \"ataque\": 4, \"dano\": \"2d4+2\"}]",
+       "habilidade": null,
+       "hp_atual": 20,
+       "hp_max": 67,
+       "indice": 2,
+       "matilha": 0,
+       "nome": "Gárgula 3",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 0, \"CON\": 3, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 13,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ]
+    },
+    "run_participantes": {
+     "+": [
+      {
+       "hp_atual": 0,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 102
+      },
+      {
+       "hp_atual": 0,
+       "personagem_id": 4,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 104
+      }
+     ],
+     "-": [
+      {
+       "hp_atual": 28,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 102
+      },
+      {
+       "hp_atual": 33,
+       "personagem_id": 4,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 3,
+       "user_id": 104
+      }
+     ]
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 4,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 101
+      },
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 4,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 105
+      }
+     ],
+     "-": [
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 0,
+       "rodada": 4,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 101
+      }
+     ]
+    }
+   }
+  },
+  {
+   "rodada": 5,
+   "quem": 101,
+   "faz": "ataque",
+   "alvos": [],
+   "leu": {
+    "resposta": "Ação guardada: sai quando a iniciativa chegar em você. Agora é a vez de **Ladino103**."
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (2 de pé de 5)",
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n☠️ ~~Gárgula 3~~ — abatido\n👹 **Aranha de Fase 1** ▰▱▱▱▱▱▱▱ · CA 14 · 2 golpes\n👹 **Aranha de Fase 2** ▰▰▱▱▱▱▱▱ · CA 14 · 2 golpes"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n⚰️ ~~Clerigo102~~ — caído\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n⚰️ ~~Feiticeiro104~~ — caído\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Druida105 43%❗ · Guerreiro101 41% · Ladino103 16%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "✅ `23` 👹 Aranha de Fase 1\n✅ `22` 👹 Aranha de Fase 2\n⚰️ `21` ~~Feiticeiro104~~\n⚰️ `20` ~~Clerigo102~~\n▶️ `19` 🧝 Ladino103 — **sua vez de escolher**\n▫️ `17` 🧝 Druida105\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n☠️ ` 5` ~~Gárgula 3~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4",
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105\n✨ Feiticeiro104 usa **Lightning Bolt**\n⚔️ Clerigo102 · 🎲 19 +8 = **27** vs CA 15 → **15** de dano\n💢 Ladino103 · 🎲 **1** → erro critico, passa longe\n✨ Ladino103 usa **Marca Fatal**\n⚔️ Druida105 · 🎲 12 +8 = **20** vs CA 15 → **17** de dano\n⚔️ Guerreiro101 · 🎲 6 +9 = **15** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 14 → **7** de dano"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 5 (em andamento)",
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 18 +5 = **23** vs CA 15 → **20** de dano em Feiticeiro104\n↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +5 = **21** vs CA 15 → **21** de dano em Feiticeiro104\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 💥 **CRITICO!** 🎲 **20** → **35** de dano em Clerigo102"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 5"
+      }
+     ],
+     "view": [
+      {
+       "menu": "Atacar quem?",
+       "id": "inc:alvo:1:OBJ",
+       "valores": [
+        1,
+        1
+       ],
+       "opcoes": [
+        [
+         "Aranha de Fase 1",
+         "3",
+         "▰▱▱▱▱▱▱▱ · CA 14",
+         false
+        ],
+        [
+         "Aranha de Fase 2",
+         "4",
+         "▰▰▱▱▱▱▱▱ · CA 14",
+         false
+        ]
+       ],
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 0,
+       "rodada": 5,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 101
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 5,
+   "quem": 103,
+   "faz": "ataque",
+   "alvos": [],
+   "leu": {
+    "resposta": "⚔️ 🎲 **9** +7 = **16** vs CA 14 — acertou Aranha de Fase 1, **15** de dano."
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> <@104> <@105> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Inimigos (1 de pé de 5)",
+         "value": "☠️ ~~Gárgula 1~~ — abatido\n☠️ ~~Gárgula 2~~ — abatido\n☠️ ~~Gárgula 3~~ — abatido\n☠️ ~~Aranha de Fase 1~~ — abatido\n👹 **Aranha de Fase 2** ▰▰▱▱▱▱▱▱ · CA 14 · 2 golpes"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n⚰️ ~~Clerigo102~~ — caído\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n⚰️ ~~Feiticeiro104~~ — caído\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
+        },
+        {
+         "inline": false,
+         "name": "❗ Ameaça",
+         "value": "Druida105 43%❗ · Guerreiro101 41% · Ladino103 16%"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "☠️ `23` ~~Aranha de Fase 1~~\n✅ `22` 👹 Aranha de Fase 2\n⚰️ `21` ~~Feiticeiro104~~\n⚰️ `20` ~~Clerigo102~~\n✅ `19` 🧝 Ladino103\n▶️ `17` 🧝 Druida105 — **sua vez de escolher**\n▫️ `17` 🧝 Guerreiro101 — ação guardada ⏳\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n☠️ ` 5` ~~Gárgula 3~~"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 4",
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105\n✨ Feiticeiro104 usa **Lightning Bolt**\n⚔️ Clerigo102 · 🎲 19 +8 = **27** vs CA 15 → **15** de dano\n💢 Ladino103 · 🎲 **1** → erro critico, passa longe\n✨ Ladino103 usa **Marca Fatal**\n⚔️ Druida105 · 🎲 12 +8 = **20** vs CA 15 → **17** de dano\n⚔️ Guerreiro101 · 🎲 6 +9 = **15** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 14 → **7** de dano"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 5 (em andamento)",
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 18 +5 = **23** vs CA 15 → **20** de dano em Feiticeiro104\n↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +5 = **21** vs CA 15 → **21** de dano em Feiticeiro104\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 💥 **CRITICO!** 🎲 **20** → **35** de dano em Clerigo102\n⚔️ Ladino103 · 🎲 9 +7 = **16** vs CA 14 → **15** de dano"
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 5"
+      }
+     ],
+     "view": [
+      {
+       "botao": "Atacar",
+       "id": "inc:atacar:1:OBJ",
+       "estilo": "ButtonStyle.danger",
+       "emoji": "⚔️",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "run_ataques": {
+     "+": [
+      {
+       "alvo": 3,
+       "bonus": 7,
+       "ca_alvo": 14,
+       "d20": 9,
+       "dano": 15,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "user_id": 103
+      }
+     ],
+     "-": []
+    },
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 5,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 5,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 4,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_efeitos": {
+     "+": [
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:5",
+       "expira": 7,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ameaca\":1}"
+      }
+     ],
+     "-": []
+    },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 0,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
+       "carregada": 1,
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
+       "habilidade": null,
+       "hp_atual": 6,
+       "hp_max": 45,
+       "indice": 3,
+       "matilha": 0,
+       "nome": "Aranha de Fase 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves_vantagem": "[]"
+      }
+     ]
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "ataque",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 5,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 103
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 5,
+   "quem": 105,
+   "faz": "ataque",
+   "alvos": [],
+   "leu": {
+    "resposta": "⚔️ 🎲 **11** +8 = **19** vs CA 14 — acertou Aranha de Fase 2, **17** de dano.",
     "apagada": true
    },
    "canal": [
@@ -4844,33 +5682,33 @@
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▱ 50/57  🤢\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 38/39  ✨\n❤️ Druida105 — ▰▰▰▰▰▱ 40/45 +10 THP 💠❗"
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n⚰️ ~~Clerigo102~~ — caído\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n⚰️ ~~Feiticeiro104~~ — caído\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Druida105 27%❗ · Clerigo102 26% · Guerreiro101 22% · Feiticeiro104 16% · Ladino103 9%"
+         "value": "Druida105 43%❗ · Guerreiro101 41% · Ladino103 16%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "☠️ `22` ~~Aranha de Fase 1~~\n🧝 `21` Feiticeiro104\n☠️ `21` ~~Aranha de Fase 2~~\n🧝 `20` Clerigo102\n🧝 `19` Ladino103\n🧝 `17` Druida105\n🧝 `17` Guerreiro101\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n☠️ ` 5` ~~Gárgula 3~~"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 3",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +4 = **20** vs CA 17 → **9** de dano em Druida105\n✴️ **Aranha de Fase 1** · Mordida em Druida105 · 🎲 19 +8 = **27** vs CD 13 → resistiu\n⚔️ Feiticeiro104 · 🎲 13 +9 = **22** vs CA 15 → **9** de dano\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +4 = **13** vs CA 19 → errou Clerigo102\n✨ Clerigo102 usa **Spirit Guardians**\n⚔️ Ladino103 · 🎲 15 +7 = **22** vs CA 15 → **19** de dano\n⚔️ Druida105 · 🎲 15 +8 = **23** vs CA 15 → **10** de dano\n✨ Druida105 usa **Wild Shape — Urso**\n✨ Guerreiro101 usa **Second Wind**\n↩️ **Gárgula 3** · Mordida · 🎲 16 +4 = **20** vs CA 20 → **5** de dano em Druida105"
+         "value": "☠️ `23` ~~Aranha de Fase 1~~\n☠️ `22` ~~Aranha de Fase 2~~\n⚰️ `21` ~~Feiticeiro104~~\n⚰️ `20` ~~Clerigo102~~\n🧝 `19` Ladino103\n🧝 `17` Druida105\n🧝 `17` Guerreiro101\n☠️ `16` ~~Gárgula 2~~\n☠️ ` 9` ~~Gárgula 1~~\n☠️ ` 5` ~~Gárgula 3~~"
         },
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 17 +4 = **21** vs CA 19 → **7** de dano em Guerreiro101\n✴️ **Aranha de Fase 1** · Mordida em Guerreiro101 · 🎲 4 +8 = **12** vs CD 13 → falhou: **🤢 Envenenado**\n🧪 **Guerreiro101** fica com 🤢 Envenenado — -1 nos ataques e nos testes de perícia.\n✨ Feiticeiro104 usa **Lightning Bolt**\n⚔️ Clerigo102 · 🎲 19 +8 = **27** vs CA 15 → **4** de dano\n💨 Ladino103 · 🎲 5 +7 = **12** vs CA 13 → errou\n✨ Ladino103 usa **Marca Fatal**\n⚔️ Druida105 · 🎲 12 +8 = **20** vs CA 13 → **19** de dano"
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 4 +5 = **9** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 1** · Mordida · 🎲 19 +5 = **24** vs CA 19 → **17** de dano em Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 🎲 7 +5 = **12** vs CA 20 → errou Druida105\n↩️ **Aranha de Fase 2** · Mordida · 🎲 10 +5 = **15** vs CA 20 → errou Druida105\n✨ Feiticeiro104 usa **Lightning Bolt**\n⚔️ Clerigo102 · 🎲 19 +8 = **27** vs CA 15 → **15** de dano\n💢 Ladino103 · 🎲 **1** → erro critico, passa longe\n✨ Ladino103 usa **Marca Fatal**\n⚔️ Druida105 · 🎲 12 +8 = **20** vs CA 15 → **17** de dano\n⚔️ Guerreiro101 · 🎲 6 +9 = **15** vs CA 15 → **10** de dano\n⚔️ Guerreiro101 · 🎲 14 +9 = **23** vs CA 14 → **7** de dano"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 5",
+         "value": "↩️ **Aranha de Fase 1** · Mordida · 🎲 18 +5 = **23** vs CA 15 → **20** de dano em Feiticeiro104\n↩️ **Aranha de Fase 1** · Mordida · 🎲 16 +5 = **21** vs CA 15 → **21** de dano em Feiticeiro104\n↩️ **Aranha de Fase 2** · Mordida · 🎲 9 +5 = **14** vs CA 19 → errou Clerigo102\n↩️ **Aranha de Fase 2** · Mordida · 💥 **CRITICO!** 🎲 **20** → **35** de dano em Clerigo102\n⚔️ Ladino103 · 🎲 9 +7 = **16** vs CA 14 → **15** de dano\n⚔️ Druida105 · 🎲 11 +8 = **19** vs CA 14 → **17** de dano"
         }
        ],
        "flags": 0,
        "color": 10038562,
        "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 4"
+       "title": "🏁 Sala OBJ — rodada 5"
       }
      ],
      "view": null,
@@ -4878,34 +5716,16 @@
      "apagada": false
     },
     {
-     "mensagem": 1015,
-     "como": "editada",
-     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1016,
-     "como": "editada",
-     "conteudo": "✨ **Lightning Bolt** (CD 16)\n· Gárgula 3 · 🎲 15 +0 = **15** vs CD 16 → **30** de dano\n· Aranha de Fase 1 · 🎲 16 +2 = **18** vs CD 16 → **15** de dano\n· Aranha de Fase 2 · 🎲 11 +2 = **13** vs CD 16 → **30** de dano\n☠️ caem: Aranha de Fase 2",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1017,
-     "como": "editada",
-     "conteudo": "✨ Ladino103 usa **Marca Fatal**.",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
      "mensagem": 1018,
+     "como": "editada",
+     "conteudo": "⚔️ **Rodada 5** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1019,
      "como": "nova",
      "conteudo": null,
      "embeds": [
@@ -4913,8 +5733,8 @@
        "fields": [
         {
          "inline": false,
-         "name": "5 inimigos foram derrotados em 4 rodada(s)",
-         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▱ 50/57\n❤️ Clerigo102 — ▰▰▰▰▰▰ 45/45\n❤️ Ladino103 — ▰▰▰▰▰▰ 45/45\n❤️ Feiticeiro104 — ▰▰▰▰▰▰ 38/39\n❤️ Druida105 — ▰▰▰▰▰▱ 40/45 +10 THP 💠❗"
+         "name": "5 inimigos foram derrotados em 5 rodada(s)",
+         "value": "❤️ Guerreiro101 — ▰▰▰▰▰▰ 57/57\n⚰️ ~~Clerigo102~~ — caído\n❤️ Ladino103 — ▰▰▰▰▰▰ 42/45\n⚰️ ~~Feiticeiro104~~ — caído\n❤️ Druida105 — ▰▰▰▰▰▱ 39/45 +15 THP 💠❗"
         },
         {
          "inline": false,
@@ -4944,7 +5764,7 @@
      "apagada": false
     },
     {
-     "mensagem": 1019,
+     "mensagem": 1020,
      "como": "nova",
      "conteudo": null,
      "embeds": [
@@ -5095,15 +5915,15 @@
     "run_ataques": {
      "+": [
       {
-       "alvo": 3,
+       "alvo": 4,
        "bonus": 8,
-       "ca_alvo": 13,
-       "d20": 12,
-       "dano": 19,
+       "ca_alvo": 14,
+       "d20": 11,
+       "dano": 17,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "user_id": 105
       }
@@ -5115,7 +5935,7 @@
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "sala_id": "OBJ",
        "vez": 6,
@@ -5126,7 +5946,7 @@
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "sala_id": "OBJ",
        "vez": 5,
@@ -5140,8 +5960,8 @@
        "alvo_id": 105,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:4",
-       "expira": 6,
+       "efeito": "ameaca_rodada:5",
+       "expira": 7,
        "passo": 4,
        "run_id": 1,
        "valor": "{\"ameaca\":2}"
@@ -5152,43 +5972,43 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
        "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
        "habilidade": null,
        "hp_atual": 0,
-       "hp_max": 32,
-       "indice": 3,
+       "hp_max": 45,
+       "indice": 4,
        "matilha": 0,
-       "nome": "Aranha de Fase 1",
+       "nome": "Aranha de Fase 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 4,
-       "ataques": 1,
-       "ca": 13,
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 14,
        "carregada": 1,
-       "dano": "1d10+2",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 4, \"dano\": \"1d10+2\", \"efeito\": {\"nome\": \"Mordida\", \"save\": \"CON\", \"cd\": 13, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"envenenado\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
+       "dano": "1d10+3+2d8",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"1d10+3+2d8\"}]",
        "habilidade": null,
-       "hp_atual": 7,
-       "hp_max": 32,
-       "indice": 3,
+       "hp_atual": 13,
+       "hp_max": 45,
+       "indice": 4,
        "matilha": 0,
-       "nome": "Aranha de Fase 1",
+       "nome": "Aranha de Fase 2",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 2, \"DES\": 2, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
+       "saves": "{\"FOR\": 2, \"DES\": 3, \"CON\": 1, \"INT\": -2, \"SAB\": 0, \"CAR\": -2}",
        "saves_vantagem": "[]"
       }
      ]
@@ -5213,7 +6033,7 @@
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "substituto": null,
        "user_id": 101
@@ -5223,7 +6043,7 @@
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "substituto": null,
        "user_id": 105
@@ -5235,7 +6055,7 @@
        "alvos": "[]",
        "passo": 4,
        "resolvida": 0,
-       "rodada": 4,
+       "rodada": 5,
        "run_id": 1,
        "substituto": null,
        "user_id": 101

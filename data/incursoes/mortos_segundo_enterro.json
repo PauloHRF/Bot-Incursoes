@@ -22,9 +22,9 @@
     "recompensa": "10 MEs por participante + pontos com a Guilda dos Mortos",
     "pontos_organizacao": 0,
     "monstros": [
-      { "nome": "Revenante", "quantidade": 2 },
-      { "nome": "Espectro", "quantidade": 3 },
-      { "nome": "Carniçal" }
+      { "nome": "Revenante do Cemitério" },
+      { "nome": "Revenante" },
+      { "nome": "Aparição", "quantidade": 2 }
     ]
   }
 }

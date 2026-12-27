@@ -1651,8 +1651,8 @@ def bestiario_md() -> str:
     ]
     L += lista([
         f"`data/bestiario.json`, as {len(bestiario.carregar(livros=None))} do "
-        "*Monster Manual*, que saíram da tabela de fichas do grupo "
-        "(`tools/importar_fichas.py`) mais `tools/importar_ambientes.py`;",
+        "*Monster Manual* 2025, que saem de `tools/importar_livro.py "
+        "bestiary-xmm.json`;",
         "`data/criaturas/<livro>.json`, um arquivo por livro de 2024 do "
         "5etools, que sai de `tools/importar_livro.py` — com a tabela fixa de "
         "condição e a CD de 12 + ataque para a condição que o livro impõe "

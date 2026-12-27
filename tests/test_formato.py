@@ -254,10 +254,10 @@ def caso_os_limites_documentados_sao_os_de_verdade():
             f"a linha de {tamanho} sumiu ou mudou na tabela do filtro"
         )
 
-    assert "385" in TEXTO, "o documento cita o tamanho do bestiário"
+    assert "501" in TEXTO, "o documento cita o tamanho do bestiário"
     bestiario = json.loads((RAIZ / "data" / "bestiario.json").read_text(encoding="utf-8"))
-    assert len(bestiario["criaturas"]) == 385, (
-        f"o bestiário tem {len(bestiario['criaturas'])} criaturas, e o documento diz 385"
+    assert len(bestiario["criaturas"]) == 501, (
+        f"o bestiário tem {len(bestiario['criaturas'])} criaturas, e o documento diz 501"
     )
     print("  os limites documentados sao os de verdade: ok")
 

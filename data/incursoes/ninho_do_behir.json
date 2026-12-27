@@ -13,7 +13,7 @@
     "id": "OBJ",
     "nome": "A Câmara do Ninho",
     "tipo": "Combate",
-    "descricao": "A passagem termina numa caverna larga, atravessada por veios de cristal que estalam com eletricidade. Ossos, ferramentas e placas da Guilda estão espalhados pelo chão. No centro, entre pedras vitrificadas pelo calor, há um ninho feito de destroços e carcaças.\n\nO Behir se desenrola das paredes da câmara. As escamas refletem os clarões azulados, e o ar se enche de estática quando ele abre a mandíbula. Não está protegendo apenas alimento: está defendendo o ninho e tudo o que acumulou nele.\n\nA criatura é um Behir adulto, com suas capacidades originais. A Guilda quer a ameaça eliminada, não afugentada.",
+    "descricao": "A passagem termina numa caverna larga, atravessada por veios de cristal que estalam com eletricidade. Ossos, ferramentas e placas da Guilda estão espalhados pelo chão. No centro, entre pedras vitrificadas pelo calor, há um ninho feito de destroços e carcaças.\n\nO Behir se desenrola das paredes da câmara. As escamas refletem os clarões azulados, e o ar se enche de estática quando ele abre a mandíbula. Não está protegendo apenas alimento: está defendendo o ninho e tudo o que acumulou nele. Dois rastejantes da carniça, que vivem das sobras dele, descem das carcaças quando sentem gente viva.\n\nA criatura é um Behir adulto, com suas capacidades originais. A Guilda quer a ameaça eliminada, não afugentada.",
     "dificuldade": null,
     "cd": null,
     "alvo_progresso": null,
@@ -22,9 +22,8 @@
     "recompensa": "10 MEs por participante + pontos com a Guilda dos Mortos",
     "pontos_organizacao": 0,
     "monstros": [
-      {
-        "nome": "Behir"
-      }
+      { "nome": "Behir" },
+      { "nome": "Rastejante da Carniça", "quantidade": 2 }
     ]
   }
 }

@@ -71,12 +71,12 @@
        {
         "inline": false,
         "name": "Observador",
-        "value": "👹 **Observador** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes"
+        "value": "👹 **Observador** ▰▰▰▰▰▰▰▰ · CA 18 · 1 golpes"
        },
        {
         "inline": false,
         "name": "Grupo",
-        "value": "❤️ Monge101 — ▰▰▰▰▱▱ 20/31\n❤️ Xama102 — ▰▰▰▰▱▱ 20/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
+        "value": "❤️ Monge101 — ▰▰▰▱▱▱ 15/31  😨\n❤️ Xama102 — ▰▰▰▰▱▱ 23/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 23/31"
        },
        {
         "inline": false,
@@ -91,7 +91,7 @@
        {
         "inline": false,
         "name": "Rodada 1 (em andamento)",
-        "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +4 = **23** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 16 +4 = **20** vs CD 17 → resistiu: **11** de dano (metade)"
+        "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +7 = **26** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 9 +4 = **13** vs CD 16 → falhou: **16** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 19 +4 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n🧪 **Monge101** fica com 😨 Medo — -2 em todo save."
        }
       ],
       "flags": 0,
@@ -154,7 +154,9 @@
    "run_combate": [
     "{\"decaiu\": 0, \"passo\": 4, \"rodada\": 1, \"run_id\": 1, \"sala_id\": \"OBJ\", \"vez\": 1, \"vez_desde\": \"<relogio>\"}"
    ],
-   "run_condicoes": [],
+   "run_condicoes": [
+    "{\"condicao\": \"medo\", \"run_id\": 1, \"stacks\": 1, \"user_id\": 101}"
+   ],
    "run_descansos": [],
    "run_efeitos": [],
    "run_iniciativa": [
@@ -164,14 +166,14 @@
     "{\"alvo_id\": 103, \"d20\": 12, \"modificador\": 4, \"nome\": \"Artifice103\", \"passo\": 4, \"posicao\": 2, \"run_id\": 1, \"tipo\": \"personagem\"}"
    ],
    "run_inimigos": [
-    "{\"ataque\": 5, \"ataques\": 4, \"ca\": 18, \"carregada\": 0, \"dano\": \"4d6\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}, {\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 5, \\\"dano\\\": \\\"4d6\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Raios Oculares\\\", \\\"save\\\": \\\"DES\\\", \\\"cd\\\": 17, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"5d8\\\", \\\"alvos\\\": 5, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\", \\\"letargia\\\"], \\\"cada\\\": 2, \\\"recarga\\\": 5, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 180, \"hp_max\": 180, \"indice\": 0, \"matilha\": 0, \"nome\": \"Observador\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 0, \\\"DES\\\": 2, \\\"CON\\\": 4, \\\"INT\\\": 8, \\\"SAB\\\": 7, \\\"CAR\\\": 8}\", \"saves_vantagem\": \"[]\"}"
+    "{\"ataque\": 8, \"ataques\": 1, \"ca\": 18, \"carregada\": 1, \"dano\": \"3d6+3\", \"golpes\": \"[{\\\"nome\\\": \\\"Mordida\\\", \\\"ataque\\\": 8, \\\"dano\\\": \\\"3d6+3\\\"}]\", \"habilidade\": \"{\\\"nome\\\": \\\"Raios Oculares\\\", \\\"save\\\": \\\"SAB\\\", \\\"cd\\\": 16, \\\"texto\\\": \\\"\\\", \\\"dano\\\": \\\"4d6\\\", \\\"alvos\\\": 3, \\\"atordoa\\\": 0, \\\"debuff\\\": [\\\"medo\\\"], \\\"cada\\\": 1, \\\"recarga\\\": null, \\\"save_repete\\\": false, \\\"metade\\\": true}\", \"hp_atual\": 190, \"hp_max\": 190, \"indice\": 0, \"matilha\": 0, \"nome\": \"Observador\", \"passo\": 4, \"regeneracao\": 0, \"run_id\": 1, \"saves\": \"{\\\"FOR\\\": 3, \\\"DES\\\": 2, \\\"CON\\\": 9, \\\"INT\\\": 3, \\\"SAB\\\": 7, \\\"CAR\\\": 3}\", \"saves_vantagem\": \"[]\"}"
    ],
    "run_invocacoes": [],
    "run_mapa": [],
    "run_participantes": [
-    "{\"hp_atual\": 20, \"personagem_id\": 1, \"run_id\": 1, \"thp\": 0, \"tier\": 2, \"user_id\": 101}",
-    "{\"hp_atual\": 20, \"personagem_id\": 2, \"run_id\": 1, \"thp\": 0, \"tier\": 2, \"user_id\": 102}",
-    "{\"hp_atual\": 20, \"personagem_id\": 3, \"run_id\": 1, \"thp\": 0, \"tier\": 2, \"user_id\": 103}"
+    "{\"hp_atual\": 15, \"personagem_id\": 1, \"run_id\": 1, \"thp\": 0, \"tier\": 2, \"user_id\": 101}",
+    "{\"hp_atual\": 23, \"personagem_id\": 2, \"run_id\": 1, \"thp\": 0, \"tier\": 2, \"user_id\": 102}",
+    "{\"hp_atual\": 23, \"personagem_id\": 3, \"run_id\": 1, \"thp\": 0, \"tier\": 2, \"user_id\": 103}"
    ],
    "run_quem_recebe": [
     "{\"personagem_id\": 1, \"run_id\": 1, \"user_id\": 101}",
@@ -197,7 +199,7 @@
    "faz": "habilidade:flurry_of_blows",
    "alvos": [],
    "leu": {
-    "resposta": "✨ **Flurry of Blows**\n💨 🎲 **8** +8 = **16** vs CA 18 — errou Observador.\n⚔️ 🎲 **14** +8 = **22** vs CA 18 — acertou Observador, **10** de dano.\n💢 🎲 **1 natural** — erro critico, o golpe passa longe."
+    "resposta": "✨ **Flurry of Blows**\n⚔️ 🎲 **13** +8 = **21** vs CA 18 — acertou Observador, **6** de dano.\n⚔️ 🎲 **10** +8 = **18** vs CA 18 — acertou Observador, **9** de dano.\n⚔️ 🎲 **14** +8 = **22** vs CA 18 — acertou Observador, **8** de dano."
    },
    "canal": [
     {
@@ -213,12 +215,12 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▱▱ 20/31\n❤️ Xama102 — ▰▰▰▰▱▱ 20/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
+         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 15/31  😨\n❤️ Xama102 — ▰▰▰▰▱▱ 23/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 23/31"
         },
         {
          "inline": false,
@@ -233,7 +235,7 @@
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +4 = **23** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 16 +4 = **20** vs CD 17 → resistiu: **11** de dano (metade)\n💨 Monge101 · 🎲 8 +8 = **16** vs CA 18 → errou\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **10** de dano\n💢 Monge101 · 🎲 **1** → erro critico, passa longe\n✨ Monge101 usa **Flurry of Blows**"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +7 = **26** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 9 +4 = **13** vs CD 16 → falhou: **16** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 19 +4 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n🧪 **Monge101** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 13 +8 = **21** vs CA 18 → **6** de dano\n⚔️ Monge101 · 🎲 10 +8 = **18** vs CA 18 → **9** de dano\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **8** de dano\n✨ Monge101 usa **Flurry of Blows**"
         }
        ],
        "flags": 0,
@@ -288,21 +290,8 @@
        "alvo": 0,
        "bonus": 8,
        "ca_alvo": 18,
-       "d20": 1,
-       "dano": 0,
-       "indice": 2,
-       "origem": "habilidade",
-       "passo": 4,
-       "rodada": 1,
-       "run_id": 1,
-       "user_id": 101
-      },
-      {
-       "alvo": 0,
-       "bonus": 8,
-       "ca_alvo": 18,
-       "d20": 14,
-       "dano": 10,
+       "d20": 10,
+       "dano": 9,
        "indice": 1,
        "origem": "habilidade",
        "passo": 4,
@@ -314,9 +303,22 @@
        "alvo": 0,
        "bonus": 8,
        "ca_alvo": 18,
-       "d20": 8,
-       "dano": 0,
+       "d20": 13,
+       "dano": 6,
        "indice": 0,
+       "origem": "habilidade",
+       "passo": 4,
+       "rodada": 1,
+       "run_id": 1,
+       "user_id": 101
+      },
+      {
+       "alvo": 0,
+       "bonus": 8,
+       "ca_alvo": 18,
+       "d20": 14,
+       "dano": 8,
+       "indice": 2,
        "origem": "habilidade",
        "passo": 4,
        "rodada": 1,
@@ -360,7 +362,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":3}"
+       "valor": "{\"ameaca\":7}"
       }
      ],
      "-": []
@@ -368,43 +370,43 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 170,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 167,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 180,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 190,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -462,12 +464,12 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▰▰ 29/31\n❤️ Xama102 — ▰▰▰▰▱▱ 20/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
+         "value": "❤️ Monge101 — ▰▰▰▰▰▱ 24/31  😨\n❤️ Xama102 — ▰▰▰▰▱▱ 23/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 23/31"
         },
         {
          "inline": false,
@@ -482,7 +484,7 @@
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +4 = **23** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 16 +4 = **20** vs CD 17 → resistiu: **11** de dano (metade)\n💨 Monge101 · 🎲 8 +8 = **16** vs CA 18 → errou\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **10** de dano\n💢 Monge101 · 🎲 **1** → erro critico, passa longe\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +7 = **26** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 9 +4 = **13** vs CD 16 → falhou: **16** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 19 +4 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n🧪 **Monge101** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 13 +8 = **21** vs CA 18 → **6** de dano\n⚔️ Monge101 · 🎲 10 +8 = **18** vs CA 18 → **9** de dano\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **8** de dano\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**"
         }
        ],
        "flags": 0,
@@ -523,7 +525,7 @@
     {
      "mensagem": 1003,
      "como": "nova",
-     "conteudo": "✨ **Cure Wounds**: Monge101 recupera **9** de HP (29/31).",
+     "conteudo": "✨ **Cure Wounds**: Monge101 recupera **9** de HP (24/31).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -573,7 +575,7 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 29,
+       "hp_atual": 24,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -583,7 +585,7 @@
      ],
      "-": [
       {
-       "hp_atual": 20,
+       "hp_atual": 15,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -698,17 +700,17 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▰▰ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▰▰ 29/31\n❤️ Xama102 — ▱▱▱▱▱▱ 1/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
+         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 13/31  😨×2\n❤️ Xama102 — ▰▰▰▰▰▰ 31/31\n❤️ Artifice103 — ▰▰▱▱▱▱ 12/31  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama102 42% · Monge101 29% · Artifice103 29%"
+         "value": "Xama102 38% · Monge101 34% · Artifice103 28%"
         },
         {
          "inline": false,
@@ -718,12 +720,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +4 = **23** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 16 +4 = **20** vs CD 17 → resistiu: **11** de dano (metade)\n💨 Monge101 · 🎲 8 +8 = **16** vs CA 18 → errou\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **10** de dano\n💢 Monge101 · 🎲 **1** → erro critico, passa longe\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**\n✨ Xama102 usa **Tradicao xamanica — espiritual**"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +7 = **26** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 9 +4 = **13** vs CD 16 → falhou: **16** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 19 +4 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n🧪 **Monge101** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 13 +8 = **21** vs CA 18 → **6** de dano\n⚔️ Monge101 · 🎲 10 +8 = **18** vs CA 18 → **9** de dano\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **8** de dano\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**\n✨ Xama102 usa **Tradicao xamanica — espiritual**"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Observador** · Mordida · 💥 **CRITICO!** 🎲 **20** → **26** de dano em Xama102\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 4 +5 = **9** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 15 +5 = **20** vs CA 17 → **7** de dano em Xama102"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 14 +7 = **21** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 3 +2 = **5** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 2 +4 = **6** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n🧪 **Monge101** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Artifice103** fica com 😨 Medo — -2 em todo save."
         }
        ],
        "flags": 0,
@@ -773,7 +775,7 @@
     {
      "mensagem": 1003,
      "como": "editada",
-     "conteudo": "✨ **Cure Wounds**: Monge101 recupera **9** de HP (29/31).",
+     "conteudo": "✨ **Cure Wounds**: Monge101 recupera **9** de HP (24/31).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -791,7 +793,7 @@
     {
      "mensagem": 1005,
      "como": "nova",
-     "conteudo": "✨ **Tradicao xamanica — espiritual**: Xama102 recupera **9** de HP (29/31).",
+     "conteudo": "✨ **Tradicao xamanica — espiritual**: Xama102 recupera **8** de HP (31/31).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -832,6 +834,30 @@
       }
      ]
     },
+    "run_condicoes": {
+     "+": [
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 1,
+       "user_id": 103
+      },
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 2,
+       "user_id": 101
+      }
+     ],
+     "-": [
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 1,
+       "user_id": 101
+      }
+     ]
+    },
     "run_efeitos": {
      "+": [
       {
@@ -850,7 +876,23 @@
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 1,
+       "hp_atual": 12,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 103
+      },
+      {
+       "hp_atual": 13,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 101
+      },
+      {
+       "hp_atual": 31,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
@@ -860,12 +902,28 @@
      ],
      "-": [
       {
-       "hp_atual": 20,
+       "hp_atual": 23,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 2,
        "user_id": 102
+      },
+      {
+       "hp_atual": 23,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 103
+      },
+      {
+       "hp_atual": 24,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 101
       }
      ]
     },
@@ -904,7 +962,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **16** +8 = **24** vs CA 18 — acertou Observador, **8** de dano."
+    "resposta": "⚔️ 🎲 **14** +8 = **22** vs CA 18 — acertou Observador, **9** de dano."
    },
    "canal": [
     {
@@ -920,17 +978,17 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▰▰ 29/31\n❤️ Xama102 — ▱▱▱▱▱▱ 1/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
+         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 13/31  😨×2\n❤️ Xama102 — ▰▰▰▰▰▰ 31/31\n❤️ Artifice103 — ▰▰▱▱▱▱ 12/31  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama102 42% · Monge101 29% · Artifice103 29%"
+         "value": "Xama102 38% · Monge101 34% · Artifice103 28%"
         },
         {
          "inline": false,
@@ -940,12 +998,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +4 = **23** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 16 +4 = **20** vs CD 17 → resistiu: **11** de dano (metade)\n💨 Monge101 · 🎲 8 +8 = **16** vs CA 18 → errou\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **10** de dano\n💢 Monge101 · 🎲 **1** → erro critico, passa longe\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**\n✨ Xama102 usa **Tradicao xamanica — espiritual**"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +7 = **26** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 9 +4 = **13** vs CD 16 → falhou: **16** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 19 +4 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n🧪 **Monge101** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 13 +8 = **21** vs CA 18 → **6** de dano\n⚔️ Monge101 · 🎲 10 +8 = **18** vs CA 18 → **9** de dano\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **8** de dano\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**\n✨ Xama102 usa **Tradicao xamanica — espiritual**"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Observador** · Mordida · 💥 **CRITICO!** 🎲 **20** → **26** de dano em Xama102\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 4 +5 = **9** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 15 +5 = **20** vs CA 17 → **7** de dano em Xama102\n⚔️ Monge101 · 🎲 16 +8 = **24** vs CA 18 → **8** de dano"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 14 +7 = **21** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 3 +2 = **5** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 2 +4 = **6** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n🧪 **Monge101** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Artifice103** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **9** de dano"
         }
        ],
        "flags": 0,
@@ -991,8 +1049,8 @@
        "alvo": 0,
        "bonus": 8,
        "ca_alvo": 18,
-       "d20": 16,
-       "dano": 8,
+       "d20": 14,
+       "dano": 9,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -1037,7 +1095,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":3}"
       },
       {
        "alvo_id": 101,
@@ -1055,43 +1113,43 @@
     "run_inimigos": {
      "+": [
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 162,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 158,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ],
      "-": [
       {
-       "ataque": 5,
-       "ataques": 4,
+       "ataque": 8,
+       "ataques": 1,
        "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 170,
-       "hp_max": 180,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 167,
+       "hp_max": 190,
        "indice": 0,
        "matilha": 0,
        "nome": "Observador",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
        "saves_vantagem": "[]"
       }
      ]
@@ -1116,10 +1174,10 @@
   {
    "rodada": 2,
    "quem": 103,
-   "faz": "pocao:pocao_dano_1",
+   "faz": "pocao:pocao_vida_menor",
    "alvos": [],
    "leu": {
-    "resposta": "✨ **Poção do Dano 1** — vale por 3 turno(s), ate a rodada 4."
+    "apagada": true
    },
    "canal": [
     {
@@ -1135,17 +1193,17 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▰▰ 29/31\n❤️ Xama102 — ▱▱▱▱▱▱ 1/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
+         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 13/31  😨×2\n❤️ Xama102 — ▰▰▰▰▰▰ 31/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 21/31  😨"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama102 42% · Monge101 29% · Artifice103 29%"
+         "value": "Xama102 38% · Monge101 34% · Artifice103 28%"
         },
         {
          "inline": false,
@@ -1155,12 +1213,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +4 = **23** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **11** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 16 +4 = **20** vs CD 17 → resistiu: **11** de dano (metade)\n💨 Monge101 · 🎲 8 +8 = **16** vs CA 18 → errou\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **10** de dano\n💢 Monge101 · 🎲 **1** → erro critico, passa longe\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**\n✨ Xama102 usa **Tradicao xamanica — espiritual**"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 19 +7 = **26** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 9 +4 = **13** vs CD 16 → falhou: **16** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 19 +4 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n🧪 **Monge101** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 13 +8 = **21** vs CA 18 → **6** de dano\n⚔️ Monge101 · 🎲 10 +8 = **18** vs CA 18 → **9** de dano\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **8** de dano\n✨ Monge101 usa **Flurry of Blows**\n✨ Artifice103 usa **Cure Wounds**\n✨ Xama102 usa **Tradicao xamanica — espiritual**"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "↩️ **Observador** · Mordida · 💥 **CRITICO!** 🎲 **20** → **26** de dano em Xama102\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 4 +5 = **9** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 15 +5 = **20** vs CA 17 → **7** de dano em Xama102\n⚔️ Monge101 · 🎲 16 +8 = **24** vs CA 18 → **8** de dano"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 14 +7 = **21** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 3 +2 = **5** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 2 +4 = **6** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n🧪 **Monge101** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Artifice103** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **9** de dano"
         }
        ],
        "flags": 0,
@@ -1201,7 +1259,7 @@
     {
      "mensagem": 1007,
      "como": "nova",
-     "conteudo": "✨ Artifice103 usa **Poção do Dano 1**.",
+     "conteudo": "✨ **Poção de Vida Menor**: Artifice103 recupera **9** de HP (21/31).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -1212,14 +1270,14 @@
     "personagem_itens": {
      "+": [
       {
-       "item_id": "pocao_dano_1",
+       "item_id": "pocao_vida_menor",
        "personagem_id": 3,
        "quantidade": 0
       }
      ],
      "-": [
       {
-       "item_id": "pocao_dano_1",
+       "item_id": "pocao_vida_menor",
        "personagem_id": 3,
        "quantidade": 1
       }
@@ -1255,19 +1313,41 @@
        "alvo_id": 103,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "pocao_dano",
-       "expira": 5,
+       "efeito": "ameaca_rodada:2",
+       "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"dano_extra\": 1}"
+       "valor": "{\"ameaca\":5}"
       }
      ],
      "-": []
     },
+    "run_participantes": {
+     "+": [
+      {
+       "hp_atual": 21,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 103
+      }
+     ],
+     "-": [
+      {
+       "hp_atual": 12,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 103
+      }
+     ]
+    },
     "run_turnos": {
      "+": [
       {
-       "acao": "pocao_dano_1",
+       "acao": "pocao_vida_menor",
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
@@ -1284,9 +1364,10 @@
   {
    "rodada": 2,
    "quem": 102,
-   "faz": "pocao:pocao_vida_menor",
+   "faz": "ataque",
    "alvos": [],
    "leu": {
+    "resposta": "⚔️ 🎲 **12** +8 = **20** vs CA 18 — acertou Observador, **9** de dano.\n⚔️ 🎲 **10** +8 = **18** vs CA 18 — acertou Observador, **4** de dano.",
     "apagada": true
    },
    "canal": [
@@ -1303,17 +1384,17 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▰▰ 29/31\n❤️ Xama102 — ▰▰▱▱▱▱ 10/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
+         "value": "❤️ Monge101 — ▰▱▱▱▱▱ 7/31  😨×2\n❤️ Xama102 — ▰▰▰▰▱▱ 19/31  😨\n❤️ Artifice103 — ▰▰▱▱▱▱ 9/31  😨×2"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Xama102 43% · Monge101 34% · Artifice103 24%"
+         "value": "Monge101 33% · Xama102 33% · Artifice103 33%"
         },
         {
          "inline": false,
@@ -1323,12 +1404,12 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "↩️ **Observador** · Mordida · 💥 **CRITICO!** 🎲 **20** → **26** de dano em Xama102\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 4 +5 = **9** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 15 +5 = **20** vs CA 17 → **7** de dano em Xama102\n⚔️ Monge101 · 🎲 16 +8 = **24** vs CA 18 → **8** de dano"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 14 +7 = **21** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 3 +2 = **5** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 2 +4 = **6** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n🧪 **Monge101** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Artifice103** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **9** de dano\n⚔️ Xama102 · 🎲 12 +8 = **20** vs CA 18 → **9** de dano\n⚔️ Xama102 · 🎲 10 +8 = **18** vs CA 18 → **4** de dano"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Observador** · Mordida · 🎲 8 +5 = **13** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 6 +5 = **11** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 2 +5 = **7** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Artifice103"
+         "value": "✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 12 +2 = **14** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 16 +0 = **16** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador** · Raios Oculares em Xama102 · 🎲 8 +7 = **15** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n🧪 **Artifice103** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Xama102** fica com 😨 Medo — -2 em todo save."
         }
        ],
        "flags": 0,
@@ -1378,7 +1459,7 @@
     {
      "mensagem": 1007,
      "como": "editada",
-     "conteudo": "✨ Artifice103 usa **Poção do Dano 1**.",
+     "conteudo": "✨ **Poção de Vida Menor**: Artifice103 recupera **9** de HP (21/31).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -1386,15 +1467,6 @@
     },
     {
      "mensagem": 1008,
-     "como": "nova",
-     "conteudo": "✨ **Poção de Vida Menor**: Xama102 recupera **9** de HP (10/31).",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1009,
      "como": "nova",
      "conteudo": "⚔️ **Rodada 3** — <@101> <@102> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
      "embeds": [],
@@ -1404,21 +1476,36 @@
     }
    ],
    "banco": {
-    "personagem_itens": {
+    "run_ataques": {
      "+": [
       {
-       "item_id": "pocao_vida_menor",
-       "personagem_id": 2,
-       "quantidade": 0
+       "alvo": 0,
+       "bonus": 8,
+       "ca_alvo": 18,
+       "d20": 10,
+       "dano": 4,
+       "indice": 1,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 2,
+       "run_id": 1,
+       "user_id": 102
+      },
+      {
+       "alvo": 0,
+       "bonus": 8,
+       "ca_alvo": 18,
+       "d20": 12,
+       "dano": 9,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 2,
+       "run_id": 1,
+       "user_id": 102
       }
      ],
-     "-": [
-      {
-       "item_id": "pocao_vida_menor",
-       "personagem_id": 2,
-       "quantidade": 1
-      }
-     ]
+     "-": []
     },
     "run_combate": {
      "+": [
@@ -1444,6 +1531,30 @@
       }
      ]
     },
+    "run_condicoes": {
+     "+": [
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 1,
+       "user_id": 102
+      },
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 2,
+       "user_id": 103
+      }
+     ],
+     "-": [
+      {
+       "condicao": "medo",
+       "run_id": 1,
+       "stacks": 1,
+       "user_id": 103
+      }
+     ]
+    },
     "run_efeitos": {
      "+": [
       {
@@ -1454,7 +1565,7 @@
        "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":4}"
       }
      ],
      "-": [
@@ -1466,7 +1577,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":3}"
+       "valor": "{\"ameaca\":7}"
       },
       {
        "alvo_id": 102,
@@ -1490,20 +1601,96 @@
       }
      ]
     },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 8,
+       "ataques": 1,
+       "ca": 18,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 145,
+       "hp_max": 190,
+       "indice": 0,
+       "matilha": 0,
+       "nome": "Observador",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 8,
+       "ataques": 1,
+       "ca": 18,
+       "carregada": 1,
+       "dano": "3d6+3",
+       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 8, \"dano\": \"3d6+3\"}]",
+       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"SAB\", \"cd\": 16, \"texto\": \"\", \"dano\": \"4d6\", \"alvos\": 3, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 1, \"recarga\": null, \"save_repete\": false, \"metade\": true}",
+       "hp_atual": 158,
+       "hp_max": 190,
+       "indice": 0,
+       "matilha": 0,
+       "nome": "Observador",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": 2, \"CON\": 9, \"INT\": 3, \"SAB\": 7, \"CAR\": 3}",
+       "saves_vantagem": "[]"
+      }
+     ]
+    },
     "run_participantes": {
      "+": [
       {
-       "hp_atual": 10,
+       "hp_atual": 19,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 2,
        "user_id": 102
+      },
+      {
+       "hp_atual": 7,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 101
+      },
+      {
+       "hp_atual": 9,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 103
       }
      ],
      "-": [
       {
-       "hp_atual": 1,
+       "hp_atual": 13,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 101
+      },
+      {
+       "hp_atual": 21,
+       "personagem_id": 3,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 103
+      },
+      {
+       "hp_atual": 31,
        "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
@@ -1515,7 +1702,7 @@
     "run_turnos": {
      "+": [
       {
-       "acao": "pocao_vida_menor",
+       "acao": "ataque",
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
@@ -1532,441 +1719,9 @@
   {
    "rodada": 3,
    "quem": 101,
-   "faz": "ataque",
+   "faz": "pocao:pocao_vida_menor",
    "alvos": [],
    "leu": {
-    "resposta": "💥 🎲 **20** — **CRITICO!** **9** de dano em Observador."
-   },
-   "canal": [
-    {
-     "mensagem": 1001,
-     "como": "editada",
-     "conteudo": "⚔️ <@101> <@102> <@103> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
-     "embeds": [
-      {
-       "footer": {
-        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
-       },
-       "fields": [
-        {
-         "inline": false,
-         "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▰▱ · CA 18 · 4 golpes"
-        },
-        {
-         "inline": false,
-         "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▰▰ 29/31\n❤️ Xama102 — ▰▰▱▱▱▱ 10/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
-        },
-        {
-         "inline": false,
-         "name": "❗ Ameaça",
-         "value": "Xama102 43% · Monge101 34% · Artifice103 24%"
-        },
-        {
-         "inline": false,
-         "name": "Iniciativa",
-         "value": "✅ `22` 👹 Observador\n✅ `21` 🧝 Monge101\n▶️ `16` 🧝 Artifice103 — **sua vez de escolher**\n▫️ ` 5` 🧝 Xama102"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 2",
-         "value": "↩️ **Observador** · Mordida · 💥 **CRITICO!** 🎲 **20** → **26** de dano em Xama102\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 4 +5 = **9** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 15 +5 = **20** vs CA 17 → **7** de dano em Xama102\n⚔️ Monge101 · 🎲 16 +8 = **24** vs CA 18 → **8** de dano"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Observador** · Mordida · 🎲 8 +5 = **13** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 6 +5 = **11** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 2 +5 = **7** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Artifice103\n💥 **CRITICO!** Monge101 · 🎲 **20** → **9** de dano"
-        }
-       ],
-       "flags": 0,
-       "color": 10038562,
-       "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 3"
-      }
-     ],
-     "view": [
-      {
-       "botao": "Atacar",
-       "id": "inc:atacar:1:OBJ",
-       "estilo": "ButtonStyle.danger",
-       "emoji": "⚔️",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Habilidade",
-       "id": "inc:hab:1:OBJ",
-       "estilo": "ButtonStyle.secondary",
-       "emoji": "✨",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Poção",
-       "id": "inc:pocao:1:OBJ",
-       "estilo": "ButtonStyle.success",
-       "emoji": "⚗️",
-       "desligado": false,
-       "linha": null
-      }
-     ],
-     "arquivo": null,
-     "apagada": false
-    }
-   ],
-   "banco": {
-    "run_ataques": {
-     "+": [
-      {
-       "alvo": 0,
-       "bonus": 9,
-       "ca_alvo": 18,
-       "d20": 20,
-       "dano": 9,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "user_id": 101
-      }
-     ],
-     "-": []
-    },
-    "run_combate": {
-     "+": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 2,
-       "vez_desde": "<relogio>"
-      }
-     ],
-     "-": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 1,
-       "vez_desde": "<relogio>"
-      }
-     ]
-    },
-    "run_efeitos": {
-     "+": [
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:3",
-       "expira": 5,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":3}"
-      },
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "martial_arts",
-       "expira": 9999,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"pilha\": 2}"
-      }
-     ],
-     "-": [
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "martial_arts",
-       "expira": 9999,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"pilha\": 1}"
-      }
-     ]
-    },
-    "run_inimigos": {
-     "+": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 153,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      }
-     ],
-     "-": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 162,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      }
-     ]
-    },
-    "run_turnos": {
-     "+": [
-      {
-       "acao": "ataque",
-       "alvos": "[]",
-       "passo": 4,
-       "resolvida": 1,
-       "rodada": 3,
-       "run_id": 1,
-       "substituto": null,
-       "user_id": 101
-      }
-     ],
-     "-": []
-    }
-   }
-  },
-  {
-   "rodada": 3,
-   "quem": 103,
-   "faz": "ataque",
-   "alvos": [],
-   "leu": {
-    "resposta": "⚔️ 🎲 **11** +8 = **19** vs CA 18 — acertou Observador, **8** de dano.\n⤷ arma 1d10 → **7**\n⤷ passiva +1"
-   },
-   "canal": [
-    {
-     "mensagem": 1001,
-     "como": "editada",
-     "conteudo": "⚔️ <@101> <@102> <@103> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
-     "embeds": [
-      {
-       "footer": {
-        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
-       },
-       "fields": [
-        {
-         "inline": false,
-         "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes"
-        },
-        {
-         "inline": false,
-         "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▰▰▰ 29/31\n❤️ Xama102 — ▰▰▱▱▱▱ 10/31\n❤️ Artifice103 — ▰▰▰▰▱▱ 20/31"
-        },
-        {
-         "inline": false,
-         "name": "❗ Ameaça",
-         "value": "Xama102 43% · Monge101 34% · Artifice103 24%"
-        },
-        {
-         "inline": false,
-         "name": "Iniciativa",
-         "value": "✅ `22` 👹 Observador\n✅ `21` 🧝 Monge101\n✅ `16` 🧝 Artifice103\n▶️ ` 5` 🧝 Xama102 — **sua vez de escolher**"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 2",
-         "value": "↩️ **Observador** · Mordida · 💥 **CRITICO!** 🎲 **20** → **26** de dano em Xama102\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 4 +5 = **9** vs CA 17 → errou Xama102\n↩️ **Observador** · Mordida · 🎲 15 +5 = **20** vs CA 17 → **7** de dano em Xama102\n⚔️ Monge101 · 🎲 16 +8 = **24** vs CA 18 → **8** de dano"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 3 (em andamento)",
-         "value": "↩️ **Observador** · Mordida · 🎲 8 +5 = **13** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 6 +5 = **11** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 2 +5 = **7** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Artifice103\n💥 **CRITICO!** Monge101 · 🎲 **20** → **9** de dano\n⚔️ Artifice103 · 🎲 11 +8 = **19** vs CA 18 → **8** de dano"
-        }
-       ],
-       "flags": 0,
-       "color": 10038562,
-       "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 3"
-      }
-     ],
-     "view": [
-      {
-       "botao": "Atacar",
-       "id": "inc:atacar:1:OBJ",
-       "estilo": "ButtonStyle.danger",
-       "emoji": "⚔️",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Habilidade",
-       "id": "inc:hab:1:OBJ",
-       "estilo": "ButtonStyle.secondary",
-       "emoji": "✨",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Poção",
-       "id": "inc:pocao:1:OBJ",
-       "estilo": "ButtonStyle.success",
-       "emoji": "⚗️",
-       "desligado": false,
-       "linha": null
-      }
-     ],
-     "arquivo": null,
-     "apagada": false
-    }
-   ],
-   "banco": {
-    "run_ataques": {
-     "+": [
-      {
-       "alvo": 0,
-       "bonus": 8,
-       "ca_alvo": 18,
-       "d20": 11,
-       "dano": 8,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "user_id": 103
-      }
-     ],
-     "-": []
-    },
-    "run_combate": {
-     "+": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 3,
-       "vez_desde": "<relogio>"
-      }
-     ],
-     "-": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 2,
-       "vez_desde": "<relogio>"
-      }
-     ]
-    },
-    "run_efeitos": {
-     "+": [
-      {
-       "alvo_id": 103,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:3",
-       "expira": 5,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":2}"
-      }
-     ],
-     "-": []
-    },
-    "run_inimigos": {
-     "+": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 145,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      }
-     ],
-     "-": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 153,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      }
-     ]
-    },
-    "run_turnos": {
-     "+": [
-      {
-       "acao": "ataque",
-       "alvos": "[]",
-       "passo": 4,
-       "resolvida": 1,
-       "rodada": 3,
-       "run_id": 1,
-       "substituto": null,
-       "user_id": 103
-      }
-     ],
-     "-": []
-    }
-   }
-  },
-  {
-   "rodada": 3,
-   "quem": 102,
-   "faz": "ataque",
-   "alvos": [],
-   "leu": {
-    "resposta": "⚔️ 🎲 **18** +8 = **26** vs CA 18 — acertou Observador, **6** de dano.\n💨 🎲 **6** +8 = **14** vs CA 18 — errou Observador.",
     "apagada": true
    },
    "canal": [
@@ -1983,38 +1738,38 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 16/31\n⚰️ ~~Xama102~~ — caído\n❤️ Artifice103 — ▰▱▱▱▱▱ 7/31"
+         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 16/31  😨×2\n❤️ Xama102 — ▰▰▰▰▱▱ 19/31  😨\n❤️ Artifice103 — ▰▰▱▱▱▱ 9/31  😨×2"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Monge101 50% · Artifice103 50%"
+         "value": "Xama102 35% · Artifice103 35% · Monge101 30%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Observador\n▶️ `21` 🧝 Monge101 — **sua vez de escolher**\n▫️ `16` 🧝 Artifice103\n⚰️ ` 5` ~~Xama102~~"
+         "value": "✅ `22` 👹 Observador\n✅ `21` 🧝 Monge101\n▶️ `16` 🧝 Artifice103 — **sua vez de escolher**\n▫️ ` 5` 🧝 Xama102"
         },
         {
          "inline": false,
-         "name": "Rodada 3",
-         "value": "↩️ **Observador** · Mordida · 🎲 8 +5 = **13** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 6 +5 = **11** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 2 +5 = **7** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Artifice103\n💥 **CRITICO!** Monge101 · 🎲 **20** → **9** de dano\n⚔️ Artifice103 · 🎲 11 +8 = **19** vs CA 18 → **8** de dano\n⚔️ Xama102 · 🎲 18 +8 = **26** vs CA 18 → **6** de dano\n💨 Xama102 · 🎲 6 +8 = **14** vs CA 18 → errou"
+         "name": "Rodada 2",
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 14 +7 = **21** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 3 +2 = **5** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 2 +4 = **6** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n🧪 **Monge101** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Artifice103** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **9** de dano\n⚔️ Xama102 · 🎲 12 +8 = **20** vs CA 18 → **9** de dano\n⚔️ Xama102 · 🎲 10 +8 = **18** vs CA 18 → **4** de dano"
         },
         {
          "inline": false,
-         "name": "Rodada 4 (em andamento)",
-         "value": "✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 13 +4 = **17** vs CD 17 → resistiu: **13** de dano (metade)\n✴️ **Observador** · Raios Oculares em Xama102 · 🎲 20 +4 = **24** vs CD 17 → resistiu: **13** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **13** de dano (metade)"
+         "name": "Rodada 3 (em andamento)",
+         "value": "✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 12 +2 = **14** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 16 +0 = **16** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador** · Raios Oculares em Xama102 · 🎲 8 +7 = **15** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n🧪 **Artifice103** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Xama102** fica com 😨 Medo — -2 em todo save."
         }
        ],
        "flags": 0,
        "color": 10038562,
        "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 4"
+       "title": "🏁 Sala OBJ — rodada 3"
       }
      ],
      "view": [
@@ -2048,17 +1803,8 @@
     },
     {
      "mensagem": 1009,
-     "como": "editada",
-     "conteudo": "⚔️ **Rodada 3** — <@101> <@102> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1010,
      "como": "nova",
-     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
+     "conteudo": "✨ **Poção de Vida Menor**: Monge101 recupera **9** de HP (16/31).",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2066,46 +1812,31 @@
     }
    ],
    "banco": {
-    "run_ataques": {
+    "personagem_itens": {
      "+": [
       {
-       "alvo": 0,
-       "bonus": 8,
-       "ca_alvo": 18,
-       "d20": 18,
-       "dano": 6,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "user_id": 102
-      },
-      {
-       "alvo": 0,
-       "bonus": 8,
-       "ca_alvo": 18,
-       "d20": 6,
-       "dano": 0,
-       "indice": 1,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 3,
-       "run_id": 1,
-       "user_id": 102
+       "item_id": "pocao_vida_menor",
+       "personagem_id": 1,
+       "quantidade": 0
       }
      ],
-     "-": []
+     "-": [
+      {
+       "item_id": "pocao_vida_menor",
+       "personagem_id": 1,
+       "quantidade": 1
+      }
+     ]
     },
     "run_combate": {
      "+": [
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 4,
+       "rodada": 3,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 2,
        "vez_desde": "<relogio>"
       }
      ],
@@ -2116,7 +1847,7 @@
        "rodada": 3,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 3,
+       "vez": 1,
        "vez_desde": "<relogio>"
       }
      ]
@@ -2124,103 +1855,20 @@
     "run_efeitos": {
      "+": [
       {
-       "alvo_id": 102,
+       "alvo_id": 101,
        "alvo_tipo": "personagem",
        "dono": null,
        "efeito": "ameaca_rodada:3",
        "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
-      }
-     ],
-     "-": [
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:2",
-       "expira": 4,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":2}"
-      },
-      {
-       "alvo_id": 102,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:2",
-       "expira": 4,
-       "passo": 4,
-       "run_id": 1,
        "valor": "{\"ameaca\":5}"
-      },
-      {
-       "alvo_id": 102,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "pocao_aceleracao",
-       "expira": 4,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ataques_extra\": 1}"
-      }
-     ]
-    },
-    "run_inimigos": {
-     "+": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 139,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
       }
      ],
-     "-": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 145,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      }
-     ]
+     "-": []
     },
     "run_participantes": {
      "+": [
-      {
-       "hp_atual": 0,
-       "personagem_id": 2,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 2,
-       "user_id": 102
-      },
       {
        "hp_atual": 16,
        "personagem_id": 1,
@@ -2228,35 +1876,11 @@
        "thp": 0,
        "tier": 2,
        "user_id": 101
-      },
-      {
-       "hp_atual": 7,
-       "personagem_id": 3,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 2,
-       "user_id": 103
       }
      ],
      "-": [
       {
-       "hp_atual": 10,
-       "personagem_id": 2,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 2,
-       "user_id": 102
-      },
-      {
-       "hp_atual": 20,
-       "personagem_id": 3,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 2,
-       "user_id": 103
-      },
-      {
-       "hp_atual": 29,
+       "hp_atual": 7,
        "personagem_id": 1,
        "run_id": 1,
        "thp": 0,
@@ -2268,14 +1892,14 @@
     "run_turnos": {
      "+": [
       {
-       "acao": "ataque",
+       "acao": "pocao_vida_menor",
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 3,
        "run_id": 1,
        "substituto": null,
-       "user_id": 102
+       "user_id": 101
       }
      ],
      "-": []
@@ -2283,12 +1907,12 @@
    }
   },
   {
-   "rodada": 4,
-   "quem": 101,
-   "faz": "ataque",
+   "rodada": 3,
+   "quem": 103,
+   "faz": "pocao:pocao_dano_1",
    "alvos": [],
    "leu": {
-    "resposta": "💨 🎲 **5** +10 = **15** vs CA 18 — errou Observador."
+    "resposta": "✨ **Poção do Dano 1** — vale por 3 turno(s), ate a rodada 5."
    },
    "canal": [
     {
@@ -2304,32 +1928,196 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 16/31\n⚰️ ~~Xama102~~ — caído\n❤️ Artifice103 — ▰▱▱▱▱▱ 7/31"
+         "value": "❤️ Monge101 — ▰▰▰▱▱▱ 16/31  😨×2\n❤️ Xama102 — ▰▰▰▰▱▱ 19/31  😨\n❤️ Artifice103 — ▰▰▱▱▱▱ 9/31  😨×2"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Monge101 50% · Artifice103 50%"
+         "value": "Xama102 35% · Artifice103 35% · Monge101 30%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "✅ `22` 👹 Observador\n✅ `21` 🧝 Monge101\n▶️ `16` 🧝 Artifice103 — **sua vez de escolher**\n⚰️ ` 5` ~~Xama102~~"
+         "value": "✅ `22` 👹 Observador\n✅ `21` 🧝 Monge101\n✅ `16` 🧝 Artifice103\n▶️ ` 5` 🧝 Xama102 — **sua vez de escolher**"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 2",
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 14 +7 = **21** vs CD 16 → resistiu: **5** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 3 +2 = **5** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 2 +4 = **6** vs CD 16 → falhou: **11** de dano, **😨 Medo**\n🧪 **Monge101** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Artifice103** fica com 😨 Medo — -2 em todo save.\n⚔️ Monge101 · 🎲 14 +8 = **22** vs CA 18 → **9** de dano\n⚔️ Xama102 · 🎲 12 +8 = **20** vs CA 18 → **9** de dano\n⚔️ Xama102 · 🎲 10 +8 = **18** vs CA 18 → **4** de dano"
+        },
+        {
+         "inline": false,
+         "name": "Rodada 3 (em andamento)",
+         "value": "✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 12 +2 = **14** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 16 +0 = **16** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador** · Raios Oculares em Xama102 · 🎲 8 +7 = **15** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n🧪 **Artifice103** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Xama102** fica com 😨 Medo — -2 em todo save."
+        }
+       ],
+       "flags": 0,
+       "color": 10038562,
+       "type": "rich",
+       "title": "🏁 Sala OBJ — rodada 3"
+      }
+     ],
+     "view": [
+      {
+       "botao": "Atacar",
+       "id": "inc:atacar:1:OBJ",
+       "estilo": "ButtonStyle.danger",
+       "emoji": "⚔️",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Habilidade",
+       "id": "inc:hab:1:OBJ",
+       "estilo": "ButtonStyle.secondary",
+       "emoji": "✨",
+       "desligado": false,
+       "linha": null
+      },
+      {
+       "botao": "Poção",
+       "id": "inc:pocao:1:OBJ",
+       "estilo": "ButtonStyle.success",
+       "emoji": "⚗️",
+       "desligado": false,
+       "linha": null
+      }
+     ],
+     "arquivo": null,
+     "apagada": false
+    },
+    {
+     "mensagem": 1010,
+     "como": "nova",
+     "conteudo": "✨ Artifice103 usa **Poção do Dano 1**.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": false
+    }
+   ],
+   "banco": {
+    "personagem_itens": {
+     "+": [
+      {
+       "item_id": "pocao_dano_1",
+       "personagem_id": 3,
+       "quantidade": 0
+      }
+     ],
+     "-": [
+      {
+       "item_id": "pocao_dano_1",
+       "personagem_id": 3,
+       "quantidade": 1
+      }
+     ]
+    },
+    "run_combate": {
+     "+": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 3,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 3,
+       "vez_desde": "<relogio>"
+      }
+     ],
+     "-": [
+      {
+       "decaiu": 0,
+       "passo": 4,
+       "rodada": 3,
+       "run_id": 1,
+       "sala_id": "OBJ",
+       "vez": 2,
+       "vez_desde": "<relogio>"
+      }
+     ]
+    },
+    "run_efeitos": {
+     "+": [
+      {
+       "alvo_id": 103,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "pocao_dano",
+       "expira": 6,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"dano_extra\": 1}"
+      }
+     ],
+     "-": []
+    },
+    "run_turnos": {
+     "+": [
+      {
+       "acao": "pocao_dano_1",
+       "alvos": "[]",
+       "passo": 4,
+       "resolvida": 1,
+       "rodada": 3,
+       "run_id": 1,
+       "substituto": null,
+       "user_id": 103
+      }
+     ],
+     "-": []
+    }
+   }
+  },
+  {
+   "rodada": 3,
+   "quem": 102,
+   "faz": "ataque",
+   "alvos": [],
+   "leu": {
+    "resposta": "💨 🎲 **6** +8 = **14** vs CA 18 — errou Observador.\n💨 🎲 **2** +8 = **10** vs CA 18 — errou Observador.",
+    "apagada": true
+   },
+   "canal": [
+    {
+     "mensagem": 1001,
+     "como": "editada",
+     "conteudo": "⚔️ <@101> <@102> <@103> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
+     "embeds": [
+      {
+       "footer": {
+        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
+       },
+       "fields": [
+        {
+         "inline": false,
+         "name": "Observador",
+         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 1 golpes"
+        },
+        {
+         "inline": false,
+         "name": "Grupo",
+         "value": "⚰️ ~~Monge101~~ — caído\n❤️ Xama102 — ▰▰▱▱▱▱ 11/31  😨\n⚰️ ~~Artifice103~~ — caído"
+        },
+        {
+         "inline": false,
+         "name": "Iniciativa",
+         "value": "✅ `22` 👹 Observador\n⚰️ `21` ~~Monge101~~\n⚰️ `16` ~~Artifice103~~\n▶️ ` 5` 🧝 Xama102 — **sua vez de escolher**"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "↩️ **Observador** · Mordida · 🎲 8 +5 = **13** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 6 +5 = **11** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 2 +5 = **7** vs CA 17 → errou Artifice103\n↩️ **Observador** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Artifice103\n💥 **CRITICO!** Monge101 · 🎲 **20** → **9** de dano\n⚔️ Artifice103 · 🎲 11 +8 = **19** vs CA 18 → **8** de dano\n⚔️ Xama102 · 🎲 18 +8 = **26** vs CA 18 → **6** de dano\n💨 Xama102 · 🎲 6 +8 = **14** vs CA 18 → errou"
+         "value": "✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 12 +2 = **14** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 16 +0 = **16** vs CD 16 → resistiu: **6** de dano (metade)\n✴️ **Observador** · Raios Oculares em Xama102 · 🎲 8 +7 = **15** vs CD 16 → falhou: **12** de dano, **😨 Medo**\n🧪 **Artifice103** fica com 😨 Medo ×2 — -2 em todo save. (×2)\n🧪 **Xama102** fica com 😨 Medo — -2 em todo save.\n💨 Xama102 · 🎲 6 +8 = **14** vs CA 18 → errou\n💨 Xama102 · 🎲 2 +8 = **10** vs CA 18 → errou"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 13 +4 = **17** vs CD 17 → resistiu: **13** de dano (metade)\n✴️ **Observador** · Raios Oculares em Xama102 · 🎲 20 +4 = **24** vs CD 17 → resistiu: **13** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **13** de dano (metade)\n💨 Monge101 · 🎲 5 +10 = **15** vs CA 18 → errou"
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 18 +5 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 12 +0 = **12** vs CD 16 → falhou: **17** de dano\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 6 +0 = **6** vs CD 16 → falhou: **17** de dano"
         }
        ],
        "flags": 0,
@@ -2366,178 +2154,29 @@
      ],
      "arquivo": null,
      "apagada": false
-    }
-   ],
-   "banco": {
-    "run_ataques": {
-     "+": [
-      {
-       "alvo": 0,
-       "bonus": 10,
-       "ca_alvo": 18,
-       "d20": 5,
-       "dano": 0,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 4,
-       "run_id": 1,
-       "user_id": 101
-      }
-     ],
-     "-": []
     },
-    "run_combate": {
-     "+": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 4,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 2,
-       "vez_desde": "<relogio>"
-      }
-     ],
-     "-": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 4,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 1,
-       "vez_desde": "<relogio>"
-      }
-     ]
-    },
-    "run_efeitos": {
-     "+": [
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "martial_arts",
-       "expira": 9999,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"pilha\": 0}"
-      }
-     ],
-     "-": [
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "martial_arts",
-       "expira": 9999,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"pilha\": 2}"
-      }
-     ]
-    },
-    "run_turnos": {
-     "+": [
-      {
-       "acao": "ataque",
-       "alvos": "[]",
-       "passo": 4,
-       "resolvida": 1,
-       "rodada": 4,
-       "run_id": 1,
-       "substituto": null,
-       "user_id": 101
-      }
-     ],
-     "-": []
-    }
-   }
-  },
-  {
-   "rodada": 4,
-   "quem": 103,
-   "faz": "pocao:pocao_vida_menor",
-   "alvos": [],
-   "leu": {
-    "apagada": true
-   },
-   "canal": [
     {
-     "mensagem": 1001,
+     "mensagem": 1008,
      "como": "editada",
-     "conteudo": "⚔️ <@101> <@102> <@103> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
-     "embeds": [
-      {
-       "footer": {
-        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
-       },
-       "fields": [
-        {
-         "inline": false,
-         "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes"
-        },
-        {
-         "inline": false,
-         "name": "Grupo",
-         "value": "❤️ Monge101 — ▱▱▱▱▱▱ 2/31\n⚰️ ~~Xama102~~ — caído\n⚰️ ~~Artifice103~~ — caído"
-        },
-        {
-         "inline": false,
-         "name": "Iniciativa",
-         "value": "✅ `22` 👹 Observador\n▶️ `21` 🧝 Monge101 — **sua vez de escolher**\n⚰️ `16` ~~Artifice103~~\n⚰️ ` 5` ~~Xama102~~"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 4",
-         "value": "✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 13 +4 = **17** vs CD 17 → resistiu: **13** de dano (metade)\n✴️ **Observador** · Raios Oculares em Xama102 · 🎲 20 +4 = **24** vs CD 17 → resistiu: **13** de dano (metade)\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 14 +7 = **21** vs CD 17 → resistiu: **13** de dano (metade)\n💨 Monge101 · 🎲 5 +10 = **15** vs CA 18 → errou"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 5 (em andamento)",
-         "value": "↩️ **Observador** · Mordida · 🎲 19 +5 = **24** vs CA 17 → **18** de dano em Artifice103\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Monge101\n↩️ **Observador** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Monge101\n↩️ **Observador** · Mordida · 🎲 17 +5 = **22** vs CA 17 → **14** de dano em Monge101"
-        }
-       ],
-       "flags": 0,
-       "color": 10038562,
-       "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 5"
-      }
-     ],
-     "view": [
-      {
-       "botao": "Atacar",
-       "id": "inc:atacar:1:OBJ",
-       "estilo": "ButtonStyle.danger",
-       "emoji": "⚔️",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Habilidade",
-       "id": "inc:hab:1:OBJ",
-       "estilo": "ButtonStyle.secondary",
-       "emoji": "✨",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Poção",
-       "id": "inc:pocao:1:OBJ",
-       "estilo": "ButtonStyle.success",
-       "emoji": "⚗️",
-       "desligado": false,
-       "linha": null
-      }
-     ],
+     "conteudo": "⚔️ **Rodada 3** — <@101> <@102> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
+     "embeds": [],
+     "view": null,
      "arquivo": null,
-     "apagada": false
+     "apagada": true
+    },
+    {
+     "mensagem": 1009,
+     "como": "editada",
+     "conteudo": "✨ **Poção de Vida Menor**: Monge101 recupera **9** de HP (16/31).",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
     },
     {
      "mensagem": 1010,
      "como": "editada",
-     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
+     "conteudo": "✨ Artifice103 usa **Poção do Dano 1**.",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2546,16 +2185,7 @@
     {
      "mensagem": 1011,
      "como": "nova",
-     "conteudo": "✨ **Poção de Vida Menor**: Artifice103 recupera **9** de HP (16/31).",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1012,
-     "como": "nova",
-     "conteudo": "⚔️ **Rodada 5** — <@101> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
+     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -2563,31 +2193,46 @@
     }
    ],
    "banco": {
-    "personagem_itens": {
+    "run_ataques": {
      "+": [
       {
-       "item_id": "pocao_vida_menor",
-       "personagem_id": 3,
-       "quantidade": 0
+       "alvo": 0,
+       "bonus": 8,
+       "ca_alvo": 18,
+       "d20": 2,
+       "dano": 0,
+       "indice": 1,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 3,
+       "run_id": 1,
+       "user_id": 102
+      },
+      {
+       "alvo": 0,
+       "bonus": 8,
+       "ca_alvo": 18,
+       "d20": 6,
+       "dano": 0,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 3,
+       "run_id": 1,
+       "user_id": 102
       }
      ],
-     "-": [
-      {
-       "item_id": "pocao_vida_menor",
-       "personagem_id": 3,
-       "quantidade": 1
-      }
-     ]
+     "-": []
     },
     "run_combate": {
      "+": [
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 5,
+       "rodada": 4,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 3,
        "vez_desde": "<relogio>"
       }
      ],
@@ -2595,34 +2240,23 @@
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 4,
+       "rodada": 3,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 2,
+       "vez": 3,
        "vez_desde": "<relogio>"
       }
      ]
     },
     "run_efeitos": {
-     "+": [
-      {
-       "alvo_id": 103,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:4",
-       "expira": 6,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":5}"
-      }
-     ],
+     "+": [],
      "-": [
       {
        "alvo_id": 101,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:3",
-       "expira": 5,
+       "efeito": "ameaca_rodada:2",
+       "expira": 4,
        "passo": 4,
        "run_id": 1,
        "valor": "{\"ameaca\":3}"
@@ -2631,36 +2265,44 @@
        "alvo_id": 102,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:3",
-       "expira": 5,
+       "efeito": "ameaca_rodada:2",
+       "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":4}"
+      },
+      {
+       "alvo_id": 102,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "pocao_aceleracao",
+       "expira": 4,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"ataques_extra\": 1}"
       },
       {
        "alvo_id": 103,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:3",
-       "expira": 5,
+       "efeito": "ameaca_rodada:2",
+       "expira": 4,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
-      },
-      {
-       "alvo_id": 103,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "pocao_dano",
-       "expira": 5,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"dano_extra\": 1}"
+       "valor": "{\"ameaca\":5}"
       }
      ]
     },
     "run_participantes": {
      "+": [
+      {
+       "hp_atual": 0,
+       "personagem_id": 1,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 101
+      },
       {
        "hp_atual": 0,
        "personagem_id": 3,
@@ -2670,12 +2312,12 @@
        "user_id": 103
       },
       {
-       "hp_atual": 2,
-       "personagem_id": 1,
+       "hp_atual": 11,
+       "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 2,
-       "user_id": 101
+       "user_id": 102
       }
      ],
      "-": [
@@ -2688,7 +2330,15 @@
        "user_id": 101
       },
       {
-       "hp_atual": 7,
+       "hp_atual": 19,
+       "personagem_id": 2,
+       "run_id": 1,
+       "thp": 0,
+       "tier": 2,
+       "user_id": 102
+      },
+      {
+       "hp_atual": 9,
        "personagem_id": 3,
        "run_id": 1,
        "thp": 0,
@@ -2700,14 +2350,14 @@
     "run_turnos": {
      "+": [
       {
-       "acao": "pocao_vida_menor",
+       "acao": "ataque",
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
-       "rodada": 4,
+       "rodada": 3,
        "run_id": 1,
        "substituto": null,
-       "user_id": 103
+       "user_id": 102
       }
      ],
      "-": []
@@ -2715,226 +2365,11 @@
    }
   },
   {
-   "rodada": 5,
-   "quem": 101,
+   "rodada": 4,
+   "quem": 102,
    "faz": "pocao:pocao_vida_menor",
    "alvos": [],
    "leu": {
-    "apagada": true
-   },
-   "canal": [
-    {
-     "mensagem": 1001,
-     "como": "editada",
-     "conteudo": "⚔️ <@101> <@102> <@103> — combate! Escolham ataque **ou** habilidade: as ações saem uma de cada vez, na ordem da iniciativa.",
-     "embeds": [
-      {
-       "footer": {
-        "text": "Escolha ataque ou habilidade quando quiser: as ações saem uma de cada vez, na ordem da iniciativa (1d20 + Destreza). Cada criatura age na vez dela."
-       },
-       "fields": [
-        {
-         "inline": false,
-         "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes"
-        },
-        {
-         "inline": false,
-         "name": "Grupo",
-         "value": "❤️ Monge101 — ▰▱▱▱▱▱ 3/31\n⚰️ ~~Xama102~~ — caído\n⚰️ ~~Artifice103~~ — caído"
-        },
-        {
-         "inline": false,
-         "name": "Iniciativa",
-         "value": "✅ `22` 👹 Observador\n▶️ `21` 🧝 Monge101 — **sua vez de escolher**\n⚰️ `16` ~~Artifice103~~\n⚰️ ` 5` ~~Xama102~~"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 5",
-         "value": "↩️ **Observador** · Mordida · 🎲 19 +5 = **24** vs CA 17 → **18** de dano em Artifice103\n↩️ **Observador** · Mordida · 🎲 10 +5 = **15** vs CA 17 → errou Monge101\n↩️ **Observador** · Mordida · 🎲 9 +5 = **14** vs CA 17 → errou Monge101\n↩️ **Observador** · Mordida · 🎲 17 +5 = **22** vs CA 17 → **14** de dano em Monge101"
-        },
-        {
-         "inline": false,
-         "name": "Rodada 6 (em andamento)",
-         "value": "✴️ **Observador** · Raios Oculares em Monge101 · 🎲 11 +7 = **18** vs CD 17 → resistiu: **8** de dano (metade)"
-        }
-       ],
-       "flags": 0,
-       "color": 10038562,
-       "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 6"
-      }
-     ],
-     "view": [
-      {
-       "botao": "Atacar",
-       "id": "inc:atacar:1:OBJ",
-       "estilo": "ButtonStyle.danger",
-       "emoji": "⚔️",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Habilidade",
-       "id": "inc:hab:1:OBJ",
-       "estilo": "ButtonStyle.secondary",
-       "emoji": "✨",
-       "desligado": false,
-       "linha": null
-      },
-      {
-       "botao": "Poção",
-       "id": "inc:pocao:1:OBJ",
-       "estilo": "ButtonStyle.success",
-       "emoji": "⚗️",
-       "desligado": false,
-       "linha": null
-      }
-     ],
-     "arquivo": null,
-     "apagada": false
-    },
-    {
-     "mensagem": 1012,
-     "como": "editada",
-     "conteudo": "⚔️ **Rodada 5** — <@101> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1013,
-     "como": "nova",
-     "conteudo": "✨ **Poção de Vida Menor**: Monge101 recupera **9** de HP (11/31).",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1014,
-     "como": "nova",
-     "conteudo": "⚔️ **Rodada 6** — <@101> — escolham a ação; ela sai na ordem da iniciativa.",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": false
-    }
-   ],
-   "banco": {
-    "personagem_itens": {
-     "+": [
-      {
-       "item_id": "pocao_vida_menor",
-       "personagem_id": 1,
-       "quantidade": 0
-      }
-     ],
-     "-": [
-      {
-       "item_id": "pocao_vida_menor",
-       "personagem_id": 1,
-       "quantidade": 1
-      }
-     ]
-    },
-    "run_combate": {
-     "+": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 6,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 1,
-       "vez_desde": "<relogio>"
-      }
-     ],
-     "-": [
-      {
-       "decaiu": 0,
-       "passo": 4,
-       "rodada": 5,
-       "run_id": 1,
-       "sala_id": "OBJ",
-       "vez": 1,
-       "vez_desde": "<relogio>"
-      }
-     ]
-    },
-    "run_efeitos": {
-     "+": [
-      {
-       "alvo_id": 101,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:5",
-       "expira": 7,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":5}"
-      }
-     ],
-     "-": [
-      {
-       "alvo_id": 103,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "ameaca_rodada:4",
-       "expira": 6,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca\":5}"
-      }
-     ]
-    },
-    "run_participantes": {
-     "+": [
-      {
-       "hp_atual": 3,
-       "personagem_id": 1,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 2,
-       "user_id": 101
-      }
-     ],
-     "-": [
-      {
-       "hp_atual": 2,
-       "personagem_id": 1,
-       "run_id": 1,
-       "thp": 0,
-       "tier": 2,
-       "user_id": 101
-      }
-     ]
-    },
-    "run_turnos": {
-     "+": [
-      {
-       "acao": "pocao_vida_menor",
-       "alvos": "[]",
-       "passo": 4,
-       "resolvida": 1,
-       "rodada": 5,
-       "run_id": 1,
-       "substituto": null,
-       "user_id": 101
-      }
-     ],
-     "-": []
-    }
-   }
-  },
-  {
-   "rodada": 6,
-   "quem": 101,
-   "faz": "ataque",
-   "alvos": [],
-   "leu": {
-    "resposta": "⚔️ 🎲 **15** +8 = **23** vs CA 18 — acertou Observador, **10** de dano.",
     "apagada": true
    },
    "canal": [
@@ -2951,7 +2386,7 @@
         {
          "inline": false,
          "name": "Observador",
-         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 4 golpes"
+         "value": "👹 **Observador** ▰▰▰▰▰▰▱▱ · CA 18 · 1 golpes"
         },
         {
          "inline": false,
@@ -2965,19 +2400,19 @@
         },
         {
          "inline": false,
-         "name": "Rodada 6",
-         "value": "✴️ **Observador** · Raios Oculares em Monge101 · 🎲 11 +7 = **18** vs CD 17 → resistiu: **8** de dano (metade)\n⚔️ Monge101 · 🎲 15 +8 = **23** vs CA 18 → **10** de dano"
+         "name": "Rodada 4",
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 18 +5 = **23** vs CD 16 → resistiu: **8** de dano (metade)\n✴️ **Observador** · Raios Oculares em Artifice103 · 🎲 12 +0 = **12** vs CD 16 → falhou: **17** de dano\n✴️ **Observador** · Raios Oculares em Monge101 · 🎲 6 +0 = **6** vs CD 16 → falhou: **17** de dano"
         },
         {
          "inline": false,
-         "name": "Rodada 7",
-         "value": "✴️ **Observador** · Raios Oculares em Monge101 · 🎲 11 +7 = **18** vs CD 17 → resistiu: **13** de dano (metade)"
+         "name": "Rodada 5",
+         "value": "✴️ **Observador** · Raios Oculares em Xama102 · 🎲 4 +5 = **9** vs CD 16 → falhou: **22** de dano"
         }
        ],
        "flags": 0,
        "color": 10038562,
        "type": "rich",
-       "title": "🏁 Sala OBJ — rodada 7"
+       "title": "🏁 Sala OBJ — rodada 5"
       }
      ],
      "view": null,
@@ -2985,25 +2420,34 @@
      "apagada": false
     },
     {
-     "mensagem": 1014,
+     "mensagem": 1011,
      "como": "editada",
-     "conteudo": "⚔️ **Rodada 6** — <@101> — escolham a ação; ela sai na ordem da iniciativa.",
+     "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> — escolham a ação; ela sai na ordem da iniciativa.",
      "embeds": [],
      "view": null,
      "arquivo": null,
      "apagada": true
     },
     {
-     "mensagem": 1015,
+     "mensagem": 1012,
      "como": "nova",
-     "conteudo": "⚔️ **Rodada 7** — <@101> — escolham a ação; ela sai na ordem da iniciativa.",
+     "conteudo": "✨ **Poção de Vida Menor**: Xama102 recupera **9** de HP (20/31).",
      "embeds": [],
      "view": null,
      "arquivo": null,
      "apagada": true
     },
     {
-     "mensagem": 1016,
+     "mensagem": 1013,
+     "como": "nova",
+     "conteudo": "⚔️ **Rodada 5** — <@102> — escolham a ação; ela sai na ordem da iniciativa.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1014,
      "como": "nova",
      "conteudo": null,
      "embeds": [
@@ -3033,6 +2477,22 @@
     }
    ],
    "banco": {
+    "personagem_itens": {
+     "+": [
+      {
+       "item_id": "pocao_vida_menor",
+       "personagem_id": 2,
+       "quantidade": 0
+      }
+     ],
+     "-": [
+      {
+       "item_id": "pocao_vida_menor",
+       "personagem_id": 2,
+       "quantidade": 1
+      }
+     ]
+    },
     "placar_organizacoes": {
      "+": [
       {
@@ -3058,30 +2518,12 @@
      ],
      "-": []
     },
-    "run_ataques": {
-     "+": [
-      {
-       "alvo": 0,
-       "bonus": 8,
-       "ca_alvo": 18,
-       "d20": 15,
-       "dano": 10,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 6,
-       "run_id": 1,
-       "user_id": 101
-      }
-     ],
-     "-": []
-    },
     "run_combate": {
      "+": [
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 7,
+       "rodada": 5,
        "run_id": 1,
        "sala_id": "OBJ",
        "vez": 1,
@@ -3092,10 +2534,10 @@
       {
        "decaiu": 0,
        "passo": 4,
-       "rodada": 6,
+       "rodada": 4,
        "run_id": 1,
        "sala_id": "OBJ",
-       "vez": 1,
+       "vez": 3,
        "vez_desde": "<relogio>"
       }
      ]
@@ -3103,14 +2545,14 @@
     "run_efeitos": {
      "+": [
       {
-       "alvo_id": 101,
+       "alvo_id": 102,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:6",
-       "expira": 8,
+       "efeito": "ameaca_rodada:4",
+       "expira": 6,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":3}"
+       "valor": "{\"ameaca\":5}"
       }
      ],
      "-": [
@@ -3118,8 +2560,8 @@
        "alvo_id": 101,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:5",
-       "expira": 7,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
        "passo": 4,
        "run_id": 1,
        "valor": "{\"ameaca\":5}"
@@ -3132,51 +2574,7 @@
        "expira": 9999,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"pilha\": 0}"
-      }
-     ]
-    },
-    "run_inimigos": {
-     "+": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 129,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
-      }
-     ],
-     "-": [
-      {
-       "ataque": 5,
-       "ataques": 4,
-       "ca": 18,
-       "carregada": 0,
-       "dano": "4d6",
-       "golpes": "[{\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}, {\"nome\": \"Mordida\", \"ataque\": 5, \"dano\": \"4d6\"}]",
-       "habilidade": "{\"nome\": \"Raios Oculares\", \"save\": \"DES\", \"cd\": 17, \"texto\": \"\", \"dano\": \"5d8\", \"alvos\": 5, \"atordoa\": 0, \"debuff\": [\"medo\", \"letargia\"], \"cada\": 2, \"recarga\": 5, \"save_repete\": false, \"metade\": true}",
-       "hp_atual": 139,
-       "hp_max": 180,
-       "indice": 0,
-       "matilha": 0,
-       "nome": "Observador",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 0, \"DES\": 2, \"CON\": 4, \"INT\": 8, \"SAB\": 7, \"CAR\": 8}",
-       "saves_vantagem": "[]"
+       "valor": "{\"pilha\": 1}"
       }
      ]
     },
@@ -3184,35 +2582,35 @@
      "+": [
       {
        "hp_atual": 0,
-       "personagem_id": 1,
+       "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 2,
-       "user_id": 101
+       "user_id": 102
       }
      ],
      "-": [
       {
-       "hp_atual": 3,
-       "personagem_id": 1,
+       "hp_atual": 11,
+       "personagem_id": 2,
        "run_id": 1,
        "thp": 0,
        "tier": 2,
-       "user_id": 101
+       "user_id": 102
       }
      ]
     },
     "run_turnos": {
      "+": [
       {
-       "acao": "ataque",
+       "acao": "pocao_vida_menor",
        "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
-       "rodada": 6,
+       "rodada": 4,
        "run_id": 1,
        "substituto": null,
-       "user_id": 101
+       "user_id": 102
       }
      ],
      "-": []
