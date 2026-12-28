@@ -156,7 +156,11 @@ def caso_efeitos_se_somam():
     # Multiattack chega no tier 3 para quem tem
     assert cl.efeitos("guerreiro", 4)["ataques"] == 1
     assert cl.efeitos("guerreiro", 5)["ataques"] == 2
-    assert cl.efeitos("paladino", 10)["ataques"] == 1, "Paladino nao tem multiataque"
+    assert cl.efeitos("paladino", 4)["ataques"] == 1
+    assert cl.efeitos("paladino", 5)["ataques"] == 2
+    # e o terceiro ataque e so do guerreiro, no tier 6
+    assert cl.efeitos("guerreiro", 12)["ataques"] == 3
+    assert max(cl.efeitos(c, 12)["ataques"] for c in cl.CLASSES if c != "guerreiro") == 2
 
     # dano extra do Paladino e o condicional do Patrulheiro
     assert cl.efeitos("paladino", 3)["dano_extra"] == 2

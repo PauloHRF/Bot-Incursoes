@@ -25,7 +25,7 @@ def carregar_cenarios(caminho=None):
     if not isinstance(dados, dict):
         raise ValueError("Cenarios deve ser um objeto com listas por tier.")
     for chave, entradas in dados.items():
-        if chave not in {str(t) for t in range(1, 6)} or not isinstance(entradas, list) or not entradas:
+        if chave not in {str(t) for t in range(1, rules.TIER_MAXIMO + 1)} or not isinstance(entradas, list) or not entradas:
             raise ValueError(f"Lista de cenarios invalida no tier {chave}.")
         salas, ids = [], set()
         for entrada in entradas:
@@ -55,7 +55,7 @@ def carregar_builds(caminho=None, candidatas=None):
             raise ValueError(f"Build invalida: {nome}")
         if set(perfil) - {"classe", "escolhas"}:
             raise ValueError(f"Build {nome}: use somente classe e escolhas.")
-        Ficha(perfil.get("classe"), 10, perfil.get("escolhas"))
+        Ficha(perfil.get("classe"), rules.NIVEL_MAXIMO, perfil.get("escolhas"))
     return dados
 
 

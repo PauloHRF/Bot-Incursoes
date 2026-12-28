@@ -83,7 +83,7 @@ async def caso_entrar_recusa_quem_esta_acima():
 
     inter = FakeInteraction(canal, dono)
     await cog.entrar.callback(cog, inter, cog.incursoes["t"].tier, "t")
-    assert "tier 3" in inter.resposta and "tier 5" in inter.resposta, inter.resposta
+    assert "tier 3" in inter.resposta and "tier 6" in inter.resposta, inter.resposta
     assert "Veterano" in inter.resposta
     assert await db.run_do_canal(conn, CANAL) is None, "não podia ter aberto a run"
     print("  /incursao entrar barra o personagem acima do tier: ok")
@@ -204,7 +204,7 @@ async def caso_recrutamento_mostra_o_tier():
 def caso_o_ajuste_de_cd_segue_o_bonus_de_proficiencia():
     """A CD da sala sobe no mesmo passo em que o personagem melhora.
 
-    É isso que faz a chance de superar a sala ficar igual nos cinco tiers.
+    É isso que faz a chance de superar a sala ficar igual nos seis tiers.
     `AJUSTE_DE_CD_POR_TIER` é escrito à mão em `rules.py` por clareza, e este
     caso o amarra à sua origem — se o bônus de proficiência das classes mudar
     e o ajuste não, a dificuldade por tier deixa de ser plana e ninguém
@@ -214,15 +214,16 @@ def caso_o_ajuste_de_cd_segue_o_bonus_de_proficiencia():
 
     for classe in cl.CLASSES.values():
         base = classe.tiers[1].bonus_proficiencia
-        crescimento = {t: classe.tiers[t].bonus_proficiencia - base for t in range(1, 6)}
+        crescimento = {t: classe.tiers[t].bonus_proficiencia - base for t in classe.tiers}
         assert crescimento == AJUSTE_DE_CD_POR_TIER, (classe.nome, crescimento)
 
     assert cd_no_tier(15, 1) == 15
     assert cd_no_tier(15, 5) == 21
+    assert cd_no_tier(15, 6) == 23
     # Sem tier devolve a base, para conteúdo antigo não estourar.
     assert cd_no_tier(15, None) == 15
     # E fora da faixa prende no teto, em vez de estourar.
-    assert cd_no_tier(15, 99) == cd_no_tier(15, 5)
+    assert cd_no_tier(15, 99) == cd_no_tier(15, 6)
     print("  o ajuste de CD por tier segue o bonus de proficiencia: ok")
 
 
@@ -334,7 +335,7 @@ async def caso_o_tier_tem_autocompletar_com_o_que_existe():
     montar_conteudo(cog, incursao_id="livre", tier=TIER_MAXIMO,
                     salas=salas_sem_combate())
     todos = {o.value: o.name for o in await sugeridos()}
-    assert sorted(todos) == [1, 2, 3, 4, 5], sorted(todos)
+    assert sorted(todos) == [1, 2, 3, 4, 5, 6], sorted(todos)
     assert todos[3] == "Tier 3 — 1 incursão", todos[3]
     assert todos[2] == "Tier 2 — 3 incursões", todos[2]
 

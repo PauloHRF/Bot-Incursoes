@@ -13,7 +13,7 @@
       "id": "fisico",
       "monstros": [
         {
-          "nome": "Bugbear",
+          "nome": "Guerreiro Bugbear",
           "quantidade": 4
         }
       ]
@@ -184,6 +184,44 @@
       "monstros": [
         {
           "nome": "Dragão Vermelho Adulto",
+          "quantidade": 1
+        }
+      ]
+    }
+  ],
+  "6": [
+    {
+      "id": "bando",
+      "monstros": [
+        {
+          "nome": "Balor",
+          "quantidade": 2
+        }
+      ]
+    },
+    {
+      "id": "fisico",
+      "monstros": [
+        {
+          "nome": "Diabo das Profundezas",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": "controle",
+      "monstros": [
+        {
+          "nome": "Lich",
+          "quantidade": 1
+        }
+      ]
+    },
+    {
+      "id": "area",
+      "monstros": [
+        {
+          "nome": "Dragão Negro Ancião",
           "quantidade": 1
         }
       ]

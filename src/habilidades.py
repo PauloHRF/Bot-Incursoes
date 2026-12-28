@@ -89,6 +89,7 @@ class Habilidade:
 #   combate  — a cada sala de combate
 #   descanso — a cada sala de Descanso (e no comeco da run)
 #   incursao — uma vez por run
+#   turno    — volta quando chega de novo a vez de quem tem (so reacao)
 def _usos(por: str, vezes: int = 1) -> dict:
     return {"por": por, "vezes": vezes}
 
@@ -102,7 +103,7 @@ MULTIATAQUE = Habilidade(
 # Sai da tabela da ficha dele; o tier 1 está aqui por completude, porque a
 # habilidade só começa no 2. Três marcas é o teto, então o estrago máximo é
 # três vezes isto.
-DANO_DA_MARCA = {1: "1d6", 2: "1d6", 3: "2d6", 4: "2d6", 5: "3d6"}
+DANO_DA_MARCA = {1: "1d6", 2: "1d6", 3: "2d6", 4: "2d6", 5: "3d6", 6: "4d6"}
 
 # Quantas marcas o inimigo aguenta antes de elas explodirem, e por quantos
 # turnos elas esperam um acerto novo antes de cair sozinhas.
@@ -156,6 +157,13 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        "escolhe para quem elas passam, com o prazo que "
                        "faltava.",
                        {"marca_fatal_transfere": True})],
+        # Cunning Strike do livro de 2024, no caminho do Poison. Passiva: todo
+        # acerto cobra o save, e o alvo ja envenenado nao rola outro.
+        6: [Habilidade("cunning_strike", "Cunning Strike", PASSIVA,
+                       "Todo acerto seu envenena: o alvo faz save de CON; "
+                       "falhando, ataca com desvantagem e refaz o save no fim "
+                       "de cada turno dele. A Marca Fatal passa a 4d6 por marca.",
+                       {"veneno": True})],
     },
     "barbaro": {
         1: [Habilidade("rage", "Rage", ATIVA,
@@ -208,6 +216,9 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "bonus_uma_vez": "1d10",
                              "thp_igual_ao_bonus": True,
                              "exige": "reckless_attack"})],
+        6: [Habilidade("furia_do_fim_do_mundo", "Furia do Fim do Mundo", PASSIVA,
+                       "+3 de dano em todo golpe, e critico com 19 ou 20.",
+                       {"dano_extra": 3, "critico_em": 19})],
     },
     "guerreiro": {
         1: [Habilidade("second_wind", "Second Wind", ATIVA,
@@ -243,6 +254,8 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        "1x por combate: age duas vezes no mesmo turno.",
                        usos=_usos("combate"),
                        acao={"tipo": "golpes", "acoes": 2})],
+        6: [Habilidade("two_extra_attacks", "Two Extra Attacks", PASSIVA,
+                       "Ataca 3x por rodada.", {"ataques": 3})],
     },
     "monge": {
         # "Apos realizar um ataque, o Monk pode realizar um segundo ataque
@@ -284,6 +297,14 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        usos=_usos("combate"),
                        acao={"tipo": "golpes", "quantidade": 1,
                              "garantido": True, "critico": True})],
+        # Volta a cada vez DELE, e nao a cada rodada: e a reacao do livro. O 5
+        # e o modificador de Destreza de um monge de tier 6.
+        6: [Habilidade("deflect_energy", "Deflect Energy", ATIVA,
+                       "1x ate a sua proxima vez: o primeiro ataque que acertar "
+                       "voce tem o dano reduzido em 1d10 + 5 + seu nivel.",
+                       usos=_usos("turno"),
+                       acao={"tipo": "reacao", "quando": "sofreu_golpe",
+                             "reduz_dado": "1d10+5", "soma_nivel": True})],
     },
     "patrulheiro": {
         1: [Habilidade("marca_do_cacador", "Marca do Cacador", ATIVA,
@@ -326,6 +347,10 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "duracao", "turnos": 3, "alvo": "inimigo",
                              "acoes": 1,
                              "efeitos": {"dano_bonus": "2d8", "vantagem": True}})],
+        6: [Habilidade("ultimo_rastro", "Ultimo Rastro", PASSIVA,
+                       "O Predador sobe de +2 para +6 de dano, e critico com "
+                       "19 ou 20.",
+                       {"dano_ferido": 6, "critico_em": 19})],
     },
     "paladino": {
         1: [Habilidade("cura_pelas_maos", "Cura pelas Maos", ATIVA,
@@ -339,10 +364,15 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "cura", "fracao": 0.3, "alvo": "aliado"})],
         2: [Habilidade("golpe_consagrado", "Golpe Consagrado", PASSIVA,
                        "Os ataques causam +2 de dano radiante.", {"dano_extra": 2})],
-        3: [Habilidade("golpe_divino", "Golpe Divino", ATIVA,
-                       "1x por combate: um ataque com +3d8 de dano radiante.",
+        3: [MULTIATAQUE,
+            # A acao cheia e +3d8 num golpe so, como o Brutal Strike: com
+            # `quantidade: 1` a ativa custaria o segundo ataque do turno.
+            Habilidade("golpe_divino", "Golpe Divino", ATIVA,
+                       "1x por combate: ataca normalmente, e um dos golpes "
+                       "leva +3d8 de dano radiante.",
                        usos=_usos("combate"),
-                       acao={"tipo": "golpes", "quantidade": 1, "dano_bonus": "3d8"})],
+                       acao={"tipo": "golpes", "acoes": 1,
+                             "bonus_uma_vez": "3d8"})],
         4: [Habilidade("lider_sagrado", "Lider Sagrado", PASSIVA,
                        "+2 em Persuasao, Intuicao, Religiao e Intimidacao.",
                        {"bonus_pericia": {"Persuasão": 2, "Intuição": 2, "Religião": 2,
@@ -362,6 +392,9 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "duracao", "turnos": 3, "alvo": "proprio",
                              "efeitos": {"ca": 2, "dano_extra": 5,
                                          "cura_por_turno": 0.05}})],
+        6: [Habilidade("juramento_radiante", "Juramento Radiante", PASSIVA,
+                       "O Golpe Consagrado sobe de +2 para +6 de dano "
+                       "radiante.", {"dano_extra": 6})],
     },
     "xama": {
         1: [Habilidade("tradicao_marcial", "Tradicao xamanica — marcial", ATIVA,
@@ -419,6 +452,11 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                                  "dano_em_todos": "8d6",
                                  "efeitos": {"dano_bonus": "1d10+5",
                                              "critico_em": 1}}})],
+        6: [Habilidade("voz_do_ancestral", "Voz do Primeiro Ancestral", PASSIVA,
+                       "Com 12+ no d20 ganha 10 THP. Com THP, o dano que o "
+                       "grupo ganha da aura sobe de +2 para +3.",
+                       {"totem": {"gatilho": 12, "thp": 10, "aura": 2,
+                                  "aura_dano": 3}})],
     },
     # O clerigo escolhe em todos os tiers: a magia nos impares, o dominio nos
     # pares. A escolha de magia nao soma numero — ela destrava a ativa, por
@@ -556,6 +594,19 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "save", "save": "SAB", "alvos": 1,
                              "vira_contra": True},
                        exige_escolha=("magia_t5", "dominate_person"))],
+        6: [Habilidade("dominio_t6", "Dominio supremo", ESCOLHA,
+                       "Escolhe um: Sentenca Divina, Milagre Vivo ou Manto dos Santos.",
+                       escolha={"tipo": "opcao", "opcoes": [
+                           {"id": "sentenca_divina", "nome": "Sentenca Divina",
+                            "texto": "+2d8 de dano nos ataques",
+                            "efeito": {"dano_bonus": "2d8"}},
+                           {"id": "milagre_vivo", "nome": "Milagre Vivo",
+                            "texto": "As curas dele curam 15% a mais",
+                            "efeito": {"bonus_cura_pct": 0.15}},
+                           {"id": "manto_dos_santos", "nome": "Manto dos Santos",
+                            "texto": "+2 nos saves do grupo inteiro",
+                            "efeito": {"aura_save": 2}},
+                       ]})],
     },
     # O artifice sem itens e o artifice emprestando numero. Os itens ficam na
     # planilha do grupo, entao as cinco habilidades de classe que sao itens no
@@ -654,6 +705,19 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
             Habilidade("genio_refinado", "Genio refinado", PASSIVA,
                        "O Flash of Genius dele soma +10 em vez de +5.",
                        {"flash_bonus": 10})],
+        6: [Habilidade("obra_prima", "Obra-Prima", ESCOLHA,
+                       "Escolhe uma, e ela vale para o grupo inteiro: acerto, dano ou CA.",
+                       escolha={"tipo": "opcao", "opcoes": [
+                           {"id": "mira_runica", "nome": "Mira Runica",
+                            "texto": "+2 de acerto para o grupo inteiro",
+                            "efeito": {"infusao": {"acerto": 2}}},
+                           {"id": "nucleo_instavel", "nome": "Nucleo Instavel",
+                            "texto": "+3 de dano para o grupo inteiro",
+                            "efeito": {"infusao": {"dano": 3}}},
+                           {"id": "casca_de_adamante", "nome": "Casca de Adamante",
+                            "texto": "+2 de CA para o grupo inteiro",
+                            "efeito": {"infusao": {"ca": 2}}},
+                       ]})],
     },
     # A forma combinada para toda classe nova: ativa com tres magias nos
     # tiers impares, passiva nos pares. O livro e base, nao autoridade — o que
@@ -792,6 +856,25 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "grupo", "turnos": 3,
                              "efeitos": {"vantagem": True, "save_anula": True}},
                        exige_escolha=("magia_mago_t5", "circle_of_power"))],
+        6: [Habilidade("grimorio_t6", "Grimorio Proibido", ESCOLHA,
+                       "Escolhe um: Segunda Leitura, Sobrecarga Arcana ou Contingencia.",
+                       escolha={"tipo": "opcao", "opcoes": [
+                           {"id": "segunda_leitura", "nome": "Segunda Leitura",
+                            "texto": "Suas magias de 1x por descanso passam a 2x",
+                            "efeito": {"usos_por_descanso": 1}},
+                           {"id": "sobrecarga_arcana", "nome": "Sobrecarga Arcana",
+                            "texto": "1x por descanso, a sua magia mais forte sai com o dano maximo",
+                            "efeito": {"sobrecarga": True}},
+                           {"id": "contingencia", "nome": "Contingencia",
+                            "texto": "O primeiro do grupo que cairia fica de pe, com 1 HP e 24 de THP"},
+                       ]}),
+            Habilidade("contingencia", "Contingencia", ATIVA,
+                       "1x por descanso: o primeiro do grupo que cairia fica "
+                       "com 1 HP e ganha 24 de THP.",
+                       usos=_usos("descanso"),
+                       acao={"tipo": "reacao", "quando": "aliado_caiu", "hp": 1,
+                             "thp": "24"},
+                       exige_escolha=("grimorio_t6", "contingencia"))],
     },
     # O bruxo trocou algo por poder, e o pacto cobra: TODA magia dele e 1x por
     # incursao, o escopo mais raro do bot. Numa Media isso da 1 lance contra os
@@ -990,7 +1073,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              # e ha teste prendendo isso.
                              "ameaca": 4, "ataca_ao_transformar": True,
                              "dano": {1: "1d8+2", 2: "1d10+2", 3: "2d8+3",
-                                      4: "2d10+3", 5: "2d10+5"}},
+                                      4: "2d10+3", 5: "2d10+5", 6: "3d8+5"}},
                        exige_escolha=("forma_t1", "urso")),
             Habilidade("forma_lobo", "Wild Shape — Lobo", ATIVA,
                        "1x por descanso: vira lobo e ataca na hora. Por 3 rodadas, "
@@ -1000,7 +1083,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "ataques": 2, "thp_por_tier": 2,
                              "ataca_ao_transformar": True,
                              "dano": {1: "1d4+2", 2: "1d6+2", 3: "1d8+3",
-                                      4: "1d8+4", 5: "1d10+4"}},
+                                      4: "1d8+4", 5: "1d10+4", 6: "1d12+5"}},
                        exige_escolha=("forma_t1", "lobo")),
             # Condicao do catalogo e do lado do jogador (run_condicoes e por
             # user_id); do lado do inimigo o equivalente de Envenenado e o
@@ -1014,7 +1097,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "ataca_ao_transformar": True,
                              "veneno_no_golpe": 2,
                              "dano": {1: "1d8+2", 2: "1d10+2", 3: "2d8+3",
-                                      4: "2d8+5", 5: "2d10+4"}},
+                                      4: "2d8+5", 5: "2d10+4", 6: "2d12+4"}},
                        exige_escolha=("forma_t1", "aranha"))],
         # Wild Companion do livro: o espirito que assume forma de animal e o
         # acompanha. Passiva, nao combatente — ele ajuda, nao luta.
@@ -1128,6 +1211,19 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        usos=_usos("descanso"),
                        acao={"tipo": "grupo", "cura_fracao": 0.35},
                        exige_escolha=("magia_druida_t5", "mass_cure_wounds_druida"))],
+        6: [Habilidade("sangue_antigo", "Sangue Antigo", ESCOLHA,
+                       "Escolhe um: Fera Soberana, Chamado do Alfa ou Ciclo da Vida.",
+                       escolha={"tipo": "opcao", "opcoes": [
+                           {"id": "fera_soberana", "nome": "Fera Soberana",
+                            "texto": "A forma dura o combate inteiro",
+                            "efeito": {"forma_sem_prazo": True}},
+                           {"id": "chamado_do_alfa", "nome": "Chamado do Alfa",
+                            "texto": "O companheiro selvagem luta junto em todo combate",
+                            "efeito": {"chamado_do_alfa": True}},
+                           {"id": "ciclo_da_vida", "nome": "Ciclo da Vida",
+                            "texto": "Quando a sua forma acaba, o grupo cura 10% do HP",
+                            "efeito": {"cura_ao_desformar": 0.1}},
+                       ]})],
     },
     # Mesmo corpo do mago, de proposito: os dois sao d6 e conjuram. O que os
     # separa e o METAMAGIC, que e a assinatura do feiticeiro — ele torce as
@@ -1266,7 +1362,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "alvo": "aliado", "ca": 2, "ataques": 1,
                              "thp_por_tier": 3,
                              "dano": {1: "1d10+2", 2: "2d8+3", 3: "2d10+4",
-                                      4: "2d12+5", 5: "3d10+5"}},
+                                      4: "2d12+5", 5: "3d10+5", 6: "3d12+6"}},
                        exige_escolha=("magia_feit_t5", "polymorph")),
             Habilidade("cone_of_cold_feit", "Cone of Cold", ATIVA,
                        "1x por descanso: todos os inimigos fazem save de CON; "
@@ -1285,6 +1381,37 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "alvos": 2, "inclui_quem_usou": True,
                              "efeitos": {"ameaca_fator": 0.0}},
                        exige_escolha=("magia_feit_t5", "dimension_door"))],
+        6: [Habilidade("magia_indomada", "Magia Indomada", ESCOLHA,
+                       "Escolhe uma: Surto Selvagem, Eco Arcano ou Metamagia Proibida.",
+                       escolha={"tipo": "opcao", "opcoes": [
+                           {"id": "surto_selvagem", "nome": "Surto Selvagem",
+                            "texto": "Cada magia rola 1d6: explosao, chama, cura ou o uso de volta",
+                            "efeito": {"surto": True}},
+                           {"id": "eco_arcano", "nome": "Eco Arcano",
+                            "texto": "O dano da magia se repete na rodada seguinte, pela metade",
+                            "efeito": {"eco": 0.5}},
+                           {"id": "metamagia_proibida", "nome": "Metamagia Proibida",
+                            "texto": "Mais uma metamagia, diferente das duas que tem"},
+                       ]}),
+            Habilidade("metamagia_t6", "Terceira metamagia", ESCOLHA,
+                       "Uma das metamagias que ele ainda nao tem.",
+                       escolha={"tipo": "opcao",
+                                "nao_repete": ("metamagia_t2", "metamagia_t4"),
+                                "opcoes": [
+                           {"id": "quickened_3", "nome": "Quickened Spell",
+                            "texto": "Lanca a magia E ataca no mesmo turno",
+                            "efeito": {"magia_rapida": 1}},
+                           {"id": "empowered_3", "nome": "Empowered Spell",
+                            "texto": "+1d8 de dano em toda magia dele",
+                            "efeito": {"dano_magia": "1d8"}},
+                           {"id": "twinned_3", "nome": "Twinned Spell",
+                            "texto": "As magias de um alvo pegam dois",
+                            "efeito": {"alvos_extra": 1}},
+                           {"id": "heightened_3", "nome": "Heightened Spell",
+                            "texto": "1x por descanso: a criatura resiste com desvantagem",
+                            "efeito": {"save_com_desvantagem": True}},
+                       ]},
+                       exige_escolha=("magia_indomada", "metamagia_proibida"))],
     },
     # O bardo e o dono do socorro. Cinco habilidades de outras classes ja usam
     # a maquina dele (Sobrevivente, Lider Sagrado, Flash of Genius, Own Luck,
@@ -1447,8 +1574,38 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "save", "save": "SAB", "alvos": 1,
                              "atordoa": 3, "turnos": 3},
                        exige_escolha=("magia_bardo_t5", "ottos_dance"))],
+        6: [Habilidade("grande_final", "Grande Final", ESCOLHA,
+                       "Escolhe um: Leading Evasion, Peerless Skill ou Battle Magic.",
+                       escolha={"tipo": "opcao", "opcoes": [
+                           {"id": "leading_evasion", "nome": "Leading Evasion",
+                            "texto": "Passar num save que daria metade do dano nao causa dano nenhum",
+                            "efeito": {"save_anula": True}},
+                           {"id": "peerless_skill", "nome": "Peerless Skill",
+                            "texto": "Sua Inspiracao socorre seu teste ou ataque; so gasta se funcionar",
+                            "efeito": {"peerless": True}},
+                           {"id": "battle_magic", "nome": "Battle Magic",
+                            "texto": "Quando lanca uma magia, ainda faz o seu ataque",
+                            "efeito": {"magia_de_batalha": True}},
+                       ]})],
     },
 }
+
+# Mystic Arcanum: o bruxo do tier 6 leva UMA das magias do pacto que deixou
+# passar nos tiers 1, 3 e 5. As opcoes saem das tres escolhas dele, para nunca
+# descasarem, e cada uma aponta por `destrava` a ativa que ja existe. O que ele
+# ja tem sai do menu pelo mesmo `nao_repete` das metamagias.
+_PACTOS = ("pacto_t1", "pacto_t3", "pacto_t5")
+HABILIDADES["bruxo"][6] = [
+    Habilidade("mystic_arcanum", "Mystic Arcanum", ESCOLHA,
+               "Escolhe mais uma das magias do pacto que voce nao pegou.",
+               escolha={"tipo": "opcao", "nao_repete": _PACTOS, "opcoes": [
+                   {"id": f"arcanum_{o['id']}", "nome": o["nome"],
+                    "texto": o["texto"], "destrava": o["id"]}
+                   for lista in list(HABILIDADES["bruxo"].values())
+                   for h in lista if h.id in _PACTOS
+                   for o in h.escolha["opcoes"]
+               ]}),
+]
 
 
 # Toda habilidade pelo id, para quem so tem o id na mao (o turno gravado, por
@@ -1553,6 +1710,32 @@ NEUTRO: dict = {
     # Marca Fatal +: a explosao nao se perde com o inimigo que morre antes
     # dela. Chave propria porque e o tier 5 que a liga, e nao a marca.
     "marca_fatal_transfere": False,
+    # ---- tier 6
+    # Cunning Strike: o acerto cobra save de CON, e quem falha ataca pior.
+    "veneno": False,
+    # Segunda Leitura: usos a mais nas habilidades de "1x por descanso".
+    # Quem le e `Classe.habilidades_ate`, que ja entrega a lista com eles.
+    "usos_por_descanso": 0,
+    "sobrecarga": False,
+    # As tres do druida: a forma sem prazo, o companheiro que luta, e a cura
+    # do grupo (fracao do HP) quando a forma acaba.
+    "forma_sem_prazo": False,
+    "chamado_do_alfa": False,
+    "cura_ao_desformar": 0.0,
+    # Surto Selvagem e Eco Arcano (fracao do dano que volta).
+    "surto": False,
+    "eco": 0.0,
+    # Leading Evasion: o mesmo `save_anula` do Circle of Power, sempre ligado
+    # e so nele.
+    "save_anula": False,
+    "peerless": False,
+    "magia_de_batalha": False,
+}
+
+# O bicho do Chamado do Alfa, na forma da acao `invocar`.
+COMPANHEIRO_ALFA = {
+    "nome": "Companheiro alfa", "ca": 17, "ataque": 11, "dano": "2d8+6",
+    "hp": 60, "ameaca": 8,
 }
 
 # Chaves que SOMAM em vez de valer a maior. A regra da casa para passiva e

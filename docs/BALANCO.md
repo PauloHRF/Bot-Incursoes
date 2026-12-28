@@ -23,7 +23,8 @@ encontra, não um número escolhido a dedo:
 | T2 | 14 | +5 | 11 |
 | T3 | 16 | +7 | 16 |
 | T4 | 17 | +9 | 22 |
-| T5 | 19 | +13 | 26 |
+| T5 | 18 | +12 | 24 |
+| T6 | 20 | +14 | 28 |
 
 Cada classe é medida no seu **teto**: as escolhas de tier são resolvidas
 para maximizar o que está sendo medido, porque é o teto que diz se uma
@@ -35,22 +36,22 @@ nota — nunca como "fraca".
 
 ## Dano por rodada
 
-| Classe | T1 | T2 | T3 | T4 | T5 |
-|---|---|---|---|---|---|
-| Guerreiro | 6.7 | 9.8 | 18.2 | 21.2 | 23.9 |
-| Bárbaro | 7.0 | 9.1 | 18.3 | 18.3 | 20.9 |
-| Bruxo | 4.1 | 6.2 | 9.7 | 12.8 | 16.7 |
-| Ladino | 7.3 | 9.9 | 11.5 | 14.3 | 16.7 |
-| Feiticeiro | 4.1 | 4.1 | 7.8 | 7.8 | 15.4 |
-| Mago | 4.1 | 4.1 | 7.8 | 14.8 | 14.7 |
-| Artífice | 4.2 | 4.1 | 10.9 | 10.9 | 14.7 |
-| Monge | 4.8 | 5.4 | 11.5 | 12.8 | 14.2 |
-| Xamã | 4.7 | 4.7 | 10.1 | 12.7 | 14.1 |
-| Clérigo | 3.4 | 3.3 | 6.3 | 9.5 | 12.7 |
-| Patrulheiro | 5.9 | 6.2 | 11.5 | 12.8 | 11.8 |
-| Druida | 3.4 | 4.8 | 7.7 | 10.8 | 10.8 |
-| Paladino | 6.6 | 9.0 | 8.2 | 8.3 | 9.0 |
-| Bardo | 2.6 | 2.6 | 4.9 | 4.9 | 7.3 |
+| Classe | T1 | T2 | T3 | T4 | T5 | T6 |
+|---|---|---|---|---|---|---|
+| Guerreiro | 6.6 | 9.7 | 18.2 | 21.1 | 25.6 | 35.7 |
+| Bárbaro | 7.0 | 9.2 | 18.4 | 18.2 | 22.4 | 26.7 |
+| Paladino | 6.6 | 9.0 | 16.7 | 16.8 | 19.3 | 24.6 |
+| Feiticeiro | 4.1 | 4.1 | 7.7 | 7.7 | 16.5 | 19.3 |
+| Ladino | 7.3 | 9.9 | 11.5 | 14.3 | 18.1 | 19.1 |
+| Artífice | 4.1 | 4.1 | 10.9 | 10.8 | 15.8 | 18.6 |
+| Mago | 4.2 | 4.2 | 7.8 | 14.8 | 15.7 | 18.4 |
+| Bruxo | 4.1 | 6.2 | 9.7 | 12.8 | 17.8 | 16.8 |
+| Clérigo | 3.4 | 3.4 | 6.3 | 9.4 | 13.4 | 15.7 |
+| Xamã | 4.7 | 4.7 | 10.1 | 12.8 | 15.3 | 15.6 |
+| Monge | 4.7 | 5.5 | 11.5 | 12.7 | 15.3 | 15.5 |
+| Patrulheiro | 5.9 | 6.1 | 11.5 | 12.7 | 12.8 | 14.8 |
+| Druida | 3.4 | 4.8 | 7.6 | 10.7 | 11.4 | 13.8 |
+| Bardo | 2.6 | 2.6 | 4.9 | 4.9 | 7.8 | 7.3 |
 
 Espalhamento por tier:
 
@@ -58,28 +59,29 @@ Espalhamento por tier:
 |---|---|---|---|
 | T1 | 2.6 (Bardo) | 7.3 (Ladino) | 2.8x |
 | T2 | 2.6 (Bardo) | 9.9 (Ladino) | 3.8x |
-| T3 | 4.9 (Bardo) | 18.3 (Bárbaro) | 3.7x |
-| T4 | 4.9 (Bardo) | 21.2 (Guerreiro) | 4.4x |
-| T5 | 7.3 (Bardo) | 23.9 (Guerreiro) | 3.2x |
+| T3 | 4.9 (Bardo) | 18.4 (Bárbaro) | 3.8x |
+| T4 | 4.9 (Bardo) | 21.1 (Guerreiro) | 4.3x |
+| T5 | 7.8 (Bardo) | 25.6 (Guerreiro) | 3.3x |
+| T6 | 7.3 (Bardo) | 35.7 (Guerreiro) | 4.9x |
 
 ## Durabilidade: rodadas de pé sob a criatura de referência
 
-| Classe | T1 | T2 | T3 | T4 | T5 |
-|---|---|---|---|---|---|
-| Guerreiro | 8.7 | 10.1 | 8.9 | 7.6 | 6.0 |
-| Paladino | 8.7 | 8.9 | 7.9 | 6.8 | 5.5 |
-| Bárbaro | 7.7 | 7.8 | 7.2 | 6.3 | 5.3 |
-| Clérigo | 6.3 | 7.0 | 6.2 | 5.4 | 4.3 |
-| Monge | 6.3 | 6.3 | 5.6 | 4.9 | 4.0 |
-| Xamã | 6.3 | 6.3 | 5.6 | 4.9 | 4.0 |
-| Artífice | 7.0 | 6.3 | 5.6 | 4.9 | 4.0 |
-| Patrulheiro | 6.3 | 5.8 | 5.3 | 4.4 | 3.8 |
-| Druida | 6.3 | 5.6 | 5.1 | 4.5 | 3.7 |
-| Ladino | 5.7 | 5.6 | 4.7 | 4.1 | 3.5 |
-| Bruxo | 5.8 | 5.1 | 4.7 | 4.1 | 3.5 |
-| Bardo | 5.8 | 4.8 | 4.3 | 3.5 | 3.0 |
-| Mago | 4.2 | 4.1 | 3.8 | 3.3 | 2.9 |
-| Feiticeiro | 4.2 | 4.1 | 3.8 | 3.3 | 2.9 |
+| Classe | T1 | T2 | T3 | T4 | T5 | T6 |
+|---|---|---|---|---|---|---|
+| Guerreiro | 8.7 | 10.1 | 8.9 | 7.6 | 7.0 | 6.6 |
+| Paladino | 8.7 | 8.9 | 7.9 | 6.8 | 6.5 | 6.1 |
+| Bárbaro | 7.7 | 7.8 | 7.2 | 6.3 | 6.1 | 5.9 |
+| Clérigo | 6.3 | 7.0 | 6.2 | 5.4 | 5.1 | 4.8 |
+| Monge | 6.3 | 6.3 | 5.6 | 4.9 | 4.7 | 4.4 |
+| Xamã | 6.3 | 6.3 | 5.6 | 4.9 | 4.7 | 4.4 |
+| Artífice | 7.0 | 6.3 | 5.6 | 4.9 | 4.7 | 4.4 |
+| Patrulheiro | 6.3 | 5.8 | 5.3 | 4.4 | 4.3 | 4.2 |
+| Druida | 6.3 | 5.6 | 5.1 | 4.5 | 4.3 | 4.1 |
+| Ladino | 5.7 | 5.6 | 4.7 | 4.1 | 4.1 | 3.9 |
+| Bruxo | 5.8 | 5.1 | 4.7 | 4.1 | 4.1 | 3.9 |
+| Bardo | 5.8 | 4.8 | 4.3 | 3.5 | 3.5 | 3.3 |
+| Mago | 4.2 | 4.1 | 3.8 | 3.3 | 3.3 | 3.2 |
+| Feiticeiro | 4.2 | 4.1 | 3.8 | 3.3 | 3.3 | 3.2 |
 
 ## Cura devolvida ao grupo, por masmorra Média (HP)
 
@@ -108,6 +110,19 @@ Espalhamento por tier:
 | Guerreiro | 67 |
 | Artífice | 65 |
 | Paladino | 42 |
+
+**Tier 6:**
+
+| Classe | HP por masmorra |
+|---|---|
+| Bardo | 303 |
+| Clérigo | 253 |
+| Druida | 253 |
+| Xamã | 142 |
+| Bruxo | 107 |
+| Guerreiro | 80 |
+| Artífice | 77 |
+| Paladino | 50 |
 
 ## Ameaça: fatia da atenção das criaturas
 
@@ -145,22 +160,22 @@ escala (55) converte nesses pontos.
 
 ## Perícia: melhor modificador por tier
 
-| Classe | T1 | T2 | T3 | T4 | T5 |
-|---|---|---|---|---|---|
-| Ladino | +10 | +12 | +13 | +15 | +16 |
-| Druida | +5 | +10 | +11 | +13 | +14 |
-| Monge | +5 | +7 | +8 | +12 | +13 |
-| Bárbaro | +5 | +7 | +8 | +10 | +11 |
-| Guerreiro | +5 | +7 | +8 | +10 | +11 |
-| Patrulheiro | +5 | +7 | +8 | +10 | +11 |
-| Paladino | +5 | +7 | +8 | +10 | +11 |
-| Xamã | +5 | +7 | +8 | +10 | +11 |
-| Clérigo | +5 | +7 | +8 | +10 | +11 |
-| Artífice | +5 | +7 | +8 | +10 | +11 |
-| Mago | +5 | +7 | +8 | +10 | +11 |
-| Bruxo | +5 | +7 | +8 | +10 | +11 |
-| Feiticeiro | +5 | +7 | +8 | +10 | +11 |
-| Bardo | +5 | +7 | +8 | +10 | +11 |
+| Classe | T1 | T2 | T3 | T4 | T5 | T6 |
+|---|---|---|---|---|---|---|
+| Ladino | +10 | +12 | +13 | +15 | +16 | +18 |
+| Druida | +5 | +10 | +11 | +13 | +14 | +16 |
+| Monge | +5 | +7 | +8 | +12 | +13 | +15 |
+| Bárbaro | +5 | +7 | +8 | +10 | +11 | +13 |
+| Guerreiro | +5 | +7 | +8 | +10 | +11 | +13 |
+| Patrulheiro | +5 | +7 | +8 | +10 | +11 | +13 |
+| Paladino | +5 | +7 | +8 | +10 | +11 | +13 |
+| Xamã | +5 | +7 | +8 | +10 | +11 | +13 |
+| Clérigo | +5 | +7 | +8 | +10 | +11 | +13 |
+| Artífice | +5 | +7 | +8 | +10 | +11 | +13 |
+| Mago | +5 | +7 | +8 | +10 | +11 | +13 |
+| Bruxo | +5 | +7 | +8 | +10 | +11 | +13 |
+| Feiticeiro | +5 | +7 | +8 | +10 | +11 | +13 |
+| Bardo | +5 | +7 | +8 | +10 | +11 | +13 |
 
 ## Habilidades: valor em HP-equivalente por masmorra
 
@@ -254,32 +269,39 @@ mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.
 
 |  | Classe | Habilidade | Por masmorra | Conta | De onde vem |
 |---|---|---|---|---|---|
-| >> | Bruxo | Hold Monster | 240 | 78 × 3.08 | 78 de dano negado (3 turno(s) de criatura) |
+| >> | Bruxo | Hold Monster | 222 | 72 × 3.08 | 72 de dano negado (3 turno(s) de criatura) |
 | >> | Druida | Mass Cure Wounds | 181 | 128 × 1.42 | 128 de cura no grupo |
 | >> | Clérigo | Mass Cure Wounds | 181 | 128 × 1.42 | 128 de cura no grupo |
 | >> | Bardo | Mass Cure Wounds | 181 | 128 × 1.42 | 128 de cura no grupo |
 |  | Mago | Cone of Cold | 158 | 112 × 1.42 | 112 de dano |
 |  | Feiticeiro | Cone of Cold | 158 | 112 × 1.42 | 112 de dano |
 |  | Bruxo | Synaptic Static | 134 | 43 × 3.08 | 43 de dano |
-|  | Mago | Hold Monster | 111 | 78 × 1.42 | 78 de dano negado (3 turno(s) de criatura) |
-|  | Bardo | Otto's Irresistible Dance | 111 | 78 × 1.42 | 78 de dano negado (3 turno(s) de criatura) |
 |  | Clérigo | Flame Strike | 108 | 108 × 1.00 | 108 de dano |
 |  | Bruxo | Summon Greater Demon | 103 | 33 × 3.08 | 33 de aliado conjurado |
+|  | Mago | Hold Monster | 102 | 72 × 1.42 | 72 de dano negado (3 turno(s) de criatura) |
+|  | Bardo | Otto's Irresistible Dance | 102 | 72 × 1.42 | 72 de dano negado (3 turno(s) de criatura) |
 |  | Patrulheiro | Cacador Supremo | 77 | 54 × 1.42 | 54 de dado extra enquanto dura |
 |  | Druida | Conjure Elemental | 66 | 46 × 1.42 | 46 de aliado conjurado |
 |  | Guerreiro | Action Mastery | 57 | 19 × 3.08 | 19 de golpe a mais |
 |  | Bardo | Animate Objects | 53 | 38 × 1.42 | 38 de aliado conjurado |
+|  | Paladino | Avatar da Luz | 41 | 41 × 1.00 | 11 de regeneração; dano extra enquanto dura |
 |  | Xamã | Guerreiros ancioes | 36 | 36 × 1.00 | 36 de cura no grupo |
 |  | Artífice | Arcane Jolt — restaurador | 34 | 11 × 3.08 | 11 de cura |
-|  | Feiticeiro | Dimension Door | 30 | 21 × 1.42 | 21 de mira desviada |
-|  | Druida | Antilife Shell | 30 | 21 × 1.42 | 21 de mira desviada |
-| << | Paladino | Avatar da Luz | 26 | 26 × 1.00 | 11 de regeneração; dano extra enquanto dura |
+|  | Feiticeiro | Dimension Door | 27 | 19 × 1.42 | 19 de mira desviada |
+|  | Druida | Antilife Shell | 27 | 19 × 1.42 | 19 de mira desviada |
 | << | Artífice | Arcane Jolt — destrutivo | 22 | 7 × 3.08 | 7 de golpe a mais |
 | << | Feiticeiro | Polymorph | 21 | 15 × 1.42 | 15 da forma em 3 rodadas |
 | << | Monge | Perfect Strike | 19 | 6 × 3.08 | 6 de golpe a mais |
 | << | Bárbaro | Brutal Strike | 6 | 6 × 1.00 | 6 de golpe a mais |
 | << | Mago | Circle of Power | 0 | 0 × 1.42 | efeito que esta conta não cobre (reação, vantagem) |
 | << | Clérigo | Dominate Person | 0 | 0 × 1.42 | efeito que esta conta não cobre (reação, vantagem) |
+
+### Tier 6 — mediana 34 HP-eq, 2 ativas
+
+|  | Classe | Habilidade | Por masmorra | Conta | De onde vem |
+|---|---|---|---|---|---|
+|  | Mago | Contingencia | 34 | 24 × 1.42 | 24 de THP |
+| << | Monge | Deflect Energy | 0 | 0 × 1.00 | efeito que esta conta não cobre (reação, vantagem) |
 
 ## O escopo de recarga se autocorrige
 
@@ -290,7 +312,7 @@ frequência, os três escopos encostam. Isto é desenho funcionando.
 |---|---|---|---|---|
 | combate | 18 | 14 | 3.08 | 42 |
 | descanso | 47 | 16 | 1.42 | 23 |
-| incursao | 8 | 42 | 1.00 | 42 |
+| incursao | 8 | 44 | 1.00 | 44 |
 
 ### A mesma magia com disponibilidade diferente
 
@@ -324,15 +346,16 @@ CD e alvo de progresso acoplados:
 
 A CD escrita é a do tier 1. A que o grupo rola sobe com o tier, pelo
 mesmo passo do bônus de proficiência (`rules.AJUSTE_DE_CD_POR_TIER`),
-e é por isso que a chance fica igual nos cinco tiers — uma sala
+e é por isso que a chance fica igual nos seis tiers — uma sala
 difícil quer dizer a mesma coisa em qualquer incursão.
 
 Chance de um grupo de cinco superar a sala, cada um rolando uma vez:
 
 | Tier | Mod típico | Base 12 | Base 15 | Base 18 |
 |---|---|---|---|---|
-| T1 | +5 | CD 12 · 91% | CD 15 · 69% | CD 18 · 29% |
-| T2 | +7 | CD 14 · 91% | CD 17 · 69% | CD 20 · 29% |
+| T1 | +5 | CD 12 · 91% | CD 15 · 68% | CD 18 · 29% |
+| T2 | +7 | CD 14 · 91% | CD 17 · 68% | CD 20 · 29% |
 | T3 | +8 | CD 15 · 91% | CD 18 · 69% | CD 21 · 29% |
-| T4 | +10 | CD 17 · 91% | CD 20 · 68% | CD 23 · 29% |
-| T5 | +11 | CD 18 · 91% | CD 21 · 68% | CD 24 · 29% |
+| T4 | +10 | CD 17 · 91% | CD 20 · 69% | CD 23 · 29% |
+| T5 | +11 | CD 18 · 91% | CD 21 · 69% | CD 24 · 29% |
+| T6 | +13 | CD 20 · 91% | CD 23 · 69% | CD 26 · 29% |

@@ -109,7 +109,7 @@
      "vampire"
     ],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 50000,
     "ambientes": [
      "arctic"
@@ -270,7 +270,7 @@
      "death knight"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [
      "arctic"
@@ -568,7 +568,7 @@
      "wizard"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [
      "arctic"
@@ -628,7 +628,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [
      "arctic"
@@ -686,7 +686,7 @@
      "vampire"
     ],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "arctic"
@@ -742,7 +742,7 @@
      "vampire"
     ],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "arctic"
@@ -798,7 +798,7 @@
      "vampire"
     ],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "arctic"
@@ -851,7 +851,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 25000,
     "ambientes": [
      "arctic"
@@ -1016,7 +1016,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 50000,
     "ambientes": [
      "arctic"

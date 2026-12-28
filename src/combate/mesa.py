@@ -260,6 +260,10 @@ class Mesa:
             return f"combate:{passo}"
         if habilidade.escopo == "descanso":
             return f"descanso:{run['descansos']}"
+        if habilidade.escopo == "turno":
+            # Só reação usa, e quem gasta acrescenta a rodada (`_esquivas`). O
+            # passo entra porque a contagem de rodadas recomeça a cada sala.
+            return f"turno:{passo}"
         return "incursao"
 
     async def _aviso_de_requisito(self, run, estado, user_id: int, habilidade) -> Optional[str]:

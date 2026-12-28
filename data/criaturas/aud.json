@@ -101,7 +101,7 @@
      "demon"
     ],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [],
     "fonte": "AUD",
@@ -158,7 +158,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "underdark"
@@ -270,7 +270,7 @@
      "wizard"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 50000,
     "ambientes": [
      "urban",

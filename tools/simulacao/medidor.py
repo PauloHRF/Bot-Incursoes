@@ -32,6 +32,7 @@ from types import SimpleNamespace
 from typing import Any, Callable, Iterable, Optional, Sequence
 
 from src.incursoes import monstros_de_criatura
+from src.rules import NIVEL_MAXIMO
 
 from . import grupos
 
@@ -124,7 +125,7 @@ def medir(
 
     args = SimpleNamespace(
         classe=classe or None,
-        nivel=nivel if nivel is not None else min(10, (tier or 1) * 2),
+        nivel=nivel if nivel is not None else min(NIVEL_MAXIMO, (tier or 1) * 2),
         tier=tier,
         repeticoes=repeticoes,
         composicoes=mesas,

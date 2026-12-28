@@ -2496,6 +2496,7 @@ async def invocar(
     dano: str,
     hp: int,
     ameaca: int = 0,
+    ao_lado: bool = False,
 ) -> int:
     """Põe um aliado conjurado na sala. Devolve o id falso dele.
 
@@ -2504,12 +2505,16 @@ async def invocar(
     de iniciativa é ligada a ele. Reciclar o id de outro dono faria o aliado
     novo herdar o lugar — e o nome — do anterior na ordem do combate.
 
-    O pacto dá um por dono: o segundo conjuro troca o primeiro.
+    O pacto dá um por dono: o segundo conjuro troca o primeiro. O Companheiro
+    alfa do druida é a exceção (`ao_lado`): ele não veio de magia, então não
+    ocupa o lugar dela nem é trocado por ela.
     """
+    from .habilidades import COMPANHEIRO_ALFA
+
     async with conn.execute(
         "SELECT user_id FROM run_invocacoes"
-        " WHERE run_id = ? AND passo = ? AND dono = ?",
-        (run_id, passo, dono),
+        " WHERE run_id = ? AND passo = ? AND dono = ? AND (nome = ?) = ?",
+        (run_id, passo, dono, COMPANHEIRO_ALFA["nome"], int(ao_lado)),
     ) as cur:
         linha = await cur.fetchone()
     if linha is not None:

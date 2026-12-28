@@ -549,6 +549,7 @@ def atacar(
     garantido: bool = False,
     critico_forcado: bool = False,
     vantagem: bool = False,
+    desvantagem: bool = False,
 ) -> GolpeAtaque:
     """Uma rolagem de ataque: d20 + bônus contra a CA. Acertou, rola o dano.
 
@@ -568,7 +569,7 @@ def atacar(
     golpe = GolpeAtaque(
         atacante_nome,
         alvo_nome,
-        rolar_d20(rng, vantagem),
+        rolar_d20(rng, vantagem, desvantagem),
         bonus,
         ca_alvo,
         critico_em=critico_em,
@@ -644,6 +645,8 @@ class Inimigo:
     atordoado: bool = False
     # Quanto desconta do ataque dela: o Synaptic Static do bruxo.
     penalidade_ataque: int = 0
+    # Cunning Strike do ladino: ataca com desvantagem ate passar no save.
+    envenenado: bool = False
     # Resistencias da criatura: {atributo: modificador}. O que nao vier aqui
     # cai no padrao de DEFASAGEM_DE_SAVE.
     saves: dict = field(default_factory=dict)
@@ -1005,7 +1008,8 @@ def contra_atacar(
     bonus -= inimigo.penalidade_ataque
     dano = golpe_do_monstro.dano if golpe_do_monstro else inimigo.dano
     golpe = atacar(
-        inimigo.nome, bonus, dano, alvo.nome, alvo.ca_efetiva, rng, vantagem=vantagem
+        inimigo.nome, bonus, dano, alvo.nome, alvo.ca_efetiva, rng,
+        vantagem=vantagem, desvantagem=inimigo.envenenado,
     )
     if golpe_do_monstro:
         golpe.arma = golpe_do_monstro.nome
@@ -1114,6 +1118,7 @@ def investir_atacando(
         alvo.ca_efetiva,
         rng,
         vantagem=vantagem,
+        desvantagem=inimigo.envenenado,
     )
     golpe.arma = efeito.nome
     investida = Investida(inimigo.nome, efeito.nome, alvo, ataque=golpe)
@@ -1209,7 +1214,6 @@ def refazer_o_save(vez: RodadaInimiga, investida: Investida, bonus: int) -> bool
     if resultado is None or resultado.passou or resultado.total + bonus < resultado.cd:
         return False
     alvo = investida.alvo
-    hp, thp = vez.vida_inicial[alvo.user_id]
     resultado.modificador += bonus
     investida.dano = investida.dano_no_sucesso
     if investida.atordoou:
@@ -1217,8 +1221,31 @@ def refazer_o_save(vez: RodadaInimiga, investida: Investida, bonus: int) -> bool
         alvo.atordoado = False
     investida.debuffs = []
     investida.repete_save = False
+    _refazer_a_vida(vez, alvo)
+    return True
 
-    alvo.hp_atual, alvo.thp = hp, thp
+
+def reduzir_ataque(vez: RodadaInimiga, origem: Any, alvo: Combatente, quanto: int) -> int:
+    """Tira `quanto` do dano de um ataque que ja saiu. Devolve o que tirou.
+
+    `origem` e o GolpeAtaque, ou a Investida quando o ataque e a habilidade da
+    criatura. Refaz a vida do alvo do comeco da vez, em vez de devolver HP:
+    devolver curaria o excesso de um golpe letal que so ficou menor.
+    """
+    tirado = min(max(0, quanto), origem.dano)
+    origem.dano -= tirado
+    golpe = getattr(origem, "ataque", None)
+    if golpe is not None:
+        golpe.dano = origem.dano
+    _refazer_a_vida(vez, alvo)
+    if golpe is not None:
+        golpe.absorvido = origem.absorvido
+    return tirado
+
+
+def _refazer_a_vida(vez: RodadaInimiga, alvo: Combatente) -> None:
+    """Reaplica no alvo, na ordem, tudo que a criatura fez nesta vez."""
+    alvo.hp_atual, alvo.thp = vez.vida_inicial[alvo.user_id]
     for indice, (golpe, atingido) in enumerate(vez.golpes):
         if atingido is alvo:
             golpe.absorvido, _ = absorver(alvo, golpe.dano)
@@ -1228,7 +1255,6 @@ def refazer_o_save(vez: RodadaInimiga, investida: Investida, bonus: int) -> bool
     for efeito in vez.investidas:
         if not efeito.do_golpe and efeito.alvo is alvo:
             efeito.absorvido, _ = absorver(alvo, efeito.dano)
-    return True
 
 
 def turno_do_inimigo(
@@ -1336,8 +1362,10 @@ def media_por_rodada(inimigo: Inimigo, ca_do_grupo: int) -> float:
         expressao = getattr(golpe, "dano", None) or inimigo.dano
         bonus = getattr(golpe, "ataque", None)
         bonus = inimigo.ataque if bonus is None else bonus
-        total += media_do_dano(expressao) * chance_de_acerto(
-            bonus - inimigo.penalidade_ataque, ca_do_grupo
+        chance = chance_de_acerto(bonus - inimigo.penalidade_ataque, ca_do_grupo)
+        # Com desvantagem, os dois dados precisam acertar.
+        total += media_do_dano(expressao) * (
+            chance ** 2 if inimigo.envenenado else chance
         )
     return total
 

@@ -22,7 +22,7 @@ assert classes.tier_maximo_com_tabela() == TIER_MAXIMO
 for c in classes.CLASSES.values():
     assert set(c.tiers) == set(range(1, TIER_MAXIMO + 1)), c.nome
     assert c.numeros(NIVEL_MAXIMO) is c.tiers[TIER_MAXIMO]
-assert [tier(n) for n in (1, 2, 3, 4, 5, 9, 10, 99)] == [1, 1, 2, 2, 3, 5, 5, 5]
+assert [tier(n) for n in (1, 2, 3, 4, 5, 9, 10, 11, 99)] == [1, 1, 2, 2, 3, 5, 5, 6, 6]
 
 # O bonus de pericia vem da classe, nao de atributo: +3, ou +5 com proficiencia.
 numeros = classes.classe("ladino").numeros(1)

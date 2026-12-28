@@ -180,7 +180,7 @@
      "elf"
     ],
     "num_acoes": 4,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [
      "forest"
@@ -399,7 +399,7 @@
      "human"
     ],
     "num_acoes": 4,
-    "tier": 5,
+    "tier": 6,
     "xp": 25000,
     "ambientes": [
      "urban"
@@ -442,7 +442,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 41000,
     "ambientes": [
      "underdark",
@@ -1653,7 +1653,7 @@
     "tipo": "dragon",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 25000,
     "ambientes": [
      "arctic"
@@ -1712,7 +1712,7 @@
     "tipo": "dragon",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 50000,
     "ambientes": [
      "desert"
@@ -1771,7 +1771,7 @@
     "tipo": "dragon",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 41000,
     "ambientes": [
      "mountain",
@@ -1831,7 +1831,7 @@
     "tipo": "dragon",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 22000,
     "ambientes": [
      "forest"
@@ -1890,7 +1890,7 @@
     "tipo": "dragon",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [],
     "fonte": "WoW",
@@ -2261,7 +2261,7 @@
     "tipo": "aberration",
     "subtipo": [],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [],
     "fonte": "WoW",
@@ -2580,7 +2580,7 @@
     "tipo": "monstrosity",
     "subtipo": [],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "underdark",
@@ -2730,7 +2730,7 @@
     "tipo": "fiend",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 62000,
     "ambientes": [
      "forest",
@@ -2947,7 +2947,7 @@
      "wizard"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 41000,
     "ambientes": [
      "coastal",
@@ -3156,7 +3156,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 75000,
     "ambientes": [
      "arctic"
@@ -3801,7 +3801,7 @@
     "tipo": "elemental",
     "subtipo": [],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 50000,
     "ambientes": [
      "mountain",
@@ -3853,7 +3853,7 @@
      "human"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "urban"
@@ -4032,7 +4032,7 @@
      "demon"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 25000,
     "ambientes": [],
     "fonte": "WoW",
@@ -4209,7 +4209,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 50000,
     "ambientes": [
      "urban",
@@ -4445,7 +4445,7 @@
      "orc"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 41000,
     "ambientes": [
      "desert",

@@ -250,7 +250,7 @@ def gerar(organizacao: str, destino: Path) -> Path:
     ws = wb.create_sheet("Monstros")
     cabecalho_monstros = (
         ("sala_id", 10, "De qual sala desta planilha esta criatura e."),
-        ("tier", 8, "Para qual tier do grupo esta criatura e: 1 a 5."
+        ("tier", 8, "Para qual tier do grupo esta criatura e: 1 a 6."
          " A MESMA sala serve incursoes de tiers diferentes, e o que muda entre"
          " eles e QUEM mora nela — nada e multiplicado por tier. Entao a mesma"
          " sala aparece aqui uma vez por tier, com a criatura que cabe naquele"

@@ -285,6 +285,8 @@ class TelaDoCombate:
         # que a escolha reservou. Vale vencendo e perdendo — a acao nao
         # aconteceu nos dois casos.
         await self._devolver_pendentes(run)
+        if estado.inimigos_derrotados:
+            await self._fechar_o_ciclo(run, estado, self.PRAZO_DO_COMBATE)
         # A pilha do Martial Arts morre AQUI, explicitamente. Ela já morria
         # pela chave (`run_efeitos` tem o `passo`, e cada sala é um passo),
         # mas desde que a pilha perdeu o teto o prazo dela deixou de ser um

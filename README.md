@@ -255,7 +255,7 @@ quem ainda não escolheu nada; passando do último, a rodada vira e recomeça do
 uma criatura com iniciativa maior que a do grupo age antes de alguém clicar. O painel mostra
 a ordem com ▶️ na vez atual, ✅ em quem já passou e ⏳ em quem já deixou a ação guardada.
 
-Quem tem **Multiattack** (tier 3 de Bárbaro, Guerreiro, Monge e Patrulheiro) bate duas
+Quem tem **Multiattack** (tier 3 de Bárbaro, Guerreiro, Monge, Patrulheiro e Paladino) bate duas
 vezes por clique: o turno inteiro sai de uma vez, e se o alvo cair no meio o segundo golpe
 vai para o próximo inimigo de pé. O painel mostra os dois na mesma linha de log.
 
@@ -317,7 +317,7 @@ Os números são escandalosos porque a pergunta que ele responde é *"o fluxo fu
 não *"o combate é justo?"*: +10 de CA, +10 de acerto, 4 golpes por rodada, +15 de dano,
 crítico em 15, **+35 em teste de perícia**, +15 em todo save, e vida temporária de 20 por
 tier ao abrir cada combate. O +35 não é ao acaso — sozinho não há com quem dividir o
-progresso, e a sala mais dura pede 10 contra CD 24 no tier 5, então até o 1 natural tem de
+progresso, e a sala mais dura pede 10 contra CD 26 no tier 6, então até o 1 natural tem de
 passar.
 
 Não há chave de HP no vocabulário de efeitos (o HP sai da tabela da classe), então a
@@ -671,11 +671,10 @@ combate no mesmo passo em vez de devolver o grupo à votação. Os números vêm
 ficam gravados em `run_inimigos`, então a emboscada se remonta sozinha depois de um
 restart — ela não precisa existir no banco de salas.
 
-**A emboscada tem uma linha por tier** (`consequencias.A_EMBOSCADA`): 3 Mímicos no tier 1,
-5 no tier 2, e do tier 3 para cima eles vêm acompanhados — o Mímico é CR 2 e satura, seis
-deles deixam 85% do HP de um grupo de tier 3. Quem dá o peso é quem morava com o baú: o
-Xorn, que come metal e pedra preciosa; a Naga Guardiã, que guarda tesouro; e o Golem de
-Pedra, guardião de câmara. O Tesouro que virou emboscada continua pagando como Tesouro:
+**A emboscada tem uma linha por tier** (`consequencias.A_EMBOSCADA`): 2 Mímicos no tier 1, e
+do tier 2 para cima eles vêm acompanhados, porque o Mímico é CR 2 e satura. Quem dá o peso é
+quem morava com o baú: a Armadura Animada e o Horror Elmado, que estavam no canto; o Xorn, que
+come metal e pedra preciosa; e o Golem de Argila, guardião de câmara. O Tesouro que virou emboscada continua pagando como Tesouro:
 a emboscada é castigo por falhar, e pagar dobrado por ela seria pagar pelo erro.
 
 **Os itens não entram no bot.** Tesouro vencido anuncia o que caiu no texto da sala; quem
@@ -728,7 +727,7 @@ combate vai rolar. Ela ficava invisível: dá para comprar botas de `+5 de inici
 mercado e nunca ver o número mudar.
 
 A ficha anda **de tier em tier**: dentro de um tier nada muda, então não existe meio passo.
-`/ficha upar` sobe um tier, até o **5**, dizendo o que mudou e abrindo na hora a decisão que
+`/ficha upar` sobe um tier, até o **6**, dizendo o que mudou e abrindo na hora a decisão que
 o tier novo trouxer. `/ficha voltar` desce um, para quem upou sem querer — e esquece as
 decisões do tier perdido, que o jogador refaz ao subir de novo.
 
@@ -829,7 +828,7 @@ Attack*, *Hex*, *Haste*, *Avatar da Luz*, *Invisibility*, *Fly*, *Antilife Shell
 **A Marca Fatal do Ladino é uma chave, e não um prazo.** Ela era passiva — ele marcava
 desde o primeiro golpe, sem decidir nada. Agora é **ativa, 1x por combate**: dá um ataque
 que já marca e, dali em diante, **todo acerto dele marca**. A terceira marca explode na
-hora, sem rolar acerto, por 3× o dado do tier dele (1d6 no tier 2, 3d6 no 5) — e **a
+hora, sem rolar acerto, por 3× o dado do tier dele (1d6 no tier 2, 3d6 no 5, 4d6 no 6) — e **a
 marcação se fecha com a explosão**: ela sai uma vez por combate, o ciclo não recomeça, e as
 marcas que sobraram em outro inimigo saem junto, porque sem marcação aberta elas nunca
 chegariam à terceira. Passar 3 turnos sem marcar o mesmo inimigo perde as marcas dele, e
@@ -892,9 +891,9 @@ um personagem pode omitir. Dois personagens do mesmo jogador não podem ter o me
 
 ### Tier
 
-O tier é o degrau do personagem, de **1 a 5** — é o que a ficha mostra e o que `/ficha upar`
-sobe. Por baixo o bot ainda guarda um nível (1, 3, 5, 7, 9), porque as tabelas de classe são
-indexadas por ele, mas ninguém precisa pensar nisso. O teto é o tier 5 porque é até onde vão
+O tier é o degrau do personagem, de **1 a 6** — é o que a ficha mostra e o que `/ficha upar`
+sobe. Por baixo o bot ainda guarda um nível (1, 3, 5, 7, 9, 11), porque as tabelas de classe são
+indexadas por ele, mas ninguém precisa pensar nisso. O teto é o tier 6 porque é até onde vão
 as tabelas de classe; para subir o teto basta acrescentar tiers em `src/classes.py`. Cada incursão declara o tier dela na
 planilha, e a regra de entrada é de mão única: **quem está no tier da incursão ou abaixo
 entra; quem está acima, não**. Um personagem de tier 2 pode encarar uma incursão de tier 5 a
@@ -1205,7 +1204,7 @@ Os importadores validam antes de gravar e, se algo estiver errado, listam **todo
 problemas sem escrever nada. Eles exigem:
 
 - incursão com lore de abertura, tamanho válido (Curta/Média/Longa) e Organização conhecida
-- `tier` de 1 a 5, ou em branco para deixar a incursão aberta a qualquer personagem
+- `tier` de 1 a 6, ou em branco para deixar a incursão aberta a qualquer personagem
 - Objetivo sempre do tipo **Combate**, com nome, CA, ataque, dano e HP de cada criatura
 - banco com ao menos 3 salas e `sala_id` único
 - salas de Armadilha / Evento / Tesouro com dificuldade, CD, alvo e ao menos uma perícia
@@ -1336,7 +1335,7 @@ tests/
 Valores em `src/rules.py` que o documento de design deixou em aberto ou marcou como
 ponto de partida:
 
-- `NIVEIS_POR_TIER` e `NIVEL_MAXIMO` — hoje 2 níveis por tier e teto no nível 10 (5 tiers)
+- `NIVEIS_POR_TIER` e `NIVEL_MAXIMO` — hoje 2 níveis por tier e teto no nível 12 (6 tiers)
 - as tabelas de `src/classes.py` — HP, CA, acerto, dano e perícias de cada classe por tier
 - `PESO_TIER` — peso de cada tier no alvo do objetivo principal (hoje o próprio tier)
 - `CONSTANTE_OBJETIVO` — o `C` da fórmula do objetivo (design sugere +9 a +10)

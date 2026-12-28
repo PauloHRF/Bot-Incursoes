@@ -367,7 +367,7 @@ Três eixos, como você pediu — e os três têm de onde sair:
 | **dificuldade** | não é um eixo de dado: é a faixa de vitória que a busca persegue |
 
 `FAIXAS_DE_CR` já liga o tier do grupo à faixa de CR que ele encontra: tier 1 →
-CR 0 a 1, tier 2 → 2 a 4, tier 3 → 5 a 8, tier 4 → 9 a 13, tier 5 → 14 pra
+CR 0 a 1, tier 2 → 2 a 4, tier 3 → 5 a 8, tier 4 → 9 a 13, tier 5 → 14 a 17, tier 6 → 18 pra
 cima. E `meta.funcao` dá a forma do bando: Minion, Âncora, Boss, Solo.
 
 ### A dificuldade do combate é medida, não declarada

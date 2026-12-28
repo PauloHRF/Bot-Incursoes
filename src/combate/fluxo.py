@@ -30,6 +30,7 @@ combate, continua sendo ouvida por dentro.
 """
 from __future__ import annotations
 
+from dataclasses import replace
 from typing import Any, Optional
 
 from .. import (
@@ -104,6 +105,8 @@ class Fluxo:
     # dali em diante ele para de marcar. Mora em `run_efeitos` com o prazo do
     # combate, como a ameaca gerada — quem apaga e a troca de sala.
     EFEITO_MARCA_GASTA = "marca_fatal_gasta"
+    # O veneno do Cunning Strike, gravado na criatura.
+    EFEITO_DO_VENENO = "envenenado"
 
     async def _saldo(self, run: dict[str, Any], user_id: int) -> condicoes.Penalidades:
         """O que este personagem carrega de condição, já somado."""
@@ -156,6 +159,8 @@ class Fluxo:
                         saldo.iniciativa + efeitos.get("bonus_iniciativa", 0)
                     ),
                     cura_recebida_pct=saldo.cura_recebida_pct,
+                    # Leading Evasion, do bardo: vale sempre, e so nele.
+                    save_anula=bool(efeitos.get("save_anula")),
                     # A classe diz onde ele fica na sala; as passivas somam.
                     # O que esta ligado e o que ele gerou agindo entram depois,
                     # em `_aplicar_ligado`, cada um no seu campo.
@@ -279,6 +284,17 @@ class Fluxo:
                 thps[quem.user_id] = quem.thp
         if thps:
             await db.definir_thp_varios(self.bot.db, run["id"], thps)
+
+        # Chamado do Alfa: o companheiro entra antes da iniciativa, entao rola
+        # a dele como os outros em vez de ir para o fim da ordem.
+        alfa = habilidades.COMPANHEIRO_ALFA
+        for p in personagens:
+            if (p.get("efeitos") or {}).get("chamado_do_alfa"):
+                await db.invocar(
+                    self.bot.db, run["id"], self._passo(run), p["user_id"],
+                    alfa["nome"], alfa["ca"], alfa["ataque"], alfa["dano"],
+                    alfa["hp"], alfa["ameaca"], ao_lado=True,
+                )
 
     @staticmethod
     def _aplicar_aura_totemica(
@@ -442,6 +458,8 @@ class Fluxo:
                 continue
             if ligado["efeito"] == "atordoado":
                 alvo.atordoado = True
+            if ligado["efeito"] == self.EFEITO_DO_VENENO:
+                alvo.envenenado = True
             # Synaptic Static: a criatura atrapalhada erra mais enquanto dura.
             penalidade = (ligado["valor"] or {}).get("penalidade_ataque") or 0
             if penalidade:
@@ -582,6 +600,7 @@ class Fluxo:
                     {"penalidade_ataque": atacante.veneno_no_golpe},
                     estado.rodada + 2, dono=user_id,
                 )
+        await self._envenenar(run, estado, personagem, golpes)
         if personagem:
             await self._totem_do_golpe(run, personagem, atacante, golpes)
             await self._bencao_do_patrono(run, personagem, atacante, golpes)
@@ -698,6 +717,14 @@ class Fluxo:
         texto = await self._resolver_habilidade(
             run, estado, user_id, habilidade, turno["alvos"]
         )
+        # Battle Magic: a magia nao custa o ataque da vez. Quem a magia mirou
+        # leva o golpe, se for criatura; numa cura, o alvo e do grupo.
+        if (
+            (personagem.get("efeitos") or {}).get("magia_de_batalha")
+            and estado.inimigos_vivos
+        ):
+            mira = turno["alvos"] if habilidade.acao.get("tipo") == "save" else []
+            texto += "\n" + await self._resolver_ataque(run, estado, user_id, mira)
         await self._gerar_ameaca(run, estado, user_id, habilidade.acao, antes)
         await self._marcas_orfas(run, estado)
         self._registrar(run, estado.rodada, [f"✨ {estado.combatente(user_id).nome} usa **{habilidade.nome}**"])
@@ -1011,6 +1038,7 @@ class Fluxo:
                 estado.rodada,
                 [f"{E.MARCA_ATORDOADO} {inimigo.nome} está atordoado e perde a vez"],
             )
+            await self._expelir_o_veneno(run, estado, inimigo)
             return
         feito = motor.turno_do_inimigo(inimigo, estado, None)
         if feito.regenerou:
@@ -1021,6 +1049,7 @@ class Fluxo:
         # escrever no banco o dano, o atordoamento e a condicao que o bardo
         # acabou de impedir — e so depois apaga-los.
         await self._inspirar_o_save(run, estado, feito)
+        await self._esquivas(run, estado, feito, antes)
         for atingido in feito.atingidos:
             await self._gravar_hp_do_combatente(run, atingido)
         if inimigo.habilidade:
@@ -1052,6 +1081,65 @@ class Fluxo:
                 linhas.append(E.texto_da_investida(feito.efeitos_dos_golpes[posicao]))
         linhas += [f"🧪 {texto}" for texto in pegaram]
         self._registrar(run, estado.rodada, linhas)
+        await self._expelir_o_veneno(run, estado, inimigo)
+
+    async def _expelir_o_veneno(self, run: dict[str, Any], estado, inimigo) -> None:
+        """Cunning Strike: no fim da vez dela, a criatura refaz o save."""
+        if not inimigo.envenenado or inimigo.caido:
+            return
+        passo = self._passo(run)
+        veneno = next(
+            (
+                e for e in await db.efeitos_ativos(self.bot.db, run["id"], passo, 0)
+                if e["alvo_tipo"] == "inimigo" and e["alvo_id"] == inimigo.indice
+                and e["efeito"] == self.EFEITO_DO_VENENO
+            ),
+            None,
+        )
+        if veneno is None:
+            return
+        save = motor.salvar_inimigo(inimigo, "CON", veneno["valor"]["cd"])
+        if not save.passou:
+            return
+        inimigo.envenenado = False
+        await db.remover_efeito(
+            self.bot.db, run["id"], passo, "inimigo", inimigo.indice,
+            self.EFEITO_DO_VENENO,
+        )
+        self._registrar(
+            run, estado.rodada,
+            [f"{E.MARCA_ENVENENADO} **{inimigo.nome}** expele o veneno"],
+        )
+
+    async def _envenenar(
+        self, run: dict[str, Any], estado, personagem, golpes: list
+    ) -> None:
+        """Cunning Strike: o acerto cobra save de CON de quem não está envenenado."""
+        if not ((personagem or {}).get("efeitos") or {}).get("veneno"):
+            return
+        cd = cl.cd_de_habilidade(personagem["classe"], personagem["nivel"])
+        for golpe, inimigo in golpes:
+            if not golpe.acertou or inimigo.caido or inimigo.envenenado:
+                continue
+            save = motor.salvar_inimigo(inimigo, "CON", cd)
+            conta = f"CON {save.total} vs CD {cd}"
+            if save.passou:
+                self._registrar(
+                    run, estado.rodada,
+                    [f"{E.MARCA_ENVENENADO} **{inimigo.nome}** resiste ao veneno ({conta})"],
+                )
+                continue
+            inimigo.envenenado = True
+            await db.aplicar_efeito(
+                self.bot.db, run["id"], self._passo(run), "inimigo", inimigo.indice,
+                self.EFEITO_DO_VENENO, {"cd": cd}, estado.rodada + PRAZO_ATE_PASSAR,
+                dono=personagem["user_id"],
+            )
+            self._registrar(
+                run, estado.rodada,
+                [f"{E.MARCA_ENVENENADO} **{inimigo.nome}** fica envenenado e ataca "
+                 f"com desvantagem ({conta})"],
+            )
 
     async def _vez_da_invocacao(self, run: dict[str, Any], estado, aliado) -> None:
         """A vez do aliado conjurado: ele bate no inimigo mais machucado.
@@ -1079,14 +1167,21 @@ class Fluxo:
             [f"👹 **{aliado.nome}** · {E.texto_do_contra_ataque(golpe, alvo.nome)}"],
         )
 
-    async def _inspiracao_de(self, run: dict[str, Any], onde: str):
+    async def _inspiracao_de(
+        self, run: dict[str, Any], onde: str, quem_falhou: Optional[int] = None
+    ):
         """Quem no grupo socorre aquele tipo de falha, e com que dado.
 
         Devolve (personagem, habilidade, dado) do primeiro que serve, ou
         (None, None, ""). `onde` é "ataque", "save" ou "pericia": a escolha do
         tier 2 do bardo decide qual rolagem a Inspiração dele alcança.
+
+        `quem_falhou` fica de fora se tem Peerless Skill: a falha dele já
+        passou por lá, onde o dado que não basta não se perde.
         """
         for p in await db.personagens_da_run(self.bot.db, run["id"]):
+            if p["user_id"] == quem_falhou and (p.get("efeitos") or {}).get("peerless"):
+                continue
             habilidade, acao = self._reacao_de(p, "falhou_teste")
             if habilidade is None or acao.get("inspira") != onde:
                 continue
@@ -1094,6 +1189,32 @@ class Fluxo:
             if dado:
                 return p, habilidade, dado
         return None, None, ""
+
+    async def _peerless(self, run: dict[str, Any], user_id: int, falta: int) -> int:
+        """Peerless Skill: o bardo gasta a Inspiração na própria falha.
+
+        Vale no ataque e na perícia, seja qual for a rolagem que ele escolheu
+        no tier 2, e tira do mesmo contador. Devolve o que o dado somou, ou 0
+        se não virou a falha — e aí o uso volta.
+        """
+        quem = await self._personagem_na_run(run, user_id)
+        if not ((quem or {}).get("efeitos") or {}).get("peerless"):
+            return 0
+        habilidade, acao = self._reacao_de(quem, "falhou_teste")
+        dado = self._dado_de_inspiracao(quem, acao) if habilidade else ""
+        if not dado or not motor.pode_virar(falta, dado):
+            return 0
+        onde = (
+            self.bot.db, run["id"], user_id, habilidade.chave_de_uso,
+            self._chave_de_recarga(habilidade, run, self._passo(run)),
+        )
+        if not await db.gastar_uso(*onde, habilidade.vezes):
+            return 0
+        ajuda = motor.rolar_dano(dado)
+        if ajuda >= falta:
+            return ajuda
+        await db.devolver_uso(*onde)
+        return 0
 
     async def _inspirar_o_golpe(
         self, run: dict[str, Any], estado, atacante, golpes
@@ -1112,7 +1233,21 @@ class Fluxo:
             # socorrer, e gastar o dado nele seria perder a carga por nada.
             if golpe.falha_critica:
                 continue
-            p, habilidade, dado = await self._inspiracao_de(run, "ataque")
+            ajuda = await self._peerless(
+                run, atacante.user_id, golpe.ca_alvo - golpe.total
+            )
+            if ajuda:
+                golpe.bonus += ajuda
+                motor.refazer_o_golpe(atacante, inimigo, golpe)
+                self._registrar(
+                    run, estado.rodada,
+                    [f"🎵 **Peerless Skill**: {atacante.nome} soma **+{ajuda}** — "
+                     f"acerta por **{golpe.dano}**"],
+                )
+                continue
+            p, habilidade, dado = await self._inspiracao_de(
+                run, "ataque", quem_falhou=atacante.user_id
+            )
             if p is None:
                 return
             falta = golpe.ca_alvo - golpe.total
@@ -1189,6 +1324,19 @@ class Fluxo:
         quem tem a habilidade.
         """
         passo = self._passo(run)
+        proprio = (
+            0 if resultado.passou else
+            await self._peerless(run, resultado.user_id, resultado.cd - resultado.total)
+        )
+        if proprio:
+            resultado.ajuda = proprio
+            resultado.quem_ajudou = resultado.personagem
+            await self._anunciar_habilidade(
+                run,
+                f"🎵 **Peerless Skill**: {resultado.personagem} soma "
+                f"**+{proprio}** — o teste passa.",
+            )
+            return
         for p in await db.personagens_da_run(self.bot.db, run["id"]):
             habilidade, acao = self._reacao_de(p, "falhou_teste")
             if habilidade is None:
@@ -1201,6 +1349,10 @@ class Fluxo:
             # o teto do dado cobriria a falha, e so depois rola. As outras
             # cinco reacoes de socorro somam um numero fixo e nunca falham.
             dado = self._dado_de_inspiracao(p, acao)
+            if dado and p["user_id"] == resultado.user_id and (
+                p.get("efeitos") or {}
+            ).get("peerless"):
+                continue  # a falha dele ja passou pela Peerless Skill
             if dado:
                 if (
                     acao.get("inspira") != "pericia"
@@ -1258,14 +1410,10 @@ class Fluxo:
     async def _reacoes_do_revide(
         self, run: dict[str, Any], estado, golpes, investidas=()
     ) -> None:
-        """As reacoes que o turno do inimigo dispara, na ordem em que importam.
+        """As reacoes de quem CAIU na vez do inimigo.
 
-        A esquiva vem antes da queda: cortar o golpe pela metade pode evitar
-        que a segunda reacao precise acontecer.
-
-        **A esquiva vale so contra GOLPE**, e isso e de propósito: Uncanny
-        Dodge corta um ataque que o ladino ve vir, nao uma explosao em que ele
-        falhou a resistencia.
+        A esquiva ja passou, em `_vez_do_inimigo`: cortar o golpe pode evitar
+        que esta reacao precise acontecer.
 
         **A queda vale contra tudo.** Relentless dispara por chegar a zero, e
         nao importa o que levou ate lá. Aqui so os golpes chegavam, entao o
@@ -1281,7 +1429,6 @@ class Fluxo:
         de cena. Nao ha caso cobrindo ele: cobrir pediria uma reacao de queda
         com mais de um uso, e nenhuma existe.
         """
-        await self._esquivas(run, golpes)
         # Um alvo por reacao, mesmo aparecendo duas vezes: criatura com dois
         # ataques entrega dois golpes no mesmo personagem, e uma reacao de
         # varios usos dispararia duas vezes por uma unica queda.
@@ -1299,11 +1446,24 @@ class Fluxo:
             caiu.append((origem, atingido))
         await self._reacoes_ao_cair(run, caiu)
 
-    async def _esquivas(self, run: dict[str, Any], revides) -> None:
-        """Uncanny Dodge: corta o golpe pesado pela metade, devolvendo o HP."""
+    async def _esquivas(
+        self, run: dict[str, Any], estado, feito, antes: list[dict[str, Any]]
+    ) -> None:
+        """Deflect Energy e afins: a reação que corta o dano de um ataque.
+
+        Roda antes de o HP ir para o banco, como a Inspiração no save: o motor
+        refaz a vida do alvo a partir do começo da vez da criatura.
+
+        Vale só contra ROLAGEM DE ATAQUE — o golpe, e a habilidade que rola
+        contra a CA. Do sopro ninguém desvia: para ele existe o save.
+        """
         passo = self._passo(run)
-        for golpe, atingido in revides:
-            if not golpe.acertou or golpe.dano <= 0:
+        ja_agiram = {a["alvo_id"] for a in antes if a["tipo"] == motor.PERSONAGEM}
+        ataques = list(feito.golpes) + [
+            (i, i.alvo) for i in feito.investidas if i.ataque is not None
+        ]
+        for origem, atingido in ataques:
+            if origem.dano <= 0 or atingido.e_invocacao:
                 continue
             personagem = await self._personagem_na_run(run, atingido.user_id)
             if not personagem:
@@ -1311,29 +1471,33 @@ class Fluxo:
             habilidade, acao = self._reacao_de(personagem, "sofreu_golpe")
             if habilidade is None:
                 continue
-            # O golpe ja entrou no HP: a conta e feita sobre como estava antes.
-            antes = motor.Combatente(
-                atingido.user_id, atingido.nome, atingido.ca, 0, "1d1",
-                atingido.hp_max, min(atingido.hp_max, atingido.hp_atual + golpe.dano),
-                thp=atingido.thp,
-            )
-            if not motor.vale_esquivar(antes, golpe.dano, acao.get("limiar", 1 / 3)):
-                continue
-            if not await db.gastar_uso(
-                self.bot.db, run["id"], atingido.user_id, habilidade.chave_de_uso,
-                self._chave_de_recarga(habilidade, run, passo), habilidade.vezes,
+            # O golpe já entrou no HP: a conta é sobre como ele estava antes.
+            inteiro = replace(atingido, hp_atual=atingido.hp_atual + origem.dano)
+            if acao.get("limiar") and not motor.vale_esquivar(
+                inteiro, origem.dano, acao["limiar"]
             ):
                 continue
-            devolvido = golpe.dano - int(golpe.dano * acao.get("reduz", 0.5))
-            golpe.dano -= devolvido
-            atingido.hp_atual = min(atingido.hp_max, atingido.hp_atual + devolvido)
-            await db.definir_hp(
-                self.bot.db, run["id"], atingido.user_id, atingido.hp_atual
-            )
+            chave = self._chave_de_recarga(habilidade, run, passo)
+            if habilidade.escopo == "turno":
+                # Uma chave por VEZ de quem reage: a janela abre quando a vez
+                # dele chega e só fecha na seguinte, já na outra rodada.
+                janela = estado.rodada - (atingido.user_id not in ja_agiram)
+                chave = f"{chave}:{janela}"
+            if not await db.gastar_uso(
+                self.bot.db, run["id"], atingido.user_id, habilidade.chave_de_uso,
+                chave, habilidade.vezes,
+            ):
+                continue
+            if acao.get("reduz_dado"):
+                quanto = motor.rolar_dano(acao["reduz_dado"])
+                quanto += personagem["nivel"] if acao.get("soma_nivel") else 0
+            else:
+                quanto = origem.dano - int(origem.dano * acao.get("reduz", 0.5))
+            tirado = motor.reduzir_ataque(feito, origem, atingido, quanto)
             await self._anunciar_habilidade(
                 run,
                 f"\u2728 **{habilidade.nome}**: {atingido.nome} desvia e segura "
-                f"{devolvido} de dano.",
+                f"{tirado} de dano.",
             )
 
     async def _reacoes_ao_cair(self, run: dict[str, Any], revides) -> None:
@@ -1345,14 +1509,24 @@ class Fluxo:
             personagem = await self._personagem_na_run(run, atingido.user_id)
             if not personagem:
                 continue
-            habilidade, acao = self._reacao_de(personagem, "caiu")
-            if habilidade is None:
+            # Primeiro a dele (Relentless); se nao tem ou ja gastou, a de quem
+            # segura a queda de qualquer um — a Contingencia do mago, que e
+            # preparada antes e por isso vale ate com o mago no chao.
+            segurou = None
+            for p, quando in [(personagem, "caiu")] + [
+                (p, "aliado_caiu")
+                for p in await db.personagens_da_run(self.bot.db, run["id"])
+            ]:
+                habilidade, acao = self._reacao_de(p, quando)
+                if habilidade is not None and await db.gastar_uso(
+                    self.bot.db, run["id"], p["user_id"], habilidade.chave_de_uso,
+                    self._chave_de_recarga(habilidade, run, passo), habilidade.vezes,
+                ):
+                    segurou = habilidade, acao
+                    break
+            if segurou is None:
                 continue
-            if not await db.gastar_uso(
-                self.bot.db, run["id"], atingido.user_id, habilidade.chave_de_uso,
-                self._chave_de_recarga(habilidade, run, passo), habilidade.vezes,
-            ):
-                continue
+            habilidade, acao = segurou
             atingido.hp_atual = acao.get("hp", 1)
             motor.ganhar_thp(atingido, motor.rolar_dano(acao["thp"]))
             await db.definir_hp(
@@ -1361,7 +1535,7 @@ class Fluxo:
             await db.definir_thp(self.bot.db, run["id"], atingido.user_id, atingido.thp)
             await self._anunciar_habilidade(
                 run,
-                f"\u2728 **{habilidade.nome}**: {atingido.nome} se recusa a cair "
+                f"\u2728 **{habilidade.nome}**: {atingido.nome} nao cai "
                 f"— fica com {atingido.hp_atual} HP e {atingido.thp} de THP.",
             )
 
@@ -1450,8 +1624,63 @@ class Fluxo:
         for c in levantados:
             self._registrar(run, estado.rodada, [await self._cobrar_o_retorno(run, c)])
         await self._sangrar_acorrentados(run, estado)
+        await self._ecoar_magias(run, estado)
+        await self._fechar_o_ciclo(run, estado, estado.rodada)
         await self._refazer_saves(run, estado)
         await db.limpar_efeitos_vencidos(self.bot.db, run["id"], passo, estado.rodada)
+
+    async def _fechar_o_ciclo(self, run: dict[str, Any], estado, ate: int) -> None:
+        """Ciclo da Vida: a forma que acaba até `ate` cura o grupo.
+
+        Chamado na virada da rodada e na vitória — a forma também acaba com o
+        combate, e a maioria acaba assim, antes do prazo.
+        """
+        for ligado in await db.efeitos_ativos(
+            self.bot.db, run["id"], self._passo(run), 0
+        ):
+            if (
+                ligado["alvo_tipo"] != "personagem"
+                or not (ligado["valor"] or {}).get("forma")
+                or ligado["expira"] > ate
+            ):
+                continue
+            quem = await self._personagem_na_run(run, ligado["alvo_id"])
+            cura = ((quem or {}).get("efeitos") or {}).get("cura_ao_desformar")
+            if cura:
+                await self._resolver_grupo(
+                    run, estado,
+                    habilidades.Habilidade(
+                        "ciclo_da_vida", "Ciclo da Vida", habilidades.ATIVA, ""
+                    ),
+                    {"cura_fracao": cura}, ligado["alvo_id"],
+                )
+
+    async def _ecoar_magias(self, run: dict[str, Any], estado) -> None:
+        """Eco Arcano: a magia da rodada passada bate de novo, pela metade."""
+        passo = self._passo(run)
+        linhas: list[str] = []
+        for ligado in await db.efeitos_ativos(
+            self.bot.db, run["id"], passo, estado.rodada
+        ):
+            eco = (ligado.get("valor") or {}).get("eco")
+            if ligado["alvo_tipo"] != "inimigo" or not eco:
+                continue
+            await db.remover_efeito(
+                self.bot.db, run["id"], passo, "inimigo",
+                ligado["alvo_id"], ligado["efeito"],
+            )
+            alvo = estado.inimigo(ligado["alvo_id"])
+            if alvo is None or alvo.caido:
+                continue
+            alvo.hp_atual = max(0, alvo.hp_atual - eco)
+            caiu = " e cai" if alvo.caido else ""
+            linhas.append(f"🌀 O **Eco Arcano** volta em **{alvo.nome}**: **{eco}**{caiu}")
+        if linhas:
+            await db.definir_hp_inimigos(
+                self.bot.db, run["id"], passo,
+                {i.indice: i.hp_atual for i in estado.inimigos},
+            )
+            self._registrar(run, estado.rodada, linhas)
 
     async def _sangrar_acorrentados(self, run: dict[str, Any], estado) -> None:
         """Grilhões Planares: a criatura presa sangra todo fim de rodada.

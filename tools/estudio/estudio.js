@@ -393,7 +393,7 @@ function desenharEscolher() {
   prontas.replaceChildren();
   C.organizacoes.forEach(org => {
     const daOrg = Object.entries(C.incursoes).filter(([, i]) => i.organizacao === org)
-      .sort(([, a], [, b]) => (a.tier || 5) - (b.tier || 5) || texto(a.nome).localeCompare(texto(b.nome)));
+      .sort(([, a], [, b]) => (a.tier || C.limites.tier_maximo) - (b.tier || C.limites.tier_maximo) || texto(a.nome).localeCompare(texto(b.nome)));
     if (!daOrg.length) return;
     const grupo = no("div", "grupo-prontas");
     grupo.append(no("h4", "", org));

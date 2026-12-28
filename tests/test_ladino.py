@@ -155,6 +155,7 @@ def caso_a_ficha_bate_com_o_documento():
         3: (45, 16, 7, "4d6+4"),
         4: (59, 17, 8, "5d6+5"),
         5: (73, 18, 10, "6d6+5"),
+        6: (87, 19, 11, "7d6+5"),
     }
     for t, (hp, ca, acerto, dano) in esperado.items():
         n = c.numeros(t * 2 - 1)
@@ -162,15 +163,17 @@ def caso_a_ficha_bate_com_o_documento():
         assert n.pericias == 6, (t, n.pericias)
 
     ordem = [
-        [h.id for h in c.habilidades_do_tier(t)] for t in range(1, 6)
+        [h.id for h in c.habilidades_do_tier(t)] for t in range(1, 7)
     ]
     assert ordem == [
         ["reliable_talent"], ["marca_fatal"], ["furtividade"],
-        ["expertise_2"], ["marca_fatal_mais"],
+        ["expertise_2"], ["marca_fatal_mais"], ["cunning_strike"],
     ], ordem
 
     # O dado da explosão sai da tabela da ficha dele.
-    assert hb.DANO_DA_MARCA == {1: "1d6", 2: "1d6", 3: "2d6", 4: "2d6", 5: "3d6"}
+    assert hb.DANO_DA_MARCA == {
+        1: "1d6", 2: "1d6", 3: "2d6", 4: "2d6", 5: "3d6", 6: "4d6",
+    }
     assert hb.MARCAS_PARA_EXPLODIR == 3 and hb.TURNOS_DA_MARCA == 3
 
     # A Marca Fatal é ATIVA, 1x por combate, e dá um golpe: era passiva, e o

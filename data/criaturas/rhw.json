@@ -139,7 +139,7 @@
      "wizard"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 50000,
     "ambientes": [
      "urban"
@@ -635,7 +635,7 @@
     "tipo": "aberration",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 75000,
     "ambientes": [
      "underwater",
@@ -978,7 +978,7 @@
     "tipo": "aberration",
     "subtipo": [],
     "num_acoes": 2,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [],
     "fonte": "RHW",
@@ -1034,7 +1034,7 @@
     "tipo": "aberration",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 22000,
     "ambientes": [],
     "fonte": "RHW",
@@ -2301,7 +2301,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 22000,
     "ambientes": [
      "forest"

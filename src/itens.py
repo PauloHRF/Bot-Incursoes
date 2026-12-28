@@ -253,8 +253,8 @@ SEM_VITRINE: tuple[Item, ...] = (
            "dano_extra": 15,
            "critico_em": 15,
            # 35 não é número ao acaso: a sala mais dura pede 10 de progresso
-           # contra CD 24 no tier 5, e sozinho não há com quem dividir. Com
-           # +35 até o 1 natural passa com folga (1 + 35 − 24 = 12).
+           # contra CD 26 no tier 6, e sozinho não há com quem dividir. Com
+           # +35 até o 1 natural passa com folga (1 + 35 − 26 = 10).
            "bonus_teste": 35,
            "bonus_save": 15,
            "bonus_iniciativa": 10,

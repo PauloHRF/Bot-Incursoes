@@ -38,11 +38,11 @@ PERICIAS = {
     "Sobrevivência": "SAB",
 }
 
-# Um tier a cada 2 níveis: 1-2 = tier 1, 3-4 = tier 2, ... 9-10 = tier 5.
+# Um tier a cada 2 níveis: 1-2 = tier 1, 3-4 = tier 2, ... 11-12 = tier 6.
 # O teto de nível é o alcance das tabelas de classe (src/classes.py), que hoje
-# vão até o tier 5. Subir o teto é acrescentar tiers lá e mexer só nestes números.
+# vão até o tier 6. Subir o teto é acrescentar tiers lá e mexer só nestes números.
 NIVEIS_POR_TIER = 2
-NIVEL_MAXIMO = 10
+NIVEL_MAXIMO = 12
 TIER_MAXIMO = NIVEL_MAXIMO // NIVEIS_POR_TIER
 
 # Peso de cada tier no alvo do objetivo principal (doc: soma dos pesos + C).
@@ -58,14 +58,14 @@ CONSTANTE_OBJETIVO = 9
 
 # Quanto a CD de uma sala sobe por tier. É exatamente o crescimento do bônus
 # de proficiência das classes (5, 7, 8, 10, 11), e por isso a chance de o
-# grupo superar a sala fica IGUAL nos cinco tiers: a dificuldade sobe no mesmo
+# grupo superar a sala fica IGUAL nos seis tiers: a dificuldade sobe no mesmo
 # passo em que o personagem melhora. Medido em `tools/balanco.py`.
 #
 # Antes a CD era absoluta, e as classes só crescem +6 em cinco tiers contra os
 # 10 pontos de diferença entre as faixas — então a mesma sala era impossível
 # no tier 1 (0% na faixa difícil) e fácil no tier 5. `test_salas.py` amarra
 # esta tabela ao bônus de proficiência, para as duas não se separarem.
-AJUSTE_DE_CD_POR_TIER = {1: 0, 2: 2, 3: 3, 4: 5, 5: 6}
+AJUSTE_DE_CD_POR_TIER = {1: 0, 2: 2, 3: 3, 4: 5, 5: 6, 6: 8}
 
 
 # A CRIATURA NÃO ESCALA. Aqui morava `ESCALA_DE_MONSTRO_POR_TIER`, que
@@ -81,7 +81,7 @@ AJUSTE_DE_CD_POR_TIER = {1: 0, 2: 2, 3: 3, 4: 5, 5: 6}
 # centenas de criaturas, do CR 0 para cima — se uma não serve ao tier, o
 # conteúdo usa outra.
 # Só a CD continua escalando, porque a perícia do personagem cresce devagar
-# (+6 em cinco tiers) e a CD escrita é a do tier 1.
+# (+8 em seis tiers) e a CD escrita é a do tier 1.
 
 
 def cd_no_tier(cd_base: int, tier_alvo: Optional[int]) -> int:

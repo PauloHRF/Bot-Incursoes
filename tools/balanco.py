@@ -439,18 +439,18 @@ def documento() -> str:
     ]
 
     # ---------------------------------------------------------------- dano
-    dpr_tab = {cid: [dpr(cid, t) for t in range(1, 6)] for cid in cl.CLASSES}
+    dpr_tab = {cid: [dpr(cid, t) for t in range(1, rules.TIER_MAXIMO + 1)] for cid in cl.CLASSES}
     L += ["## Dano por rodada", ""]
     L += tabela(
-        ["Classe"] + [f"T{t}" for t in range(1, 6)],
+        ["Classe"] + [f"T{t}" for t in range(1, rules.TIER_MAXIMO + 1)],
         [
             [nome[cid]] + [f"{v:.1f}" for v in linha]
-            for cid, linha in sorted(dpr_tab.items(), key=lambda x: -x[1][4])
+            for cid, linha in sorted(dpr_tab.items(), key=lambda x: -x[1][-1])
         ],
     )
     L += ["Espalhamento por tier:", ""]
     linhas = []
-    for t in range(1, 6):
+    for t in range(1, rules.TIER_MAXIMO + 1):
         col = {cid: v[t - 1] for cid, v in dpr_tab.items()}
         pior, melhor = min(col, key=col.get), max(col, key=col.get)
         linhas.append([
@@ -460,19 +460,19 @@ def documento() -> str:
     L += tabela(["Tier", "Piso", "Teto", "Razão"], linhas)
 
     # --------------------------------------------------------- durabilidade
-    dur = {cid: [rodadas_de_pe(cid, t) for t in range(1, 6)] for cid in cl.CLASSES}
+    dur = {cid: [rodadas_de_pe(cid, t) for t in range(1, rules.TIER_MAXIMO + 1)] for cid in cl.CLASSES}
     L += ["## Durabilidade: rodadas de pé sob a criatura de referência", ""]
     L += tabela(
-        ["Classe"] + [f"T{t}" for t in range(1, 6)],
+        ["Classe"] + [f"T{t}" for t in range(1, rules.TIER_MAXIMO + 1)],
         [
             [nome[cid]] + [f"{v:.1f}" for v in linha]
-            for cid, linha in sorted(dur.items(), key=lambda x: -x[1][4])
+            for cid, linha in sorted(dur.items(), key=lambda x: -x[1][-1])
         ],
     )
 
     # ------------------------------------------------------------- cura
     L += ["## Cura devolvida ao grupo, por masmorra Média (HP)", ""]
-    for t in (3, 5):
+    for t in (3, 5, 6):
         curas = {cid: cura_por_masmorra(cid, t) for cid in cl.CLASSES}
         L += [f"**Tier {t}:**", ""]
         L += tabela(
@@ -543,9 +543,9 @@ def documento() -> str:
     # ---------------------------------------------------------- perícia
     L += ["## Perícia: melhor modificador por tier", ""]
     L += tabela(
-        ["Classe"] + [f"T{t}" for t in range(1, 6)],
+        ["Classe"] + [f"T{t}" for t in range(1, rules.TIER_MAXIMO + 1)],
         [
-            [nome[cid]] + [f"{melhor_pericia(cid, t):+d}" for t in range(1, 6)]
+            [nome[cid]] + [f"{melhor_pericia(cid, t):+d}" for t in range(1, rules.TIER_MAXIMO + 1)]
             for cid in sorted(cl.CLASSES, key=lambda c: -melhor_pericia(c, 5))
         ],
     )
@@ -554,7 +554,7 @@ def documento() -> str:
     L += ["## Habilidades: valor em HP-equivalente por masmorra", "",
           "Uso × frequência de recarga. `>>` marca o que está acima de 2,5× a",
           "mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.", ""]
-    for tier in range(1, 6):
+    for tier in range(1, rules.TIER_MAXIMO + 1):
         nivel = rules.nivel_do_tier(tier)
         itens = []
         for cid, c in cl.CLASSES.items():
@@ -602,7 +602,7 @@ def documento() -> str:
 
     # A mesma magia com escopo diferente entre classes.
     repetidas: dict[str, list] = defaultdict(list)
-    for tier in range(1, 6):
+    for tier in range(1, rules.TIER_MAXIMO + 1):
         for cid, c in cl.CLASSES.items():
             for h in c.habilidades_do_tier(tier):
                 if h.tipo == cl.ATIVA and h.usos:
@@ -647,18 +647,18 @@ def documento() -> str:
         [[str(cd), str(alvo), str(q), f"{q / len(salas) * 100:.0f}%"]
          for (cd, alvo), q in faixas],
     )
-    tipico = {t: melhor_pericia("guerreiro", t) for t in range(1, 6)}
+    tipico = {t: melhor_pericia("guerreiro", t) for t in range(1, rules.TIER_MAXIMO + 1)}
     L += [
         "A CD escrita é a do tier 1. A que o grupo rola sobe com o tier, pelo",
         "mesmo passo do bônus de proficiência (`rules.AJUSTE_DE_CD_POR_TIER`),",
-        "e é por isso que a chance fica igual nos cinco tiers — uma sala",
+        "e é por isso que a chance fica igual nos seis tiers — uma sala",
         "difícil quer dizer a mesma coisa em qualquer incursão.",
         "",
         "Chance de um grupo de cinco superar a sala, cada um rolando uma vez:",
         "",
     ]
     linhas = []
-    for t in range(1, 6):
+    for t in range(1, rules.TIER_MAXIMO + 1):
         mods = [tipico[t]] * 5
         celulas = []
         for (cd_base, alvo), _q in faixas:

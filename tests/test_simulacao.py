@@ -304,7 +304,7 @@ class Mesas(unittest.TestCase):
 
     def test_formacoes_tem_funcoes_e_escolhas_validas_em_todos_os_niveis(self):
         for tamanho in range(2, 7):
-            for nivel in range(1, 11):
+            for nivel in range(1, 13):
                 for mesa in grupos.fixas(tamanho, nivel):
                     with self.subTest(tamanho=tamanho, nivel=nivel, classes=grupos.nomes_da_mesa(mesa)):
                         self.assertEqual(len({f.classe for f in mesa}), tamanho)
@@ -414,7 +414,7 @@ class Interface(unittest.TestCase):
         with self.assertRaises(ValueError):
             Ficha("druida", 1, {"forma_t1": "dragao"})
         with self.assertRaises(ValueError):
-            Ficha("guerreiro", 11)
+            Ficha("guerreiro", 13)
 
     def test_cli_exporta_e_filtrar_classes_nao_muda_os_confrontos(self):
         with tempfile.TemporaryDirectory() as pasta:

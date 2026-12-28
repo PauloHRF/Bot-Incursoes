@@ -79,7 +79,7 @@ Exemplo mínimo que carrega — tudo que não está aqui é opcional:
 | `recompensa_mes` | **sim** | número ≥ 0: MEs por participante ao concluir |
 | `objetivo` | **sim** | uma sala, e ela tem de ser do tipo `Combate` |
 | `tamanho` | não (`Média`) | `Curta` (3 salas), `Média` (5), `Longa` (7) |
-| `tier` | não (`5`) | 1 a 5. O tier N aceita até o nível 2N |
+| `tier` | não (`6`) | 1 a 6. O tier N aceita até o nível 2N |
 | `lore_final` | não | o epílogo, lido quando o grupo conclui |
 | `pontos_conclusao` | não (`10`) | pontos para a Organização ao concluir |
 | `imagem_capa` | não | URL da imagem do cartão de abertura |
@@ -132,7 +132,7 @@ dos Mortos**, **Sentinelas do Alvorecer**. Acento e maiúscula não importam na
 hora de escrever — `vortice oculto` é aceito —, mas a Organização tem de ser
 uma dessas quatro, porque é ela que diz de qual banco as salas vêm.
 
-Sobre `tier`: sem ele a incursão vale `5`, que é o tier mais alto, e aí ninguém
+Sobre `tier`: sem ele a incursão vale `6`, que é o tier mais alto, e aí ninguém
 fica de fora — qualquer nível pode entrar. Com `tier: 3`, só personagens até o
 nível 6.
 
@@ -417,7 +417,7 @@ escrito. Para **incursões** não existe planilha — elas são JSON escrito à 
 | `quantidade` de uma criatura | 1 a 6 |
 | Golpes por rodada | 1 a 8 |
 | Alvos de uma habilidade | 1 a 6 |
-| `tier` | 1 a 5 |
+| `tier` | 1 a 6 |
 | `recarga` | 2 a 6 |
 | `nome` (sala e incursão) | máximo 256 caracteres |
 | `descricao`, `lore_inicial`, `lore_final` | máximo 4096 caracteres |

@@ -38,7 +38,7 @@ _indice: Optional[dict[str, dict[str, Any]]] = None
 # um terço do bestiário. Quem manda na dificuldade é esta — a outra é um
 # rótulo de quem exportou os dados.
 FAIXAS_DE_CR = {1: (0.0, 1.0), 2: (2.0, 4.0), 3: (5.0, 8.0), 4: (9.0, 13.0),
-                5: (14.0, 99.0)}
+                5: (14.0, 17.0), 6: (18.0, 99.0)}
 
 
 def cr_de(criatura: dict[str, Any]) -> float:

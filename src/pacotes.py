@@ -29,6 +29,7 @@ from dataclasses import dataclass, field
 from typing import Any, Collection, Mapping, Optional
 
 from . import incursoes as I
+from .rules import TIER_MAXIMO
 
 FORMATO = "incursao-do-estudio"
 VERSAO = 1
@@ -162,11 +163,11 @@ def _a_dungeon(
     ocupadas: Collection[str], problemas: list[str],
 ) -> Optional[I.Incursao]:
     # O tier é obrigatório AQUI, e não no arquivo da incursão: lá a falta dele
-    # vale tier 5, que é "aberta a todos" — certo para conteúdo antigo, e uma
+    # vale o tier do teto, que é "aberta a todos" — certo para conteúdo antigo, e uma
     # armadilha para quem escreve agora. O chefe, a simulação e quem pode
     # entrar dependem dele, e quem esqueceu não deveria descobrir no jogo.
     if bruta.get("tier") in (None, ""):
-        problemas.append("A dungeon precisa dizer o tier (de 1 a 5).")
+        problemas.append(f"A dungeon precisa dizer o tier (de 1 a {TIER_MAXIMO}).")
     try:
         incursao = I.de_dict(bruta)
     except I.ErroDeValidacao as erro:
