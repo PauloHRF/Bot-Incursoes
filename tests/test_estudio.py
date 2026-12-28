@@ -269,17 +269,17 @@ def caso_a_dungeon_que_conta_com_salas_do_autor_avisa_a_ordem():
     diz que elas precisam chegar antes, porque a dungeon enviada sem elas é
     recusada por falta de sala.
     """
-    pacote = _pacote(tamanho="Média", filtro={"temas": ["agua"]})
+    pacote = _pacote(tamanho="Média", filtro={"temas": ["cripta"]})
     sem = E.conferir({"dados": pacote})
-    assert sem["problemas"], "o filtro de água passou sem sala suficiente"
-    novas = [sala_de_teste(id=f"VO-N{n}", temas=["agua"]) for n in range(1, 6)]
+    assert sem["problemas"], "o filtro de cripta passou sem sala suficiente"
+    novas = [sala_de_teste(id=f"VO-N{n}", temas=["cripta"]) for n in range(1, 6)]
     com = E.conferir({"dados": pacote, "salas_do_autor": novas})
     assert com["problemas"] == [], com
     assert any("ANTES" in a and "VO-N1" in a for a in com["avisos"]), com["avisos"]
     assert com["caminho"] >= 5, com
     # Sala do autor com problema fica fora da conta, com aviso.
-    # Duas novas mais as duas de água do banco: 4, uma a menos que a Média pede.
-    torta = E.conferir({"dados": pacote, "salas_do_autor": novas[:2] + [{"id": "VO-T"}]})
+    # Uma nova mais as três de cripta do banco: 4, uma a menos que a Média pede.
+    torta = E.conferir({"dados": pacote, "salas_do_autor": novas[:1] + [{"id": "VO-T"}]})
     assert any("VO-T" in a for a in torta["avisos"]), torta["avisos"]
     assert torta["problemas"], "a sala torta entrou na conta"
     print("  a dungeon que conta com salas do autor avisa a ordem do envio: ok")

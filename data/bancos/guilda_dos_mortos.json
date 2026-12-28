@@ -333,6 +333,2005 @@
    "recompensa": "Uma relíquia do arquivo da Guilda.",
    "pontos_organizacao": 3,
    "monstros": []
+  },
+  {
+   "id": "GM13",
+   "nome": "Piso de Crânios",
+   "tipo": "Armadilha",
+   "descricao": "O chão é feito de crânios assentados com a testa para cima, polidos por séculos de passagem. Alguns estão soltos, e quando giram a mandíbula fica do lado errado do tornozelo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "GM14",
+   "nome": "Lápide Basculante",
+   "tipo": "Armadilha",
+   "descricao": "A lápide no meio do corredor tem o nome certo e a data em branco. Quem se abaixa para ler descobre que ela gira sobre um eixo, e que o outro lado tem espaço para mais um.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Percepção",
+    "Atletismo"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM15",
+   "nome": "Pó de Mortalha",
+   "tipo": "Armadilha",
+   "descricao": "O ar é branco e parado, e cada passo levanta mais dele. A Guilda manda os aprendizes cruzarem esta sala de boca fechada, e guarda os que esqueceram na sala ao lado.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "GM16",
+   "nome": "Sino dos Vivos",
+   "tipo": "Armadilha",
+   "descricao": "Há um sino em cada túmulo, para o caso de alguém ter sido enterrado cedo demais. Todos estão mudos há anos. O primeiro barulho do grupo faz um deles responder, e os outros acham boa ideia.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Furtividade",
+    "Religião"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "GM17",
+   "nome": "Corredor de Mãos",
+   "tipo": "Armadilha",
+   "descricao": "As mãos saem das paredes até o cotovelo e não têm raiva nenhuma. Só querem segurar alguma coisa quente, e têm muito tempo para isso.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Atletismo"
+   ],
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "GM18",
+   "nome": "Teto de Fêmures",
+   "tipo": "Armadilha",
+   "descricao": "A abóbada foi montada sem argamassa, osso com osso, por um pedreiro muito bom. Um dos fêmures da base foi puxado até a metade por alguém menos competente.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM19",
+   "nome": "Degraus do Penitente",
+   "tipo": "Armadilha",
+   "descricao": "A escada só pode ser subida de joelhos. Está escrito em sete línguas, e a mancha escura no décimo degrau mostra até onde chegou quem não lia nenhuma.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Atletismo"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "GM20",
+   "nome": "Câmara sem Ar",
+   "tipo": "Armadilha",
+   "descricao": "A porta fecha com um suspiro, e as velas encolhem uma por uma. A Guilda usa esta câmara para conservar o que não pode apodrecer, e ela não sabe a diferença.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Sobrevivência",
+    "Medicina"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "GM21",
+   "nome": "Lama de Cova",
+   "tipo": "Armadilha",
+   "descricao": "Choveu dentro da necrópole, e ninguém explica como. A terra remexida virou um lodo fundo que puxa pela bota, com a insistência de quem quer companhia.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "GM22",
+   "nome": "Epitáfio Venenoso",
+   "tipo": "Armadilha",
+   "descricao": "A inscrição ocupa a parede e muda enquanto é lida. Na terceira linha ela já fala do leitor, na quarta erra a data de propósito, e a passagem só abre na última.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "História"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "GM23",
+   "nome": "Sarcófagos de Correr",
+   "tipo": "Armadilha",
+   "descricao": "Os sarcófagos deslizam em trilhos, de uma parede à outra, seguindo um arquivamento que só a Guilda entende. Eles pesam uma tonelada e não olham para os lados.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM24",
+   "nome": "Vigília das Velas",
+   "tipo": "Armadilha",
+   "descricao": "Mil velas iluminam o corredor, e a cada passo do grupo uma se apaga. As que se apagam ficam sempre atrás, em fila, no ritmo exato de quem vem seguindo.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Percepção",
+    "Religião"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado",
+    "escuridao"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "GM25",
+   "nome": "Rio de Cinzas",
+   "tipo": "Armadilha",
+   "descricao": "As cinzas correm pelo leito como água, mornas, com brasas no fundo. O barqueiro foi embora e deixou a vara, e a vara está queimada até a altura da mão.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Natureza"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM26",
+   "nome": "Fossa de Cal",
+   "tipo": "Armadilha",
+   "descricao": "A cal viva cobre a fossa como neve fresca, e uma tábua atravessa de um lado ao outro. A neve tem uma marca de queda bem no meio, e a marca tem forma de gente.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "Medicina"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM27",
+   "nome": "Espelho do Embalsamador",
+   "tipo": "Armadilha",
+   "descricao": "O espelho reflete a sala direito, menos as pessoas, que aparecem deitadas. Quem encara o próprio reflexo por tempo demais começa a achar a posição confortável.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "GM28",
+   "nome": "Raízes da Forca",
+   "tipo": "Armadilha",
+   "descricao": "A árvore da forca cresce no pátio de cima, e as raízes atravessam o teto do túnel. Elas ainda fazem laços, por hábito, na altura do pescoço de quem passa.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Acrobacia"
+   ],
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "GM29",
+   "nome": "Órgão de Tubos",
+   "tipo": "Armadilha",
+   "descricao": "O órgão da capela toca com o vento da cripta, e a nota mais grave solta as juntas dos vivos. Há um fole aberto, e a partitura diz quando ele vai encher de novo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "GM30",
+   "nome": "Ponte de Costelas",
+   "tipo": "Armadilha",
+   "descricao": "O animal que deixou estas costelas tinha quarenta metros, e a Guilda só precisou pôr as tábuas. O esqueleto não morreu satisfeito e, de vez em quando, respira.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "História"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM31",
+   "nome": "Enxame de Traças",
+   "tipo": "Armadilha",
+   "descricao": "As traças comem os sudários e são gordas como dedos. Elas não mordem, mas são milhares, vão para a luz, entram pelo nariz e tornam a tocha uma decisão difícil.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Sobrevivência",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "GM32",
+   "nome": "Portão do Pedágio",
+   "tipo": "Armadilha",
+   "descricao": "O portão cobra duas moedas, uma por olho, como nos velhos tempos. Pagar com moeda falsa tem uma pena prevista, e os que tentaram estão empilhados ao lado, bem conservados.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "GM33",
+   "nome": "Goteira Negra",
+   "tipo": "Armadilha",
+   "descricao": "O que pinga do teto vem do nível de cima, onde a Guilda lava os corpos. As poças têm uma película bonita, colorida, e o rato que bebeu nelas continua andando depois de morto.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "GM34",
+   "nome": "Laje do Nome",
+   "tipo": "Armadilha",
+   "descricao": "Cada laje do piso tem um nome gravado, e só as dos mortos aguentam peso. O nome de quem ainda vive cede. Vários dos nomes parecem ser de parentes do grupo.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "GM35",
+   "nome": "Elevador de Caixões",
+   "tipo": "Armadilha",
+   "descricao": "O elevador desce os caixões por uma corrente, com um só passageiro por vez e deitado. O freio está frouxo, e o contrapeso é outro caixão, que sobe quando o grupo desce.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "GM36",
+   "nome": "Névoa do Ossuário",
+   "tipo": "Armadilha",
+   "descricao": "A névoa bate na cintura e tem gente andando nela, agachada. Eles param quando o grupo para. Um deles ergue a mão e pede silêncio, com o dedo no lugar em que haveria boca.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Sobrevivência",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "GM37",
+   "nome": "Lâminas do Embalsamador",
+   "tipo": "Armadilha",
+   "descricao": "As ferramentas da oficina estão penduradas em fios no meio da passagem, afiadas e sem poeira. O mecanismo que as balança foi feito para assustar aprendizes, e depois alguém o melhorou.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Acrobacia",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM38",
+   "nome": "Parede de Urnas",
+   "tipo": "Armadilha",
+   "descricao": "As urnas ocupam as duas paredes, até o teto, em prateleiras estreitas. Se uma cai, a cinza dentro dela tem opiniões, e as urnas vizinhas costumam concordar.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "Furtividade"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "GM39",
+   "nome": "Aqueduto de Sangue",
+   "tipo": "Armadilha",
+   "descricao": "O canal leva sangue velho para um lugar que a Guilda não põe nos mapas. É preciso andar por dentro dele, com o nível no peito, e a correnteza tem pulso.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Medicina"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "GM40",
+   "nome": "O Último Fôlego",
+   "tipo": "Armadilha",
+   "descricao": "Um frasco na alcova guarda o último fôlego de um rei, e a rolha está trincada. O ar da sala ficou mais velho em volta dela, e a pele de quem chega perto acompanha.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Arcanismo"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "GM41",
+   "nome": "Leitura do Testamento",
+   "tipo": "Evento",
+   "descricao": "Uma família inteira de mortos espera, sentada, que alguém leia o testamento em voz alta. O escrivão perdeu a voz há oitenta anos. A última cláusula fala de quem estiver lendo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Persuasão"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "GM42",
+   "nome": "O Coveiro Novo",
+   "tipo": "Evento",
+   "descricao": "É o primeiro dia dele, e ninguém avisou que os clientes falam. Está dentro de uma cova meio aberta, com a pá em riste e muitas perguntas, e conhece o caminho mais curto.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Persuasão",
+    "Medicina"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "GM43",
+   "nome": "Vigília da Viúva",
+   "tipo": "Evento",
+   "descricao": "Ela vela o marido há trinta anos e nunca o deixou sozinho, nem para morrer. Pede ao grupo que assuma a cadeira por alguns minutos. O marido acha uma boa ideia.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "GM44",
+   "nome": "Xadrez com o Morto",
+   "tipo": "Evento",
+   "descricao": "O esqueleto está três jogadas atrás e não tem pressa. As peças brancas esperam por alguém, e a vaga do adversário anterior está na estante, ao lado das outras peças que ele ganhou.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "GM45",
+   "nome": "Registro de Óbitos",
+   "tipo": "Evento",
+   "descricao": "O livro da Guilda anota quem morre, onde e por quê, com letra bonita. As páginas de amanhã já estão preenchidas a lápis, e há uma borracha ao lado.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "História",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "GM46",
+   "nome": "O Morto que Mente",
+   "tipo": "Evento",
+   "descricao": "A Guilda interroga cadáveres, e este foi um advogado. Ele responde a três perguntas, por contrato, e gasta as três respostas tentando vender uma quarta.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Intimidação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "GM47",
+   "nome": "Coral dos Afogados",
+   "tipo": "Evento",
+   "descricao": "Eles cantam na piscina da cripta, com água até a boca, e desafinam no mesmo ponto há décadas. Falta uma voz no naipe do meio. O regente ergue a batuta e olha para a porta.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Religião"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "GM48",
+   "nome": "Doação de Órgãos",
+   "tipo": "Evento",
+   "descricao": "O anatomista da Guilda tem tudo rotulado e sobra de quase tudo. Ele oferece reforçar alguém do grupo com peças de boa procedência e jura que devolve o que tirar.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Medicina",
+    "Persuasão"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "GM49",
+   "nome": "Porta Dupla",
+   "tipo": "Evento",
+   "descricao": "Duas portas e dois guardas de osso: um mente e o outro diz a verdade. Isso era antes. Eles brigaram, trocaram de posto e agora os dois estão magoados.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "GM50",
+   "nome": "A Criança da Cripta",
+   "tipo": "Evento",
+   "descricao": "Ela brinca de esconder entre os túmulos e pergunta se o grupo quer contar até cem. A lápide dela está logo ali, e os brinquedos em volta são novos. Alguém ainda visita.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Persuasão",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "GM51",
+   "nome": "Absolvição Tardia",
+   "tipo": "Evento",
+   "descricao": "O padre morreu antes de ouvir a última confissão, e o penitente morreu esperando a vez. Os dois estão no confessionário, constrangidos, e falta alguém que conheça as palavras.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Religião",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "GM52",
+   "nome": "O Retratista",
+   "tipo": "Evento",
+   "descricao": "Ele pinta os mortos como eles gostariam de ter sido e precisa de modelos vivos para acertar o rosado. Pede uma hora de pose. A mão dele está gelada, e o traço é generoso.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "GM53",
+   "nome": "Inventário de Ossos",
+   "tipo": "Evento",
+   "descricao": "A Guilda recebeu um lote misturado: sete pessoas, ou oito, ou seis e um cavalo. O conferente está à beira das lágrimas. Quem separar direito ganha a gratidão de um arquivista.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Medicina",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "GM54",
+   "nome": "Banquete Funerário",
+   "tipo": "Evento",
+   "descricao": "A mesa está posta para a família, com o morto na cabeceira e os lugares vazios. Comer é ofensa e recusar também. Existe um jeito certo, e a etiqueta morreu com a avó.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Persuasão",
+    "História"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "GM55",
+   "nome": "Nome Esquecido",
+   "tipo": "Evento",
+   "descricao": "O fantasma não lembra quem foi, e sem nome a Guilda não o deixa sair. Ele se lembra de um cachorro, de uma ponte e de ter estado certo numa discussão.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "GM56",
+   "nome": "A Balança",
+   "tipo": "Evento",
+   "descricao": "A balança pesa corações contra uma pena, e a pena foi roubada. O juiz com cabeça de chacal aceita um substituto, se vier acompanhado de um bom argumento.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "GM57",
+   "nome": "Carta para Casa",
+   "tipo": "Evento",
+   "descricao": "Um soldado morto quer ditar uma carta para a mãe e pede que ninguém conte a ela sobre a cova. Ele tem senso de humor. A mãe está enterrada dois corredores adiante.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Persuasão",
+    "Atuação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "GM58",
+   "nome": "Jardim de Lírios",
+   "tipo": "Evento",
+   "descricao": "Os lírios crescem melhor aqui do que em qualquer jardim, e ninguém pergunta o motivo. O chá deles limpa o sangue, se colhidos na ordem certa. A ordem errada também está no canteiro.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Medicina"
+   ],
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "GM59",
+   "nome": "O Ferreiro de Caixões",
+   "tipo": "Evento",
+   "descricao": "Ele reforça caixões com ferro, para o bem de quem está fora. Um cliente impaciente bate na tampa, e faltam quatro pregos e dois braços para segurar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "GM60",
+   "nome": "Greve dos Carregadores",
+   "tipo": "Evento",
+   "descricao": "Os carregadores esqueletos largaram as macas no corredor e cruzaram os braços. Querem domingo, querem graxa nas juntas e querem falar com alguém vivo que tenha autoridade.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Persuasão",
+    "Intimidação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "GM61",
+   "nome": "Sessão Espírita",
+   "tipo": "Evento",
+   "descricao": "Do lado de cá, os mortos seguram as mãos em volta da mesa e tentam falar com os vivos. Alguém bate duas vezes para sim. Eles ficam muito animados quando o grupo entra.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Atuação"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "GM62",
+   "nome": "Relógio de Areia",
+   "tipo": "Evento",
+   "descricao": "A areia sobe, e cada grão é o minuto de alguém. O frasco do grupo está na prateleira, com o nome na etiqueta, e a tampa não parece bem fechada.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "GM63",
+   "nome": "O Cão do Túmulo",
+   "tipo": "Evento",
+   "descricao": "O cachorro guarda a cova do dono há mais tempo do que cachorros vivem. Rosna para a Guilda, abana o rabo para quem tem fome, e sabe por onde os guardas não passam.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "GM64",
+   "nome": "Amolador de Foices",
+   "tipo": "Evento",
+   "descricao": "A pedra gira sozinha, e a fila de foices é comprida. O amolador garante que nenhuma delas é aquela, e pede que o grupo segure uma firme enquanto ele procura os óculos.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Natureza"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "GM65",
+   "nome": "Fila do Além",
+   "tipo": "Evento",
+   "descricao": "A fila dobra três corredores e não anda desde a peste. Todos têm senha, ninguém tem o balcão, e furar é a única ofensa que ainda incomoda os mortos.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Persuasão",
+    "Enganação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "GM66",
+   "nome": "Tradutor de Lápides",
+   "tipo": "Evento",
+   "descricao": "A parede tem o mesmo epitáfio em nove línguas mortas e uma viva, e a viva está errada. O erro parece proposital: ele muda para onde a seta aponta.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Religião"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "GM67",
+   "nome": "A Última Dança",
+   "tipo": "Evento",
+   "descricao": "A orquestra toca, o salão está cheio de pares, e nenhum deles toca o chão. Atravessar parado é grosseria. Uma dama de véu estende a mão e parece saber conduzir.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Acrobacia"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "GM68",
+   "nome": "Lavadores de Corpos",
+   "tipo": "Evento",
+   "descricao": "Eles trabalham em silêncio, com água de cheiro e panos dobrados, e tratam cada morto como se fosse o rei. Há uma bacia livre. Eles também lavam os vivos, se pedirem com jeito.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Medicina",
+    "Religião"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "GM69",
+   "nome": "Boca do Defunto",
+   "tipo": "Tesouro",
+   "descricao": "O costume manda pôr uma moeda sob a língua, e a família desta casa era rica. O defunto cerrou os dentes depois de morto, o que mostra caráter.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Medicina",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Uma moeda antiga, ainda morna."
+  },
+  {
+   "id": "GM70",
+   "nome": "Coroa do Rei Menor",
+   "tipo": "Tesouro",
+   "descricao": "O rei morreu aos nove anos, e a tampa do sarcófago pesa como a de um adulto. Os brinquedos estão em volta. A coroa está nas mãos dele, e ele não a larga fácil.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Atletismo"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "recompensa": "Uma coroa pequena, com pedras grandes."
+  },
+  {
+   "id": "GM71",
+   "nome": "Gaveta Vinte e Três",
+   "tipo": "Tesouro",
+   "descricao": "As gavetas do necrotério vão de um a cinquenta, e a vinte e três foi soldada. O livro diz que está vazia. O livro diz isso três vezes.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "Medicina"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "O anel de um homem enterrado sem o dedo."
+  },
+  {
+   "id": "GM72",
+   "nome": "Urna Trocada",
+   "tipo": "Tesouro",
+   "descricao": "Uma das urnas pesa demais para o que diz guardar. O avarento pediu para ser cremado junto com o dinheiro, e a Guilda atendeu metade do pedido.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Pó de ouro, no lugar das cinzas."
+  },
+  {
+   "id": "GM73",
+   "nome": "Máscara Mortuária",
+   "tipo": "Tesouro",
+   "descricao": "São trinta máscaras de reis, todas serenas, menos uma, que ri. Essa foi feita antes da morte, por encomenda, e está presa na parede por dentro.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Uma máscara de prata com a expressão errada."
+  },
+  {
+   "id": "GM74",
+   "nome": "Oferenda dos Netos",
+   "tipo": "Tesouro",
+   "descricao": "O túmulo é pobre, e as oferendas não são. Os netos enriqueceram e pedem desculpas todo ano. O avô gosta da visita e não faz questão do ouro.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Religião",
+    "Intuição"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "recompensa": "Um broche deixado por quem ainda se lembrava."
+  },
+  {
+   "id": "GM75",
+   "nome": "Tomo do Embalsamador",
+   "tipo": "Tesouro",
+   "descricao": "O tomo é encadernado em pele e está sentado na estante, de pernas cruzadas. As páginas só ficam quietas para quem demonstra que sabe onde fica o baço.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Medicina"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "recompensa": "Receitas para conservar o que não deveria durar."
+  },
+  {
+   "id": "GM76",
+   "nome": "Espada na Pedra Tumular",
+   "tipo": "Tesouro",
+   "descricao": "A espada atravessa a laje e, conforme o mapa, o herói. A inscrição promete a arma ao digno. Embaixo, em letra menor, alguém listou os motivos de recusa.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "História"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "recompensa": "A lâmina de um herói que ninguém conferiu."
+  },
+  {
+   "id": "GM77",
+   "nome": "Dentes de Ouro",
+   "tipo": "Tesouro",
+   "descricao": "O dentista da corte foi enterrado com os clientes, e levou anotações. Os dentes já estão soltos num pote, e o pote está nos braços de alguém que não os quer dividir.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Medicina",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Um saquinho de dentes, todos do mesmo quilate."
+  },
+  {
+   "id": "GM78",
+   "nome": "Caixão de Vidro",
+   "tipo": "Tesouro",
+   "descricao": "Ela parece dormir, e o vidro embaça por dentro. O frasco está na mão direita. O caixão abre com três cliques, e a Guilda anotou que ninguém deve chegar ao terceiro.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "recompensa": "Um frasco de perfume que cheira a primavera extinta."
+  },
+  {
+   "id": "GM79",
+   "nome": "Arquivo Lacrado",
+   "tipo": "Tesouro",
+   "descricao": "O arquivo guarda os mortos que não morreram do que está escrito. O lacre é novo, a poeira é velha, e o último a consultar deixou o nome e a caneca.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "História"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Uma ficha que a Guilda negaria ter escrito."
+  },
+  {
+   "id": "GM80",
+   "nome": "Cova Rasa",
+   "tipo": "Tesouro",
+   "descricao": "A terra desta cova é mais escura e tem um palmo de fundo, medida de quem escondeu e não de quem enterrou. A pá ainda está aqui. O dono da pá também, mais embaixo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Atletismo"
+   ],
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "recompensa": "Um saco de moedas enterrado com pressa."
+  },
+  {
+   "id": "GM81",
+   "nome": "Sudário Bordado",
+   "tipo": "Tesouro",
+   "descricao": "As freiras bordaram por quarenta anos sem saber o que era o desenho. Ele ocupa a parede inteira e só faz sentido visto pelo lado que encostava no corpo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "História"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "recompensa": "Um sudário de fio de prata com um mapa no avesso."
+  },
+  {
+   "id": "GM82",
+   "nome": "Poço dos Pertences",
+   "tipo": "Tesouro",
+   "descricao": "A Guilda joga aqui o que as famílias não quiseram de volta. A água é clara e funda, e as coisas do fundo se arrumam sozinhas por data.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "recompensa": "Um relicário de viagem, fechado com arame."
+  },
+  {
+   "id": "GM83",
+   "nome": "Biblioteca do Verme",
+   "tipo": "Tesouro",
+   "descricao": "Os vermes comeram a biblioteca e deixaram só um volume, sem uma mordida. O círculo limpo em volta dele tem dois palmos, e os vermes não entram ali.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "recompensa": "Um livro inteiro no meio de mil roídos."
+  },
+  {
+   "id": "GM84",
+   "nome": "Colar da Afogada",
+   "tipo": "Tesouro",
+   "descricao": "Ela foi enterrada num sarcófago cheio de água, a pedido, e abre os olhos quando a tampa se move. O fecho do colar fica na nuca. A água está mais quente do que deveria.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Atletismo"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "recompensa": "Um colar de pérolas que nunca seca."
+  },
+  {
+   "id": "GM85",
+   "nome": "Despojos do Carrasco",
+   "tipo": "Tesouro",
+   "descricao": "O carrasco foi enterrado de capuz, para que ninguém soubesse quem era. Os clientes souberam. Há oitenta cabeças em volta do caixão, todas viradas para ele.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intimidação",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "recompensa": "Uma luva de couro com runas na palma."
+  },
+  {
+   "id": "GM86",
+   "nome": "Vela Eterna",
+   "tipo": "Tesouro",
+   "descricao": "A chama está acesa desde a fundação da Guilda, e o estatuto proíbe tirá-la do lugar. O estatuto não proíbe acender outra nela, e o arquivista já está preocupado com a brecha.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Religião",
+    "Arcanismo"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "recompensa": "Uma vela que queima sem diminuir."
+  },
+  {
+   "id": "GM87",
+   "nome": "Baú do Ossário",
+   "tipo": "Tesouro",
+   "descricao": "O baú é feito de osso, a fechadura é uma mandíbula, e ela não gosta de estranhos. Um pouco de paciência e um dedo que se possa arriscar costumam bastar.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Prestidigitação",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Um punhado de amuletos de osso polido."
+  },
+  {
+   "id": "GM88",
+   "nome": "O Bolso do Coveiro",
+   "tipo": "Tesouro",
+   "descricao": "O coveiro anterior foi enterrado de avental, com os bolsos costurados pela própria Guilda. A costura é um recado. O volume embaixo dela é outro.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Prestidigitação",
+    "Persuasão"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Uma pilha de alianças, todas do mesmo tamanho."
+  },
+  {
+   "id": "GM89",
+   "nome": "Estante de Corações",
+   "tipo": "Tesouro",
+   "descricao": "Os frascos batem em ritmos diferentes, e o de cristal comanda os outros. Tirá-lo sem parar os demais exige mão firme e um substituto que aguente uns segundos.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Religião"
+   ],
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "recompensa": "Um coração de cristal que ainda marca o compasso."
+  },
+  {
+   "id": "GM90",
+   "nome": "Mausoléu do Mercador",
+   "tipo": "Tesouro",
+   "descricao": "O mercador projetou o próprio mausoléu e cobrou entrada dos parentes. O cofre está atrás do busto, o busto acompanha com os olhos, e a tabela de preços continua valendo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "recompensa": "O último lucro de um homem que contava tudo."
+  },
+  {
+   "id": "GM91",
+   "nome": "Estojo de Penas",
+   "tipo": "Tesouro",
+   "descricao": "As penas dos escrivães mortos descansam aqui, e uma delas ainda escreve sozinha no fundo da gaveta. São nomes. A madeira está quase sem espaço.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Uma pena de corvo que não precisa de tinta."
+  },
+  {
+   "id": "GM92",
+   "nome": "Carruagem Fúnebre",
+   "tipo": "Tesouro",
+   "descricao": "A carruagem foi enterrada com os cavalos e com o cocheiro, que era teimoso. O compartimento secreto fica embaixo do assento, e ele ainda está sentado.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Sobrevivência",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta"
+   ],
+   "recompensa": "Plumas, veludo e um compartimento sob o cocheiro."
+  },
+  {
+   "id": "GM93",
+   "nome": "Tumba Inacabada",
+   "tipo": "Tesouro",
+   "descricao": "O escultor morreu no meio da própria estátua e foi sepultado nela por economia. As ferramentas ficaram do lado de dentro, e o rosto pela metade parece aliviado.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Investigação"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "recompensa": "As ferramentas de prata de um escultor."
+  },
+  {
+   "id": "GM94",
+   "nome": "Altar dos Dedos",
+   "tipo": "Tesouro",
+   "descricao": "As relíquias são dedos de santos, cada um no seu tubo de vidro. Há mais indicadores do que santos. O verdadeiro aponta para quem mente.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado",
+    "escuridao"
+   ],
+   "recompensa": "Um anel episcopal com o dedo de brinde."
+  },
+  {
+   "id": "GM95",
+   "nome": "Câmara do Tributo",
+   "tipo": "Tesouro",
+   "descricao": "Os vassalos do rei morto ainda pagam imposto, e as barras chegam sozinhas toda lua nova. O cobrador está de pé, no canto, com o livro aberto e o dedo na linha do grupo.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Percepção"
+   ],
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "recompensa": "Uma barra de prata de um império que acabou."
+  },
+  {
+   "id": "GM96",
+   "nome": "Caixa de Música",
+   "tipo": "Tesouro",
+   "descricao": "A caixinha toca uma cantiga de ninar, e tudo que estava parado na cripta se deita para ouvir. A corda está acabando. Quem quiser levá-la vai ter que segurar a melodia.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Atuação"
+   ],
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "recompensa": "Uma caixinha de prata que toca o que se perdeu."
+  },
+  {
+   "id": "GM97",
+   "nome": "Ronda dos Ossos",
+   "tipo": "Combate",
+   "descricao": "A patrulha faz o mesmo percurso desde que tinha carne, e o corredor já afundou no formato dos passos. Eles param, contam o grupo e percebem que os números não batem.",
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Esqueleto de Minotauro"
+     },
+     {
+      "nome": "Esqueleto de Cavalo de Guerra",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Esqueleto Flamejante",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM98",
+   "nome": "Velório Interrompido",
+   "tipo": "Combate",
+   "descricao": "O velório tem flores, tem velas e tem parentes, mas o caixão está vazio. Os parentes se levantam das cadeiras devagar, e nenhum deles precisou de cadeira em vida.",
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Carniçal",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Wight",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM99",
+   "nome": "Refeitório dos Carniçais",
+   "tipo": "Combate",
+   "descricao": "A mesa é comprida, os talheres estão limpos e a comida acabou faz tempo. Alguém bate na taça com um garfo, para avisar os outros de que a noite melhorou.",
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Carniçal",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Revenante do Cemitério"
+     },
+     {
+      "nome": "Carniçal",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM100",
+   "nome": "Poço da Múmia",
+   "tipo": "Combate",
+   "descricao": "A areia no fundo do poço veio de muito longe, junto com o que estava enterrado nela. As faixas soltas se arrastam primeiro, e o resto vem atrás com muita calma.",
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Múmia",
+      "quantidade": 2
+     }
+    ],
+    "3": [
+     {
+      "nome": "Múmia",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM101",
+   "nome": "Mercado de Garras",
+   "tipo": "Combate",
+   "descricao": "A Guilda guarda as mãos dos ladrões, por princípio. São muitas, estão soltas, e correm pelo chão com uma habilidade que nunca perderam.",
+   "temas": [
+    "cripta"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Enxame de Garras Rastejantes",
+      "quantidade": 3
+     }
+    ],
+    "3": [
+     {
+      "nome": "Wight",
+      "quantidade": 3
+     },
+     {
+      "nome": "Enxame de Garras Rastejantes",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM102",
+   "nome": "Cavaleiros da Vala",
+   "tipo": "Combate",
+   "descricao": "Foram enterrados com armadura e cavalo, e ninguém lhes disse quem ganhou a guerra. O estandarte se ergue no fundo do salão, sem vento, e a carga começa.",
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Wight"
+     },
+     {
+      "nome": "Esqueleto de Cavalo de Guerra",
+      "quantidade": 4
+     }
+    ],
+    "3": [
+     {
+      "nome": "Wight",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM103",
+   "nome": "Sepultura Alagada",
+   "tipo": "Combate",
+   "descricao": "O nível da água subiu e os caixões flutuam, batendo uns nos outros como barcos num porto. Há tampas abertas. O que saiu delas aprendeu a nadar sem respirar.",
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Carniçal Lacedon",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Lívido Invocador de Tumbas"
+     },
+     {
+      "nome": "Carniçal Lacedon",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM104",
+   "nome": "Celeiro das Traças",
+   "tipo": "Combate",
+   "descricao": "Os sudários velhos são guardados aqui, e alguma coisa os vem comendo há gerações. O monte de pano respira. Quando a luz chega perto, aparecem mandíbulas por baixo dele, do tamanho de foices.",
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Ankheg",
+      "quantidade": 2
+     }
+    ],
+    "3": [
+     {
+      "nome": "Ankheg",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM105",
+   "nome": "Procissão Cega",
+   "tipo": "Combate",
+   "descricao": "A procissão passa de velas apagadas e não desvia de ninguém. O andor vai vazio, os carregadores procuram um santo novo, e a ladainha acaba de incluir o grupo.",
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Aparição"
+     },
+     {
+      "nome": "Sombra",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Aparição",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM106",
+   "nome": "Oficina de Costura",
+   "tipo": "Combate",
+   "descricao": "Agulhas grossas, linha encerada e pedaços sem par sobre as mesas. A Guilda proíbe este tipo de trabalho, e o resultado dele levanta das bancadas para defender o autor.",
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Zumbi de Ogro",
+      "quantidade": 2
+     },
+     {
+      "nome": "Zumbi",
+      "quantidade": 4
+     }
+    ],
+    "3": [
+     {
+      "nome": "Golem de Carne"
+     },
+     {
+      "nome": "Zumbi de Ogro",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM107",
+   "nome": "Forca do Pátio",
+   "tipo": "Combate",
+   "descricao": "As cordas ficaram, e os hóspedes também. Os pássaros levantam voo da trave, os pés param de balançar, e o que estava pendurado percebe que nunca foi bem amarrado.",
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Aparição"
+     },
+     {
+      "nome": "Zumbi",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Aparição",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM108",
+   "nome": "Torre dos Fogos-Fátuos",
+   "tipo": "Combate",
+   "descricao": "Luzinhas azuis dançam no alto da escada e parecem lanternas de quem conhece o caminho. A escada termina num buraco, e elas já estão do outro lado, esperando com fome.",
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Fogo-Fátuo",
+      "quantidade": 4
+     }
+    ],
+    "3": [
+     {
+      "nome": "Aparição",
+      "quantidade": 4
+     },
+     {
+      "nome": "Fogo-Fátuo",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM109",
+   "nome": "Prisão dos Espectros",
+   "tipo": "Combate",
+   "descricao": "As celas não têm porta, porque a prisão é o nome gravado na soleira. Alguém raspou os nomes com um prego, do lado de dentro, com muita paciência.",
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Aparição"
+     },
+     {
+      "nome": "Espectro",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Banshee"
+     },
+     {
+      "nome": "Aparição",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM110",
+   "nome": "Escriba Morto-Vivo",
+   "tipo": "Combate",
+   "descricao": "O escriba não larga a pena nem para morrer e detesta interrupções. Ele ergue um dedo, pede um momento, termina a frase e só então chama os assistentes.",
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Wight"
+     },
+     {
+      "nome": "Esqueleto",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Wight"
+     },
+     {
+      "nome": "Crânio Flamejante",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM111",
+   "nome": "Catacumba das Aranhas",
+   "tipo": "Combate",
+   "descricao": "Os nichos dos mortos estão todos fechados com seda, muito bem fechados. A Guilda ficou grata pelo serviço, até notar que o número de casulos não parava de crescer.",
+   "temas": [
+    "cripta",
+    "natureza",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Aranha Gigante",
+      "quantidade": 6
+     }
+    ],
+    "3": [
+     {
+      "nome": "Aranha de Fase",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM112",
+   "nome": "Trono do Barão",
+   "tipo": "Combate",
+   "descricao": "O barão recebe nas noites em que não chove. A corte dele está pálida, impecável e em jejum, e os convites que mandou nunca falavam em sair.",
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Lívido",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Servo de Vampiro"
+     },
+     {
+      "nome": "Cria de Vampiro",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM113",
+   "nome": "Cemitério dos Gigantes",
+   "tipo": "Combate",
+   "descricao": "As covas aqui têm quatro metros, e as lápides são rochas inteiras. A terra racha em linha reta, e a mão que sai primeiro cobre a lápide por completo.",
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Zumbi de Ogro",
+      "quantidade": 3
+     }
+    ],
+    "3": [
+     {
+      "nome": "Zumbi Beholder"
+     },
+     {
+      "nome": "Zumbi de Ogro",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM114",
+   "nome": "Fornalha de Cinzas",
+   "tipo": "Combate",
+   "descricao": "O crematório trabalha dia e noite e não recebe ninguém faz uma semana. As portas do forno estão abertas, o fogo continua alto, e ele olha para fora.",
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Esqueleto Flamejante"
+     },
+     {
+      "nome": "Mephit de Magma",
+      "quantidade": 3
+     }
+    ],
+    "3": [
+     {
+      "nome": "Esqueleto Flamejante",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM115",
+   "nome": "Bosque dos Suicidas",
+   "tipo": "Combate",
+   "descricao": "As árvores nasceram das covas do lado de fora do muro e têm nós no tronco que parecem rostos. Quebrar um galho faz o bosque inteiro gemer, e depois se aproximar.",
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Árvore Desperta",
+      "quantidade": 3
+     }
+    ],
+    "3": [
+     {
+      "nome": "Praga de Árvore"
+     },
+     {
+      "nome": "Árvore Desperta",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM116",
+   "nome": "Lodo do Necrotério",
+   "tipo": "Combate",
+   "descricao": "O ralo do necrotério entupiu no século passado e ninguém quis descer para ver. Ele desentupiu sozinho, e o que estava lá dentro subiu com a água.",
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Geleia Ocre",
+      "quantidade": 4
+     }
+    ],
+    "3": [
+     {
+      "nome": "Otyugh"
+     },
+     {
+      "nome": "Pudim Negro",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM117",
+   "nome": "Guarda do Embalsamado",
+   "tipo": "Combate",
+   "descricao": "O general foi conservado com os seus melhores soldados, todos em posição de sentido. Ele está há mil anos esperando um inimigo, e o grupo é o primeiro a servir.",
+   "temas": [
+    "cripta",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Múmia"
+     },
+     {
+      "nome": "Esqueleto",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Wight"
+     },
+     {
+      "nome": "Múmia",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM118",
+   "nome": "Cães do Coveiro",
+   "tipo": "Combate",
+   "descricao": "O coveiro criava cães para afastar ladrões e os enterrou onde trabalhavam. As covas estão abertas, a terra está espalhada, e o latido vem de mais de uma garganta por cabeça.",
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Cão da Morte",
+      "quantidade": 6
+     }
+    ],
+    "3": [
+     {
+      "nome": "Cão da Morte"
+     },
+     {
+      "nome": "Cão Infernal",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM119",
+   "nome": "Aprendizes de Necromante",
+   "tipo": "Combate",
+   "descricao": "São estudantes, têm caderno e estão atrasados com o trabalho final. O corpo que encomendaram não chegou, e eles olham para o grupo fazendo contas.",
+   "temas": [
+    "cripta",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Fanático do Culto",
+      "quantidade": 4
+     }
+    ],
+    "3": [
+     {
+      "nome": "Mago"
+     },
+     {
+      "nome": "Zumbi de Ogro",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM120",
+   "nome": "Lamento da Noiva",
+   "tipo": "Combate",
+   "descricao": "O vestido está no chão, o bolo virou pedra e a cadeira do noivo nunca foi usada. O choro para quando o grupo entra. Depois começa outro som, e os vidros não aguentam.",
+   "temas": [
+    "cripta",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Banshee"
+     },
+     {
+      "nome": "Espectro",
+      "quantidade": 5
+     }
+    ],
+    "3": [
+     {
+      "nome": "Banshee"
+     },
+     {
+      "nome": "Aparição",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "GM121",
+   "nome": "Abutres da Necrópole",
+   "tipo": "Combate",
+   "descricao": "A claraboia da cripta quebrou, e eles descobriram o melhor restaurante da região. Estão gordos, enfileirados nas lápides, e nenhum se afasta quando alguém vivo chega perto.",
+   "temas": [
+    "cripta",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "2": [
+     {
+      "nome": "Abutre Gigante",
+      "quantidade": 6
+     }
+    ],
+    "3": [
+     {
+      "nome": "Mantícora",
+      "quantidade": 4
+     },
+     {
+      "nome": "Abutre Gigante",
+      "quantidade": 2
+     }
+    ]
+   }
   }
  ]
 }
