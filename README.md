@@ -990,7 +990,8 @@ reler tudo sem reiniciar.
 
 ### O que já está escrito
 
-As quatro Organizações têm banco, e há **15 incursões**, do tier 1 ao 5. O tier 1 tem três
+As quatro Organizações têm banco, com **120 salas sorteáveis** cada um — 30 de Combate, 30 de
+Armadilha, 30 de Evento e 30 de Tesouro —, mais a de Descanso. Há **15 incursões**, do tier 1 ao 5. O tier 1 tem três
 entradas e o tier 2 tem quatro, uma por Organização — personagem novo não fica preso a
 uma só. O tier 3 tem duas, o 4 tem quatro e o 5 tem duas. Um teste confere esta tabela
 contra `data/incursoes/`: a incursão nova sem linha aqui fica vermelho.

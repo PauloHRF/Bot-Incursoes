@@ -579,6 +579,2137 @@
    "recompensa": "Um item da reserva do Alvorecer.",
    "pontos_organizacao": 2,
    "monstros": []
+  },
+  {
+   "id": "SA13",
+   "nome": "Porta Levadiça",
+   "tipo": "Armadilha",
+   "descricao": "A porta levadiça sobe até a altura do peito e para ali, tremendo. A corrente tem um elo aberto, e as pontas de ferro embaixo dela foram afiadas na semana passada, por zelo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Percepção"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA14",
+   "nome": "Vitral Ardente",
+   "tipo": "Armadilha",
+   "descricao": "O sol atravessa o vitral e cai no chão em manchas coloridas. O vermelho queima, o dourado cega, e o azul seria seguro se a luz não andasse junto com o grupo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Acrobacia"
+   ],
+   "temas": [
+    "sagrado",
+    "arcano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA15",
+   "nome": "Seteiras Vigilantes",
+   "tipo": "Armadilha",
+   "descricao": "O corredor tem seteiras dos dois lados, e os arqueiros foram embora há muito tempo. As bestas ficaram armadas, com um fio em cada gatilho, e a Ordem nunca foi de deixar serviço pela metade.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Furtividade",
+    "Percepção"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA16",
+   "nome": "Fosso Seco",
+   "tipo": "Armadilha",
+   "descricao": "O fosso secou, e o fundo virou um tapete de espinheiro mais alto que um homem. O espinheiro foi abençoado contra demônios e ainda não aprendeu a distinguir.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA17",
+   "nome": "Campanário Rachado",
+   "tipo": "Armadilha",
+   "descricao": "O sino pende por um parafuso, e o vento o faz tocar baixinho. A escada passa por dentro da boca dele, e a rachadura na parede aumenta um pouco a cada badalada.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Percepção"
+   ],
+   "temas": [
+    "fortaleza",
+    "sagrado"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "SA18",
+   "nome": "Selo Sensível",
+   "tipo": "Armadilha",
+   "descricao": "Doze runas no chão brilham quando alguém pensa em mentira. O corredor é longo, e a inscrição da entrada faz perguntas pessoais a cada três passos.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado",
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "SA19",
+   "nome": "Escudos Suspensos",
+   "tipo": "Armadilha",
+   "descricao": "A Ordem pendurou os escudos dos caídos no teto do salão, presos por cordas que ninguém mais troca. São pesados, são muitos, e têm bordas excelentes.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "Investigação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA20",
+   "nome": "Incenso Pesado",
+   "tipo": "Armadilha",
+   "descricao": "O turíbulo balança sozinho no meio da nave, e a fumaça não se espalha: ela se ajoelha. Quem a respira sente uma vontade enorme de fazer o mesmo, e de não levantar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA21",
+   "nome": "Óleo Fervente",
+   "tipo": "Armadilha",
+   "descricao": "Os caldeirões acima do portão ainda estão quentes, e o mecanismo obedece a um pedal que ninguém marcou. A última pessoa que o achou deixou uma silhueta limpa no chão manchado.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Furtividade"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA22",
+   "nome": "Cisterna Benta",
+   "tipo": "Armadilha",
+   "descricao": "A passagem atravessa a cisterna de água benta, e a água não gosta de qualquer um. Ela avalia quem mergulha, do tornozelo para cima, e aperta quando encontra o que procurava.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Religião"
+   ],
+   "temas": [
+    "agua",
+    "sagrado"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "SA23",
+   "nome": "Labirinto de Sebes",
+   "tipo": "Armadilha",
+   "descricao": "Os monges plantaram o labirinto para meditar e se perderam nele para sempre, em paz. As sebes se fecham atrás de quem corre e abrem para quem anda, mas a paciência delas também acaba.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA24",
+   "nome": "Fole da Forja Sagrada",
+   "tipo": "Armadilha",
+   "descricao": "O fole da forja respira sozinho e, a cada expiração, enche o corredor de fogo branco. Há nichos na parede para esperar. Os nichos são menores do que as pessoas costumam ser.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Arcanismo"
+   ],
+   "temas": [
+    "fortaleza",
+    "arcano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA25",
+   "nome": "Pisos de Penitência",
+   "tipo": "Armadilha",
+   "descricao": "As pedras do chão estão cobertas de pregos sem ponta, para dor e reflexão. Alguém trocou uma parte deles por pregos comuns, e a ordem das fileiras está num salmo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Religião",
+    "Acrobacia"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA26",
+   "nome": "Corrente do Portal",
+   "tipo": "Armadilha",
+   "descricao": "As correntes que seguravam o portal foram cortadas e chicoteiam no ar, procurando o que perderam. Elas se fecham em volta de qualquer coisa que tenha pulso.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Arcanismo"
+   ],
+   "temas": [
+    "fortaleza",
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "SA27",
+   "nome": "Eco do Juramento",
+   "tipo": "Armadilha",
+   "descricao": "As vozes dos que juraram ali ainda repetem as palavras, e esperam resposta. Quem não responde passa a ouvir o próprio nome no fim da frase, na lista dos que falharam.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado",
+    "escuridao"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "SA28",
+   "nome": "Granizo no Claustro",
+   "tipo": "Armadilha",
+   "descricao": "O tempo no claustro enlouqueceu quando o selo cedeu. Chove gelo do tamanho de um punho sobre canteiros em flor, e as colunas são a única cobertura, cinco passos por vez.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Sobrevivência",
+    "Acrobacia"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA29",
+   "nome": "Rampa das Bigas",
+   "tipo": "Armadilha",
+   "descricao": "A rampa foi feita para descer carroças de pedra, e uma ainda está lá em cima, com a trava podre. O barulho das botas basta para acordá-la.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Acrobacia"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA30",
+   "nome": "Relíquia Alarmada",
+   "tipo": "Armadilha",
+   "descricao": "A mão de um santo está exposta no nicho e se fecha em punho quando sente pecado. Quando ela fecha, as portas fecham junto, e o sino da guarda faz o resto.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado",
+    "fortaleza"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "SA31",
+   "nome": "Neve de Cinza",
+   "tipo": "Armadilha",
+   "descricao": "A cinza cai devagar no pátio, morna, de um incêndio que ninguém apagou no plano ao lado. Embaixo dela, o chão tem brasa em alguns pontos e buraco em outros.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Sobrevivência",
+    "Percepção"
+   ],
+   "temas": [
+    "fortaleza",
+    "escuridao"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "SA32",
+   "nome": "Espinhos do Mártir",
+   "tipo": "Armadilha",
+   "descricao": "A roseira cresceu em volta do altar e fechou a passagem. As flores curam, dizem, e os espinhos cobram a consulta. Há passarinhos presos no meio, dormindo bem demais.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Medicina"
+   ],
+   "temas": [
+    "sagrado",
+    "natureza"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "SA33",
+   "nome": "Ponte Levadiça Teimosa",
+   "tipo": "Armadilha",
+   "descricao": "A ponte desce até a metade e volta, com o rio batendo nas pedras lá embaixo. O contrapeso está emperrado por uma armadura, e ainda há alguém dentro da armadura.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Investigação"
+   ],
+   "temas": [
+    "fortaleza",
+    "agua"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "SA34",
+   "nome": "Olhar do Fundador",
+   "tipo": "Armadilha",
+   "descricao": "O retrato do fundador ocupa a parede do fundo, e ele foi um homem severo. Quem atravessa o salão sob aquele olhar começa a pedir desculpas, e algumas são sinceras demais.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intuição",
+    "Furtividade"
+   ],
+   "temas": [
+    "sagrado",
+    "fortaleza",
+    "escuridao"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "SA35",
+   "nome": "Cripta Inundada",
+   "tipo": "Armadilha",
+   "descricao": "A escada desce para dentro da água, e a outra escada sobe trinta metros depois. No escuro entre as duas, os túmulos estão abertos e servem de lugar para respirar, se couber.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "cripta",
+    "agua"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA36",
+   "nome": "Cânone de Bronze",
+   "tipo": "Armadilha",
+   "descricao": "O canhão da muralha está apontado para dentro, carregado, com a mecha enfeitada por uma fita. Alguém deixou uma vela embaixo e calculou bem o tamanho dela.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "Percepção"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "SA37",
+   "nome": "Fenda Fumegante",
+   "tipo": "Armadilha",
+   "descricao": "A brecha rachou o piso do refeitório, e dela sobe um vapor amarelo com cheiro de ovo e de raiva. As mesas servem de ponte. Duas delas já caíram, e ainda se ouve cair.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "SA38",
+   "nome": "Prova do Noviço",
+   "tipo": "Armadilha",
+   "descricao": "Traves, cordas e sacos de areia: o pátio de treino da Ordem ainda funciona sozinho. Os noviços passavam com um copo de água cheio na mão, e o mestre anotava as gotas.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Acrobacia"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA39",
+   "nome": "Grade de Prata",
+   "tipo": "Armadilha",
+   "descricao": "A grade de prata afasta o que é impuro, e o critério dela é antigo. Ela esfria quando alguém do grupo chega perto. A fechadura pede uma chave, uma prece ou um culpado.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Prestidigitação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "sagrado",
+    "escuridao"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "SA40",
+   "nome": "Vento das Ameias",
+   "tipo": "Armadilha",
+   "descricao": "O caminho segue pelo alto da muralha, com um palmo de largura onde o parapeito caiu. O vento sopra de fora para dentro e, de repente, resolve soprar de dentro para fora.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Acrobacia"
+   ],
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "SA41",
+   "nome": "Troca da Guarda",
+   "tipo": "Evento",
+   "descricao": "Dois guardas mantêm o posto há três dias, sem rendição, e já não sabem se o outro é real. Pedem ao grupo que diga a senha. Eles também esqueceram a senha.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Intuição",
+    "Persuasão"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "SA42",
+   "nome": "Vela do Alvorecer",
+   "tipo": "Evento",
+   "descricao": "A chama da capela precisa durar até o amanhecer, e o óleo acabou. Tem de haver outra coisa que queime com a mesma vontade. O capelão sugere uma promessa.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Arcanismo"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "SA43",
+   "nome": "Cavaleiro sem Montaria",
+   "tipo": "Evento",
+   "descricao": "O cavalo se recusa a voltar ao pátio, e o cavaleiro se recusa a admitir que concorda com ele. Alguém precisa conversar com os dois, de preferência com o cavalo primeiro.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Persuasão"
+   ],
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "SA44",
+   "nome": "Escudo de Família",
+   "tipo": "Evento",
+   "descricao": "Um noviço quer trocar o escudo do avô por um que não tenha história. O avô desertou, e a Ordem sabe. O que ela não contou é por que ele voltou no dia seguinte.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Intuição"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "SA45",
+   "nome": "Conselho de Guerra",
+   "tipo": "Evento",
+   "descricao": "Os capitães discutem em volta de um mapa errado, e cada um defende o próprio erro com bravura. Falta alguém de fora que diga em voz alta o que o escudeiro já percebeu.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Persuasão",
+    "Intimidação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "SA46",
+   "nome": "Confissão do Inquisidor",
+   "tipo": "Evento",
+   "descricao": "O inquisidor pede para confessar e escolhe estranhos porque eles vão embora. O que ele fez foi há muito tempo. O homem errado ainda está na cela, no fim do corredor.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intuição",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "SA47",
+   "nome": "Horta do Claustro",
+   "tipo": "Evento",
+   "descricao": "A horta sobreviveu à brecha, ao cerco e ao cozinheiro. As ervas do canteiro de trás fecham feridas, desde que alguém as separe das que parecem iguais e não fecham nada.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Natureza",
+    "Medicina"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "SA48",
+   "nome": "Exame de Fé",
+   "tipo": "Evento",
+   "descricao": "A estátua da entrada faz três perguntas e só abre para quem acredita em alguma coisa. Ela não especifica em quê. Um grupo anterior respondeu com sarcasmo e virou banco.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Enganação"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "SA49",
+   "nome": "Carta do Fronte",
+   "tipo": "Evento",
+   "descricao": "As cartas dos que morreram na brecha chegaram antes da notícia. Um sargento precisa ler uma delas para a companhia e não consegue passar da saudação.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Persuasão",
+    "Atuação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "SA50",
+   "nome": "Ferreiro Cego",
+   "tipo": "Evento",
+   "descricao": "O ferreiro trabalha de ouvido e diz que as armas do grupo desafinam. Ele conserta de graça, se alguém martelar no ritmo certo e não fizer perguntas sobre o fogo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Investigação"
+   ],
+   "temas": [
+    "fortaleza",
+    "arcano"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "SA51",
+   "nome": "Demônio Preso",
+   "tipo": "Evento",
+   "descricao": "Ele está dentro do círculo há quarenta anos e lê jornal. Oferece informação de graça, por tédio, e avisa que uma em cada três é mentira. A última foi sobre o círculo.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intimidação",
+    "Intuição",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "fortaleza"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "SA52",
+   "nome": "Batismo de Espada",
+   "tipo": "Evento",
+   "descricao": "A tradição manda dar nome à arma antes da batalha, com testemunhas e em voz alta. A pia é antiga e tem senso crítico: nome ruim faz a água borbulhar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Atuação"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "SA53",
+   "nome": "Coruja do Arquivo",
+   "tipo": "Evento",
+   "descricao": "A coruja sabe onde está cada livro do arquivo e só responde a quem a trata por irmã bibliotecária. Está de mau humor. Alguém dobrou a ponta de uma página.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "História"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "SA54",
+   "nome": "Prisioneiro de Honra",
+   "tipo": "Evento",
+   "descricao": "O cavaleiro inimigo deu a palavra de que não fugiria e está sentado diante da porta aberta. Ele sabe o que vem na próxima sala e quer saber se o grupo merece ouvir.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Persuasão"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "SA55",
+   "nome": "Sino de Prata",
+   "tipo": "Evento",
+   "descricao": "O sino chama os vivos para a batalha e está rouco. O badalo foi trocado por um osso. Se alguém der o tom, a pedra do mosteiro inteiro responde e lembra do seu dever.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Percepção",
+    "Atuação"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "SA56",
+   "nome": "Vigília no Selo",
+   "tipo": "Evento",
+   "descricao": "A irmã que mantém o selo não dorme há cinco noites e começou a rezar de trás para a frente. Ela só precisa de uma hora de folga. O selo só precisa de alguém que não erre.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado",
+    "arcano"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "SA57",
+   "nome": "Banho dos Peregrinos",
+   "tipo": "Evento",
+   "descricao": "A fonte quente dos peregrinos ainda corre, e os bancos de pedra ainda estão mornos. A placa pede silêncio, pés limpos e que ninguém pergunte o que a água leva embora.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Medicina",
+    "Religião"
+   ],
+   "temas": [
+    "agua",
+    "sagrado"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "SA58",
+   "nome": "Torneio Fantasma",
+   "tipo": "Evento",
+   "descricao": "Toda noite os cavaleiros mortos repetem o último torneio e, toda noite, falta um concorrente. A plateia de armaduras vazias bate nos escudos quando o grupo entra na liça.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Atuação"
+   ],
+   "temas": [
+    "fortaleza",
+    "escuridao"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "SA59",
+   "nome": "O Desertor",
+   "tipo": "Evento",
+   "descricao": "Ele se escondeu na estrebaria e conhece todas as saídas, porque pensou em todas. Tem vergonha, tem um mapa e tem medo de que o grupo o faça usar os dois.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Persuasão",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "SA60",
+   "nome": "Pão da Ordem",
+   "tipo": "Evento",
+   "descricao": "A padaria nunca parou, e o padeiro nunca perguntou contra quem era a guerra. O forno está no ponto, faltam mãos para a massa, e quem ajuda come primeiro.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Medicina",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "SA61",
+   "nome": "Tapeçaria Viva",
+   "tipo": "Evento",
+   "descricao": "A tapeçaria mostra a fundação da Ordem, e as figuras bordadas estão mais adiantadas do que ontem. Alguém no canto aponta para fora do pano. O fio dessa parte ainda está solto.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Arcanismo"
+   ],
+   "temas": [
+    "sagrado",
+    "arcano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "SA62",
+   "nome": "Cachorro do Capitão",
+   "tipo": "Evento",
+   "descricao": "O cão espera na porta do quarto do capitão, que não voltou. Ele não come, não late e não deixa ninguém entrar. Trouxe para a soleira tudo que tinha o cheiro certo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Intuição"
+   ],
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "SA63",
+   "nome": "Auto da Paixão",
+   "tipo": "Evento",
+   "descricao": "A Ordem encena a queda do primeiro selo todos os anos, com ou sem cerco. Falta quem faça o demônio. O figurino é ótimo, e o elenco leva as pancadas a sério.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "SA64",
+   "nome": "Catapulta Emperrada",
+   "tipo": "Evento",
+   "descricao": "A equipe da catapulta está há duas horas discutindo por que ela só atira para trás. A pedra está no lugar, a corda está esticada, e o engenheiro está do lado errado dela.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "Atletismo"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "SA65",
+   "nome": "Mapa das Estrelas",
+   "tipo": "Evento",
+   "descricao": "O teto do observatório mostra o céu da noite em que o portal abriu. Três estrelas estão fora do lugar, e a posição delas diz por onde a coisa ainda pretende entrar.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Natureza",
+    "Arcanismo"
+   ],
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "SA66",
+   "nome": "Luto da Companhia",
+   "tipo": "Evento",
+   "descricao": "Doze pessoas em volta de uma fogueira, e lugar para vinte. Ninguém expulsa o grupo e ninguém fala. Às vezes, o que falta é alguém disposto a sentar no espaço vazio.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Intuição",
+    "Medicina"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "SA67",
+   "nome": "Aposta do Portão",
+   "tipo": "Evento",
+   "descricao": "O comandante do outro lado do portão quer saber quantos são, e a Ordem só tem nove. Bastam capacetes nas ameias, tochas em movimento e alguém com voz de exército.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Enganação",
+    "Intimidação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "SA68",
+   "nome": "Lágrimas do Santo",
+   "tipo": "Evento",
+   "descricao": "A estátua chora, os peregrinos enchem frascos, e o encanador da Ordem está constrangido. As lágrimas curam de verdade. O cano também é de verdade, e ninguém entende como.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Investigação"
+   ],
+   "temas": [
+    "sagrado",
+    "agua"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "SA69",
+   "nome": "Arsenal Trancado",
+   "tipo": "Tesouro",
+   "descricao": "O armeiro levou a chave para o túmulo e deixou a relação completa na porta. Um item da lista tem um risco embaixo e a palavra não.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Prestidigitação",
+    "Atletismo"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Um punhal de prata com o número de série raspado."
+  },
+  {
+   "id": "SA70",
+   "nome": "Relíquia da Costela",
+   "tipo": "Tesouro",
+   "descricao": "O relicário promete a costela de um santo e guarda duas. Uma delas é de porco, a outra vibra, e o monge que sabia a diferença fez voto de silêncio.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Medicina"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "recompensa": "Um pedaço de osso que esquenta perto do perigo."
+  },
+  {
+   "id": "SA71",
+   "nome": "Cofre dos Dízimos",
+   "tipo": "Tesouro",
+   "descricao": "A caixa dos dízimos tem uma fenda larga e um fundo falso honesto, com recibo. O tesoureiro separava parte para os pobres e parte para o cerco. O cerco venceu.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Investigação"
+   ],
+   "temas": [
+    "sagrado",
+    "fortaleza"
+   ],
+   "recompensa": "Moedas doadas por gente que não podia doar."
+  },
+  {
+   "id": "SA72",
+   "nome": "Lança do Porta-Estandarte",
+   "tipo": "Tesouro",
+   "descricao": "O porta-estandarte morreu em pé e continua. A mão dele não abre para ninguém que não saiba dizer o nome da companhia e da última batalha.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "História"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Uma ponta de lança que nunca tocou o chão."
+  },
+  {
+   "id": "SA73",
+   "nome": "Bolsa do Peregrino",
+   "tipo": "Tesouro",
+   "descricao": "A sacola está pendurada na árvore do pátio, na altura de quem anda a cavalo. O peregrino fez um nó diferente para cada santo e guardou o melhor no nó mais feio.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Sobrevivência",
+    "Investigação"
+   ],
+   "temas": [
+    "sagrado",
+    "natureza"
+   ],
+   "recompensa": "Um amuleto de estrada, gasto de tanto uso."
+  },
+  {
+   "id": "SA74",
+   "nome": "Livro de Horas",
+   "tipo": "Tesouro",
+   "descricao": "As iluminuras mudam conforme a hora do dia, e entre a sexta e a nona o livro mostra onde foi escondido o seu par. A capa morde quem abre na hora errada.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Religião"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "recompensa": "Um livro iluminado com ouro de verdade."
+  },
+  {
+   "id": "SA75",
+   "nome": "Elmo do Comandante",
+   "tipo": "Tesouro",
+   "descricao": "São cem elmos na parede, em ordem de patente, e o do comandante está entre os recrutas. Ele pediu assim. Quem quiser achá-lo tem de olhar os amassados.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Investigação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Um elmo amassado no lugar em que salvou alguém."
+  },
+  {
+   "id": "SA76",
+   "nome": "Cálice Escondido",
+   "tipo": "Tesouro",
+   "descricao": "A sacristia tem trinta cálices, e vinte e nove são deslumbrantes. O sacristão riu muito enquanto escrevia o aviso na parede. O aviso não menciona a tampa envenenada.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Religião",
+    "Investigação"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "recompensa": "Um cálice simples, que é o verdadeiro."
+  },
+  {
+   "id": "SA77",
+   "nome": "Selo Partido",
+   "tipo": "Tesouro",
+   "descricao": "O décimo segundo selo foi quebrado, e a Ordem guardou uma das metades longe da outra. As duas se procuram. A gaveta já está torta de tanto ser empurrada por dentro.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "História"
+   ],
+   "temas": [
+    "arcano"
+   ],
+   "recompensa": "Metade de um selo, ainda morna."
+  },
+  {
+   "id": "SA78",
+   "nome": "Baú do Quartel-Mestre",
+   "tipo": "Tesouro",
+   "descricao": "O quartel-mestre anotava as perdas com muito cuidado, porque quem perdia era ele. O baú está embaixo da cama, com um cadeado oficial e um pedido de desculpas.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Enganação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Tudo que sumiu do inventário nos últimos dez anos."
+  },
+  {
+   "id": "SA79",
+   "nome": "Armadura do Mártir",
+   "tipo": "Tesouro",
+   "descricao": "A armadura está vazia, polida e ajoelhada. Alguém troca as flores todo dia, apesar de o mosteiro ter caído. A manopla direita segura a oferenda e não quer soltar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Atletismo"
+   ],
+   "temas": [
+    "sagrado",
+    "cripta"
+   ],
+   "recompensa": "Uma manopla que ainda fecha sozinha."
+  },
+  {
+   "id": "SA80",
+   "nome": "Tesouraria da Torre",
+   "tipo": "Tesouro",
+   "descricao": "Três portas, três chaves e três capitães que não se falavam. O cofre foi feito para exigir confiança e nunca chegou a ser aberto.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Prestidigitação",
+    "Percepção"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Um cofre de campanha com a folha de pagamento."
+  },
+  {
+   "id": "SA81",
+   "nome": "Estrebaria Nobre",
+   "tipo": "Tesouro",
+   "descricao": "O cavalo do comandante não deixa ninguém chegar perto da baia, e a palha dele nunca foi trocada. O tratador sabia o motivo e batizou o cavalo de Banco.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Investigação"
+   ],
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "recompensa": "Arreios de prata, embrulhados em pano de estopa."
+  },
+  {
+   "id": "SA82",
+   "nome": "Ossos de Dragão",
+   "tipo": "Tesouro",
+   "descricao": "A Ordem matou um dragão, uma vez, e nunca deixou ninguém esquecer. O crânio decora a biblioteca, e o que ele guardava embaixo da língua continua lá.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Natureza",
+    "Arcanismo"
+   ],
+   "temas": [
+    "natureza",
+    "arcano"
+   ],
+   "recompensa": "Uma escama do tamanho de um prato."
+  },
+  {
+   "id": "SA83",
+   "nome": "Mesa do Cartógrafo",
+   "tipo": "Tesouro",
+   "descricao": "O cartógrafo desenhava o que via e apagava o que mandavam. A camada de baixo ainda aparece contra a luz, e a única lamparina do quarto foi quebrada de propósito.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Investigação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Um mapa com uma estrada que foi apagada dos outros."
+  },
+  {
+   "id": "SA84",
+   "nome": "Colmeia do Mosteiro",
+   "tipo": "Tesouro",
+   "descricao": "As abelhas do mosteiro continuam rezando no mesmo horário. O pote do abade está no centro da colmeia maior, e elas lembram muito bem quem ele autorizou.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Adestrar Animais",
+    "Natureza"
+   ],
+   "temas": [
+    "natureza"
+   ],
+   "recompensa": "Um pote de mel branco, que não estraga."
+  },
+  {
+   "id": "SA85",
+   "nome": "Cripta do Fundador",
+   "tipo": "Tesouro",
+   "descricao": "O fundador deixou o anel para quem fechasse o último selo, e não previu que alguém passaria antes. A tampa já está meio aberta. Pelo lado de dentro.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Religião"
+   ],
+   "temas": [
+    "cripta",
+    "sagrado"
+   ],
+   "recompensa": "O anel de quem jurou primeiro."
+  },
+  {
+   "id": "SA86",
+   "nome": "Poço da Penitência",
+   "tipo": "Tesouro",
+   "descricao": "Os noviços jogavam aqui aquilo de que mais gostavam. O fundo brilha com anéis, espelhos e uma flauta, e quem mergulha escuta cada um deles ser chamado de volta.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Religião"
+   ],
+   "temas": [
+    "agua",
+    "sagrado"
+   ],
+   "recompensa": "Objetos de vaidade, jogados fora com esforço."
+  },
+  {
+   "id": "SA87",
+   "nome": "Sala dos Troféus",
+   "tipo": "Tesouro",
+   "descricao": "Cada troféu tem placa com data, nome e quem pagou pelo golpe. Um dos chifres não tem placa. Ele também não estava nesta parede no inventário do ano passado.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Percepção"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Um chifre de demônio, serrado em casa."
+  },
+  {
+   "id": "SA88",
+   "nome": "Enxoval da Noviça",
+   "tipo": "Tesouro",
+   "descricao": "Ela trouxe um baú de enxoval para o convento e nunca disse por quê. O baú está debaixo do altar menor, sem tranca, com um pedido de discrição.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Intuição"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "recompensa": "Um camafeu com o retrato de alguém que a esperou."
+  },
+  {
+   "id": "SA89",
+   "nome": "Frascos do Boticário",
+   "tipo": "Tesouro",
+   "descricao": "O boticário fugiu com pressa e misturou os rótulos por princípio. Um dos frascos está gasto no gargalo, de tanto uso, e ao lado dele há outro igual, cheio de ácido.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Natureza"
+   ],
+   "temas": [
+    "natureza",
+    "arcano"
+   ],
+   "recompensa": "Um bálsamo sem rótulo, que o boticário usava em si."
+  },
+  {
+   "id": "SA90",
+   "nome": "Forja Fria",
+   "tipo": "Tesouro",
+   "descricao": "O lingote ficou na forja quando o fogo mudou de cor, e está frio de um jeito que gruda na pele. A tenaz certa está pendurada. As outras tenazes são só a metade de baixo.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Atletismo"
+   ],
+   "temas": [
+    "fortaleza",
+    "arcano"
+   ],
+   "recompensa": "Um lingote de aço branco que nunca foi batido."
+  },
+  {
+   "id": "SA91",
+   "nome": "Diário do Vigia",
+   "tipo": "Tesouro",
+   "descricao": "O vigia escreveu tudo e ninguém leu, porque ele também anotava os sonhos. O diário está atrás de uma pedra da guarita. O último registro descreve a chegada do grupo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "História",
+    "Intuição"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "As anotações de quem viu a brecha antes de todos."
+  },
+  {
+   "id": "SA92",
+   "nome": "Vitral de Reserva",
+   "tipo": "Tesouro",
+   "descricao": "A Ordem encomendou um vitral a mais, para o caso de guerra, e enterrou as peças em areia. Uma delas está quente, e a areia em volta já virou vidro também.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Percepção",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "sagrado"
+   ],
+   "recompensa": "Um losango de vidro que guarda um pôr do sol."
+  },
+  {
+   "id": "SA93",
+   "nome": "Cela do Herege",
+   "tipo": "Tesouro",
+   "descricao": "O herege escreveu a obra inteira nas paredes, embaixo da cal, e escondeu o original. A Ordem raspou tudo, copiou antes por precaução e perdeu a cópia.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "sagrado",
+    "fortaleza"
+   ],
+   "recompensa": "Um tratado proibido, escrito em letra minúscula."
+  },
+  {
+   "id": "SA94",
+   "nome": "Estátua do Dragoeiro",
+   "tipo": "Tesouro",
+   "descricao": "O cavaleiro monta um dragão de bronze, e os olhos do dragão são safiras. A Ordem sabe, os ladrões sabem, e o dragão aparentemente também: a boca está mais aberta do que na gravura.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Investigação"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Os olhos da montaria, que não são de vidro."
+  },
+  {
+   "id": "SA95",
+   "nome": "Celeiro Secreto",
+   "tipo": "Tesouro",
+   "descricao": "Durante o cerco, os cozinheiros esconderam comida de todos, inclusive dos generais. A entrada fica atrás do forno, e o rato mais gordo do mosteiro conhece o caminho.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "recompensa": "Provisões para um inverno e um barrilete de conhaque."
+  },
+  {
+   "id": "SA96",
+   "nome": "Bandeira Capturada",
+   "tipo": "Tesouro",
+   "descricao": "A bandeira foi tomada em batalha e pendurada de cabeça para baixo, para humilhar. Ninguém reparou que assim ela vira um mapa. O antigo dono já reparou.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Intuição"
+   ],
+   "temas": [
+    "fortaleza"
+   ],
+   "recompensa": "Uma bandeira inimiga com algo costurado na bainha."
+  },
+  {
+   "id": "SA97",
+   "nome": "Arsenal Animado",
+   "tipo": "Combate",
+   "descricao": "As armas foram abençoadas para lutar mesmo sem mãos, e a bênção pegou bem demais. Elas se soltam dos suportes em boa ordem e apresentam armas antes de atacar.",
+   "temas": [
+    "fortaleza",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Espada Voadora",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Armadura Animada",
+      "quantidade": 4
+     }
+    ],
+    "4": [
+     {
+      "nome": "Horror Elmado",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA98",
+   "nome": "Horda na Muralha",
+   "tipo": "Combate",
+   "descricao": "A muralha está cheia de escadas de assalto, e a defesa acabou ontem. Os que chegaram ao topo estão disputando os capacetes quando percebem que ainda há gente para matar.",
+   "temas": [
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Hiena"
+     },
+     {
+      "nome": "Guerreiro Gnoll",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Guerreiro Bugbear",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Ettin",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA99",
+   "nome": "Capela dos Diabretes",
+   "tipo": "Combate",
+   "descricao": "Eles rezam uma missa ao contrário, com paramentos roubados e um órgão desafinado. O que está no púlpito levanta o rosto do livro e anuncia a coleta.",
+   "temas": [
+    "sagrado",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Diabrete"
+     },
+     {
+      "nome": "Dretch",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Diabrete",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Diabo Ósseo"
+     },
+     {
+      "nome": "Diabo Barbado",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA100",
+   "nome": "Estábulo em Chamas",
+   "tipo": "Combate",
+   "descricao": "O fogo come o estábulo e não faz fumaça. Os cavalos que ficaram já não são cavalos: as crinas ardem, os cascos marcam a pedra, e eles esperam por cavaleiros.",
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Magmin"
+     },
+     {
+      "nome": "Cavalo de Guerra",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Pesadelo",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Pesadelo",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA101",
+   "nome": "Lobos do Inverno",
+   "tipo": "Combate",
+   "descricao": "A neve entrou pelo portão quebrado, e a matilha entrou com ela. Há sangue congelado em volta do poço, muitos focinhos no ar, e uma fome organizada.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Lobo Atroz",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Lobo Atroz",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Gigante do Gelo"
+     },
+     {
+      "nome": "Lobo do Inverno",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA102",
+   "nome": "Cavaleiros Caídos",
+   "tipo": "Combate",
+   "descricao": "Eles juraram defender o portão e não especificaram até quando. A Ordem não teve coragem de destruí-los. Agora eles não distinguem mais quem está dentro de quem está fora.",
+   "temas": [
+    "fortaleza",
+    "cripta"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Esqueleto",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Wight",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Wight"
+     },
+     {
+      "nome": "Aparição",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA103",
+   "nome": "Batalhão Hobgoblin",
+   "tipo": "Combate",
+   "descricao": "Os invasores montaram acampamento no refeitório, com latrina, sentinelas e escala de serviço. A disciplina é admirável. O corneteiro termina de engolir e toca o alerta.",
+   "temas": [
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Guerreiro Hobgoblin",
+      "quantidade": 2
+     },
+     {
+      "nome": "Guerreiro Goblin",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Capitão Hobgoblin"
+     },
+     {
+      "nome": "Guerreiro Hobgoblin",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Capitão Hobgoblin",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA104",
+   "nome": "Cães de Caça do Abismo",
+   "tipo": "Combate",
+   "descricao": "O canil foi aberto pelo lado errado, e as coleiras arrastam no chão com as placas dos nomes antigos. Eles ainda atendem quando alguém chama, e é essa a pior parte.",
+   "temas": [
+    "natureza",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Cão da Morte",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Cão da Morte",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Barlgura"
+     },
+     {
+      "nome": "Cão Infernal",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA105",
+   "nome": "Voo das Gárgulas",
+   "tipo": "Combate",
+   "descricao": "As figuras do beiral sumiram dos pedestais, e a chuva escorre onde elas deveriam estar. O barulho de pedra contra pedra vem de cima e está se aproximando depressa.",
+   "temas": [
+    "fortaleza",
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Gárgula"
+     },
+     {
+      "nome": "Mephit de Poeira",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Gárgula",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Galeb Duhr",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA106",
+   "nome": "Fossa dos Vermes",
+   "tipo": "Combate",
+   "descricao": "O chão da horta cede em círculos, e as galinhas foram as primeiras a ir. A terra corre em linha reta na direção dos passos, rápida, e com uma crista por cima.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Ankheg"
+     },
+     {
+      "nome": "Enxame de Insetos",
+      "quantidade": 2
+     }
+    ],
+    "2": [
+     {
+      "nome": "Ankheg",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Bulette"
+     },
+     {
+      "nome": "Ankheg",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA107",
+   "nome": "Seita da Chama Negra",
+   "tipo": "Combate",
+   "descricao": "Os que abriram o portão por dentro usavam o hábito da Ordem e ainda usam. A chama negra arde no altar, e eles convidam o grupo a se aproximar com muita cordialidade.",
+   "temas": [
+    "sagrado",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Fanático do Culto"
+     },
+     {
+      "nome": "Cultista",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Fanático do Culto",
+      "quantidade": 4
+     }
+    ],
+    "4": [
+     {
+      "nome": "Cultista Demoníaco"
+     },
+     {
+      "nome": "Cultista Aberrante"
+     },
+     {
+      "nome": "Fanático do Culto"
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA108",
+   "nome": "Pátio das Harpias",
+   "tipo": "Combate",
+   "descricao": "O canto vem do alto da torre, bonito demais, e há botas vazias enfileiradas no parapeito. O bando deixa a melodia pela metade quando vê carne fresca no pátio.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Harpia",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Mantícora"
+     },
+     {
+      "nome": "Harpia",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Quimera",
+      "quantidade": 2
+     },
+     {
+      "nome": "Harpia",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA109",
+   "nome": "Guardiões do Vitral",
+   "tipo": "Combate",
+   "descricao": "O vitral se quebra para dentro, e os cacos não chegam a cair. A luz que passava por ele ficou de pé no meio da nave, quente, e tem forma de quem dá ordens.",
+   "temas": [
+    "sagrado",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Mephit de Vapor",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Mephit de Magma",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Azer Piromante"
+     },
+     {
+      "nome": "Elemental do Fogo",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA110",
+   "nome": "Trolls da Ponte",
+   "tipo": "Combate",
+   "descricao": "Alguém cobra pedágio embaixo da ponte do mosteiro, e a tabela de preços é medida em braços. O rio traz a lama, a lama traz o cheiro, e o cheiro chega pouco antes deles.",
+   "temas": [
+    "agua",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Guerreiro Bullywug",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Ogro",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Troll",
+      "quantidade": 2
+     },
+     {
+      "nome": "Merrow",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA111",
+   "nome": "Fúria dos Berserkers",
+   "tipo": "Combate",
+   "descricao": "Eles vieram do norte pagos para derrubar a porta e gostaram tanto que continuaram. Não há mais portas de pé neste andar. Um deles sorri e larga o escudo.",
+   "temas": [
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Berserker"
+     },
+     {
+      "nome": "Batedor"
+     }
+    ],
+    "2": [
+     {
+      "nome": "Berserker",
+      "quantidade": 4
+     }
+    ],
+    "4": [
+     {
+      "nome": "Comandante Berserker"
+     },
+     {
+      "nome": "Berserker",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA112",
+   "nome": "Lodo Infernal",
+   "tipo": "Combate",
+   "descricao": "O que escorreu da brecha juntou-se na despensa e comeu até os ganchos. A massa se mexe na direção do calor, e o grupo é a coisa mais quente que passou por ali em dias.",
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Gosma Cinzenta",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Geleia Ocre",
+      "quantidade": 4
+     }
+    ],
+    "4": [
+     {
+      "nome": "Pudim Negro",
+      "quantidade": 2
+     },
+     {
+      "nome": "Otyugh",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA113",
+   "nome": "Emboscada na Sacristia",
+   "tipo": "Combate",
+   "descricao": "As velas da sacristia estão acesas e não iluminam nada. Os paramentos pendurados fazem sombra na parede, e algumas dessas sombras têm mais braços que mangas.",
+   "temas": [
+    "sagrado",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Sombra",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Demônio das Sombras"
+     },
+     {
+      "nome": "Sombra",
+      "quantidade": 5
+     }
+    ],
+    "4": [
+     {
+      "nome": "Aparição",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA114",
+   "nome": "Ninho da Mantícora",
+   "tipo": "Combate",
+   "descricao": "O alto da torre virou ninho, forrado com estandartes e ossos de carteiro. Os espinhos na parede mostram de que lado vem o ataque, e quem os lançou já está circulando de novo.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Pteranodonte",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Mantícora",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Mantícora",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA115",
+   "nome": "Tropa de Choque",
+   "tipo": "Combate",
+   "descricao": "São mercenários com contrato assinado, soldo em dia e o emblema da Ordem raspado do peito. O capitão pede desculpas pelo incômodo e ordena que fechem a formação.",
+   "temas": [
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Capanga",
+      "quantidade": 2
+     },
+     {
+      "nome": "Guarda",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Veterano",
+      "quantidade": 2
+     }
+    ],
+    "4": [
+     {
+      "nome": "Gladiador"
+     },
+     {
+      "nome": "Veterano",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA116",
+   "nome": "Raízes Corrompidas",
+   "tipo": "Combate",
+   "descricao": "A árvore do claustro bebeu do que saiu da brecha. As folhas ficaram negras, os galhos se fecharam sobre a saída, e o que se arrasta pelas raízes já foi jardim.",
+   "temas": [
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Praga de Vinhas",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Árvore Desperta",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Monte Cambaleante",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA117",
+   "nome": "Elementais do Selo",
+   "tipo": "Combate",
+   "descricao": "O selo rachou e deixou escapar um pouco de tudo que segurava. As formas se levantam do piso aos solavancos, confusas, e descontam a confusão em quem está mais perto.",
+   "temas": [
+    "arcano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Mephit de Magma",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Estranho da Água",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Elemental da Terra",
+      "quantidade": 2
+     },
+     {
+      "nome": "Estranho da Água",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA118",
+   "nome": "Torre dos Vrocks",
+   "tipo": "Combate",
+   "descricao": "Os demônios fizeram da torre um poleiro, e a escada está coberta de penas oleosas. Eles dançam em círculo no último andar, e a dança vai terminar mal se chegar ao fim.",
+   "temas": [
+    "arcano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Quasit",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Diabo Espinhoso",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Chasme",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA119",
+   "nome": "Gigantes no Portão",
+   "tipo": "Combate",
+   "descricao": "O portão não foi aberto: foi carregado embora. Quem o levou voltou pelo resto da muralha e escolhe as pedras com cuidado, segurando cada uma na mão, para sentir o peso.",
+   "temas": [
+    "fortaleza",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Ogro"
+     }
+    ],
+    "2": [
+     {
+      "nome": "Ogro",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Ettin",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA120",
+   "nome": "Fiéis Possuídos",
+   "tipo": "Combate",
+   "descricao": "A congregação está de joelhos, em silêncio, e se vira ao mesmo tempo. O sorriso é o mesmo em todas as bocas. Quando falam, é uma única voz, e ela sabe onde fica o selo.",
+   "temas": [
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Sacerdote"
+     },
+     {
+      "nome": "Acólito",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Sacerdote",
+      "quantidade": 3
+     }
+    ],
+    "4": [
+     {
+      "nome": "Cultista Aberrante",
+      "quantidade": 2
+     },
+     {
+      "nome": "Fanático do Culto",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "SA121",
+   "nome": "Salamandras da Forja",
+   "tipo": "Combate",
+   "descricao": "A forja foi acesa com fogo emprestado de outro plano, e os donos vieram cobrar. Eles batem o ferro na bigorna da Ordem, fazem lanças e testam a ponta no próprio braço.",
+   "temas": [
+    "fortaleza",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Magmin",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Cobra de Fogo",
+      "quantidade": 6
+     }
+    ],
+    "4": [
+     {
+      "nome": "Salamandra",
+      "quantidade": 4
+     }
+    ]
+   }
   }
  ]
 }

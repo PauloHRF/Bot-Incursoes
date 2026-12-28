@@ -469,6 +469,1976 @@
    "recompensa": "Moeda antiga e um favor escrito da Aliança.",
    "pontos_organizacao": 3,
    "monstros": []
+  },
+  {
+   "id": "AS13",
+   "nome": "Corda de Varal",
+   "tipo": "Armadilha",
+   "descricao": "A rota da Aliança passa por cima do beco, numa corda de varal com a roupa ainda pendurada. Metade dos lençóis esconde a corda, e a outra metade esconde o lugar onde ela foi remendada.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "Atletismo"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "AS14",
+   "nome": "Porta de Agulhas",
+   "tipo": "Armadilha",
+   "descricao": "A maçaneta gira macia demais. Do outro lado do ferro há doze agulhas finas, e quem as untou trocou o veneno esta manhã, porque o pano ainda está no chão.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Percepção"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "AS15",
+   "nome": "Escada de Sabão",
+   "tipo": "Armadilha",
+   "descricao": "Alguém lavou a escada de serviço com sabão de sebo e não enxaguou. No último degrau há uma marca de giz para cada pessoa que chegou lá embaixo antes da hora.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Acrobacia",
+    "Percepção"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "AS16",
+   "nome": "Assoalho Oco",
+   "tipo": "Armadilha",
+   "descricao": "As tábuas rangem em notas diferentes, e o vigia do andar de baixo conhece a música inteira. Pisar na nota errada faz descer o assoalho, o tapete e quem estiver em cima dele.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Furtividade",
+    "Acrobacia"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS17",
+   "nome": "Chaminé de Fuga",
+   "tipo": "Armadilha",
+   "descricao": "A saída de emergência da casa é a chaminé, e o fogo foi apagado há pouco. A fuligem solta em placas, e as placas levam junto o que o grupo usava como apoio.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Acrobacia"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "AS18",
+   "nome": "Sino do Vigia",
+   "tipo": "Armadilha",
+   "descricao": "Um fio de seda atravessa o corredor na altura do tornozelo e sobe até um sino do tamanho de um punho. Há um segundo fio, mais fino, para quem ficou orgulhoso de ver o primeiro.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Prestidigitação",
+    "Furtividade"
+   ],
+   "temas": [
+    "urbano",
+    "fortaleza"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "AS19",
+   "nome": "Vapor da Tinturaria",
+   "tipo": "Armadilha",
+   "descricao": "Os tanques da tinturaria fervem sem ninguém por perto, e o vapor muda de cor a cada poucos passos. O verde arde. O azul não arde, e é por isso que os tintureiros têm medo dele.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "AS20",
+   "nome": "Gancho de Carga",
+   "tipo": "Armadilha",
+   "descricao": "O armazém move os fardos por um trilho no teto, com ganchos do tamanho de um braço. Alguém soltou o freio quando o grupo entrou, e os ganchos vieram conhecer a visita.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Acrobacia"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS21",
+   "nome": "Esgoto em Maré",
+   "tipo": "Armadilha",
+   "descricao": "O túnel enche duas vezes por dia, e a tabela das marés está pregada na entrada com uma hora riscada. A água já passou do joelho quando o grupo descobre qual era a hora.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "AS22",
+   "nome": "Parede que Anda",
+   "tipo": "Armadilha",
+   "descricao": "O corredor estreita um palmo por vez, com barulho de moinho. O contrapeso está atrás de um tijolo solto, e os arranhões mostram quantas pessoas procuraram o tijolo do lado errado.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano",
+    "fortaleza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS23",
+   "nome": "Tapete de Boas-Vindas",
+   "tipo": "Armadilha",
+   "descricao": "O tapete é caro, limpo e ocupa o único trecho do piso que ninguém pisou. As pegadas da poeira contornam as quatro pontas com muito respeito.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS24",
+   "nome": "Loja de Máscaras",
+   "tipo": "Armadilha",
+   "descricao": "Cem máscaras olham para a porta, e a saída fica atrás de uma delas. As que não são a saída cochicham, e o que cochicham é o segredo de quem está mais perto.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Religião"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "AS25",
+   "nome": "Beco das Garrafas",
+   "tipo": "Armadilha",
+   "descricao": "O beco inteiro foi semeado com cacos, e há moradores pagos para acordar com o barulho. Em cima do muro, uma fileira de garrafas cheias espera o primeiro que tentar o caminho esperto.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Furtividade",
+    "Acrobacia"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "AS26",
+   "nome": "Fechadura Faminta",
+   "tipo": "Armadilha",
+   "descricao": "A fechadura tem dentes por dentro. Ela aceita gazua, aceita chave e aceita dedo, e só devolve com educação uma dessas três coisas.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Prestidigitação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "AS27",
+   "nome": "Elevador de Cozinha",
+   "tipo": "Armadilha",
+   "descricao": "O elevador de pratos cabe uma pessoa encolhida, e a corda foi feita para sopa. No meio do caminho ele para, e alguém do andar de fora pergunta quem pediu o jantar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Furtividade"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "AS28",
+   "nome": "Lamparina sem Pavio",
+   "tipo": "Armadilha",
+   "descricao": "A lamparina no fim do corredor não ilumina: ela puxa a luz das outras. Quando a última tocha cede, o corredor fica mais comprido do que era, e há mais respiração nele.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Percepção",
+    "Arcanismo"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "AS29",
+   "nome": "Ponte dos Agiotas",
+   "tipo": "Armadilha",
+   "descricao": "Quem deve à Aliança atravessa por esta ponte, e as tábuas soltas estão marcadas num código que só o cobrador lê. O canal embaixo é raso, escuro e cheio de devedores.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Enganação"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "AS30",
+   "nome": "Quarto de Cera",
+   "tipo": "Armadilha",
+   "descricao": "Velas grossas cobrem o quarto, e a cera do chão ainda está mole. Quem para de andar gruda; quem corre escorrega; quem lê o recado na parede perde tempo e gruda também.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Percepção"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "AS31",
+   "nome": "Grade do Aqueduto",
+   "tipo": "Armadilha",
+   "descricao": "A grade sobe por uma manivela e desce sozinha, com o peso de um cavalo. O trinco que a seguraria aberta foi serrado, polido e colocado de volta no lugar.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "debuff": "letargia"
+  },
+  {
+   "id": "AS32",
+   "nome": "Carta Selada",
+   "tipo": "Armadilha",
+   "descricao": "Há uma carta no chão, endereçada ao grupo pelo nome. O lacre pulsa como veia, e a passagem só abre quando a carta for lida ou queimada. As duas escolhas foram previstas.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Arcanismo",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "debuff": "perdicao"
+  },
+  {
+   "id": "AS33",
+   "nome": "Porão das Ratoeiras",
+   "tipo": "Armadilha",
+   "descricao": "O porão está forrado de ratoeiras, e elas não são do tamanho de rato. Os ratos conhecem o caminho seguro, e param no meio dele para ver se alguém vem atrás.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Adestrar Animais"
+   ],
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS34",
+   "nome": "Vidraça do Leiloeiro",
+   "tipo": "Armadilha",
+   "descricao": "O telhado do leilão é todo de vidro, e lá embaixo a casa está cheia. Cada vidraça aguenta uma pessoa. Duas delas foram trocadas por açúcar derretido.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Acrobacia",
+    "Furtividade"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS35",
+   "nome": "Fumaça de Cachimbo",
+   "tipo": "Armadilha",
+   "descricao": "O salão está vazio, mas os cachimbos continuam acesos, e a fumaça cai em vez de subir. Quem respira fundo passa a achar que conhece todo mundo ali, e que pode descansar um pouco.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "debuff": "envenenado"
+  },
+  {
+   "id": "AS36",
+   "nome": "Contrapeso do Teatro",
+   "tipo": "Armadilha",
+   "descricao": "O caminho corta os bastidores de um teatro morto. Os sacos de areia ainda estão no alto, e as cordas que os seguram passam todas pela mesma polia, que alguém acabou de desamarrar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Percepção",
+    "Acrobacia"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS37",
+   "nome": "Olho Mágico",
+   "tipo": "Armadilha",
+   "descricao": "Cada porta do corredor tem um olho mágico, e atrás de cada um há um olho. Eles piscam juntos. Quando um deles vê algo interessante, os outros param de piscar.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Furtividade",
+    "Enganação"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "debuff": "medo"
+  },
+  {
+   "id": "AS38",
+   "nome": "Alarme de Pombos",
+   "tipo": "Armadilha",
+   "descricao": "Trezentos pombos dormem no sótão por onde a rota passa, e a Aliança os alimenta para isso. Se um deles acorda, acordam todos, e o bairro inteiro sabe o que isso quer dizer.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Furtividade"
+   ],
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "AS39",
+   "nome": "Cadeira do Barbeiro",
+   "tipo": "Armadilha",
+   "descricao": "A única saída da barbearia é a cadeira, que vira para trás e despeja o cliente no porão. O porão tem palha de um lado e um moedor do outro, e a alavanca não diz qual é qual.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Acrobacia"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "debuff": "deterioracao"
+  },
+  {
+   "id": "AS40",
+   "nome": "Rua Pintada",
+   "tipo": "Armadilha",
+   "descricao": "O beco continua até uma praça iluminada, e a praça é tinta fresca sobre um muro. O chão que leva até lá também é pintado, a partir de certo ponto, e o poço embaixo não é.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "debuff": "perturbacao"
+  },
+  {
+   "id": "AS41",
+   "nome": "Mercado da Meia-Noite",
+   "tipo": "Evento",
+   "descricao": "As barracas vendem o que foi roubado hoje, e os donos vêm comprar de volta. Uma vendedora oferece um mapa bom por um preço ruim, e sorri quando alguém começa a barganhar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Persuasão",
+    "Enganação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "AS42",
+   "nome": "O Informante Bêbado",
+   "tipo": "Evento",
+   "descricao": "Ele sabe por onde a patrulha passa e já contou para três pessoas, com três versões. A garrafa está pela metade, e a verdade também: falta descobrir qual metade.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Intuição",
+    "Persuasão"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "AS43",
+   "nome": "Aposta de Dados",
+   "tipo": "Evento",
+   "descricao": "A mesa só aceita quem aposta, e a porta de saída fica atrás da mesa. Os dados são viciados, todos sabem, e a cortesia da casa é viciar melhor sem ninguém comentar.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Enganação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "AS44",
+   "nome": "O Menino da Porta",
+   "tipo": "Evento",
+   "descricao": "Um menino de sete anos guarda a passagem com uma faca de cozinha e uma seriedade enorme. Ele quer saber se a irmã, que trabalha lá dentro, ainda está viva. Ele aceita a verdade.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Persuasão",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "AS45",
+   "nome": "Julgamento de Ladrões",
+   "tipo": "Evento",
+   "descricao": "A Aliança julga um dos seus num porão, e o grupo chega na hora em que falta uma testemunha. O réu olha para eles como quem escolhe. O juiz também.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Persuasão",
+    "Intimidação",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "AS46",
+   "nome": "Livro de Dívidas",
+   "tipo": "Evento",
+   "descricao": "O livro-caixa está aberto na página de alguém importante. Copiar uma linha dá vantagem sobre metade da cidade, desde que ninguém perceba que a tinta da página está úmida por outro motivo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "História"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "AS47",
+   "nome": "Troca de Reféns",
+   "tipo": "Evento",
+   "descricao": "Dois bandos rivais trocam prisioneiros numa sala pequena demais, e a troca empacou. Cada lado acha que o grupo veio com o outro. Por enquanto, isso mantém todo mundo educado.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intimidação",
+    "Persuasão",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "AS48",
+   "nome": "A Costureira",
+   "tipo": "Evento",
+   "descricao": "Ela remenda os uniformes que a Aliança rouba da guarda e nota de longe quem está com a roupa errada. Por uma boa história, ajusta o disfarce do grupo e finge que nunca o viu.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atuação",
+    "Persuasão"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "AS49",
+   "nome": "Confessionário Falso",
+   "tipo": "Evento",
+   "descricao": "O padre do outro lado da treliça não é padre, e o que ele ouve vai direto para o arquivo da Aliança. Ele também está cansado, e faz tempo que ninguém o escuta.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Enganação"
+   ],
+   "temas": [
+    "urbano",
+    "sagrado"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "AS50",
+   "nome": "Ensaio Geral",
+   "tipo": "Evento",
+   "descricao": "Um elenco de golpistas ensaia o assalto de amanhã e confunde o grupo com os atores que faltaram. As falas são fáceis. O diretor é exigente e está armado.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Enganação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "AS51",
+   "nome": "O Relojoeiro",
+   "tipo": "Evento",
+   "descricao": "Todos os relógios da oficina marcam horas diferentes, e o velho diz que todos estão certos. Quem acertar qual deles é o de agora sai da oficina antes de ter entrado, por alguns instantes.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "AS52",
+   "nome": "Gato de Três Donos",
+   "tipo": "Evento",
+   "descricao": "O gato pertence a três chefes da Aliança, e nenhum sabe dos outros dois. Ele carrega os recados na coleira e, se for com a cara do grupo, mostra os atalhos que usa.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "AS53",
+   "nome": "Carteado do Capitão",
+   "tipo": "Evento",
+   "descricao": "O capitão da guarda joga cartas com o homem que deveria prender, e perde de propósito. Há duas cadeiras livres, e a conversa por baixo do jogo é a rota da ronda desta noite.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Enganação",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "AS54",
+   "nome": "Quadro que Falta",
+   "tipo": "Evento",
+   "descricao": "Uma galeria inteira de retratos, com um retângulo claro no meio. Os outros retratados olham para o espaço vazio, e o pintor assinou a parede. Quem foi tirado dali ainda manda na casa.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "AS55",
+   "nome": "Pregador do Canal",
+   "tipo": "Evento",
+   "descricao": "Ele prega para os barqueiros de um caixote, com água pela canela, e perdoa crimes por atacado. Está sem voz e sem o final do sermão, e o público começa a ficar impaciente.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Atuação"
+   ],
+   "temas": [
+    "urbano",
+    "sagrado",
+    "agua"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "AS56",
+   "nome": "O Falsário",
+   "tipo": "Evento",
+   "descricao": "O falsário tem dois salvo-condutos na mesa, um verdadeiro e um dele, e esqueceu qual é qual. Está orgulhoso e apavorado. Quem resolver o problema leva o outro de presente.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "AS57",
+   "nome": "Água Limpa",
+   "tipo": "Evento",
+   "descricao": "Atrás de uma parede falsa do esgoto corre uma nascente que a cidade perdeu do mapa. Alguém deixou canecas. Alguém deixou também um aviso, borrado bem na palavra importante.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Sobrevivência",
+    "Natureza"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "AS58",
+   "nome": "Casa de Penhor de Memórias",
+   "tipo": "Evento",
+   "descricao": "Os frascos na prateleira guardam lembranças empenhadas, e um deles é da casa da infância de alguém do grupo. A penhorista aceita troca, mas só do que ainda dói um pouco.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "AS59",
+   "nome": "Funeral de Fachada",
+   "tipo": "Evento",
+   "descricao": "O caixão está cheio de contrabando, e a viúva contratada não apareceu. A guarda observa da calçada. Se alguém chorar direito, o cortejo inteiro passa, e serve almoço depois.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "AS60",
+   "nome": "Mensagem no Muro",
+   "tipo": "Evento",
+   "descricao": "Os riscos de carvão no muro são o jornal da Aliança: quem morreu, quem traiu, por onde não ir. A notícia de hoje foi apagada com pressa, e a manga de alguém ficou suja.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Percepção"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "AS61",
+   "nome": "Médico sem Licença",
+   "tipo": "Evento",
+   "descricao": "Ele costura gente da Aliança numa mesa de açougue e tem um paciente que não vai aguentar sozinho. Se o grupo ajudar a segurar, a próxima costura é de graça.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Persuasão"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "AS62",
+   "nome": "A Voz do Poço",
+   "tipo": "Evento",
+   "descricao": "Do fundo do poço alguém pede ajuda com a voz certa e as palavras erradas. Os vizinhos taparam os ouvidos há anos. Quem responder à altura descobre que a coisa também tem medo.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intuição",
+    "Intimidação"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao",
+    "agua"
+   ],
+   "buff": "coragem"
+  },
+  {
+   "id": "AS63",
+   "nome": "Sopa da Viúva",
+   "tipo": "Evento",
+   "descricao": "A viúva de um cobrador serve sopa para quem passa, sem perguntar o lado. Ela só pede que ninguém fale do marido, e o prato dele continua posto na cabeceira.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Persuasão",
+    "Medicina"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "sustento"
+  },
+  {
+   "id": "AS64",
+   "nome": "Lição de Gazua",
+   "tipo": "Evento",
+   "descricao": "Uma velha ensina seis crianças a abrir cadeados com grampo e corrige o grupo sem levantar a cabeça. A próxima porta é a prova final, e ela cronometra com uma ampulheta roubada.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "AS65",
+   "nome": "O Homem que Devia",
+   "tipo": "Evento",
+   "descricao": "O homem deve mais do que vale e veio negociar armado de uma lanterna. O cobrador ainda não chegou. Quem falar com um dos dois primeiro decide como a noite termina.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Persuasão",
+    "Intimidação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "bencao"
+  },
+  {
+   "id": "AS66",
+   "nome": "Mapa de Barbante",
+   "tipo": "Evento",
+   "descricao": "A parede inteira é um mapa de nomes ligados por barbante vermelho, e um dos fios termina num alfinete sem nome. O alfinete é novo. O grupo acabou de chegar à cidade.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "História"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "orientacao"
+  },
+  {
+   "id": "AS67",
+   "nome": "Passarinheiro",
+   "tipo": "Evento",
+   "descricao": "As gaiolas cobrem o teto, e cada pássaro aprendeu o assobio de um vigia. O dono está doente, os bichos estão com fome, e um deles não para de repetir uma senha.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Adestrar Animais",
+    "Natureza"
+   ],
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "buff": "rapidez"
+  },
+  {
+   "id": "AS68",
+   "nome": "Brinde ao Traidor",
+   "tipo": "Evento",
+   "descricao": "A mesa está servida para o jantar em que a Aliança resolve uma traição. Uma das taças tem veneno, todos os convidados sabem, e a gentileza é não comentar até o brinde.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Intuição",
+    "Enganação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "buff": "purificado"
+  },
+  {
+   "id": "AS69",
+   "nome": "Fundo Falso",
+   "tipo": "Tesouro",
+   "descricao": "A gaveta mede um palmo por fora e meio por dentro. A diferença está presa com quatro parafusos, e um deles gira para o lado contrário só para saber quem está mexendo.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Um maço de cartas de crédito, boas até alguém conferir."
+  },
+  {
+   "id": "AS70",
+   "nome": "Cofre do Agiota",
+   "tipo": "Tesouro",
+   "descricao": "O cofre tem três segredos, e o agiota morreu contando apenas dois. O terceiro ele prometeu ao filho, por carta, e a carta está penhorada na mesma sala.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Prestidigitação",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano",
+    "fortaleza"
+   ],
+   "recompensa": "As promissórias de meia cidade e um anel que ninguém reclamou."
+  },
+  {
+   "id": "AS71",
+   "nome": "Vestiário dos Atores",
+   "tipo": "Tesouro",
+   "descricao": "Fantasias de rei, de mendigo e de guarda, e só uma delas foi usada em trabalho de verdade. É a que cheira a suor, pólvora e moeda.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Atuação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Uma capa de veludo com bolsos onde não deveria haver."
+  },
+  {
+   "id": "AS72",
+   "nome": "Barril Marcado",
+   "tipo": "Tesouro",
+   "descricao": "Quarenta barris iguais, e um deles tem a poeira mais nova que os outros. Está debaixo de trinta e nove, porque quem o escondeu tinha paciência e ajudantes.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Atletismo"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Um barrilete de licor caro com pedras no fundo."
+  },
+  {
+   "id": "AS73",
+   "nome": "Baú do Contrabandista",
+   "tipo": "Tesouro",
+   "descricao": "O baú está amarrado embaixo do cais, na linha da maré, coberto de mexilhões colados a mão. O cheiro é proposital, e funciona com quase todo mundo.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Natureza"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "recompensa": "Especiaria proibida, seca, no meio de peixe podre."
+  },
+  {
+   "id": "AS74",
+   "nome": "Altar do Bom Ladrão",
+   "tipo": "Tesouro",
+   "descricao": "O santo dos ladrões aceita só o que foi roubado, e a caixa de esmolas está cheia. Roubar dele é pecado ou devoção, e o teólogo da casa ainda não decidiu.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Religião",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "urbano",
+    "sagrado"
+   ],
+   "recompensa": "Uma oferenda que o santo não vai sentir falta."
+  },
+  {
+   "id": "AS75",
+   "nome": "Arquivo de Chantagem",
+   "tipo": "Tesouro",
+   "descricao": "As pastas estão em ordem alfabética, menos as que valem alguma coisa. Essas ficaram na ordem em que o arquivista tem medo delas.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "História"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Uma pasta com o segredo de alguém que paga bem."
+  },
+  {
+   "id": "AS76",
+   "nome": "Boneca de Porcelana",
+   "tipo": "Tesouro",
+   "descricao": "A boneca está sentada na estante e a poeira em volta dela foi soprada. Ela chacoalha quando mexem, e a cabeça gira até um ponto e depois gira de volta sozinha.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "recompensa": "Um colar de granadas, escondido onde ficaria o coração."
+  },
+  {
+   "id": "AS77",
+   "nome": "Relógio sem Ponteiros",
+   "tipo": "Tesouro",
+   "descricao": "O relógio da torre foi parado por dentro, e a caixa das engrenagens virou cofre. Abrir a portinhola na hora errada faz o sino bater. Não há ponteiros para saber a hora certa.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Arcanismo",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "recompensa": "Uma engrenagem de prata que continua girando na mão."
+  },
+  {
+   "id": "AS78",
+   "nome": "Adega do Embaixador",
+   "tipo": "Tesouro",
+   "descricao": "As garrafas têm os rótulos trocados, e a que interessa está fingindo ser vinagre. O embaixador bebia bem, escrevia melhor e confiava nas duas coisas.",
+   "dificuldade": "Média",
+   "pericias": [
+    "História",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano",
+    "fortaleza"
+   ],
+   "recompensa": "Uma garrafa de safra extinta e a carta que servia de rolha."
+  },
+  {
+   "id": "AS79",
+   "nome": "Colchão do Avarento",
+   "tipo": "Tesouro",
+   "descricao": "O avarento dormia em cima da fortuna e roncava alto para provar que estava ali. O colchão ainda tem o molde dele, e três agulhas foram deixadas com a ponta para cima.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Percepção"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Moedas de cinco reinos costuradas em lã."
+  },
+  {
+   "id": "AS80",
+   "nome": "Vitrine da Joalheria",
+   "tipo": "Tesouro",
+   "descricao": "As joias da vitrine são cópias, para ladrão apressado. A verdadeira está no pescoço do manequim da oficina, onde o joalheiro tinha certeza de que ninguém olharia duas vezes.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Percepção"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Uma pedra verdadeira no meio de vidro bom."
+  },
+  {
+   "id": "AS81",
+   "nome": "Poço dos Desejos",
+   "tipo": "Tesouro",
+   "descricao": "A cidade joga moeda aqui há duzentos anos, e a Aliança esvazia o poço todo mês. Este mês o rapaz encarregado não voltou, e a corda está cortada na metade.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Sobrevivência"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "recompensa": "Um punhado de pedidos antigos, em prata."
+  },
+  {
+   "id": "AS82",
+   "nome": "Sala do Leilão",
+   "tipo": "Tesouro",
+   "descricao": "Os lotes estão etiquetados para amanhã. Um deles foi coberto com pano preto e riscado do catálogo, e o segurança dessa peça saiu sem o casaco.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Enganação",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "O lote quarenta e um, retirado sem explicação."
+  },
+  {
+   "id": "AS83",
+   "nome": "Piano Mudo",
+   "tipo": "Tesouro",
+   "descricao": "O piano não faz som porque há coisas demais entre as cordas. A tampa só destrava com a melodia certa, e a partitura aberta tem um erro de propósito no terceiro compasso.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atuação",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Um estojo de gazuas de prata, afinadas."
+  },
+  {
+   "id": "AS84",
+   "nome": "Caixa de Correio Morta",
+   "tipo": "Tesouro",
+   "descricao": "Os mensageiros da Aliança deixam pacotes neste oco de parede e nunca se encontram. O pacote de hoje está um pouco para fora, e a janela em frente tem a cortina entreaberta.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Percepção",
+    "Furtividade"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Uma encomenda que nunca vai chegar ao destino."
+  },
+  {
+   "id": "AS85",
+   "nome": "Bolso do Enforcado",
+   "tipo": "Tesouro",
+   "descricao": "O corpo está pendurado há dias, e todos passaram longe dele, inclusive os ladrões. Foi a primeira coisa sensata que o morto fez: ele carrega o pagamento inteiro.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Prestidigitação"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "recompensa": "O recibo de um trabalho que ninguém confessou."
+  },
+  {
+   "id": "AS86",
+   "nome": "Estátua Oca",
+   "tipo": "Tesouro",
+   "descricao": "O fundador aponta para o leste, e todos já cavaram no leste. A estátua soa oca do lado esquerdo do peito, e a cabeça foi trocada depois que ele morreu.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Atletismo",
+    "História"
+   ],
+   "temas": [
+    "urbano",
+    "fortaleza"
+   ],
+   "recompensa": "O testamento verdadeiro do fundador da casa."
+  },
+  {
+   "id": "AS87",
+   "nome": "Sacola da Lavadeira",
+   "tipo": "Tesouro",
+   "descricao": "A lavadeira da casa rica recolhia os botões que caíam e mais alguns. A sacola ficou presa embaixo da tábua de bater roupa, com uma lista de nomes e o que cada um merecia.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Investigação",
+    "Intuição"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "recompensa": "Botões de ouro, arrancados um por semana."
+  },
+  {
+   "id": "AS88",
+   "nome": "Forja do Moedeiro",
+   "tipo": "Tesouro",
+   "descricao": "Aqui se faz dinheiro, no sentido literal. As moedas falsas estão empilhadas na mesa, e o ouro de verdade que serviu de modelo foi escondido no meio delas.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Investigação",
+    "Natureza"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Um lingote e o molde para mais."
+  },
+  {
+   "id": "AS89",
+   "nome": "Escrivaninha do Juiz",
+   "tipo": "Tesouro",
+   "descricao": "A escrivaninha tem onze gavetas e doze puxadores. O juiz comprado pela Aliança guardava ali o que ela não sabia que ele guardava.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Investigação",
+    "História"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Uma sentença assinada, com o nome em branco."
+  },
+  {
+   "id": "AS90",
+   "nome": "Ninho da Gralha",
+   "tipo": "Tesouro",
+   "descricao": "A gralha do telhado rouba melhor que metade da Aliança e nunca foi pega. O ninho brilha de longe, e ela está de olho no grupo como quem avalia concorrência.",
+   "dificuldade": "Fácil",
+   "pericias": [
+    "Atletismo",
+    "Adestrar Animais"
+   ],
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "recompensa": "Um brinco, um selo e uma chave pequena."
+  },
+  {
+   "id": "AS91",
+   "nome": "Caixão de Viagem",
+   "tipo": "Tesouro",
+   "descricao": "O caixão tem documentos em ordem, destino certo e furos para respirar. Está pesado de um lado só, e o que há do outro lado bateu na tampa uma vez.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Medicina",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "recompensa": "Seda contrabandeada, com um bilhete para a alfândega."
+  },
+  {
+   "id": "AS92",
+   "nome": "Biblioteca do Falsário",
+   "tipo": "Tesouro",
+   "descricao": "Todos os livros aqui são cópias excelentes, e o falsário escondeu o único original entre elas. A graça da piada morreu com ele.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "História",
+    "Arcanismo"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "recompensa": "Um manuscrito verdadeiro, vendido três vezes como falso."
+  },
+  {
+   "id": "AS93",
+   "nome": "Armário das Chaves",
+   "tipo": "Tesouro",
+   "descricao": "Setecentas chaves em setecentos pregos, cada uma com o nome de uma família. Um prego está vazio, um está torto, e o torto segura a que vale a pena.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Prestidigitação",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano"
+   ],
+   "recompensa": "Uma chave que abre mais do que deveria."
+  },
+  {
+   "id": "AS94",
+   "nome": "Tenda da Cartomante",
+   "tipo": "Tesouro",
+   "descricao": "A cartomante largou a mesa posta e a caixa trancada. As cartas viradas contam quem viria roubar, e o desenho é constrangedor de tão parecido.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Intuição",
+    "Arcanismo"
+   ],
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "recompensa": "Um baralho em que falta a carta da Torre."
+  },
+  {
+   "id": "AS95",
+   "nome": "Lastro do Navio",
+   "tipo": "Tesouro",
+   "descricao": "O navio encalhado no canal foi saqueado até os pregos, mas ninguém levou as pedras do lastro. Uma delas não tem limo. As outras têm limo pintado.",
+   "dificuldade": "Média",
+   "pericias": [
+    "Atletismo",
+    "Investigação"
+   ],
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "recompensa": "Um tijolo de prata pintado de pedra."
+  },
+  {
+   "id": "AS96",
+   "nome": "Quarto do Pânico",
+   "tipo": "Tesouro",
+   "descricao": "A porta de aço fica atrás do guarda-roupa e só fecha por dentro. Está fechada. Já faz tempo que ninguém responde, e a fechadura continua orgulhosa do próprio trabalho.",
+   "dificuldade": "Difícil",
+   "pericias": [
+    "Prestidigitação",
+    "Arcanismo"
+   ],
+   "temas": [
+    "urbano",
+    "fortaleza"
+   ],
+   "recompensa": "Tudo que o dono levaria se tivesse dado tempo."
+  },
+  {
+   "id": "AS97",
+   "nome": "Taverna do Gancho",
+   "tipo": "Combate",
+   "descricao": "A música para, o taverneiro recolhe os copos bons e alguém passa o ferrolho por dentro. Os fregueses que não se levantaram são os que o grupo deveria ter olhado primeiro.",
+   "temas": [
+    "urbano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Capanga",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Capanga",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS98",
+   "nome": "Cais dos Fardos",
+   "tipo": "Combate",
+   "descricao": "A tripulação descarrega de madrugada e tem ordem de não deixar testemunha. O contramestre aponta para o grupo com o cachimbo, sem pressa, como quem acrescenta um item na lista de carga.",
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Pirata",
+      "quantidade": 2
+     },
+     {
+      "nome": "Bandido",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Pirata",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS99",
+   "nome": "Rinha Clandestina",
+   "tipo": "Combate",
+   "descricao": "A arena é um poço de madeira, e o portão das jaulas abre junto com o do grupo. Lá em cima a plateia não se assusta: refaz as apostas.",
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Urso-Pardo"
+     },
+     {
+      "nome": "Javali",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Urso-Pardo",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS100",
+   "nome": "Ninho de Ratos",
+   "tipo": "Combate",
+   "descricao": "O túnel tem cheiro de queijo, pelo molhado e conversa interrompida. Os olhos que brilham no escuro estão em alturas diferentes, e os mais altos são os que cochicham.",
+   "temas": [
+    "urbano",
+    "escuridao",
+    "agua"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Homem-Rato"
+     },
+     {
+      "nome": "Rato Gigante",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Homem-Rato",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS101",
+   "nome": "Emboscada no Beco",
+   "tipo": "Combate",
+   "descricao": "O beco não tem saída, e quem deu a informação sabia disso. As janelas de cima abrem todas ao mesmo tempo, com uma disciplina que não é de moradores.",
+   "temas": [
+    "urbano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Batedor",
+      "quantidade": 3
+     },
+     {
+      "nome": "Bandido",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Espião",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS102",
+   "nome": "Guarda Comprada",
+   "tipo": "Combate",
+   "descricao": "O uniforme é verdadeiro, a voz de prisão também, e o pagamento veio da Aliança. Eles pedem ao grupo que se renda pelo bem da papelada.",
+   "temas": [
+    "urbano",
+    "fortaleza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Capanga",
+      "quantidade": 2
+     },
+     {
+      "nome": "Guarda",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Capitão da Guarda"
+     },
+     {
+      "nome": "Guarda",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS103",
+   "nome": "Oficina de Autômatos",
+   "tipo": "Combate",
+   "descricao": "O artesão consertava brinquedos para a nobreza e outras coisas para a Aliança. As outras coisas estão na prateleira de baixo, com corda dada, e viram a cabeça quando a porta abre.",
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Vassoura Animada",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Armadura Animada",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS104",
+   "nome": "Porão dos Goblins",
+   "tipo": "Combate",
+   "descricao": "A Aliança aluga o porão para eles e cobra em silêncio. Hoje o aluguel venceu, e os goblins resolveram pagar com quem aparecesse na porta.",
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Chefe Goblin"
+     },
+     {
+      "nome": "Guerreiro Goblin",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Goblin Agourento",
+      "quantidade": 2
+     },
+     {
+      "nome": "Guerreiro Goblin",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS105",
+   "nome": "Gárgulas da Catedral",
+   "tipo": "Combate",
+   "descricao": "A rota dos telhados passa entre as calhas da catedral, e as figuras de pedra foram esculpidas olhando para a praça. Agora olham para o telhado.",
+   "temas": [
+    "urbano",
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Gárgula"
+     },
+     {
+      "nome": "Mephit de Poeira",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Gárgula",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS106",
+   "nome": "Culto do Andar de Cima",
+   "tipo": "Combate",
+   "descricao": "A Aliança aluga salas e não pergunta para quê. O círculo no chão está quase pronto, a cantoria perde o ritmo, e alguém comenta que faltava justamente gente.",
+   "temas": [
+    "urbano",
+    "sagrado"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Fanático do Culto"
+     },
+     {
+      "nome": "Cultista",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Fanático do Culto",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS107",
+   "nome": "Jardim da Mansão",
+   "tipo": "Combate",
+   "descricao": "O jardineiro sumiu, e as sebes estão mais bem podadas do que nunca. Os galhos se viram na direção do portão, e a grama fecha o caminho que o grupo acabou de fazer.",
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Praga de Vinhas",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Árvore Desperta",
+      "quantidade": 3
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS108",
+   "nome": "Fossa da Tinturaria",
+   "tipo": "Combate",
+   "descricao": "Trinta anos de tinta, sebo e segredos escorreram para esta fossa. O que se formou no fundo já aprendeu a subir pelas paredes e confunde bota com comida.",
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Gosma Cinzenta",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Geleia Ocre",
+      "quantidade": 4
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS109",
+   "nome": "Quarto da Aranha",
+   "tipo": "Combate",
+   "descricao": "O dono da casa cria aranhas para vender o veneno, e a última entrega atrasou. As teias cobrem a porta por dentro, e a balança do boticário está caída no meio delas.",
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Aranha-Lobo Gigante",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Aranha Gigante",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS110",
+   "nome": "Duelistas da Praça",
+   "tipo": "Combate",
+   "descricao": "Ninguém na praça parece surpreso. A escola de esgrima da Aliança treina com gente de verdade às quintas, e o mestre cumprimenta o grupo antes de avisar que é quinta.",
+   "temas": [
+    "urbano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Capanga",
+      "quantidade": 2
+     },
+     {
+      "nome": "Bandido",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Capanga",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS111",
+   "nome": "Beco dos Corvos",
+   "tipo": "Combate",
+   "descricao": "Os fios de telhado a telhado estão pretos de pássaro, e o silêncio deles é ensaiado. Quando o primeiro grasna, é com a voz de quem indicou o caminho.",
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Kenku",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Harpia",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS112",
+   "nome": "Circo Desfeito",
+   "tipo": "Combate",
+   "descricao": "O circo faliu e a Aliança ficou com a lona, as dívidas e os bichos. Ninguém ficou com a tarefa de alimentá-los, e as jaulas são da mesma qualidade do circo.",
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Pantera",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Tigre",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS113",
+   "nome": "Sala de Interrogatório",
+   "tipo": "Combate",
+   "descricao": "Há uma cadeira parafusada no chão, um balde e gente arregaçando as mangas. Eles esperavam outra pessoa, mas a cadeira serve para qualquer um.",
+   "temas": [
+    "urbano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Capanga",
+      "quantidade": 3
+     },
+     {
+      "nome": "Bandido",
+      "quantidade": 2
+     }
+    ],
+    "2": [
+     {
+      "nome": "Capanga",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS114",
+   "nome": "Sombra Alugada",
+   "tipo": "Combate",
+   "descricao": "A Aliança deve favores a coisas que não assinam recibo. A lamparina do corredor diminui um tom, e as sombras na parede deixam de obedecer a quem as faz.",
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Sombra",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Demônio das Sombras",
+      "quantidade": 2
+     },
+     {
+      "nome": "Sombra",
+      "quantidade": 2
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS115",
+   "nome": "Lobos de Aluguel",
+   "tipo": "Combate",
+   "descricao": "O adestrador recebeu metade adiantado e prometeu o resto para depois da caçada. Os bichos já sentiram o cheiro do grupo na luva que ele carrega no bolso.",
+   "temas": [
+    "urbano",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Lobo",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Lobo Atroz",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS116",
+   "nome": "Capatazes da Pedreira",
+   "tipo": "Combate",
+   "descricao": "A pedra da cidade alta sai daqui, e a Aliança fica com metade. Os capatazes foram escolhidos pelo tamanho, e a picareta na mão deles parece talher.",
+   "temas": [
+    "urbano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Capanga",
+      "quantidade": 3
+     },
+     {
+      "nome": "Bandido",
+      "quantidade": 2
+     }
+    ],
+    "2": [
+     {
+      "nome": "Guerreiro Bugbear",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS117",
+   "nome": "Alcova dos Diabretes",
+   "tipo": "Combate",
+   "descricao": "O contrato na mesa está assinado em vermelho, e quem o assinou sumiu com a cadeira e tudo. As testemunhas do acordo continuam ali, pequenas, educadas e com fome.",
+   "temas": [
+    "urbano",
+    "arcano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Diabrete"
+     },
+     {
+      "nome": "Dretch",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Diabrete",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS118",
+   "nome": "Criação do Esgoto",
+   "tipo": "Combate",
+   "descricao": "A lenda diz que alguém jogou os filhotes no esgoto há vinte anos. A água se move em mais de um lugar, e a lenda cresceu bem desde então.",
+   "temas": [
+    "urbano",
+    "agua",
+    "natureza"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Lagarto Gigante",
+      "quantidade": 6
+     }
+    ],
+    "2": [
+     {
+      "nome": "Crocodilo"
+     },
+     {
+      "nome": "Sapo Gigante",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS119",
+   "nome": "Banca da Boa Sorte",
+   "tipo": "Combate",
+   "descricao": "O grupo ganhou três rodadas seguidas, e a casa não gosta de matemática. O crupiê vira a placa para fechado, e os outros jogadores se revelam funcionários.",
+   "temas": [
+    "urbano"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Espião",
+      "quantidade": 2
+     },
+     {
+      "nome": "Bandido",
+      "quantidade": 4
+     }
+    ],
+    "2": [
+     {
+      "nome": "Espião",
+      "quantidade": 6
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS120",
+   "nome": "Mortos do Contrabando",
+   "tipo": "Combate",
+   "descricao": "A carga desta semana eram corpos para a escola de medicina, e o gelo derreteu. Alguém pregou as tampas por fora, com muitos pregos, e não foram suficientes.",
+   "temas": [
+    "urbano",
+    "escuridao"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Carniçal",
+      "quantidade": 2
+     },
+     {
+      "nome": "Zumbi",
+      "quantidade": 3
+     }
+    ],
+    "2": [
+     {
+      "nome": "Carniçal",
+      "quantidade": 5
+     }
+    ]
+   }
+  },
+  {
+   "id": "AS121",
+   "nome": "Sahuagins do Canal",
+   "tipo": "Combate",
+   "descricao": "A Aliança compra pérolas de quem mora no fundo do canal e atrasou o pagamento. A água sobe sem fazer onda, e as lanças aparecem antes das mãos.",
+   "temas": [
+    "urbano",
+    "agua"
+   ],
+   "monstros_por_tier": {
+    "1": [
+     {
+      "nome": "Guerreiro Sahuagin",
+      "quantidade": 5
+     }
+    ],
+    "2": [
+     {
+      "nome": "Sacerdote Sahuagin",
+      "quantidade": 2
+     },
+     {
+      "nome": "Guerreiro Sahuagin",
+      "quantidade": 4
+     }
+    ]
+   }
   }
  ]
 }
