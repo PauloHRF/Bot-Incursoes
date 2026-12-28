@@ -115,9 +115,9 @@ def caso_a_forma_dobra_o_dano_e_escala():
     formas = _formas()
     assert set(formas) == {"forma_urso", "forma_lobo", "forma_aranha"}
     for fid, acao in formas.items():
-        assert set(acao["dano"]) == {1, 2, 3, 4, 5}, (fid, acao["dano"])
+        assert set(acao["dano"]) == {1, 2, 3, 4, 5, 6}, (fid, acao["dano"])
         anterior = 0.0
-        for t in range(1, 6):
+        for t in range(1, 7):
             base = media_do_dado(druida.tiers[t].dano)
             na_forma = media_do_dado(acao["dano"][t]) * acao.get("ataques", 1)
             assert na_forma > base, f"{fid} T{t}: a forma tem de valer a pena"

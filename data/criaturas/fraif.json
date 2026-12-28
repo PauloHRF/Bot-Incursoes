@@ -657,7 +657,7 @@
     "tipo": "dragon",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 41000,
     "ambientes": [],
     "fonte": "FRAiF",
@@ -836,7 +836,7 @@
     "tipo": "dragon",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "underdark"
@@ -1774,7 +1774,7 @@
     "tipo": "undead",
     "subtipo": [],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 41000,
     "ambientes": [
      "mountain",
@@ -1826,7 +1826,7 @@
      "wizard"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 41000,
     "ambientes": [
      "mountain",
@@ -1987,7 +1987,7 @@
      "wizard"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 33000,
     "ambientes": [
      "urban",
@@ -2039,7 +2039,7 @@
      "wizard"
     ],
     "num_acoes": 3,
-    "tier": 5,
+    "tier": 6,
     "xp": 20000,
     "ambientes": [
      "arctic"

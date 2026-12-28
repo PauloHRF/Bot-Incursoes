@@ -1,27 +1,27 @@
 # Habilidades: a gramática do catálogo
 
-145 habilidades em 14 classes: 19 passivas, 89 ativas e 37 escolhas. O conteúdo de cada uma está em `docs/FICHAS.md`; aqui está a regra de como elas funcionam.
+162 habilidades em 14 classes: 26 passivas, 91 ativas e 45 escolhas. O conteúdo de cada uma está em `docs/FICHAS.md`; aqui está a regra de como elas funcionam.
 
 ## A forma de cada classe
 
 Não há uma forma só, e a tabela é gerada do catálogo em vez de afirmada: as classes de magia ganham **três magias para escolher** nos tiers ímpares, e as marciais ganham uma habilidade por tier.
 
-| Classe | T1 | T2 | T3 | T4 | T5 |
-|---|---|---|---|---|---|
-| Artífice | 3 magias + 1 escolha | 1 escolha | 1 escolha | 1 ativa | 2 ativas + 1 passiva |
-| Bardo | 3 magias + 1 escolha | 3 magias + 1 escolha | 3 magias + 1 escolha | 1 passiva + 1 escolha | 3 magias + 1 escolha |
-| Bruxo | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 ativa + 1 escolha | 3 magias + 1 escolha |
-| Bárbaro | 1 ativa | 1 escolha | 1 ativa + 1 passiva | 1 ativa | 1 ativa |
-| Clérigo | 3 magias + 1 escolha | 2 escolhas | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha |
-| Druida | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 ativa + 1 escolha | 3 magias + 1 escolha |
-| Feiticeiro | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha |
-| Guerreiro | 1 ativa | 1 escolha | 1 ativa + 1 passiva | 1 passiva | 1 ativa |
-| Ladino | 1 passiva | 1 ativa | 1 ativa | 1 escolha | 1 passiva |
-| Mago | 3 magias + 1 escolha | 1 passiva | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha |
-| Monge | 1 ativa | 1 passiva | 1 ativa + 1 passiva | 1 passiva | 1 ativa |
-| Paladino | 1 ativa | 1 passiva | 1 ativa | 1 ativa + 1 passiva | 1 ativa |
-| Patrulheiro | 1 ativa | 1 passiva | 1 ativa + 1 passiva | 1 ativa + 1 passiva | 1 ativa |
-| Xamã | 2 ativas | 1 passiva | 1 ativa + 1 escolha | 1 passiva | 1 ativa + 1 passiva |
+| Classe | T1 | T2 | T3 | T4 | T5 | T6 |
+|---|---|---|---|---|---|---|
+| Artífice | 3 magias + 1 escolha | 1 escolha | 1 escolha | 1 ativa | 2 ativas + 1 passiva | 1 escolha |
+| Bardo | 3 magias + 1 escolha | 3 magias + 1 escolha | 3 magias + 1 escolha | 1 passiva + 1 escolha | 3 magias + 1 escolha | 1 escolha |
+| Bruxo | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 ativa + 1 escolha | 3 magias + 1 escolha | 1 escolha |
+| Bárbaro | 1 ativa | 1 escolha | 1 ativa + 1 passiva | 1 ativa | 1 ativa | 1 passiva |
+| Clérigo | 3 magias + 1 escolha | 2 escolhas | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 escolha |
+| Druida | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 ativa + 1 escolha | 3 magias + 1 escolha | 1 escolha |
+| Feiticeiro | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 2 escolhas |
+| Guerreiro | 1 ativa | 1 escolha | 1 ativa + 1 passiva | 1 passiva | 1 ativa | 1 passiva |
+| Ladino | 1 passiva | 1 ativa | 1 ativa | 1 escolha | 1 passiva | 1 passiva |
+| Mago | 3 magias + 1 escolha | 1 passiva | 3 magias + 1 escolha | 1 escolha | 3 magias + 1 escolha | 1 ativa + 1 escolha |
+| Monge | 1 ativa | 1 passiva | 1 ativa + 1 passiva | 1 passiva | 1 ativa | 1 ativa |
+| Paladino | 1 ativa | 1 passiva | 1 ativa + 1 passiva | 1 ativa + 1 passiva | 1 ativa | 1 passiva |
+| Patrulheiro | 1 ativa | 1 passiva | 1 ativa + 1 passiva | 1 ativa + 1 passiva | 1 ativa | 1 passiva |
+| Xamã | 2 ativas | 1 passiva | 1 ativa + 1 escolha | 1 passiva | 1 ativa + 1 passiva | 1 passiva |
 
 "escolha" é o que destrava: ela não faz nada sozinha, e o que ela libera aparece como ativa ou passiva depois de o jogador decidir.
 
@@ -36,8 +36,9 @@ Não há uma forma só, e a tabela é gerada do catálogo em vez de afirmada: as
 | Escopo | Zera | Ativas com ele | Usos por masmorra Média |
 |---|---|---|---|
 | `combate` | a cada sala de combate | 23 | 3,08 |
-| `descanso` | a cada sala de Descanso, e no começo da run | 56 | 1,42 |
+| `descanso` | a cada sala de Descanso, e no começo da run | 57 | 1,42 |
 | `incursao` | uma vez por run | 10 | 1 |
+| `turno` | quando chega de novo a vez de quem tem (só reação) | 1 | — |
 
 Os números da direita vêm de `tools/balanco.py`, que é quem os mede — importados de lá, e não copiados, para os dois documentos não poderem discordar. É o que torna os escopos comparáveis: uma habilidade `por incursao` precisa bater **3,1x mais forte** que uma `por combate` para valer o mesmo. Ver `docs/BALANCO.md`.
 
@@ -55,11 +56,11 @@ Três exceções, e cada uma tem motivo:
 
 **Chave fora da lista conhecida é descartada em silêncio.** É a pegadinha do módulo: um efeito novo escrito com o nome errado simplesmente não acontece, sem erro nenhum. Por isso existem testes que varrem o catálogo inteiro conferindo os nomes — eles já pegaram três bugs reais que nenhum teste de comportamento pegava.
 
-## As 35 chaves de efeito
+## As 46 chaves de efeito
 
 Um efeito com qualquer uma destas vale sozinho, sem código novo no cog:
 
-`acerto`, `alvos_extra`, `ameaca`, `ataques`, `aura_save`, `bichinho_cura`, `bonus_cura_pct`, `bonus_iniciativa`, `bonus_pericia`, `bonus_save`, `bonus_save_atributo`, `bonus_sem_treino`, `bonus_teste`, `ca`, `cd_magia`, `critico_em`, `cura_limpa_controle`, `dado_inspiracao`, `dano_bonus`, `dano_extra`, `dano_ferido`, `dano_magia`, `escudo_arcano`, `expertise`, `flash_bonus`, `forma_lunar`, `infusao`, `magia_rapida`, `marca_fatal_transfere`, `save_com_desvantagem`, `sequencia`, `thp_ao_derrubar`, `thp_ao_ser_curado`, `thp_na_cura`, `totem`
+`acerto`, `alvos_extra`, `ameaca`, `ataques`, `aura_save`, `bichinho_cura`, `bonus_cura_pct`, `bonus_iniciativa`, `bonus_pericia`, `bonus_save`, `bonus_save_atributo`, `bonus_sem_treino`, `bonus_teste`, `ca`, `cd_magia`, `chamado_do_alfa`, `critico_em`, `cura_ao_desformar`, `cura_limpa_controle`, `dado_inspiracao`, `dano_bonus`, `dano_extra`, `dano_ferido`, `dano_magia`, `eco`, `escudo_arcano`, `expertise`, `flash_bonus`, `forma_lunar`, `forma_sem_prazo`, `infusao`, `magia_de_batalha`, `magia_rapida`, `marca_fatal_transfere`, `peerless`, `save_anula`, `save_com_desvantagem`, `sequencia`, `sobrecarga`, `surto`, `thp_ao_derrubar`, `thp_ao_ser_curado`, `thp_na_cura`, `totem`, `usos_por_descanso`, `veneno`
 
 ## As ações
 

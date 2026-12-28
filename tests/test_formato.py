@@ -219,7 +219,7 @@ def caso_os_limites_documentados_sao_os_de_verdade():
         "criaturas numa sala": (6, I.MAX_INIMIGOS),
         "golpes por rodada": (8, I.MAX_ATAQUES_DO_MONSTRO),
         "alvos de uma habilidade": (6, I.MAX_ALVOS),
-        "tier máximo": (5, TIER_MAXIMO),
+        "tier máximo": (6, TIER_MAXIMO),
         "desconto de CD da Armadilha": (3, I.DESCONTO_CD_ARMADILHA),
         # Estes dois são do Discord: o documento promete um teto que o bot
         # cobra, e os dois têm que ser o mesmo número.

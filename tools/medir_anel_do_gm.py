@@ -122,7 +122,7 @@ def main() -> int:
     print("(a margem de UMA rolagem tem de dar o alvo_progresso inteiro)\n")
     print("| tier | mod. de perícia | salas vencidas | folga no 1 natural |")
     print("|---|---|---|---|")
-    for tier in range(1, 6):
+    for tier in range(1, rules.TIER_MAXIMO + 1):
         taxa, mod, pior = passa_sozinho(tier, True)
         sem, mod_sem, _ = passa_sozinho(tier, False)
         print(f"| {tier} | {mod:+d} (sem o anel: {mod_sem:+d}) | "
@@ -132,7 +132,7 @@ def main() -> int:
     print(f"({REPETICOES} por linha, com o motor de verdade)\n")
     print("| tier | criatura | vitória | rodadas | HP no fim |")
     print("|---|---|---|---|---|")
-    for tier in range(1, 6):
+    for tier in range(1, rules.TIER_MAXIMO + 1):
         monstros = criatura_de_referencia(tier)
         r = medir_combates(monstros, tier, True)
         s = medir_combates(monstros, tier, False)

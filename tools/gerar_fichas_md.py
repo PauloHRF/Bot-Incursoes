@@ -19,7 +19,7 @@ RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
 from src import ameaca, classes as cl  # noqa: E402
-from src.rules import ATRIBUTOS  # noqa: E402
+from src.rules import ATRIBUTOS, NIVEL_MAXIMO, TIER_MAXIMO  # noqa: E402
 
 SAIDA = RAIZ / "docs" / "FICHAS.md"
 
@@ -210,7 +210,7 @@ def bloco_do_tier(classe: cl.Classe, tier: int) -> list[str]:
 
 
 def bloco_da_classe(classe: cl.Classe) -> list[str]:
-    """Uma classe inteira: o cabeçalho de identidade e os cinco tiers."""
+    """Uma classe inteira: o cabeçalho de identidade e os seis tiers."""
     fortes = cl.saves_fortes(classe.id)
     nomes = " e ".join(ATRIBUTOS.get(s, s) for s in fortes) or "nenhum"
     primeiro, ultimo = classe.tiers[1], classe.tiers[5]
@@ -229,7 +229,7 @@ def bloco_da_classe(classe: cl.Classe) -> list[str]:
         "---",
         "",
     ]
-    for tier in range(1, 6):
+    for tier in range(1, TIER_MAXIMO + 1):
         linhas += bloco_do_tier(classe, tier)
     return linhas
 
@@ -241,7 +241,7 @@ def cabecalho() -> list[str]:
         "",
         "O cadastro é **Nome → Classe → Skills**: cada classe tem um número",
         "pré-definido de skills, habilidades, acerto, CA e dano, que sobem",
-        "de tier em tier. Um tier são dois níveis, e o teto é o nível 10.",
+        f"de tier em tier. Um tier são dois níveis, e o teto é o nível {NIVEL_MAXIMO}.",
         "",
         "**Este arquivo é gerado.** Ele sai de `src/classes.py`,",
         "`src/habilidades.py` e `src/ameaca.py`, que são o que o bot executa de",

@@ -30,6 +30,7 @@ from .. import (
     embeds as E,
     motor,
 )
+from ..habilidades import ATIVA, Habilidade
 from ..rules import fmt
 
 # O que os resolvedores pedem de quem herda o combate: as portas de saída.
@@ -65,6 +66,68 @@ class Resolvedores:
         self, run: dict[str, Any], estado, user_id: int, habilidade, alvos: list[int]
     ) -> str:
         """Faz a habilidade valer. Devolve o que o jogador vê."""
+        texto = await self._despachar(run, estado, user_id, habilidade, alvos)
+        await self._surto_selvagem(run, estado, user_id, habilidade)
+        return texto
+
+    async def _surto_selvagem(
+        self, run: dict[str, Any], estado, user_id: int, habilidade
+    ) -> None:
+        """Surto Selvagem: cada magia do feiticeiro rola 1d6 e algo mais acontece.
+
+        Sai em mensagem própria, e não no texto da magia: é o texto igual ao
+        anúncio que evita o eco privado para quem lançou.
+        """
+        if estado is None or habilidade.id not in cl.POR_ID:
+            return  # poção não é magia, e fora do combate não há surto
+        quem = await self._personagem_na_run(run, user_id)
+        if not ((quem or {}).get("efeitos") or {}).get("surto"):
+            return
+        dado = motor.rolar_dano("1d6")
+
+        def surto(nome: str) -> Habilidade:
+            return Habilidade("surto_selvagem", f"Surto Selvagem ({dado}): {nome}", ATIVA, "")
+
+        proprio = estado.combatente(user_id)
+        if dado == 6:
+            await db.devolver_uso(
+                self.bot.db, run["id"], user_id, habilidade.chave_de_uso,
+                self._chave_de_recarga(habilidade, run, self._passo(run)),
+            )
+            await self._anunciar_habilidade(
+                run, f"🎲 **{surto('de volta').nome}** — **{habilidade.nome}** não gastou uso."
+            )
+            return
+        if dado >= 4:
+            await self._resolver_grupo(
+                run, estado, surto("cura"), {"cura_fracao": 0.1}, user_id
+            )
+            return
+        if not estado.inimigos_vivos:
+            return
+        if dado >= 2:
+            alvo = min(estado.inimigos_vivos, key=lambda i: i.hp_atual)
+            levou = motor.rolar_dano("4d6")
+            alvo.hp_atual = max(0, alvo.hp_atual - levou)
+            await db.definir_hp_inimigos(
+                self.bot.db, run["id"], self._passo(run), {alvo.indice: alvo.hp_atual}
+            )
+            await self._anunciar_habilidade(
+                run, f"🎲 **{surto('chama').nome}** — **{levou}** em {alvo.nome}."
+            )
+            return
+        await self._resolver_grupo(
+            run, estado, surto("explosão"), {"dano_em_todos": "4d6"}, user_id
+        )
+        # A explosão também o fere, mas nunca o derruba.
+        motor.absorver(proprio, motor.rolar_dano("2d6"))
+        proprio.hp_atual = max(1, proprio.hp_atual)
+        await self._gravar_hp_do_combatente(run, proprio)
+
+    async def _despachar(
+        self, run: dict[str, Any], estado, user_id: int, habilidade, alvos: list[int]
+    ) -> str:
+        """Escolhe o resolvedor pelo `tipo` da ação."""
         acao = habilidade.acao or {}
         if acao.get("tipo") == "cura":
             return await self._resolver_cura(run, user_id, habilidade, acao, alvos, estado)
@@ -103,6 +166,9 @@ class Resolvedores:
         if quem is None:
             return "Alvo invalido."
 
+        dele = ((await self._personagem_na_run(run, user_id)) or {}).get("efeitos") or {}
+        # Fera Soberana: a forma do druida fica ate o combate acabar.
+        sem_prazo = dele.get("forma_sem_prazo")
         dano = acao["dano"][min(tier_atual, max(acao["dano"]))]
         efeitos = {"dano_arma": dano, "forma": acao["nome"]}
         if acao.get("ca"):
@@ -115,12 +181,13 @@ class Resolvedores:
             efeitos["ameaca"] = acao["ameaca"]
         await db.aplicar_efeito(
             self.bot.db, run["id"], passo, "personagem", quem.user_id,
-            habilidade.id, efeitos, estado.rodada + acao.get("turnos", 3),
+            habilidade.id, efeitos,
+            self.PRAZO_DO_COMBATE if sem_prazo
+            else estado.rodada + acao.get("turnos", 3),
         )
 
         # Forma Lunar: a passiva do tier 4 dobra o corpo que a forma empresta.
-        dele = await self._personagem_na_run(run, user_id)
-        dobra = 2 if ((dele or {}).get("efeitos") or {}).get("forma_lunar") else 1
+        dobra = 2 if dele.get("forma_lunar") else 1
         temporaria = acao.get("thp_por_tier", 0) * tier_atual * dobra
         if temporaria:
             motor.ganhar_thp(quem, temporaria)
@@ -138,7 +205,8 @@ class Resolvedores:
         texto = (
             f"\U0001f43e **{habilidade.nome}**: {quem.nome} vira "
             f"**{acao['nome']}** — {', '.join(pedacos)}. "
-            f"Por {acao.get('turnos', 3)} rodadas."
+            + ("Ate o fim do combate." if sem_prazo
+               else f"Por {acao.get('turnos', 3)} rodadas.")
         )
         await self._anunciar_habilidade(run, texto)
         if acao.get("ataca_ao_transformar"):
@@ -214,6 +282,21 @@ class Resolvedores:
             f"descanso:{run['descansos']}", 1,
         )
         dado_extra = meta.get("dano_magia") or ""
+        # Sobrecarga Arcana: uma por descanso, gasta sozinha como a Heightened
+        # — mas so na magia de dano mais forte que ele tem. Na primeira que
+        # saisse, um Magic Missile queimaria o que era do Cone of Cold.
+        rolar = motor.rolar_dano
+        if meta.get("sobrecarga") and acao.get("dano") and habilidade.id == max(
+            (
+                h for _t, h in quem["habilidades"]
+                if (h.acao or {}).get("tipo") == "save" and h.acao.get("dano")
+            ),
+            key=lambda h: motor.media_do_dano(h.acao["dano"]),
+        ).id and await db.gastar_uso(
+            self.bot.db, run["id"], user_id, "sobrecarga_arcana",
+            f"descanso:{run['descansos']}", 1,
+        ):
+            rolar = motor.maior_do_dado
 
         if acao.get("alvos") == "todos":
             mirados = list(estado.inimigos_vivos)
@@ -253,9 +336,9 @@ class Resolvedores:
         # proprio, como o multiataque da criatura.
         dado_da_area: int | None = None
         if acao.get("alvos") == "todos" and acao.get("dano"):
-            dado_da_area = motor.rolar_dano(acao["dano"])
+            dado_da_area = rolar(acao["dano"])
             if dado_extra:
-                dado_da_area += motor.rolar_dano(dado_extra)
+                dado_da_area += rolar(dado_extra)
 
         linhas: list[str] = []
         caidos: list[str] = []
@@ -278,14 +361,21 @@ class Resolvedores:
             if acao.get("dano"):
                 cheio = dado_da_area
                 if cheio is None:
-                    cheio = motor.rolar_dano(acao["dano"])
+                    cheio = rolar(acao["dano"])
                     # Empowered Spell: um dado a mais em toda magia dele.
                     if dado_extra:
-                        cheio += motor.rolar_dano(dado_extra)
+                        cheio += rolar(dado_extra)
                 levou = cheio if not passou else (cheio // 2 if acao.get("metade") else 0)
                 if levou:
                     inimigo.hp_atual = max(0, inimigo.hp_atual - levou)
                     sofridos.append(f"**{levou}** de dano")
+                    eco = int(levou * meta.get("eco", 0))
+                    if eco and not inimigo.caido:
+                        await db.aplicar_efeito(
+                            self.bot.db, run["id"], passo, "inimigo", inimigo.indice,
+                            f"eco:{habilidade.id}", {"eco": eco},
+                            estado.rodada + 2, dono=user_id,
+                        )
             if not passou and acao.get("atordoa") and not inimigo.caido:
                 inimigo.atordoado = True
                 await db.aplicar_efeito(
@@ -335,6 +425,8 @@ class Resolvedores:
             {i.indice: i.hp_atual for i in estado.inimigos},
         )
         cabeca = f"✨ **{habilidade.nome}** (CD {cd})"
+        if rolar is motor.maior_do_dado:
+            cabeca += " · **Sobrecarga Arcana**: dano máximo"
         texto = cabeca + "\n" + "\n".join(f"· {l}" for l in linhas)
         if caidos:
             texto += f"\n{E.MARCA_ABATIDO} caem: {', '.join(caidos)}"
@@ -980,6 +1072,7 @@ class Resolvedores:
         if ganho:
             await db.definir_thp(self.bot.db, run["id"], atacante.user_id, atacante.thp)
         personagem = await self._personagem_na_run(run, user_id)
+        await self._envenenar(run, estado, personagem, golpes)
         if personagem:
             await self._totem_do_golpe(run, personagem, atacante, golpes)
 

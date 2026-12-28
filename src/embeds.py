@@ -878,6 +878,8 @@ MARCA_AMEACA = "❗"
 # trocar um deixava os outros para trás.
 MARCA_CAIDO = "⚰️"
 MARCA_ATORDOADO = "😵"
+# A criatura envenenada pelo Cunning Strike.
+MARCA_ENVENENADO = "🐍"
 # A criatura que cai está ABATIDA, e o personagem fica caído: a criatura não
 # volta, e é por isso que são dois símbolos e não um.
 MARCA_ABATIDO = "☠️"
@@ -917,6 +919,8 @@ def _linha_inimigo(i, marcado: bool = False) -> str:
         )
         + (f" {MARCA_ATORDOADO} *atordoado*"
            if getattr(i, "atordoado", False) else "")
+        + (f" {MARCA_ENVENENADO} *envenenado*"
+           if getattr(i, "envenenado", False) else "")
     )
 
 

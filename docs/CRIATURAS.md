@@ -49,7 +49,8 @@ Eles não valem em jogo: o que vale é o que está nas colunas abaixo.
 | 2 | CR 2 a 4 | 185 |
 | 3 | CR 5 a 8 | 167 |
 | 4 | CR 9 a 13 | 108 |
-| 5 | CR 14 ou mais | 121 |
+| 5 | CR 14 a 17 | 57 |
+| 6 | CR 18 ou mais | 64 |
 
 ## Tier 1 — CR 0 a 1
 
@@ -757,32 +758,19 @@ Eles não valem em jogo: o que vale é o que está nas colunas abaixo.
 | **Yeti Abominável** *(Abominable Yeti)* | 9 | 15 | 137 | Garra +11 2d6+7+2d6 ×2 | **Sopro Gélido** · 10d8 · save CON CD 18 · em 3 · metade quem resiste · *rec. 6+, sai na rodada 1* | âncora, boss · livro XMM |
 | **Yochlol** | 10 | 15 | 153 | Açoite Cáustico +8 6d6+4 ×2 | — | âncora, boss · livro XMM |
 
-## Tier 5 — CR 14 ou mais
+## Tier 5 — CR 14 a 17
 
-121 criaturas.
+57 criaturas.
 
 | Criatura | CR | CA | HP | Golpes por rodada | Habilidade | Notas |
 |---|---|---|---|---|---|---|
 | **Abveku** | 14 | 17 | 209 | Garra Ceifadora +11 3d8+6 ×4 | **Dança Hipnotizante** · save SAB CD 18 · em 3 · atordoa 2 · *rec. 5+, sai na rodada 1* | livro AUD |
-| **Alleria Windrunner** | 21 | 19 | 433 | Adaga do Vazio +13 2d4+6+4d6 ×4 | **Garra do Vazio** · 10d10 · save INT CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
 | **Anciente da Guerra** *(Ancient of War)* | 14 | 18 | 200 | Pancada +13 4d12+8 ×3 | **Fúria da Natureza** · 5d10+10d10 · save DES CD 17 · em 3 · deixa perdicao · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
-| **Anduin Wrynn** | 20 | 18 | 348 | Shalamayne +14 2d10+8+2d12 ×4 | **Saraivada Radiante** · 7d12 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
 | **Ankhtepot** | 17 | 17 | 202 | Rajada de Energia Negativa +11 6d6+5 ×4 | — | livro RHW |
-| **Anub'arak** | 22 | 24 | 216 | Garra Gélida +15 2d12+8+2d12 ×2 | — | livro WoW |
 | **Arauto Val'kyr** *(Val'kyr Herald)* | 14 | 18 | 168 | Lança do Ceifador +11 2d6+6+6d8 ×2 | **Essência Cortada** · 4d8 · save CAR CD 19 · metade quem resiste · *rec. 4+, sai na rodada 1* | livro ICC |
-| **Arquibruxa** *(Arch-hag)* | 21 | 20 | 333 | Garra Espectral +14 3d6+7 ×2 | **Onda Crepitante** · 5d12 · save DES CD 22 · em 3 · metade quem resiste · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Azalin Rex** | 23 | 20 | 390 | Rajada Mística +12 4d12+5 ×3 | — | livro RHW |
-| **Balor** | 19 | 19 | 287 | Chicote de Chamas +14 3d6+8+5d6 · Lâmina de Relâmpago +14 3d8+8+4d10 | — | boss, solo · livro XMM |
-| **Blood-Queen Lana'thel** | 23 | 16 | 315 | Mordida Sanguinária +13 2d8+6+2d8 + deterioracao (save CON CD 25) ×2 | — | livro ICC |
-| **Cataclismo Elemental** *(Elemental Cataclysm)* | 22 | 20 | 370 | Explosão Elemental +15 5d6+8 ×2 | **Evento Cataclísmico** · 13d6 · save DES CD 23 · em 3 · metade quem resiste · *rec. 4+, sai na rodada 1* | boss, solo · livro XMM |
 | **Cavaleiro da Morte** *(Death Knight)* | 17 | 20 | 199 | Lâmina do Pavor +11 2d6+5+3d8 ×3 | **Orbe de Fogo Infernal** · 10d6+10d6 · save DES CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Coisa Ancestral** *(Elder Thing)* | 14 | 16 | 209 | Tentáculo Calmante +10 2d8+5 + efeito (save CON CD 22) ×2 | **Esporos Raspa-Mente** · 10d10+3d6 · save INT CD 18 · em 3 · metade quem resiste · *rec. 6+, sai na rodada 1* | livro RHW |
-| **Colosso** *(Colossus)* | 25 | 23 | 553 | Pancada +18 4d10+10 ×3 | **Raio Divino** · 10d12 · save DES CD 26 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Cthulhu** | 25 | 19 | 385 | Garra Mística +17 2d8+9+2d8 ×3 | **Tentáculo** · 6d6+3d8 · save CON CD 25 · metade quem resiste · *a cada 2 rodadas* | livro RHW |
 | **Cão da Praga** *(Plague-Dog)* | 14 | 16 | 189 | Dilacerar +11 4d6+6+4d6 ×2 | **Dizimar** · 7d8+30 · save CON CD 17 · em 3 · metade quem resiste · *rec. 6+, sai na rodada 1* | matilha · livro ICC |
-| **Deathbringer Saurfang** | 21 | 20 | 266 | Lâmina de Runa Sangrenta +13 2d6+6+1d8 ×3 | **Sangue Fervente** · 10d12 · save CON CD 21 · deixa exaustao · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
-| **Demilich** | 18 | 20 | 180 | Rajada Necrótica +11 7d6 ×3 | **Uivo** · 20d6 · save CON CD 19 · em 3 · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Diabo das Profundezas** *(Pit Fiend)* | 20 | 21 | 337 | Mordida +14 3d6+8 + envenenado (save CON CD 21) · Garra Diabólica +14 4d8+8 ×2 · Maça Ígnea +14 4d6+8+6d6 | — | boss, solo · livro XMM |
 | **Diabo do Gelo** *(Ice Devil)* | 14 | 18 | 228 | Lança de Gelo +10 2d8+5+3d6 ×3 | — | boss, solo · livro XMM |
 | **Draco da Revoada Bronze** *(Bronze Dragonflight Drake)* | 17 | 20 | 275 | Dilacerar +14 9d6+8 ×3 | **Sopro de Areia Escaldante** · 11d6+11d6 · save DES CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
 | **Draco da Revoada Negra** *(Black Dragonflight Drake)* | 16 | 19 | 275 | Dilacerar +13 7d6+8 ×3 | **Sopro de Magma** · 10d6+10d6 · save DES CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
@@ -790,6 +778,69 @@ Eles não valem em jogo: o que vale é o que está nas colunas abaixo.
 | **Dracolich** | 17 | 20 | 225 | Dilacerar +13 2d10+7+1d8 ×3 | **Sopro Necrótico** · 8d12 · save CON CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dracomante Githyanki** *(Githyanki Dracomancer)* | 16 | 18 | 255 | Golpe Dracônico +10 2d6+5+5d6 + medo (save SAB CD 22) ×3 | **Sopro de Dragão Conjurado** · 6d8+6d8 · save DES CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão Azul Adulto** *(Adult Blue Dragon)* | 16 | 19 | 212 | Dilacerar +12 2d8+7+1d10 ×3 | **Sopro de Relâmpago** · 11d10 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Dragão de Bronze Adulto** *(Adult Bronze Dragon)* | 15 | 18 | 212 | Dilacerar +12 2d8+7+1d10 ×3 | **Sopro de Relâmpago** · 10d10 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Dragão de Cobre Adulto** *(Adult Copper Dragon)* | 14 | 18 | 184 | Dilacerar +11 2d10+6+1d8 ×3 | **Sopro Ácido** · 12d8 · save DES CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Dragão de Ouro Adulto** *(Adult Gold Dragon)* | 17 | 19 | 243 | Dilacerar +14 2d8+8+1d8 ×3 | **Sopro de Fogo** · 12d10 · save DES CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Dragão de Prata Adulto** *(Adult Silver Dragon)* | 16 | 19 | 216 | Dilacerar +13 2d8+8+1d8 ×3 | **Sopro Gélido** · 12d8 · save CON CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Dragão Enferrujado** *(Rusted Wyrm)* | 14 | 20 | 231 | Mordida +12 4d10+7 ×2 | **Sopro de Vapor** · 7d12 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro FRAiF |
+| **Dragão Espiritual Adulto** *(Adult Spirit Dragon)* | 15 | 18 | 207 | Dilacerar +11 2d8+6+2d6 ×3 | **Sopro Ruinoso** · 14d8 · save CON CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro FRAiF |
+| **Dragão Gélido** *(Frost Wyrm)* | 17 | 20 | 162 | Dilacerar +13 2d10+7+1d8 ×3 | **Sopro Congelante** · 6d12 · save CON CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
+| **Dragão Negro Adulto** *(Adult Black Dragon)* | 14 | 19 | 195 | Dilacerar +11 2d6+6+1d8 ×3 | **Sopro Ácido** · 12d8 · save DES CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Dragão Verde Adulto** *(Adult Green Dragon)* | 15 | 19 | 207 | Dilacerar +11 2d8+6+2d6 ×3 | **Sopro Venenoso** · 16d6 · save CON CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Dragão Vermelho Adulto** *(Adult Red Dragon)* | 17 | 19 | 256 | Dilacerar +14 1d10+8+2d4 ×3 | **Sopro de Fogo** · 17d6 · save DES CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Esfinge da Bravura** *(Sphinx of Valor)* | 17 | 17 | 199 | Garra +12 4d6+6 ×2 | **Rugido** · 8d10 · save SAB CD 20 · em 3 · deixa medo · atordoa 2 · metade quem resiste · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Festergut** | 17 | 14 | 207 | Garra +11 6d10+5+4d6 ×2 | **Gás Vil** · 10d6 · save CON CD 19 · em 3 · deixa envenenado · atordoa 1 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
+| **Golem de Ferro** *(Iron Golem)* | 16 | 20 | 252 | Braço Laminado +12 3d8+7+3d6 ×2 | **Sopro Venenoso** · 10d10 · save CON CD 18 · em 3 · metade quem resiste · *rec. 6+, sai na rodada 1* | boss, solo · livro XMM |
+| **Goristro** | 17 | 19 | 310 | Chifrada Brutal +13 6d10+7 · Pancada +13 4d10+7 ×2 | — | boss, solo · livro XMM |
+| **Harkon Lukas** | 14 | 15 | 187 | Patada +10 2d10+5 ×2 | **Apresentação Cativante** · save SAB CD 17 · em 3 · atordoa 1 · *a cada 2 rodadas* | livro RHW |
+| **Hazlik** | 14 | 16 | 154 | Rajada Arcana +10 3d10+5 ×3 | **Surto de Magia Selvagem** · 2d12+3d6 · save CON CD 18 · deixa perdicao · *a cada 2 rodadas* | livro RHW |
+| **Immol'thar** | 16 | 17 | 192 | Mordida +12 2d10+7+1d8 ×2 | **Pisotear** · 3d12 · save FOR CD 20 · metade quem resiste · *a cada 2 rodadas* | livro WoW |
+| **King Gordok** | 15 | 16 | 189 | Lâmina Bárbara +12 4d6+7 ×2 | — | livro WoW |
+| **Krik'thir the Gatewatcher** | 17 | 20 | 231 | Garra +14 2d10+8 ×2 | **Teia Mental** · 5d10 · save INT CD 20 · atordoa 1 · metade quem resiste · *a cada 2 rodadas* | matilha · livro WoW |
+| **Marilith** | 16 | 16 | 220 | Lâmina do Pacto +10 1d10+5+2d6 ×6 | **Constrição** · 2d10+4 · save FOR CD 17 · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Phaerimm Ancião** *(Phaerimm Elder)* | 14 | 17 | 218 | Açoite Mental +9 6d8+4 ×3 | — | livro NF |
+| **Planetar** | 16 | 19 | 262 | Espada Radiante +12 2d6+7+4d8 ×3 | **Explosão Sagrada** · 7d6 · save DES CD 20 · em 3 · metade quem resiste · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Praga de Gulthias** *(Gulthias Blight)* | 16 | 20 | 264 | Pancada +12 4d8+7 ×2 | **Raiz Drenadora de Vida** · 2d6+7+4d6 · save CON CD 20 · deixa deterioracao · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Prince Tortheldrin** | 15 | 17 | 178 | Glaive de Guerra +9 1d6+4+3d6 ×3 | **Impacto Arcano** · 8d6 · save FOR CD 18 · *a cada 2 rodadas* | livro WoW |
+| **Ramya Vasavadan** | 15 | 18 | 190 | Lâmina do Pavor +10 2d6+5+2d8 ×3 | **Fogo Vingativo** · 8d6+8d6 · save DES CD 17 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro RHW |
+| **Rebento dos Três Mortos** *(Dead Three Scion)* | 16 | 17 | 221 | Toque da Morte +12 4d8+7 ×2 | — | livro FRAiF |
+| **Rotface** | 17 | 14 | 250 | Garra +12 6d10+6+4d6 ×2 | **Jato de Lodo** · 4d12 · save DES CD 20 · em 3 · metade quem resiste · *a cada 2 rodadas* | livro ICC |
+| **Salamandra Mestra do Inferno** *(Salamander Inferno Master)* | 15 | 18 | 256 | Tridente de Chamas +12 2d8+7+4d6 ×2 | **Rajada Infernal** · 10d6+1d10 · save DES CD 18 · em 3 · deixa exaustao · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Sarrukh Tirano** *(Sarrukh Tyrant)* | 17 | 19 | 256 | Mordida +12 2d6+6+3d8 ×2 | — | livro AUD |
+| **Sem-Rosto N'raqi** *(N'raqi Faceless One)* | 15 | 16 | 209 | Tentáculo +12 4d10+7 ×3 | **Armadilha Mental** · 4d12 · save INT CD 20 · em 3 · atordoa 1 · *rec. 4+, sai na rodada 1* | livro WoW |
+| **Senhor das Múmias** *(Mummy Lord)* | 15 | 17 | 187 | Punho Putrefato +9 2d10+4+3d6 + deterioracao (save CON CD 21) | **Olhar Aterrador** · 6d6+4 · save SAB CD 17 · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Shivarra** | 16 | 17 | 199 | Lâmina Vil +10 2d10+5+2d6 ×6 | — | livro WoW |
+| **Sister Svalna** | 16 | 19 | 262 | Lança de Osso +12 2d6+7+4d8 ×3 | **Onda Divina** · 7d6 · save DES CD 20 · em 3 · metade quem resiste · *a cada 2 rodadas* | livro ICC |
+| **Strahd von Zarovich** | 15 | 16 | 204 | Golpe Mortal +9 1d8+4+4d6 ×2 | **Mordida** · 1d6+4+3d6 · save CON CD 17 · deixa deterioracao · *a cada 2 rodadas* | livro RHW |
+| **Tartaruga-Dragão** *(Dragon Turtle)* | 17 | 20 | 356 | Mordida +13 3d10+7+2d6 ×3 | **Sopro de Vapor** · 16d6 · save CON CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Tirano da Morte** *(Death Tyrant)* | 14 | 19 | 195 | Mordida +9 2d8+4 | **Raios Oculares** · 3d10 · save CON CD 17 · em 3 · deixa envenenado · metade quem resiste · *a cada 1 rodadas* | boss, solo · livro XMM |
+| **Tirion Fordring** | 15 | 18 | 202 | Ashbringer +13 2d6+8+5d10 ×3 | — | livro ICC |
+| **Vampiro Infernalista** *(Vampire Infernalist)* | 14 | 16 | 172 | Garra de Fogo Infernal +9 2d8+4+3d6 ×2 | **Mordida** · 1d4+4+3d10 · save CON CD 18 · deixa deterioracao · *a cada 2 rodadas* | livro ABH |
+| **Vampiro Senhor Umbral** *(Vampire Umbral Lord)* | 15 | 16 | 187 | Golpe Sepulcral +10 1d8+5+3d8 ×2 | **Dreno Sanguíneo** · 4d6 · save CON CD 18 · deixa deterioracao · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Venomante Nerubiano** *(Nerubian Venomancer)* | 14 | 18 | 209 | Garra Venenosa +12 2d12+7+2d10 ×3 | **Explosão de Teia** · 6d12 · save DES CD 20 · em 3 · atordoa 1 · *rec. 5+, sai na rodada 1* | livro WoW |
+| **Verme Púrpura** *(Purple Worm)* | 15 | 18 | 247 | Mordida +14 3d8+9 + efeito (save CON CD 26) · Ferrão da Cauda +14 2d6+9+10d6 | **Engolir** · 5d6 · save FOR CD 19 · em 3 · deixa perdicao · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Xelnene Thrul** | 17 | 17 | 208 | Rajada Arcana +11 5d10+5 ×4 | — | livro AUD |
+| **Yithiano** *(Yithian)* | 15 | 14 | 180 | Pinça +9 4d6+4 ×3 | **Sorver** · 3d6+5 · save INT CD 18 · deixa deterioracao · *a cada 2 rodadas* | livro RHW |
+
+## Tier 6 — CR 18 ou mais
+
+64 criaturas.
+
+| Criatura | CR | CA | HP | Golpes por rodada | Habilidade | Notas |
+|---|---|---|---|---|---|---|
+| **Alleria Windrunner** | 21 | 19 | 433 | Adaga do Vazio +13 2d4+6+4d6 ×4 | **Garra do Vazio** · 10d10 · save INT CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
+| **Anduin Wrynn** | 20 | 18 | 348 | Shalamayne +14 2d10+8+2d12 ×4 | **Saraivada Radiante** · 7d12 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
+| **Anub'arak** | 22 | 24 | 216 | Garra Gélida +15 2d12+8+2d12 ×2 | — | livro WoW |
+| **Arquibruxa** *(Arch-hag)* | 21 | 20 | 333 | Garra Espectral +14 3d6+7 ×2 | **Onda Crepitante** · 5d12 · save DES CD 22 · em 3 · metade quem resiste · *a cada 2 rodadas* | boss, solo · livro XMM |
+| **Azalin Rex** | 23 | 20 | 390 | Rajada Mística +12 4d12+5 ×3 | — | livro RHW |
+| **Balor** | 19 | 19 | 287 | Chicote de Chamas +14 3d6+8+5d6 · Lâmina de Relâmpago +14 3d8+8+4d10 | — | boss, solo · livro XMM |
+| **Blood-Queen Lana'thel** | 23 | 16 | 315 | Mordida Sanguinária +13 2d8+6+2d8 + deterioracao (save CON CD 25) ×2 | — | livro ICC |
+| **Cataclismo Elemental** *(Elemental Cataclysm)* | 22 | 20 | 370 | Explosão Elemental +15 5d6+8 ×2 | **Evento Cataclísmico** · 13d6 · save DES CD 23 · em 3 · metade quem resiste · *rec. 4+, sai na rodada 1* | boss, solo · livro XMM |
+| **Colosso** *(Colossus)* | 25 | 23 | 553 | Pancada +18 4d10+10 ×3 | **Raio Divino** · 10d12 · save DES CD 26 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Cthulhu** | 25 | 19 | 385 | Garra Mística +17 2d8+9+2d8 ×3 | **Tentáculo** · 6d6+3d8 · save CON CD 25 · metade quem resiste · *a cada 2 rodadas* | livro RHW |
+| **Deathbringer Saurfang** | 21 | 20 | 266 | Lâmina de Runa Sangrenta +13 2d6+6+1d8 ×3 | **Sangue Fervente** · 10d12 · save CON CD 21 · deixa exaustao · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
+| **Demilich** | 18 | 20 | 180 | Rajada Necrótica +11 7d6 ×3 | **Uivo** · 20d6 · save CON CD 19 · em 3 · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
+| **Diabo das Profundezas** *(Pit Fiend)* | 20 | 21 | 337 | Mordida +14 3d6+8 + envenenado (save CON CD 21) · Garra Diabólica +14 4d8+8 ×2 · Maça Ígnea +14 4d6+8+6d6 | — | boss, solo · livro XMM |
 | **Dragão Azul Ancião** *(Ancient Blue Dragon)* | 23 | 22 | 481 | Dilacerar +16 2d8+9+2d10 ×3 | **Sopro de Relâmpago** · 16d10 · save DES CD 23 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão Branco Ancião** *(Ancient White Dragon)* | 20 | 20 | 333 | Dilacerar +14 2d8+8+2d6 ×3 | **Sopro Gélido** · 14d8 · save CON CD 22 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão da Revoada Azul** *(Blue Dragonflight Dragon)* | 20 | 21 | 296 | Dilacerar +15 5d6+9 ×3 | **Sopro Congela-Magia** · 17d6 · save CON CD 22 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
@@ -797,92 +848,49 @@ Eles não valem em jogo: o que vale é o que está nas colunas abaixo.
 | **Dragão da Revoada Negra** *(Black Dragonflight Dragon)* | 22 | 21 | 351 | Dilacerar +16 7d6+9 ×3 | **Sopro de Magma** · 10d6+10d6 · save DES CD 23 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
 | **Dragão da Revoada Verde** *(Green Dragonflight Dragon)* | 19 | 21 | 222 | Dilacerar +15 5d6+9 ×3 | **Sopro de Gás Esmeralda** · 7d6+7d6 · save CON CD 22 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
 | **Dragão da Revoada Vermelha** *(Red Dragonflight Dragon)* | 21 | 21 | 296 | Dilacerar +16 6d6+9 ×3 | **Sopro de Fogo Arrasador** · 20d6 · save DES CD 23 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro WoW |
-| **Dragão de Bronze Adulto** *(Adult Bronze Dragon)* | 15 | 18 | 212 | Dilacerar +12 2d8+7+1d10 ×3 | **Sopro de Relâmpago** · 10d10 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão de Bronze Ancião** *(Ancient Bronze Dragon)* | 22 | 22 | 444 | Dilacerar +16 2d8+9+2d8 ×3 | **Sopro de Relâmpago** · 15d10 · save DES CD 23 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Dragão de Cobre Adulto** *(Adult Copper Dragon)* | 14 | 18 | 184 | Dilacerar +11 2d10+6+1d8 ×3 | **Sopro Ácido** · 12d8 · save DES CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão de Cobre Ancião** *(Ancient Copper Dragon)* | 21 | 21 | 367 | Dilacerar +15 2d10+8+2d8 ×3 | **Sopro Ácido** · 14d8 · save DES CD 22 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão de Latão Ancião** *(Ancient Brass Dragon)* | 20 | 20 | 332 | Dilacerar +14 2d10+8+2d6 ×3 | **Sopro de Fogo** · 13d8 · save DES CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Dragão de Ouro Adulto** *(Adult Gold Dragon)* | 17 | 19 | 243 | Dilacerar +14 2d8+8+1d8 ×3 | **Sopro de Fogo** · 12d10 · save DES CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão de Ouro Ancião** *(Ancient Gold Dragon)* | 24 | 22 | 546 | Dilacerar +17 2d8+10+2d8 ×3 | **Sopro de Fogo** · 13d10 · save DES CD 24 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Dragão de Prata Adulto** *(Adult Silver Dragon)* | 16 | 19 | 216 | Dilacerar +13 2d8+8+1d8 ×3 | **Sopro Gélido** · 12d8 · save CON CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão de Prata Ancião** *(Ancient Silver Dragon)* | 23 | 22 | 468 | Dilacerar +17 2d8+10+2d8 ×3 | **Sopro Gélido** · 15d8 · save CON CD 24 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Dragão Enferrujado** *(Rusted Wyrm)* | 14 | 20 | 231 | Mordida +12 4d10+7 ×2 | **Sopro de Vapor** · 7d12 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro FRAiF |
-| **Dragão Espiritual Adulto** *(Adult Spirit Dragon)* | 15 | 18 | 207 | Dilacerar +11 2d8+6+2d6 ×3 | **Sopro Ruinoso** · 14d8 · save CON CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro FRAiF |
 | **Dragão Espiritual Ancião** *(Ancient Spirit Dragon)* | 22 | 21 | 420 | Dilacerar +15 2d10+8+2d8 ×3 | **Sopro Ruinoso** · 16d8 · save CON CD 22 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro FRAiF |
-| **Dragão Gélido** *(Frost Wyrm)* | 17 | 20 | 162 | Dilacerar +13 2d10+7+1d8 ×3 | **Sopro Congelante** · 6d12 · save CON CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
-| **Dragão Negro Adulto** *(Adult Black Dragon)* | 14 | 19 | 195 | Dilacerar +11 2d6+6+1d8 ×3 | **Sopro Ácido** · 12d8 · save DES CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão Negro Ancião** *(Ancient Black Dragon)* | 21 | 22 | 367 | Dilacerar +15 2d8+8+2d8 ×3 | **Sopro Ácido** · 15d8 · save DES CD 22 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão Profundo Ancião** *(Ancient Deep Dragon)* | 18 | 20 | 247 | Dilacerar +12 2d10+6+1d10 ×3 | **Sopro de Pesadelo** · 8d10 · save SAB CD 20 · em 3 · deixa medo · metade quem resiste · *rec. 5+, sai na rodada 1* | livro FRAiF |
-| **Dragão Verde Adulto** *(Adult Green Dragon)* | 15 | 19 | 207 | Dilacerar +11 2d8+6+2d6 ×3 | **Sopro Venenoso** · 16d6 · save CON CD 18 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão Verde Ancião** *(Ancient Green Dragon)* | 22 | 21 | 402 | Dilacerar +15 2d8+8+3d6 ×3 | **Sopro Venenoso** · 22d6 · save CON CD 22 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Dragão Vermelho Adulto** *(Adult Red Dragon)* | 17 | 19 | 256 | Dilacerar +14 1d10+8+2d4 ×3 | **Sopro de Fogo** · 17d6 · save DES CD 21 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Dragão Vermelho Ancião** *(Ancient Red Dragon)* | 24 | 22 | 507 | Dilacerar +17 2d8+10+3d6 ×3 | **Sopro de Fogo** · 26d6 · save DES CD 24 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Emissário Maior da Cria Estelar** *(Greater Star Spawn Emissary)* | 21 | 15 | 304 | Bocarra Açoitante +14 4d12+7+4d8 ×2 | **Bile Sobrenatural** · 12d8 · save DES CD 23 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro RHW |
 | **Emissário Menor da Cria Estelar** *(Lesser Star Spawn Emissary)* | 19 | 19 | 241 | Bocarra Açoitante +11 2d10+5+3d8 ×3 | **Inverter Carne** · 4d10+7 · save CON CD 21 · *a cada 2 rodadas* | livro RHW |
 | **Empíreo** *(Empyrean)* | 23 | 22 | 346 | Arma Sagrada +17 6d6+10 + efeito (save CON CD 29) ×2 | — | boss, solo · livro XMM |
-| **Esfinge da Bravura** *(Sphinx of Valor)* | 17 | 17 | 199 | Garra +12 4d6+6 ×2 | **Rugido** · 8d10 · save SAB CD 20 · em 3 · deixa medo · atordoa 2 · metade quem resiste · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Festergut** | 17 | 14 | 207 | Garra +11 6d10+5+4d6 ×2 | **Gás Vil** · 10d6 · save CON CD 19 · em 3 · deixa envenenado · atordoa 1 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
 | **General Sem-Rosto N'raqi** *(N'raqi Faceless General)* | 21 | 21 | 325 | Pinça +15 2d6+8+4d8 ×2 | **Rajada Mental** · 6d6+8 · save INT CD 23 · em 3 · atordoa 1 · metade quem resiste · *rec. 4+, sai na rodada 1* | livro WoW |
-| **Golem de Ferro** *(Iron Golem)* | 16 | 20 | 252 | Braço Laminado +12 3d8+7+3d6 ×2 | **Sopro Venenoso** · 10d10 · save CON CD 18 · em 3 · metade quem resiste · *rec. 6+, sai na rodada 1* | boss, solo · livro XMM |
-| **Goristro** | 17 | 19 | 310 | Chifrada Brutal +13 6d10+7 · Pancada +13 4d10+7 ×2 | — | boss, solo · livro XMM |
 | **Hadronox** | 18 | 20 | 232 | Mordida +14 2d10+8+2d6 ×2 | **Veneno Sanguessuga** · 4d6 · save CON CD 19 · em 3 · deixa envenenado · *rec. 5+, sai na rodada 1* | livro WoW |
-| **Harkon Lukas** | 14 | 15 | 187 | Patada +10 2d10+5 ×2 | **Apresentação Cativante** · save SAB CD 17 · em 3 · atordoa 1 · *a cada 2 rodadas* | livro RHW |
-| **Hazlik** | 14 | 16 | 154 | Rajada Arcana +10 3d10+5 ×3 | **Surto de Magia Selvagem** · 2d12+3d6 · save CON CD 18 · deixa perdicao · *a cada 2 rodadas* | livro RHW |
 | **Illidan Stormrage** | 24 | 20 | 430 | Choque de Chamas +14 4d10 · Glaive de Guerra +14 2d10+7+3d12 ×2 | **Rajada Sombria** · 8d6 · save DES CD 22 · em 3 · metade quem resiste · *a cada 2 rodadas* | livro WoW |
-| **Immol'thar** | 16 | 17 | 192 | Mordida +12 2d10+7+1d8 ×2 | **Pisotear** · 3d12 · save FOR CD 20 · metade quem resiste · *a cada 2 rodadas* | livro WoW |
 | **Jaina Proudmoore** | 22 | 17 | 450 | Cajado de Antonidas +14 2d6+7+4d8 ×3 | **Lança Estilhaçante** · 8d8 · save DES CD 22 · *rec. 5+, sai na rodada 1* | livro WoW |
-| **King Gordok** | 15 | 16 | 189 | Lâmina Bárbara +12 4d6+7 ×2 | — | livro WoW |
 | **Kraken** | 23 | 18 | 481 | Tentáculo +17 4d6+10 + efeito (save CON CD 29) ×2 | **Engolir** · 3d8+10+7d6 · save DES CD 25 · em 4 · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Krik'thir the Gatewatcher** | 17 | 20 | 231 | Garra +14 2d10+8 ×2 | **Teia Mental** · 5d10 · save INT CD 20 · atordoa 1 · metade quem resiste · *a cada 2 rodadas* | matilha · livro WoW |
 | **Lady Deathwhisper** | 21 | 20 | 150 | Seta Sombria +13 3d12+6 ×3 | — | livro ICC |
 | **Lich** | 21 | 20 | 315 | Rajada Mística +12 4d12+5 ×3 | — | boss, solo · livro XMM |
 | **Lich King Arthas** | 25 | 20 | 500 | Frostmourne +18 2d6+10+2d12 + efeito (save CON CD 23) ×2 | — | livro WoW |
 | **Lord Marrowgar** | 21 | 21 | 345 | Machado do Trono de Gelo +14 1d12+7+1d12 · Corte de Osso +14 2d10+7 ×2 | **Cemitério de Espinhos de Osso** · 4d6 · save DES CD 21 · em 3 · atordoa 1 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
 | **Lord Soth of Sithicus** | 19 | 18 | 228 | Marca do Renegado +12 1d8+6+3d8 ×3 | **Fogo Cataclísmico** · 7d6+7d6 · save DES CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro RHW |
-| **Marilith** | 16 | 16 | 220 | Lâmina do Pacto +10 1d10+5+2d6 ×6 | **Constrição** · 2d10+4 · save FOR CD 17 · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
 | **Massa da Aniquilação** *(Blob of Annihilation)* | 23 | 18 | 448 | Pseudópode +15 3d10+8 ×2 | **Engolfar** · 6d6 · save FOR CD 23 · em 3 · atordoa 2 · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Phaerimm Ancião** *(Phaerimm Elder)* | 14 | 17 | 218 | Açoite Mental +9 6d8+4 ×3 | — | livro NF |
-| **Planetar** | 16 | 19 | 262 | Espada Radiante +12 2d6+7+4d8 ×3 | **Explosão Sagrada** · 7d6 · save DES CD 20 · em 3 · metade quem resiste · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Praga de Gulthias** *(Gulthias Blight)* | 16 | 20 | 264 | Pancada +12 4d8+7 ×2 | **Raiz Drenadora de Vida** · 2d6+7+4d6 · save CON CD 20 · deixa deterioracao · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
 | **Prince Keleseth** | 18 | 16 | 475 | Golpe Sepulcral +12 1d8+6+4d8 ×2 | **Dreno Sanguíneo** · 4d6 · save CON CD 20 · deixa deterioracao · *a cada 2 rodadas* | livro ICC |
 | **Prince Taldaram** | 18 | 16 | 475 | Golpe Sepulcral +12 1d8+6+4d8 ×2 | **Fagulhas Cintilantes** · 7d8 · save DES CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
-| **Prince Tortheldrin** | 15 | 17 | 178 | Glaive de Guerra +9 1d6+4+3d6 ×3 | **Impacto Arcano** · 8d6 · save FOR CD 18 · *a cada 2 rodadas* | livro WoW |
 | **Prince Valanar** | 18 | 16 | 475 | Golpe Sepulcral +12 1d8+6+4d8 ×2 | **Bomba Cinética** · 12d6 · save DES CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
 | **Professor Putricide, Phase 1** | 20 | 17 | 299 | Debater-se +12 2d12+6 ×2 | **Gerar Gosma Volátil** · 12d12 · save DES CD 20 · em 3 · metade quem resiste · *a cada 2 rodadas* | livro ICC |
 | **Ragnaros** | 23 | 20 | 296 | Esmagamento de Sulfuras +15 4d6+8+4d6 + efeito (save DES CD 23) ×2 | **Explosão de Magma** · 12d6 · save DES CD 23 · em 3 · metade quem resiste · *rec. 4+, sai na rodada 1* | livro WoW |
-| **Ramya Vasavadan** | 15 | 18 | 190 | Lâmina do Pavor +10 2d6+5+2d8 ×3 | **Fogo Vingativo** · 8d6+8d6 · save DES CD 17 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro RHW |
-| **Rebento dos Três Mortos** *(Dead Three Scion)* | 16 | 17 | 221 | Toque da Morte +12 4d8+7 ×2 | — | livro FRAiF |
 | **Rendelith** | 18 | 20 | 294 | Martelo de Pedra +13 4d6+7 ×2 | — | livro AUD |
-| **Rotface** | 17 | 14 | 250 | Garra +12 6d10+6+4d6 ×2 | **Jato de Lodo** · 4d12 · save DES CD 20 · em 3 · metade quem resiste · *a cada 2 rodadas* | livro ICC |
-| **Salamandra Mestra do Inferno** *(Salamander Inferno Master)* | 15 | 18 | 256 | Tridente de Chamas +12 2d8+7+4d6 ×2 | **Rajada Infernal** · 10d6+1d10 · save DES CD 18 · em 3 · deixa exaustao · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Sammaster (Dracolich Form)** | 22 | 20 | 276 | Dilacerar +14 2d10+7+4d8 ×3 | **Sopro Corrosivo** · 8d12 · save CON CD 20 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro FRAiF |
 | **Sammaster (Lich Form)** | 22 | 18 | 322 | Rajada Corrosiva +13 5d12+6 ×3 | — | livro FRAiF |
 | **Sarrukh Reerguido** *(Arisen Sarrukh)* | 18 | 18 | 273 | Tridente +12 6d8+6 ×3 | **Teleporte Venenoso** · 4d10 · save CON CD 20 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro AUD |
-| **Sarrukh Tirano** *(Sarrukh Tyrant)* | 17 | 19 | 256 | Mordida +12 2d6+6+3d8 ×2 | — | livro AUD |
 | **Scarlet Champion Herod** | 18 | 17 | 209 | Machado Grande +11 2d12+5+4d6 ×3 | — | livro WoW |
-| **Sem-Rosto N'raqi** *(N'raqi Faceless One)* | 15 | 16 | 209 | Tentáculo +12 4d10+7 ×3 | **Armadilha Mental** · 4d12 · save INT CD 20 · em 3 · atordoa 1 · *rec. 4+, sai na rodada 1* | livro WoW |
-| **Senhor das Múmias** *(Mummy Lord)* | 15 | 17 | 187 | Punho Putrefato +9 2d10+4+3d6 + deterioracao (save CON CD 21) | **Olhar Aterrador** · 6d6+4 · save SAB CD 17 · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
 | **Senhor do Abismo** *(Pit Lord)* | 20 | 20 | 362 | Glaive de Guerra Vil +14 3d10+8+3d8 ×3 | **Chuva de Fogo Vil** · 8d6+8d6 · save DES CD 21 · em 3 · metade quem resiste · *a cada 2 rodadas* | livro WoW |
 | **Senhor dos Animais** *(Animal Lord)* | 20 | 19 | 323 | Dilacerar +13 2d6+7+2d6 ×2 | **Espírito Animal** · 4d10+6 · save DES CD 20 · metade quem resiste · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Shivarra** | 16 | 17 | 199 | Lâmina Vil +10 2d10+5+2d6 ×6 | — | livro WoW |
 | **Sindragosa** | 23 | 20 | 367 | Dilacerar +14 2d10+7+1d8 ×3 | **Sopro Congelante** · 8d12 · save CON CD 22 · em 3 · atordoa 1 · metade quem resiste · *rec. 5+, sai na rodada 1* | livro ICC |
-| **Sister Svalna** | 16 | 19 | 262 | Lança de Osso +12 2d6+7+4d8 ×3 | **Onda Divina** · 7d6 · save DES CD 20 · em 3 · metade quem resiste · *a cada 2 rodadas* | livro ICC |
 | **Solar** | 21 | 21 | 297 | Espada Voadora +15 4d6+8+8d8 ×2 | **Arco da Matança** · 4d8+6+8d8 · save DES CD 21 · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Strahd von Zarovich** | 15 | 16 | 204 | Golpe Mortal +9 1d8+4+4d6 ×2 | **Mordida** · 1d6+4+3d6 · save CON CD 17 · deixa deterioracao · *a cada 2 rodadas* | livro RHW |
 | **Sylvanas Windrunner** | 23 | 20 | 475 | Adaga Sombria +14 2d4+7+4d8 ×3 | **Lamento da Banshee** · 10d8 · save CON CD 22 · em 3 · *rec. 6+, sai na rodada 1* | livro WoW |
 | **Szass Tam** | 23 | 20 | 397 | Toque Paralisante +13 3d6+6 + efeito (save CON CD 25) ×3 | — | livro AUD |
 | **Tarrasque** | 30 | 25 | 697 | Mordida +19 4d12+10 + efeito (save CON CD 31) · Garra +19 4d8+10 ×3 | **Bramido Trovejante** · 12d12 · save CON CD 27 · em 3 · deixa medo · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
-| **Tartaruga-Dragão** *(Dragon Turtle)* | 17 | 20 | 356 | Mordida +13 3d10+7+2d6 ×3 | **Sopro de Vapor** · 16d6 · save CON CD 19 · em 3 · metade quem resiste · *rec. 5+, sai na rodada 1* | boss, solo · livro XMM |
 | **Thrall** | 22 | 19 | 475 | Dra'gora +13 2d10+6 ×3 | **Corrente de Relâmpagos** · 8d8 · save DES CD 21 · *rec. 4+, sai na rodada 1* | livro WoW |
-| **Tirano da Morte** *(Death Tyrant)* | 14 | 19 | 195 | Mordida +9 2d8+4 | **Raios Oculares** · 3d10 · save CON CD 17 · em 3 · deixa envenenado · metade quem resiste · *a cada 1 rodadas* | boss, solo · livro XMM |
-| **Tirion Fordring** | 15 | 18 | 202 | Ashbringer +13 2d6+8+5d10 ×3 | — | livro ICC |
 | **Valindra Shadowmantle** | 21 | 20 | 315 | Rajada Mística +12 4d12+5 ×3 | **Agarrão Mortal** · 6d12+6d12 · save DES CD 20 · em 3 · atordoa 2 · *rec. 5+, sai na rodada 1* | livro FRAiF |
-| **Vampiro Infernalista** *(Vampire Infernalist)* | 14 | 16 | 172 | Garra de Fogo Infernal +9 2d8+4+3d6 ×2 | **Mordida** · 1d4+4+3d10 · save CON CD 18 · deixa deterioracao · *a cada 2 rodadas* | livro ABH |
-| **Vampiro Senhor Umbral** *(Vampire Umbral Lord)* | 15 | 16 | 187 | Golpe Sepulcral +10 1d8+5+3d8 ×2 | **Dreno Sanguíneo** · 4d6 · save CON CD 18 · deixa deterioracao · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Venomante Nerubiano** *(Nerubian Venomancer)* | 14 | 18 | 209 | Garra Venenosa +12 2d12+7+2d10 ×3 | **Explosão de Teia** · 6d12 · save DES CD 20 · em 3 · atordoa 1 · *rec. 5+, sai na rodada 1* | livro WoW |
-| **Verme Púrpura** *(Purple Worm)* | 15 | 18 | 247 | Mordida +14 3d8+9 + efeito (save CON CD 26) · Ferrão da Cauda +14 2d6+9+10d6 | **Engolir** · 5d6 · save FOR CD 19 · em 3 · deixa perdicao · atordoa 1 · *a cada 2 rodadas* | boss, solo · livro XMM |
-| **Xelnene Thrul** | 17 | 17 | 208 | Rajada Arcana +11 5d10+5 ×4 | — | livro AUD |
-| **Yithiano** *(Yithian)* | 15 | 14 | 180 | Pinça +9 4d6+4 ×3 | **Sorver** · 3d6+5 · save INT CD 18 · deixa deterioracao · *a cada 2 rodadas* | livro RHW |
 | **Zlan** | 18 | 18 | 199 | Pancada +11 3d4+5+4d10 ×3 | — | livro FRAiF |
 
 ---

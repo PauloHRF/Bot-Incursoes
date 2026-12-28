@@ -11,7 +11,7 @@ então CA e acerto já saem daqui com ele somado.
 """
 from __future__ import annotations
 
-from dataclasses import dataclass, field
+from dataclasses import dataclass, field, replace
 from typing import Optional
 
 from .habilidades import (
@@ -115,12 +115,25 @@ class Classe:
         """
         feitas = escolhas or {}
         teto = min(tier(nivel), max(self.tiers))
+        todas = [(t, h) for t in range(1, teto + 1) for h in self.habilidades.get(t, [])]
+        # As opções que ele tomou. Duas mexem na própria lista: a do Mystic
+        # Arcanum `destrava` uma magia de outro tier, e a Segunda Leitura do
+        # mago dá usos a mais.
+        tomadas = [
+            o for _t, h in todas for o in (h.escolha or {}).get("opcoes", [])
+            if feitas.get(h.id) == o["id"]
+        ]
+        destravadas = {o["destrava"] for o in tomadas if o.get("destrava")}
+        extra = max(
+            ((o.get("efeito") or {}).get("usos_por_descanso", 0) for o in tomadas),
+            default=0,
+        )
         return [
-            (t, h)
-            for t in range(1, teto + 1)
-            for h in self.habilidades.get(t, [])
+            (t, _com_mais_usos(h, extra) if extra else h)
+            for t, h in todas
             if h.exige_escolha is None
             or feitas.get(h.exige_escolha[0]) == h.exige_escolha[1]
+            or h.id in destravadas
         ]
 
     def habilidades_do_tier(self, tier_alvo: int) -> list[Habilidade]:
@@ -133,6 +146,16 @@ __all__ = [
     "classe", "efeitos", "habilidades", "numeros", "saves", "saves_fortes",
     "tier_maximo_com_tabela",
 ]
+
+
+def _com_mais_usos(h: Habilidade, extra: int) -> Habilidade:
+    """A mesma habilidade com `extra` usos por descanso, no número e no texto."""
+    if not h.usos or h.escopo != "descanso":
+        return h
+    return replace(
+        h, usos={**h.usos, "vezes": h.vezes + extra},
+        texto=h.texto.replace(f"{h.vezes}x por", f"{h.vezes + extra}x por", 1),
+    )
 
 
 def _tabela(linhas: list[tuple]) -> dict[int, NumerosDoTier]:
@@ -153,6 +176,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 16, 6, 4, 8, 7, "4d6+4"),
                 (59, 17, 6, 5, 10, 8, "5d6+5"),
                 (73, 18, 6, 5, 11, 10, "6d6+5"),
+                (87, 19, 6, 6, 13, 11, "7d6+5"),
             ]),
         ),
         Classe(
@@ -165,6 +189,7 @@ CLASSES: dict[str, Classe] = {
                 (63, 17, 3, 4, 8, 8, "1d12+7"),
                 (83, 18, 3, 5, 10, 9, "1d12+7"),
                 (103, 19, 3, 5, 11, 11, "1d12+9"),
+                (123, 20, 3, 6, 13, 12, "1d12+10"),
             ]),
         ),
         Classe(
@@ -177,6 +202,7 @@ CLASSES: dict[str, Classe] = {
                 (57, 19, 3, 4, 8, 8, "1d10+6"),
                 (75, 20, 3, 5, 10, 9, "1d10+8"),
                 (93, 21, 3, 5, 11, 11, "1d10+10"),
+                (111, 22, 3, 6, 13, 12, "1d10+10"),
             ]),
         ),
         Classe(
@@ -189,6 +215,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 18, 6, 4, 8, 8, "1d8+4"),
                 (59, 19, 6, 5, 10, 9, "1d8+5"),
                 (73, 20, 7, 5, 11, 11, "1d10+5"),
+                (87, 21, 7, 6, 13, 12, "1d10+6"),
             ]),
         ),
         Classe(
@@ -205,6 +232,7 @@ CLASSES: dict[str, Classe] = {
                 (51, 16, 7, 4, 8, 8, "1d8+4"),
                 (67, 16, 7, 5, 10, 9, "1d8+5"),
                 (83, 17, 8, 5, 11, 10, "1d8+5"),
+                (99, 18, 8, 6, 13, 11, "1d10+6"),
             ]),
         ),
         Classe(
@@ -217,6 +245,7 @@ CLASSES: dict[str, Classe] = {
                 (57, 19, 4, 4, 8, 8, "1d8+6"),
                 (75, 20, 4, 5, 10, 9, "1d8+6"),
                 (93, 21, 5, 5, 11, 11, "1d8+7"),
+                (111, 22, 5, 6, 13, 12, "1d8+8"),
             ]),
         ),
         Classe(
@@ -229,6 +258,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 18, 6, 4, 8, 8, "1d6+4"),
                 (59, 19, 6, 5, 10, 9, "1d8+5"),
                 (73, 20, 7, 5, 11, 11, "1d10+5"),
+                (87, 21, 7, 6, 13, 12, "1d10+6"),
             ]),
         ),
         Classe(
@@ -241,6 +271,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 17, 5, 4, 8, 8, "2d8"),
                 (59, 18, 5, 5, 10, 9, "2d8"),
                 (73, 19, 6, 5, 11, 11, "3d8"),
+                (87, 20, 6, 6, 13, 12, "3d8"),
             ]),
         ),
         # O HP é o do Clérigo porque os dois são classes de d8. O dado de dano
@@ -258,6 +289,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 18, 5, 4, 8, 8, "2d10"),
                 (59, 19, 5, 5, 10, 9, "2d10"),
                 (73, 20, 6, 5, 11, 11, "3d10"),
+                (87, 21, 6, 6, 13, 12, "4d10"),
             ]),
         ),
         # O mais frouxo do jogo, de propósito. O HP segue o padrão exato das
@@ -265,7 +297,7 @@ CLASSES: dict[str, Classe] = {
         # d8 sobe 14 —, então o d6 do Mago sobe 12. A CA é a pior de todas,
         # porque ele não veste armadura. E a coluna de dano não é arma: é o
         # cantrip (Fire Bolt, Ray of Frost), na progressão do 5e comprimida em
-        # cinco tiers. Ele mata rápido porque morre rápido.
+        # seis tiers. Ele mata rápido porque morre rápido.
         Classe(
             "mago",
             "Mago",
@@ -276,6 +308,7 @@ CLASSES: dict[str, Classe] = {
                 (39, 15, 5, 4, 8, 8, "2d10"),
                 (51, 16, 5, 5, 10, 9, "3d10"),
                 (63, 17, 6, 5, 11, 11, "3d10"),
+                (75, 18, 6, 6, 13, 12, "4d10"),
             ]),
         ),
         # Classe de d8, então o HP é o do Clérigo e do Artífice. A CA fica
@@ -294,6 +327,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 16, 5, 4, 8, 8, "2d10"),
                 (59, 17, 5, 5, 10, 9, "2d10"),
                 (73, 18, 6, 5, 11, 11, "3d10"),
+                (87, 19, 6, 6, 13, 12, "3d10"),
             ]),
         ),
         # O quarto d8, e o unico com um trade de verdade: o livro diz que ele
@@ -310,6 +344,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 17, 5, 4, 8, 8, "2d8"),
                 (59, 18, 5, 5, 10, 9, "2d8"),
                 (73, 19, 6, 5, 11, 11, "2d8"),
+                (87, 20, 6, 6, 13, 12, "3d8"),
             ]),
         ),
         # Mesma tabela do Mago, de proposito: os dois sao d6 e conjuram, e o
@@ -326,6 +361,7 @@ CLASSES: dict[str, Classe] = {
                 (39, 15, 5, 4, 8, 8, "2d10"),
                 (51, 16, 5, 5, 10, 9, "2d10"),
                 (63, 17, 6, 5, 11, 11, "4d10"),
+                (75, 18, 6, 6, 13, 12, "5d10"),
             ]),
         ),
         # Suporte puro. HP e CA do Bruxo (d8, couro), e o cantrip no piso: o
@@ -344,6 +380,7 @@ CLASSES: dict[str, Classe] = {
                 (45, 15, 5, 4, 8, 8, "2d6"),
                 (58, 15, 5, 5, 10, 9, "2d6"),
                 (71, 16, 6, 5, 11, 11, "3d6"),
+                (84, 17, 6, 6, 13, 12, "3d6"),
             ]),
         ),
     )
@@ -438,7 +475,9 @@ def efeitos(
 
     `escolhas` é o que o jogador decidiu em cada tier: {habilidade_id: valor}.
     """
-    lista = [h for _tier, h in habilidades(identificador, nivel)]
+    # Com as escolhas: a terceira metamagia do feiticeiro só existe para quem
+    # escolheu tê-la, e sem isto o efeito dela seria gravado e nunca lido.
+    lista = [h for _tier, h in habilidades(identificador, nivel, escolhas)]
     juntos = juntar(lista)
     for habilidade in lista:
         decidido = (escolhas or {}).get(habilidade.id)

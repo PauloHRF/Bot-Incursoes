@@ -2,7 +2,7 @@
 
 O cadastro é **Nome → Classe → Skills**: cada classe tem um número
 pré-definido de skills, habilidades, acerto, CA e dano, que sobem
-de tier em tier. Um tier são dois níveis, e o teto é o nível 10.
+de tier em tier. Um tier são dois níveis, e o teto é o nível 12.
 
 **Este arquivo é gerado.** Ele sai de `src/classes.py`,
 `src/habilidades.py` e `src/ameaca.py`, que são o que o bot executa de
@@ -128,6 +128,21 @@ A explosao passa a 3d6 por marca. E o inimigo que morre antes dela não leva as 
 
 ---
 
+## **Tier 6**
+
+**HP:** 87  
+**AC:** 19  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +11  
+**Dano:** 7d6+5
+
+### **Passiva — Cunning Strike**
+
+Todo acerto seu envenena: o alvo faz save de CON; falhando, ataca com desvantagem e refaz o save no fim de cada turno dele. A Marca Fatal passa a 4d6 por marca.
+
+---
+
 # **BÁRBARO**
 
 *O mais duro de derrubar, com o dado de dano mais alto.*
@@ -224,6 +239,21 @@ Ao cair a 0 HP fica com 1 HP e ganha 1d12+7 de THP.
 **1x por incursão.**
 
 Com Reckless Attack ligado, o ataque sai com +1d10 de dano, e ele ganha o mesmo em THP.
+
+---
+
+## **Tier 6**
+
+**HP:** 123  
+**AC:** 20  
+**Skills:** 3  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 1d12+10
+
+### **Passiva — Furia do Fim do Mundo**
+
++3 de dano em todo golpe, e crítico com 19 ou 20.
 
 ---
 
@@ -326,6 +356,21 @@ Age duas vezes no mesmo turno.
 
 ---
 
+## **Tier 6**
+
+**HP:** 111  
+**AC:** 22  
+**Skills:** 3  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 1d10+10
+
+### **Passiva — Two Extra Attacks**
+
+Ataca 3x por rodada.
+
+---
+
 # **MONGE**
 
 *Muitas perícias e ataques rápidos.*
@@ -418,6 +463,23 @@ Um ataque que, se acertar, atordoa por 1 rodada. Só gasta o uso quando acerta.
 **1x por combate.**
 
 Um ataque que acerta e já sai crítico.
+
+---
+
+## **Tier 6**
+
+**HP:** 87  
+**AC:** 21  
+**Skills:** 7  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 1d10+6
+
+### **Ativa — Deflect Energy**
+
+**1x por turno.**
+
+1x até a sua próxima vez: o primeiro ataque que acertar você tem o dano reduzido em 1d10 + 5 + seu nivel.
 
 ---
 
@@ -522,6 +584,21 @@ Uma presa por 3 turnos, com +2d8 e vantagem — e ataca na mesma rodada, já com
 
 ---
 
+## **Tier 6**
+
+**HP:** 99  
+**AC:** 18  
+**Skills:** 8  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +11  
+**Dano:** 1d10+6
+
+### **Passiva — Ultimo Rastro**
+
+O Predador sobe de +2 para +6 de dano, e crítico com 19 ou 20.
+
+---
+
 # **PALADINO**
 
 *Linha de frente que cura e protege o grupo.*
@@ -573,11 +650,15 @@ Os ataques causam +2 de dano radiante.
 **Acerto:** +8  
 **Dano:** 1d8+6
 
+### **Passiva — Multiattack**
+
+Ataca 2x por rodada.
+
 ### **Ativa — Golpe Divino**
 
 **1x por combate.**
 
-Um ataque com +3d8 de dano radiante.
+Ataca normalmente, e um dos golpes leva +3d8 de dano radiante.
 
 ---
 
@@ -616,6 +697,21 @@ Quando um aliado falha o teste da sala, soma +5 — e só dispara se o +5 fizer 
 **1x por incursão.**
 
 3 turnos com +2 CA, +5 de dano e cura por turno.
+
+---
+
+## **Tier 6**
+
+**HP:** 111  
+**AC:** 22  
+**Skills:** 5  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 1d8+8
+
+### **Passiva — Juramento Radiante**
+
+O Golpe Consagrado sobe de +2 para +6 de dano radiante.
 
 ---
 
@@ -727,6 +823,21 @@ Os próximos dois ataques dos aliados levam +1d6+5 de dano e critam com 15+, e o
 
 ---
 
+## **Tier 6**
+
+**HP:** 87  
+**AC:** 21  
+**Skills:** 7  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 1d10+6
+
+### **Passiva — Voz do Primeiro Ancestral**
+
+Com 12+ no d20 ganha 10 THP. Com THP, o dano que o grupo ganha da aura sobe de +2 para +3.
+
+---
+
 # **CLÉRIGO**
 
 *Cura o grupo e dobra o inimigo com testes de resistência.*
@@ -829,6 +940,25 @@ Escolhe uma: Flame Strike, Mass Cure Wounds ou Dominate Person.
 * **Flame Strike** (1x por incursão) — todos os inimigos fazem save de DES; quem falha leva 10d6, quem passa leva metade.
 * **Mass Cure Wounds** (1x por descanso) — o grupo inteiro cura 35% do HP máximo.
 * **Dominate Person** (1x por descanso) — um inimigo faz save de SAB; falhando, ataca outra criatura dele.
+
+---
+
+## **Tier 6**
+
+**HP:** 87  
+**AC:** 20  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 3d8
+
+### **Escolha — Domínio supremo**
+
+Escolhe um: Sentenca Divina, Milagre Vivo ou Manto dos Santos.
+
+* **Sentenca Divina** — +2d8 de dano nos ataques
+* **Milagre Vivo** — As curas dele curam 15% a mais
+* **Manto dos Santos** — +2 nos saves do grupo inteiro
 
 ---
 
@@ -943,6 +1073,25 @@ O Flash of Genius dele soma +10 em vez de +5.
 
 ---
 
+## **Tier 6**
+
+**HP:** 87  
+**AC:** 21  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 4d10
+
+### **Escolha — Obra-Prima**
+
+Escolhe uma, e ela vale para o grupo inteiro: acerto, dano ou CA.
+
+* **Mira Runica** — +2 de acerto para o grupo inteiro
+* **Nucleo Instavel** — +3 de dano para o grupo inteiro
+* **Casca de Adamante** — +2 de CA para o grupo inteiro
+
+---
+
 # **MAGO**
 
 *Apaga a sala com uma magia e cai em dois golpes.*
@@ -1041,6 +1190,25 @@ Escolhe uma: Cone of Cold, Hold Monster ou Circle of Power.
 * **Cone of Cold** (1x por descanso) — todos os inimigos fazem save de CON; quem falha leva 8d8, quem passa leva metade.
 * **Hold Monster** (1x por descanso) — um inimigo faz save de SAB; falhando, perde três vezes seguidas.
 * **Circle of Power** (1x por descanso) — por 3 rodadas o grupo rola os saves com vantagem e, passando, não leva nem metade.
+
+---
+
+## **Tier 6**
+
+**HP:** 75  
+**AC:** 18  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 4d10
+
+### **Escolha — Grimorio Proibido**
+
+Escolhe um: Segunda Leitura, Sobrecarga Arcana ou Contingencia.
+
+* **Segunda Leitura** — Suas magias de 1x por descanso passam a 2x
+* **Sobrecarga Arcana** — 1x por descanso, a sua magia mais forte sai com o dano máximo
+* **Contingencia** (1x por descanso) — o primeiro do grupo que cairia fica com 1 HP e ganha 24 de THP.
 
 ---
 
@@ -1149,6 +1317,31 @@ Escolhe uma: Hold Monster, Synaptic Static ou Summon Greater Demon.
 
 ---
 
+## **Tier 6**
+
+**HP:** 87  
+**AC:** 19  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 3d10
+
+### **Escolha — Mystic Arcanum**
+
+Escolhe mais uma das magias do pacto que você não pegou.
+
+* **Hex** — Marca um inimigo até ele cair: +1d6 de dano nele
+* **Arms of Hadar** — 2d6 em todos, save de FOR
+* **Charm Person** — Um inimigo perde a próxima vez
+* **Hunger of Hadar** — 3d6 em todos E os que falharem perdem a vez
+* **Healing Light** — Cura 6d6 de um aliado
+* **Hypnotic Pattern** — Os inimigos que falharem perdem a vez
+* **Hold Monster** — Um inimigo perde três vezes seguidas
+* **Synaptic Static** — 8d6 em dois, e eles passam a errar mais
+* **Summon Greater Demon** — Um demônio entra na luta e bate sozinho
+
+---
+
 # **DRUIDA**
 
 *Vira bicho para bater: o dano dele está na forma, não nele.*
@@ -1251,6 +1444,25 @@ Escolhe uma: Antilife Shell, Conjure Elemental ou Mass Cure Wounds.
 * **Antilife Shell** (1x por descanso) — dois aliados ficam 2 rodadas fora do alcance — as criaturas batem em quem sobrou, e só neles se não houver mais ninguém.
 * **Conjure Elemental** (1x por descanso) — um elemental entra na sala com 70 HP, age na vez dele e bate no inimigo mais ferido.
 * **Mass Cure Wounds** (1x por descanso) — o grupo inteiro cura 35% do HP máximo.
+
+---
+
+## **Tier 6**
+
+**HP:** 87  
+**AC:** 20  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 3d8
+
+### **Escolha — Sangue Antigo**
+
+Escolhe um: Fera Soberana, Chamado do Alfa ou Ciclo da Vida.
+
+* **Fera Soberana** — A forma dura o combate inteiro
+* **Chamado do Alfa** — O companheiro selvagem luta junto em todo combate
+* **Ciclo da Vida** — Quando a sua forma acaba, o grupo cura 10% do HP
 
 ---
 
@@ -1360,6 +1572,25 @@ Escolhe uma: Polymorph, Cone of Cold ou Dimension Door.
 
 ---
 
+## **Tier 6**
+
+**HP:** 75  
+**AC:** 18  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 5d10
+
+### **Escolha — Magia Indomada**
+
+Escolhe uma: Surto Selvagem, Eco Arcano ou Metamagia Proibida.
+
+* **Surto Selvagem** — Cada magia rola 1d6: explosao, chama, cura ou o uso de volta
+* **Eco Arcano** — O dano da magia se repete na rodada seguinte, pela metade
+* **Metamagia Proibida** — Mais uma metamagia, diferente das duas que tem; abre uma segunda escolha
+
+---
+
 # **BARDO**
 
 *Sopra o dado em quem falhou: a classe que faz o grupo acertar.*
@@ -1466,5 +1697,24 @@ Escolhe uma: Mass Cure Wounds, Animate Objects ou Otto's Irresistible Dance.
 * **Mass Cure Wounds** (1x por descanso) — o grupo inteiro cura 35% do HP máximo.
 * **Animate Objects** (1x por descanso) — objetos animados entram na sala, agem na vez deles e batem no inimigo mais ferido.
 * **Otto's Irresistible Dance** (1x por descanso) — um inimigo faz save de SAB; falhando, dança por 3 rodadas e perde a vez.
+
+---
+
+## **Tier 6**
+
+**HP:** 84  
+**AC:** 17  
+**Skills:** 6  
+**Bônus de Skills:** +6 / +13 com Prof.  
+**Acerto:** +12  
+**Dano:** 3d6
+
+### **Escolha — Grande Final**
+
+Escolhe um: Leading Evasion, Peerless Skill ou Battle Magic.
+
+* **Leading Evasion** — Passar num save que daria metade do dano não causa dano nenhum
+* **Peerless Skill** — Sua Inspiração socorre seu teste ou ataque; só gasta se funcionar
+* **Battle Magic** — Quando lança uma magia, ainda faz o seu ataque
 
 ---

@@ -550,7 +550,7 @@ def montar_conteudo(
     incursao_id="t",
     organizacao=ORG_PADRAO,
     tamanho="Curta",
-    tier=None,
+    tier=5,
     monstro_objetivo=INDEFESO,
     inimigos_objetivo=1,
     salas=None,
@@ -559,7 +559,11 @@ def montar_conteudo(
     lore_final="Epílogo de teste.",
     filtro=None,
 ):
-    """Registra no cog uma incursão e o banco de salas da Organização dela."""
+    """Registra no cog uma incursão e o banco de salas da Organização dela.
+
+    O padrão é tier 5, e não o teto: é o tier em que as provas foram medidas, e
+    a run empresta o tier dela às magias. `tier=None` é a incursão sem tier.
+    """
     incursao = de_dict(
         {
             **({"filtro": filtro} if filtro else {}),

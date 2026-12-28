@@ -105,11 +105,11 @@ primeiras posições. Uma classe pode aparecer mais de uma vez no grupo.
 São quatro encontros por tier, com as fichas reais do bestiário e quantidades
 explícitas em `tools/simulacao/cenarios.json`. Eles são uma bateria de teste
 com pesos iguais; não representam a frequência das salas em produção. Os
-níveis são 1, 3, 5, 7 e 9, o primeiro nível de cada tier.
+níveis são 1, 3, 5, 7, 9 e 11, o primeiro nível de cada tier.
 
 `--simulacoes` é o número **por candidato, grupo-base e encontro**. Uma
-comparação completa de 14 classes, cinco tiers, dois grupos-base, quatro
-encontros e dez repetições executa 5.600 lutas. Use poucas repetições para
+comparação completa de 14 classes, seis tiers, dois grupos-base, quatro
+encontros e dez repetições executa 6.720 lutas. Use poucas repetições para
 conferir uma configuração e aumente para confirmar diferenças pequenas.
 
 Para definir uma composição específica:

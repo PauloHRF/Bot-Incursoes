@@ -91,6 +91,7 @@ def caso_catalogo_das_escolhas():
                         o.get("efeito")
                         or o.get("pendente")
                         or (h.id, o["id"]) in destravam
+                        or o.get("destrava") in cl.POR_ID
                     )
                     assert faz, f"{classe.nome}/{h.nome}/{o['id']} nao faz nada"
             else:
@@ -113,6 +114,8 @@ def caso_catalogo_das_escolhas():
         "magia_bardo_t1", "inspiracao_t2", "magia_bardo_t3", "saber_t4",
         "magia_bardo_t5",
         "saber_taumaturgo",
+        "dominio_t6", "obra_prima", "grimorio_t6", "mystic_arcanum",
+        "sangue_antigo", "magia_indomada", "metamagia_t6", "grande_final",
     }, decidiveis
     print(f"  as {len(decidiveis)} escolhas do documento estao no catalogo: ok")
 

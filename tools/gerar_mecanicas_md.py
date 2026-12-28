@@ -133,7 +133,7 @@ def tier_e_progressao() -> str:
         mostra a faixa em vez de afirmar o número de uma só.
         """
         valores = sorted(
-            {getattr(c.numeros(tier), campo) for c in cl.CLASSES.values()}
+            {getattr(c.tiers[tier], campo) for c in cl.CLASSES.values()}
         )
         if len(valores) == 1:
             return f"+{valores[0]}"
@@ -161,7 +161,7 @@ def tier_e_progressao() -> str:
                 max(c.numeros(rules.TIER_MAXIMO).pericias for c in cl.CLASSES.values()),
             )
         )
-        + " no tier 5 (ver `docs/FICHAS.md`).",
+        + f" no tier {rules.TIER_MAXIMO} (ver `docs/FICHAS.md`).",
         "",
         "## O que o tier escala",
         "",
@@ -188,7 +188,7 @@ def tier_e_progressao() -> str:
     L += [
         "Sem esse ajuste a sala de tier 5 seria trivial, porque o grupo chega "
         "lá com o bônus muito maior do que quando a CD foi escrita. Com ele, a "
-        "taxa de sucesso é idêntica nos cinco tiers.",
+        "taxa de sucesso é idêntica nos seis tiers.",
         "",
         "### As criaturas NÃO escalam",
         "",
@@ -1350,6 +1350,8 @@ def habilidades_md() -> str:
              str(por_escopo.get("descanso", 0)), usos("descanso")],
             ["`incursao`", "uma vez por run",
              str(por_escopo.get("incursao", 0)), usos("incursao")],
+            ["`turno`", "quando chega de novo a vez de quem tem (só reação)",
+             str(por_escopo.get("turno", 0)), "—"],
         ],
     )
     vezes = balanco.POR_MASMORRA["combate"] / balanco.POR_MASMORRA["incursao"]

@@ -96,7 +96,10 @@ def escolhas_automaticas(classe_id: str, nivel: int) -> dict:
             forma = habilidade.escolha or {}
             if forma.get("tipo") != "opcao":
                 continue
-            opcoes = forma.get("opcoes") or []
+            exige = habilidade.exige_escolha
+            if exige and escolhas.get(exige[0]) != exige[1]:
+                continue
+            opcoes = classes.opcoes_disponiveis(habilidade, escolhas)
             if not opcoes:
                 continue
             candidatos = []
@@ -107,6 +110,7 @@ def escolhas_automaticas(classe_id: str, nivel: int) -> dict:
                         h for t in range(1, teto + 1)
                         for h in ficha_classe.habilidades.get(t, [])
                         if h.exige_escolha == (habilidade.id, opcao["id"])
+                        or (h.exige_escolha or ("", ""))[1] == opcao.get("destrava")
                     ),
                     None,
                 )

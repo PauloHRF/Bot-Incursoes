@@ -12,7 +12,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from src import classes
-from src.rules import tier
+from src.rules import NIVEL_MAXIMO, tier
 from src.incursoes import Monstro, carregar, carregar_banco
 from tools.simulacao.execucao import Ficha, simular as executar
 from tools.simulacao.estatisticas import resumir
@@ -99,7 +99,7 @@ def main() -> int:
         "--composicoes", type=int, default=grupos.COMPOSICOES_PADRAO,
         metavar="N", help=f"quantas formações fixas medir (máximo: {grupos.COMPOSICOES_PADRAO})",
     )
-    parser.add_argument("--nivel", type=int, default=8, help="Nivel do grupo (1 a 10)")
+    parser.add_argument("--nivel", type=int, default=8, help="Nivel do grupo (1 a 12)")
     parser.add_argument("--semente", type=int, default=None)
     parser.add_argument(
         "--escolha", action="append", default=[], metavar="ID=OPCAO",
@@ -126,8 +126,8 @@ def main() -> int:
     args = parser.parse_args()
     if args.repeticoes <= 0:
         parser.error("--repeticoes deve ser maior que zero")
-    if not 1 <= args.nivel <= 10:
-        parser.error("--nivel deve estar entre 1 e 10")
+    if not 1 <= args.nivel <= NIVEL_MAXIMO:
+        parser.error(f"--nivel deve estar entre 1 e {NIVEL_MAXIMO}")
     if not args.grupos or any(not 1 <= n <= 6 for n in args.grupos):
         parser.error("--grupos deve conter tamanhos de 1 a 6")
     if args.composicoes < 1:

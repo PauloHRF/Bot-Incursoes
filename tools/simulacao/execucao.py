@@ -30,8 +30,8 @@ class Ficha:
     def __post_init__(self):
         if self.classe not in classes.CLASSES:
             raise ValueError(f"Classe desconhecida: {self.classe}")
-        if not 1 <= self.nivel <= 10:
-            raise ValueError("Nivel deve estar entre 1 e 10.")
+        if not 1 <= self.nivel <= rules.NIVEL_MAXIMO:
+            raise ValueError(f"Nivel deve estar entre 1 e {rules.NIVEL_MAXIMO}.")
         if self.escolhas is not None and not isinstance(self.escolhas, dict):
             raise ValueError("Escolhas deve ser um objeto com IDs e opcoes.")
         slots = set()
@@ -128,6 +128,8 @@ class _Combate(Combate):
     async def _encerrar_combate(self, run, sala, estado):
         self.final = estado
         await self._devolver_pendentes(run)
+        if estado.inimigos_derrotados:
+            await self._fechar_o_ciclo(run, estado, self.PRAZO_DO_COMBATE)
         await db.atualizar_run(self.bot.db, run["id"], status="sucesso" if estado.inimigos_derrotados else "fracasso")
 
     async def _estado(self, run):

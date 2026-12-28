@@ -358,7 +358,7 @@ async def _montar(definicao: dict):
     )
     incursao = de_dict({
         "id": "ref", "nome": "Incursão de referência", "organizacao": ORG_PADRAO,
-        "tamanho": "Curta", "tier": None, "lore_inicial": LORE_TESTE,
+        "tamanho": "Curta", "tier": 5, "lore_inicial": LORE_TESTE,
         "lore_final": "Epílogo da referência.", "imagem_capa": None,
         "recompensa_mes": 10, "pontos_conclusao": 10, "objetivo": objetivo,
     })

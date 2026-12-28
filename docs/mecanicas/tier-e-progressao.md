@@ -1,18 +1,19 @@
 # Tier e progressão
 
-O personagem vai do nível 1 ao 10. Cada tier cobre 2 níveis, então são 5 tiers.
+O personagem vai do nível 1 ao 12. Cada tier cobre 2 níveis, então são 6 tiers.
 
 O tier é a unidade de tudo: a tabela da classe, as habilidades novas, a CD das salas e QUEM mora em cada sala de combate todos leem o tier, não o nível. O nível existe para dar dois passos dentro de cada tier.
 
 | Tier | Níveis | Bônus de proficiência | Bônus sem proficiência |
 |---|---|---|---|
 | T1 | 1–2 | +5 | +3 |
-| T2 | 3–4 | +5 | +3 |
-| T3 | 5–6 | +7 | +4 |
-| T4 | 7–8 | +7 | +4 |
-| T5 | 9–10 | +8 | +4 |
+| T2 | 3–4 | +7 | +4 |
+| T3 | 5–6 | +8 | +4 |
+| T4 | 7–8 | +10 | +5 |
+| T5 | 9–10 | +11 | +5 |
+| T6 | 11–12 | +13 | +6 |
 
-Os dois bônus são **iguais em toda classe** — é a progressão da casa, e não um número de classe. O que muda por classe é HP, CA, acerto, dano e quantas perícias ela treina: de 3–7 no tier 5 (ver `docs/FICHAS.md`).
+Os dois bônus são **iguais em toda classe** — é a progressão da casa, e não um número de classe. O que muda por classe é HP, CA, acerto, dano e quantas perícias ela treina: de 3–7 no tier 6 (ver `docs/FICHAS.md`).
 
 ## O que o tier escala
 
@@ -27,8 +28,9 @@ A CD escrita no banco é a do tier 1. O tier soma um ajuste que segue o próprio
 | T3 | +3 | 15 | 18 | 21 |
 | T4 | +5 | 17 | 20 | 23 |
 | T5 | +6 | 18 | 21 | 24 |
+| T6 | +8 | 20 | 23 | 26 |
 
-Sem esse ajuste a sala de tier 5 seria trivial, porque o grupo chega lá com o bônus muito maior do que quando a CD foi escrita. Com ele, a taxa de sucesso é idêntica nos cinco tiers.
+Sem esse ajuste a sala de tier 5 seria trivial, porque o grupo chega lá com o bônus muito maior do que quando a CD foi escrita. Com ele, a taxa de sucesso é idêntica nos seis tiers.
 
 ### As criaturas NÃO escalam
 
@@ -44,7 +46,8 @@ O bestiário tem 799 criaturas de CR 0 a 30 (ver `CRIATURAS.md`): se uma não se
 | T2 | 2 a 4 |
 | T3 | 5 a 8 |
 | T4 | 9 a 13 |
-| T5 | 14+ |
+| T5 | 14 a 17 |
+| T6 | 18+ |
 
 A faixa é ponto de partida, não garantia: ela vem do livro, e o que vale é a medição contra a mesa deste bot (`tools/simular_combate.py --tier`). A sala do caminho é calibrada para **cobrar HP sem ameaçar dizimar** — vitória ≥ 95% e 55% a 75% do HP restante —, porque quem decide a run é o objetivo.
 

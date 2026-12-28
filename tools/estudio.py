@@ -51,7 +51,9 @@ sys.path.insert(0, str(RAIZ))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from src import bestiario, incursoes as I, pacotes  # noqa: E402
-from src.rules import ATRIBUTOS, PERICIAS, TIER_MAXIMO, nivel_maximo_do_tier  # noqa: E402
+from src.rules import (  # noqa: E402
+    ATRIBUTOS, NIVEL_MAXIMO, PERICIAS, TIER_MAXIMO, nivel_maximo_do_tier,
+)
 from src import classes, condicoes, config  # noqa: E402
 from tools.simulacao import regua  # noqa: E402
 from tools.simulacao.estatisticas import mesa_azarada  # noqa: E402
@@ -667,7 +669,7 @@ def simular(payload: dict[str, Any]) -> dict[str, Any]:
     classe = str(payload.get("classe") or "")
     if classe and classes.classe(classe) is None:
         return {"erro": f"classe desconhecida: {classe}."}
-    nivel = _inteiro(payload.get("nivel"), min(10, tier * 2), 1, 10)
+    nivel = _inteiro(payload.get("nivel"), min(NIVEL_MAXIMO, tier * 2), 1, NIVEL_MAXIMO)
     repeticoes = _inteiro(payload.get("repeticoes"), REPETICOES_PADRAO, 50,
                           REPETICOES_MAXIMO)
     semente = payload.get("semente")
@@ -874,7 +876,7 @@ def ajustar(payload: dict[str, Any]) -> dict[str, Any]:
     semente = payload.get("semente")
     if not isinstance(semente, int):
         semente = random.randrange(1, 10**8)
-    nivel = min(10, tier * 2)
+    nivel = min(NIVEL_MAXIMO, tier * 2)
     pedido = _pedido(payload)
     aviso = _registrar(pedido)
     medicoes = [0]
@@ -948,7 +950,7 @@ def sugerir(payload: dict[str, Any]) -> dict[str, Any]:
         return {"erro": f"formato '{formato}' não existe. Use {', '.join(sugestor.FORMATOS)}."}
     quantas = _inteiro(payload.get("quantas"), 2, 1, 4)
     faixa = regua.FAIXAS_DE_VITORIA[dificuldade]
-    nivel = min(10, tier * 2)
+    nivel = min(NIVEL_MAXIMO, tier * 2)
 
     todas = bestiario.carregar()
     nomes = payload.get("nomes")

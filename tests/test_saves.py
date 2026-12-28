@@ -16,8 +16,8 @@ from src.rules import ATRIBUTOS, TIER_MAXIMO, mod_save  # noqa: E402
 from fakes import CANAL, GUILD, JOGADORES, FakeCanal, FakeInteraction  # noqa: E402
 
 # Os dois numeros do documento "Saves", tier a tier.
-FORTE = {1: 5, 2: 7, 3: 8, 4: 10, 5: 11}
-FRACO = {1: 3, 2: 4, 3: 4, 4: 5, 5: 5}
+FORTE = {1: 5, 2: 7, 3: 8, 4: 10, 5: 11, 6: 13}
+FRACO = {1: 3, 2: 4, 3: 4, 4: 5, 5: 5, 6: 6}
 
 _ABERTAS = []
 
@@ -71,7 +71,7 @@ def caso_modificador_por_classe():
     assert mod_save("DES", numeros, ladino.saves) == FORTE[1]
     assert mod_save("FOR", numeros, ladino.saves) == FRACO[1]
     # e sobe junto com o tier
-    assert mod_save("DES", ladino.numeros(9), ladino.saves) == FORTE[TIER_MAXIMO]
+    assert mod_save("DES", ladino.numeros(11), ladino.saves) == FORTE[TIER_MAXIMO]
 
     # a ficha inteira de uma vez
     valores = cl.saves("barbaro", 5)

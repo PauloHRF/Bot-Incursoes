@@ -82,7 +82,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--simulacoes", type=int, help="Repeticoes por cenario (padrao: 1000; --comparar: 10)")
     parser.add_argument("--seed", type=int, default=20261111)
-    parser.add_argument("--tier", type=int, choices=range(1, 6))
+    parser.add_argument("--tier", type=int, choices=range(1, rules.TIER_MAXIMO + 1))
     parser.add_argument("--classe", choices=CLASSES)
     parser.add_argument("--classes", nargs="+", choices=CLASSES)
     parser.add_argument("--csv", type=Path)
@@ -101,7 +101,7 @@ def main():
         parser.error("Use --classe ou --classes.")
     if not args.comparar and any((args.grupos, args.base, args.builds, args.cenarios, args.relatorio, args.grafico)):
         parser.error("--grupos, --base, --builds, --cenarios, --relatorio e --grafico exigem --comparar.")
-    tiers = [args.tier] if args.tier else list(range(1, 6))
+    tiers = [args.tier] if args.tier else list(range(1, rules.TIER_MAXIMO + 1))
     candidatas = [args.classe] if args.classe else args.classes
     try:
         if args.comparar:
