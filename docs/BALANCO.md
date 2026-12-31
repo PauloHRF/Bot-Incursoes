@@ -39,27 +39,27 @@ nota — nunca como "fraca".
 | Classe | T1 | T2 | T3 | T4 | T5 | T6 |
 |---|---|---|---|---|---|---|
 | Guerreiro | 6.6 | 9.7 | 18.2 | 21.1 | 25.6 | 35.7 |
-| Bárbaro | 7.0 | 9.2 | 18.4 | 18.2 | 22.4 | 26.7 |
 | Paladino | 6.6 | 9.0 | 16.7 | 16.8 | 19.3 | 24.6 |
-| Feiticeiro | 4.1 | 4.1 | 7.7 | 7.7 | 16.5 | 19.3 |
+| Bárbaro | 4.9 | 7.1 | 14.4 | 14.3 | 18.1 | 22.8 |
+| Feiticeiro | 4.1 | 5.5 | 9.0 | 9.0 | 16.5 | 19.3 |
 | Ladino | 7.3 | 9.9 | 11.5 | 14.3 | 18.1 | 19.1 |
-| Artífice | 4.1 | 4.1 | 10.9 | 10.8 | 15.8 | 18.6 |
-| Mago | 4.2 | 4.2 | 7.8 | 14.8 | 15.7 | 18.4 |
-| Bruxo | 4.1 | 6.2 | 9.7 | 12.8 | 17.8 | 16.8 |
-| Clérigo | 3.4 | 3.4 | 6.3 | 9.4 | 13.4 | 15.7 |
+| Clérigo | 3.4 | 5.5 | 8.3 | 12.0 | 16.2 | 18.9 |
+| Artífice | 4.1 | 4.1 | 12.2 | 12.1 | 17.2 | 18.6 |
+| Mago | 4.2 | 5.6 | 9.1 | 14.8 | 15.7 | 18.4 |
+| Bruxo | 4.1 | 7.6 | 9.7 | 12.8 | 17.8 | 16.8 |
+| Monge | 4.7 | 5.5 | 12.8 | 14.0 | 16.7 | 16.8 |
+| Patrulheiro | 5.9 | 6.1 | 14.1 | 14.0 | 15.4 | 16.0 |
 | Xamã | 4.7 | 4.7 | 10.1 | 12.8 | 15.3 | 15.6 |
-| Monge | 4.7 | 5.5 | 11.5 | 12.7 | 15.3 | 15.5 |
-| Patrulheiro | 5.9 | 6.1 | 11.5 | 12.7 | 12.8 | 14.8 |
 | Druida | 3.4 | 4.8 | 7.6 | 10.7 | 11.4 | 13.8 |
-| Bardo | 2.6 | 2.6 | 4.9 | 4.9 | 7.8 | 7.3 |
+| Bardo | 2.6 | 4.0 | 4.9 | 4.9 | 7.8 | 7.3 |
 
 Espalhamento por tier:
 
 | Tier | Piso | Teto | Razão |
 |---|---|---|---|
 | T1 | 2.6 (Bardo) | 7.3 (Ladino) | 2.8x |
-| T2 | 2.6 (Bardo) | 9.9 (Ladino) | 3.8x |
-| T3 | 4.9 (Bardo) | 18.4 (Bárbaro) | 3.8x |
+| T2 | 4.0 (Bardo) | 9.9 (Ladino) | 2.5x |
+| T3 | 4.9 (Bardo) | 18.2 (Guerreiro) | 3.7x |
 | T4 | 4.9 (Bardo) | 21.1 (Guerreiro) | 4.3x |
 | T5 | 7.8 (Bardo) | 25.6 (Guerreiro) | 3.3x |
 | T6 | 7.3 (Bardo) | 35.7 (Guerreiro) | 4.9x |
@@ -89,10 +89,10 @@ Espalhamento por tier:
 
 | Classe | HP por masmorra |
 |---|---|
-| Clérigo | 67 |
-| Bruxo | 55 |
+| Bruxo | 166 |
+| Clérigo | 134 |
+| Bardo | 58 |
 | Xamã | 51 |
-| Bardo | 45 |
 | Guerreiro | 42 |
 | Paladino | 19 |
 | Artífice | 19 |
@@ -102,11 +102,11 @@ Espalhamento por tier:
 
 | Classe | HP por masmorra |
 |---|---|
-| Bardo | 254 |
+| Bardo | 275 |
+| Bruxo | 270 |
+| Clérigo | 244 |
 | Druida | 213 |
-| Clérigo | 213 |
 | Xamã | 119 |
-| Bruxo | 90 |
 | Guerreiro | 67 |
 | Artífice | 65 |
 | Paladino | 42 |
@@ -115,11 +115,11 @@ Espalhamento por tier:
 
 | Classe | HP por masmorra |
 |---|---|
-| Bardo | 303 |
-| Clérigo | 253 |
+| Bardo | 327 |
+| Bruxo | 322 |
+| Clérigo | 290 |
 | Druida | 253 |
 | Xamã | 142 |
-| Bruxo | 107 |
 | Guerreiro | 80 |
 | Artífice | 77 |
 | Paladino | 50 |
@@ -186,14 +186,15 @@ mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.
 
 |  | Classe | Habilidade | Por masmorra | Conta | De onde vem |
 |---|---|---|---|---|---|
+| >> | Feiticeiro | Chromatic Orb | 51 | 18 × 2.84 | 18 de dano |
+| >> | Feiticeiro | Burning Hands | 46 | 16 × 2.84 | 16 de dano |
 | >> | Bárbaro | Rage | 46 | 15 × 3.08 | 9 de dano cortado; dano extra enquanto dura |
+|  | Clérigo | Guiding Bolt | 40 | 14 × 2.84 | 14 de dano |
+|  | Mago | Thunderwave | 40 | 14 × 2.84 | 14 de dano |
 |  | Bruxo | Arms of Hadar | 33 | 11 × 3.08 | 11 de dano |
 |  | Patrulheiro | Marca do Cacador | 32 | 10 × 3.08 | 10 de dado extra enquanto dura |
-|  | Feiticeiro | Chromatic Orb | 26 | 18 × 1.42 | 18 de dano |
-|  | Feiticeiro | Burning Hands | 23 | 16 × 1.42 | 16 de dano |
+|  | Mago | Magic Missile | 30 | 10 × 2.84 | 10 de dano |
 |  | Druida | Wild Shape — Lobo | 22 | 16 × 1.42 | 16 da forma em 3 rodadas; inclui ataque ao transformar |
-|  | Clérigo | Guiding Bolt | 20 | 14 × 1.42 | 14 de dano |
-|  | Mago | Thunderwave | 20 | 14 × 1.42 | 14 de dano |
 |  | Artífice | Thunderwave | 20 | 14 × 1.42 | 14 de dano |
 |  | Bruxo | Charm Person | 18 | 6 × 3.08 | 6 de dano negado (1 turno(s) de criatura) |
 |  | Guerreiro | Second Wind | 18 | 6 × 3.08 | 6 de cura |
@@ -202,16 +203,15 @@ mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.
 |  | Bardo | Charm Person | 17 | 12 × 1.42 | 12 de dano negado (2 turno(s) de criatura) |
 |  | Feiticeiro | Dissonant Whispers | 17 | 12 × 1.42 | 6 de dano; 6 de dano negado (1 turno(s) de criatura) |
 |  | Bardo | Dissonant Whispers | 17 | 12 × 1.42 | 6 de dano; 6 de dano negado (1 turno(s) de criatura) |
-|  | Mago | Magic Missile | 15 | 10 × 1.42 | 10 de dano |
+|  | Clérigo | Cure Wounds | 16 | 6 × 2.84 | 6 de cura |
 |  | Druida | Wild Shape — Urso | 15 | 10 × 1.42 | 10 da forma em 3 rodadas; inclui ataque ao transformar |
 |  | Druida | Wild Shape — Aranha | 13 | 10 × 1.42 | 10 da forma em 3 rodadas; inclui ataque ao transformar |
+|  | Bardo | Healing Word | 11 | 4 × 2.84 | 4 de cura |
 |  | Bruxo | Hex | 11 | 4 × 3.08 | 4 de dado extra enquanto dura |
 |  | Xamã | Tradicao xamanica — marcial | 10 | 7 × 1.42 | 4 de golpe a mais; 4 de THP |
 |  | Clérigo | Command | 9 | 6 × 1.42 | 6 de dano negado (1 turno(s) de criatura) |
 |  | Paladino | Cura pelas Maos | 8 | 6 × 1.42 | 6 de cura |
-|  | Clérigo | Cure Wounds | 8 | 6 × 1.42 | 6 de cura |
 |  | Artífice | Cure Wounds | 8 | 6 × 1.42 | 6 de cura |
-| << | Bardo | Healing Word | 5 | 4 × 1.42 | 4 de cura |
 | << | Monge | Flurry of Blows | 0 | 0 × 1.42 | efeito que esta conta não cobre (reação, vantagem) |
 | << | Artífice | Faerie Fire | 0 | 0 × 1.42 | efeito que esta conta não cobre (reação, vantagem) |
 
@@ -224,33 +224,33 @@ mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.
 |  | Bardo | Inspiracao — na resistencia | 0 | 0 × 4.26 | efeito que esta conta não cobre (reação, vantagem) |
 |  | Bardo | Inspiracao — na pericia | 0 | 0 × 4.26 | efeito que esta conta não cobre (reação, vantagem) |
 
-### Tier 3 — mediana 43 HP-eq, 25 ativas
+### Tier 3 — mediana 48 HP-eq, 25 ativas
 
 |  | Classe | Habilidade | Por masmorra | Conta | De onde vem |
 |---|---|---|---|---|---|
 | >> | Bruxo | Hypnotic Pattern | 296 | 96 × 3.08 | 96 de dano negado (6 turno(s) de criatura) |
 | >> | Bruxo | Hunger of Hadar | 201 | 65 × 3.08 | 17 de dano; 48 de dano negado (3 turno(s) de criatura) |
-| >> | Xamã | Danca totemica | 131 | 92 × 1.42 | 22 de cura no grupo; 70 de THP |
-| >> | Druida | Call Lightning | 109 | 77 × 1.42 | 77 de dano |
+| >> | Mago | Fireball | 185 | 65 × 2.84 | 65 de dano |
+| >> | Bruxo | Healing Light | 166 | 27 × 6.16 | 27 de cura |
+|  | Druida | Call Lightning | 109 | 77 × 1.42 | 77 de dano |
 |  | Bardo | Hypnotic Pattern | 96 | 96 × 1.00 | 96 de dano negado (6 turno(s) de criatura) |
 |  | Bardo | Aid | 96 | 68 × 1.42 | 22 de cura no grupo; 45 de THP |
-|  | Mago | Fireball | 92 | 65 × 1.42 | 65 de dano |
+|  | Clérigo | Mass Healing Word | 96 | 34 × 2.84 | 34 de cura no grupo |
 |  | Feiticeiro | Lightning Bolt | 92 | 65 × 1.42 | 65 de dano |
-|  | Bruxo | Healing Light | 55 | 18 × 3.08 | 18 de cura |
+|  | Xamã | Danca totemica | 82 | 58 × 1.42 | 22 de cura no grupo; 35 de THP |
+|  | Mago | Fly | 68 | 24 × 2.84 | 24 de dano cortado |
 |  | Mago | Hypnotic Pattern | 48 | 48 × 1.00 | 48 de dano negado (3 turno(s) de criatura) |
 |  | Clérigo | Hypnotic Pattern | 48 | 48 × 1.00 | 48 de dano negado (3 turno(s) de criatura) |
-|  | Clérigo | Mass Healing Word | 48 | 34 × 1.42 | 34 de cura no grupo |
+|  | Clérigo | Spirit Guardians | 45 | 22 × 2.00 | 22 de dano |
 |  | Guerreiro | Action Surge | 43 | 14 × 3.08 | 14 de golpe a mais |
 |  | Paladino | Golpe Divino | 42 | 14 × 3.08 | 14 de golpe a mais |
-|  | Mago | Fly | 41 | 29 × 1.42 | 29 de mira desviada |
 |  | Druida | Conjure Animals | 40 | 28 × 1.42 | 28 de aliado conjurado |
 |  | Feiticeiro | Grilhoes Planares | 39 | 27 × 1.42 | 14 de dano; 14 sangrando |
-|  | Feiticeiro | Haste | 28 | 20 × 1.42 | um ataque a mais enquanto dura |
+|  | Bardo | Invisibility | 34 | 24 × 1.42 | 24 de dano cortado |
+|  | Feiticeiro | Haste | 33 | 23 × 1.42 | um ataque a mais enquanto dura |
 |  | Monge | Stunning Strike | 23 | 16 × 1.42 | 16 de dano negado (1 turno(s) de criatura) |
-|  | Clérigo | Spirit Guardians | 22 | 22 × 1.00 | 22 de dano |
-|  | Druida | Aura of Vitality | 19 | 14 × 1.42 | 14 de regeneração |
-| << | Bardo | Invisibility | 14 | 10 × 1.42 | 10 de mira desviada |
-| << | Patrulheiro | Rajada do Cacador | 7 | 5 × 1.42 | 5 de golpe a mais |
+| << | Druida | Aura of Vitality | 19 | 14 × 1.42 | 14 de regeneração |
+| << | Patrulheiro | Rajada do Cacador | 9 | 6 × 1.42 | 6 de golpe a mais |
 | << | Ladino | Furtividade | 0 | 0 × 3.08 | efeito que esta conta não cobre (reação, vantagem) |
 | << | Bárbaro | Reckless Attack | 0 | 0 × 3.08 | efeito que esta conta não cobre (reação, vantagem) |
 
@@ -265,7 +265,7 @@ mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.
 |  | Patrulheiro | Sobrevivente — socorro | 0 | 0 × 1.00 | efeito que esta conta não cobre (reação, vantagem) |
 |  | Paladino | Lider Sagrado — socorro | 0 | 0 × 1.00 | efeito que esta conta não cobre (reação, vantagem) |
 
-### Tier 5 — mediana 66 HP-eq, 26 ativas
+### Tier 5 — mediana 68 HP-eq, 26 ativas
 
 |  | Classe | Habilidade | Por masmorra | Conta | De onde vem |
 |---|---|---|---|---|---|
@@ -281,20 +281,20 @@ mediana do tier, e `<<` o que está abaixo de 2,5× para baixo.
 |  | Mago | Hold Monster | 102 | 72 × 1.42 | 72 de dano negado (3 turno(s) de criatura) |
 |  | Bardo | Otto's Irresistible Dance | 102 | 72 × 1.42 | 72 de dano negado (3 turno(s) de criatura) |
 |  | Patrulheiro | Cacador Supremo | 77 | 54 × 1.42 | 54 de dado extra enquanto dura |
+|  | Clérigo | Dominate Person | 68 | 48 × 1.42 | 48 de dano negado (2 turno(s) de criatura) |
 |  | Druida | Conjure Elemental | 66 | 46 × 1.42 | 46 de aliado conjurado |
 |  | Guerreiro | Action Mastery | 57 | 19 × 3.08 | 19 de golpe a mais |
 |  | Bardo | Animate Objects | 53 | 38 × 1.42 | 38 de aliado conjurado |
+|  | Feiticeiro | Dimension Door | 51 | 36 × 1.42 | 36 de dano cortado |
 |  | Paladino | Avatar da Luz | 41 | 41 × 1.00 | 11 de regeneração; dano extra enquanto dura |
 |  | Xamã | Guerreiros ancioes | 36 | 36 × 1.00 | 36 de cura no grupo |
 |  | Artífice | Arcane Jolt — restaurador | 34 | 11 × 3.08 | 11 de cura |
-|  | Feiticeiro | Dimension Door | 27 | 19 × 1.42 | 19 de mira desviada |
-|  | Druida | Antilife Shell | 27 | 19 × 1.42 | 19 de mira desviada |
 | << | Artífice | Arcane Jolt — destrutivo | 22 | 7 × 3.08 | 7 de golpe a mais |
 | << | Feiticeiro | Polymorph | 21 | 15 × 1.42 | 15 da forma em 3 rodadas |
-| << | Monge | Perfect Strike | 19 | 6 × 3.08 | 6 de golpe a mais |
+| << | Monge | Perfect Strike | 21 | 7 × 3.08 | 7 de golpe a mais |
 | << | Bárbaro | Brutal Strike | 6 | 6 × 1.00 | 6 de golpe a mais |
 | << | Mago | Circle of Power | 0 | 0 × 1.42 | efeito que esta conta não cobre (reação, vantagem) |
-| << | Clérigo | Dominate Person | 0 | 0 × 1.42 | efeito que esta conta não cobre (reação, vantagem) |
+| << | Druida | Antilife Shell | 0 | 0 × 1.42 | efeito que esta conta não cobre (reação, vantagem) |
 
 ### Tier 6 — mediana 34 HP-eq, 2 ativas
 
@@ -311,7 +311,7 @@ frequência, os três escopos encostam. Isto é desenho funcionando.
 | Escopo | Ativas | Mediana por uso | Usos/masmorra | Mediana por masmorra |
 |---|---|---|---|---|
 | combate | 18 | 14 | 3.08 | 42 |
-| descanso | 47 | 16 | 1.42 | 23 |
+| descanso | 47 | 18 | 1.42 | 26 |
 | incursao | 8 | 44 | 1.00 | 44 |
 
 ### A mesma magia com disponibilidade diferente

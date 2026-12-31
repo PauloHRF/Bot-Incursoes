@@ -102,14 +102,9 @@ O campo é **separado** do que as habilidades somam. No mesmo campo, a marca ❗
 
 ## Imunidade e alcance
 
-Um fator multiplica o **peso** já curvado, e não a ameaça crua. A curva é quase reta embaixo, então mexer na ameaça só daria "modesto" ou "imune", sem meio-termo. No peso o fator é um botão de verdade, e 0 é imunidade de verdade (o Antilife Shell do druida).
+Um fator multiplica o **peso** já curvado, e não a ameaça crua. A curva é quase reta embaixo, então mexer na ameaça só daria "modesto" ou "imune", sem meio-termo. No peso o fator é um botão de verdade, e 0 é imunidade de verdade.
 
-Quem tem fator hoje, e quanto do peso sobra:
-
-- **Fly** — fator 0.1
-- **Invisibility** — fator 0.1
-- **Antilife Shell** — fator 0
-- **Dimension Door** — fator 0
+Nenhuma habilidade usa o fator hoje. Fly, Invisibility, Antilife Shell e Dimension Door usavam, e viraram metade do dano: com alguém fora da mira as criaturas concentravam os golpes em quem sobrou, e o grupo vencia menos.
 
 ## Uma escolha por vez da criatura
 

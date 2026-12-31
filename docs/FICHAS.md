@@ -160,7 +160,7 @@ Todo acerto seu envenena: o alvo faz save de CON; falhando, ataca com desvantage
 **Skills:** 3  
 **Bônus de Skills:** +3 / +5 com Prof.  
 **Acerto:** +5  
-**Dano:** 1d12+3
+**Dano:** 1d12
 
 ### **Ativa — Rage**
 
@@ -177,7 +177,7 @@ Todo acerto seu envenena: o alvo faz save de CON; falhando, ataca com desvantage
 **Skills:** 3  
 **Bônus de Skills:** +4 / +7 com Prof.  
 **Acerto:** +7  
-**Dano:** 1d12+6
+**Dano:** 1d12+3
 
 ### **Escolha — Primal Knowledge**
 
@@ -194,7 +194,7 @@ Escolhe 2 perícias quaisquer; dá proficiência.
 **Skills:** 3  
 **Bônus de Skills:** +4 / +8 com Prof.  
 **Acerto:** +8  
-**Dano:** 1d12+7
+**Dano:** 1d12+4
 
 ### **Passiva — Multiattack**
 
@@ -215,7 +215,7 @@ Os ataques do próximo turno tem vantagem, e você ganha ameaça 3 — atacar de
 **Skills:** 3  
 **Bônus de Skills:** +5 / +10 com Prof.  
 **Acerto:** +9  
-**Dano:** 1d12+7
+**Dano:** 1d12+4
 
 ### **Ativa — Relentless**
 
@@ -232,13 +232,13 @@ Ao cair a 0 HP fica com 1 HP e ganha 1d12+7 de THP.
 **Skills:** 3  
 **Bônus de Skills:** +5 / +11 com Prof.  
 **Acerto:** +11  
-**Dano:** 1d12+9
+**Dano:** 1d12+6
 
 ### **Ativa — Brutal Strike**
 
 **1x por incursão.**
 
-Com Reckless Attack ligado, o ataque sai com +1d10 de dano, e ele ganha o mesmo em THP.
+O ataque sai com +1d10 de dano, e ele ganha o mesmo em THP.
 
 ---
 
@@ -249,7 +249,7 @@ Com Reckless Attack ligado, o ataque sai com +1d10 de dano, e ele ganha o mesmo 
 **Skills:** 3  
 **Bônus de Skills:** +6 / +13 com Prof.  
 **Acerto:** +12  
-**Dano:** 1d12+10
+**Dano:** 1d12+7
 
 ### **Passiva — Furia do Fim do Mundo**
 
@@ -420,7 +420,7 @@ Ao acertar, o próximo ataque ganha +1 acerto; errar zera. A sequencia não tem 
 **Skills:** 6  
 **Bônus de Skills:** +4 / +8 com Prof.  
 **Acerto:** +8  
-**Dano:** 1d8+4
+**Dano:** 1d8+5
 
 ### **Passiva — Multiattack**
 
@@ -441,7 +441,7 @@ Um ataque que, se acertar, atordoa por 1 rodada. Só gasta o uso quando acerta.
 **Skills:** 6  
 **Bônus de Skills:** +5 / +10 com Prof.  
 **Acerto:** +9  
-**Dano:** 1d8+5
+**Dano:** 1d8+6
 
 ### **Passiva — Mente e Corpo**
 
@@ -456,7 +456,7 @@ Um ataque que, se acertar, atordoa por 1 rodada. Só gasta o uso quando acerta.
 **Skills:** 7  
 **Bônus de Skills:** +5 / +11 com Prof.  
 **Acerto:** +11  
-**Dano:** 1d10+5
+**Dano:** 1d10+6
 
 ### **Ativa — Perfect Strike**
 
@@ -473,7 +473,7 @@ Um ataque que acerta e já sai crítico.
 **Skills:** 7  
 **Bônus de Skills:** +6 / +13 com Prof.  
 **Acerto:** +12  
-**Dano:** 1d10+6
+**Dano:** 1d10+7
 
 ### **Ativa — Deflect Energy**
 
@@ -532,7 +532,7 @@ Marca um inimigo por 3 turnos, com +1d6 de dano nele — e ataca na mesma rodada
 **Skills:** 7  
 **Bônus de Skills:** +4 / +8 com Prof.  
 **Acerto:** +8  
-**Dano:** 1d8+4
+**Dano:** 1d8+6
 
 ### **Passiva — Multiattack**
 
@@ -553,7 +553,7 @@ Um ataque em até 3 inimigos diferentes.
 **Skills:** 7  
 **Bônus de Skills:** +5 / +10 com Prof.  
 **Acerto:** +9  
-**Dano:** 1d8+5
+**Dano:** 1d8+6
 
 ### **Passiva — Sobrevivente**
 
@@ -574,7 +574,7 @@ Quando alguém falha o teste da sala, soma +5 — e só dispara se o +5 fizer pa
 **Skills:** 8  
 **Bônus de Skills:** +5 / +11 com Prof.  
 **Acerto:** +10  
-**Dano:** 1d8+5
+**Dano:** 1d8+7
 
 ### **Ativa — Caçador Supremo**
 
@@ -591,7 +591,7 @@ Uma presa por 3 turnos, com +2d8 e vantagem — e ataca na mesma rodada, já com
 **Skills:** 8  
 **Bônus de Skills:** +6 / +13 com Prof.  
 **Acerto:** +11  
-**Dano:** 1d10+6
+**Dano:** 1d10+7
 
 ### **Passiva — Ultimo Rastro**
 
@@ -783,7 +783,7 @@ Escolhe entre atacar 2x por rodada ou dar 4 THP extra ao curar.
 
 **1x por descanso.**
 
-O grupo cura 10% da vida, ganha 4d6 de THP e +1d6+4 no próximo ataque.
+O grupo cura 10% da vida, ganha 2d6 de THP e +1d6+4 no próximo ataque.
 
 ---
 
@@ -861,9 +861,9 @@ Com 12+ no d20 ganha 10 THP. Com THP, o dano que o grupo ganha da aura sobe de +
 
 Escolhe uma: Cure Wounds, Command ou Guiding Bolt.
 
-* **Cure Wounds** (1x por descanso) — cura um aliado em 30% do HP máximo dele.
+* **Cure Wounds** (2x por descanso) — cura um aliado em 30% do HP máximo dele.
 * **Command** (1x por descanso) — um inimigo faz save de SAB; falhando, perde a próxima vez.
-* **Guiding Bolt** (1x por descanso) — 4d6 de dano num inimigo; o grupo ataca ele com vantagem na próxima rodada.
+* **Guiding Bolt** (2x por descanso) — 4d6 de dano num inimigo; o grupo ataca ele com vantagem na próxima rodada.
 
 ---
 
@@ -874,7 +874,7 @@ Escolhe uma: Cure Wounds, Command ou Guiding Bolt.
 **Skills:** 4  
 **Bônus de Skills:** +4 / +7 com Prof.  
 **Acerto:** +7  
-**Dano:** 1d8
+**Dano:** 1d8+3
 
 ### **Escolha — Domínio divino**
 
@@ -893,14 +893,14 @@ Escolhe um: Protetor, Taumaturgo ou Curandeiro.
 **Skills:** 5  
 **Bônus de Skills:** +4 / +8 com Prof.  
 **Acerto:** +8  
-**Dano:** 2d8
+**Dano:** 2d8+3
 
 ### **Escolha — Magia de 2º círculo**
 
 Escolhe uma: Spirit Guardians, Mass Healing Word ou Hypnotic Pattern.
 
-* **Spirit Guardians** (1x por incursão) — todos os inimigos fazem save de SAB; quem falha leva 3d8.
-* **Mass Healing Word** (1x por descanso) — o grupo inteiro cura 15% do HP máximo.
+* **Spirit Guardians** (2x por incursão) — todos os inimigos fazem save de SAB; quem falha leva 3d8.
+* **Mass Healing Word** (2x por descanso) — o grupo inteiro cura 15% do HP máximo.
 * **Hypnotic Pattern** (1x por incursão) — todos os inimigos fazem save de SAB; quem falha perde a próxima vez.
 
 ---
@@ -912,7 +912,7 @@ Escolhe uma: Spirit Guardians, Mass Healing Word ou Hypnotic Pattern.
 **Skills:** 5  
 **Bônus de Skills:** +5 / +10 com Prof.  
 **Acerto:** +9  
-**Dano:** 2d8
+**Dano:** 2d8+4
 
 ### **Escolha — Domínio maior**
 
@@ -931,7 +931,7 @@ Escolhe um: Ataques abençoados, Especialista em cura ou Restauração.
 **Skills:** 6  
 **Bônus de Skills:** +5 / +11 com Prof.  
 **Acerto:** +11  
-**Dano:** 3d8
+**Dano:** 3d8+4
 
 ### **Escolha — Magia de 3º círculo**
 
@@ -939,7 +939,7 @@ Escolhe uma: Flame Strike, Mass Cure Wounds ou Dominate Person.
 
 * **Flame Strike** (1x por incursão) — todos os inimigos fazem save de DES; quem falha leva 10d6, quem passa leva metade.
 * **Mass Cure Wounds** (1x por descanso) — o grupo inteiro cura 35% do HP máximo.
-* **Dominate Person** (1x por descanso) — um inimigo faz save de SAB; falhando, ataca outra criatura dele.
+* **Dominate Person** (1x por descanso) — um inimigo faz save de SAB; falhando, ataca outra criatura dele e perde as duas próximas vezes.
 
 ---
 
@@ -950,7 +950,7 @@ Escolhe uma: Flame Strike, Mass Cure Wounds ou Dominate Person.
 **Skills:** 6  
 **Bônus de Skills:** +6 / +13 com Prof.  
 **Acerto:** +12  
-**Dano:** 3d8
+**Dano:** 3d8+5
 
 ### **Escolha — Domínio supremo**
 
@@ -1017,7 +1017,7 @@ O equipamento que ele infunde dá +1 ao grupo inteiro. Escolhe onde: acerto, CA 
 **Skills:** 5  
 **Bônus de Skills:** +4 / +8 com Prof.  
 **Acerto:** +8  
-**Dano:** 2d10
+**Dano:** 2d10+2
 
 ### **Escolha — Engenho**
 
@@ -1036,7 +1036,7 @@ Escolhe um: Arma Arcana, Sabedoria Alquímica ou Precisão Guiada.
 **Skills:** 5  
 **Bônus de Skills:** +5 / +10 com Prof.  
 **Acerto:** +9  
-**Dano:** 2d10
+**Dano:** 2d10+2
 
 ### **Ativa — Flash of Genius**
 
@@ -1053,7 +1053,7 @@ Quando alguém do grupo falha o teste da sala, soma +5 — e só dispara se o +5
 **Skills:** 6  
 **Bônus de Skills:** +5 / +11 com Prof.  
 **Acerto:** +11  
-**Dano:** 3d10
+**Dano:** 3d10+2
 
 ### **Ativa — Arcane Jolt — destrutivo**
 
@@ -1115,9 +1115,9 @@ Escolhe uma, e ela vale para o grupo inteiro: acerto, dano ou CA.
 
 Escolhe uma: Magic Missile, Sleep ou Thunderwave.
 
-* **Magic Missile** (1x por descanso) — 3d4+3 num inimigo. Não tem save — os dardos sempre acertam.
+* **Magic Missile** (2x por descanso) — 3d4+3 num inimigo. Não tem save — os dardos sempre acertam.
 * **Sleep** (1x por descanso) — todos os inimigos fazem save de SAB; quem falha perde a próxima vez.
-* **Thunderwave** (1x por descanso) — todos os inimigos fazem save de CON; quem falha leva 2d8, quem passa leva metade.
+* **Thunderwave** (2x por descanso) — todos os inimigos fazem save de CON; quem falha leva 2d8, quem passa leva metade.
 
 ---
 
@@ -1128,7 +1128,7 @@ Escolhe uma: Magic Missile, Sleep ou Thunderwave.
 **Skills:** 4  
 **Bônus de Skills:** +4 / +7 com Prof.  
 **Acerto:** +7  
-**Dano:** 1d10
+**Dano:** 1d10+2
 
 ### **Passiva — Scholar**
 
@@ -1143,15 +1143,15 @@ Escolhe uma: Magic Missile, Sleep ou Thunderwave.
 **Skills:** 5  
 **Bônus de Skills:** +4 / +8 com Prof.  
 **Acerto:** +8  
-**Dano:** 2d10
+**Dano:** 2d10+2
 
 ### **Escolha — Magia de 3º círculo**
 
 Escolhe uma: Fireball, Hypnotic Pattern ou Fly.
 
-* **Fireball** (1x por descanso) — todos os inimigos fazem save de DES; quem falha leva 8d6, quem passa leva metade.
+* **Fireball** (2x por descanso) — todos os inimigos fazem save de DES; quem falha leva 8d6, quem passa leva metade.
 * **Hypnotic Pattern** (1x por incursão) — todos os inimigos fazem save de SAB; quem falha perde a próxima vez.
-* **Fly** (1x por descanso) — três aliados sobem fora de alcance por 3 rodadas — os inimigos quase deixam de mirá-los.
+* **Fly** (2x por descanso) — três aliados sobem fora de alcance por 3 rodadas e levam metade do dano.
 
 ---
 
@@ -1206,7 +1206,7 @@ Escolhe uma: Cone of Cold, Hold Monster ou Circle of Power.
 
 Escolhe um: Segunda Leitura, Sobrecarga Arcana ou Contingencia.
 
-* **Segunda Leitura** — Suas magias de 1x por descanso passam a 2x
+* **Segunda Leitura** — Suas magias por descanso ganham +1 uso
 * **Sobrecarga Arcana** — 1x por descanso, a sua magia mais forte sai com o dano máximo
 * **Contingencia** (1x por descanso) — o primeiro do grupo que cairia fica com 1 HP e ganha 24 de THP.
 
@@ -1248,7 +1248,7 @@ Escolhe uma: Hex, Arms of Hadar ou Charm Person.
 **Skills:** 4  
 **Bônus de Skills:** +4 / +7 com Prof.  
 **Acerto:** +7  
-**Dano:** 1d10
+**Dano:** 1d10+2
 
 ### **Escolha — Eldritch Invocation**
 
@@ -1274,7 +1274,7 @@ Conhecimento proibido que fica ligado. Escolhe uma: Agonizing Blast, Fiendish Vi
 Escolhe uma: Hunger of Hadar, Healing Light ou Hypnotic Pattern.
 
 * **Hunger of Hadar** (1x por combate) — todos os inimigos fazem save de DES; quem falha leva 3d6 e perde a próxima vez.
-* **Healing Light** (1x por combate) — cura um aliado em 40% do HP máximo dele.
+* **Healing Light** (2x por combate) — cura um aliado em 60% do HP máximo dele.
 * **Hypnotic Pattern** (1x por combate) — todos os inimigos fazem save de SAB; quem falha perde as duas próximas vezes.
 
 ---
@@ -1334,7 +1334,7 @@ Escolhe mais uma das magias do pacto que você não pegou.
 * **Arms of Hadar** — 2d6 em todos, save de FOR
 * **Charm Person** — Um inimigo perde a próxima vez
 * **Hunger of Hadar** — 3d6 em todos E os que falharem perdem a vez
-* **Healing Light** — Cura 6d6 de um aliado
+* **Healing Light** — Cura 60% de um aliado, 2x por combate
 * **Hypnotic Pattern** — Os inimigos que falharem perdem a vez
 * **Hold Monster** — Um inimigo perde três vezes seguidas
 * **Synaptic Static** — 8d6 em dois, e eles passam a errar mais
@@ -1405,7 +1405,7 @@ Escolhe uma: Aura of Vitality, Call Lightning ou Conjure Animals.
 
 * **Aura of Vitality** (1x por descanso) — por 3 rodadas o grupo inteiro recupera 10% do HP máximo a cada rodada.
 * **Call Lightning** (1x por descanso) — todos os inimigos fazem save de DES; quem falha leva 6d10, quem passa leva metade.
-* **Conjure Animals** (1x por descanso) — um bando de bichos entra na sala, age na vez dele e bate no inimigo mais ferido.
+* **Conjure Animals** (1x por descanso) — um bando de bichos entra na sala, age na vez dele e bate no inimigo mais ferido. Fica maior nos tiers 4 e 5.
 
 ---
 
@@ -1441,7 +1441,7 @@ Escolhe uma: Forma Lunar, Presságio ou Golpe Primal.
 
 Escolhe uma: Antilife Shell, Conjure Elemental ou Mass Cure Wounds.
 
-* **Antilife Shell** (1x por descanso) — dois aliados ficam 2 rodadas fora do alcance — as criaturas batem em quem sobrou, e só neles se não houver mais ninguém.
+* **Antilife Shell** (1x por descanso) — a barreira cobre o grupo por 2 rodadas, e todos levam metade do dano.
 * **Conjure Elemental** (1x por descanso) — um elemental entra na sala com 70 HP, age na vez dele e bate no inimigo mais ferido.
 * **Mass Cure Wounds** (1x por descanso) — o grupo inteiro cura 35% do HP máximo.
 
@@ -1489,8 +1489,8 @@ Escolhe um: Fera Soberana, Chamado do Alfa ou Ciclo da Vida.
 
 Escolhe uma: Chromatic Orb, Burning Hands ou Dissonant Whispers.
 
-* **Chromatic Orb** (1x por descanso) — 4d8 num inimigo. Não tem save — a esfera acerta.
-* **Burning Hands** (1x por descanso) — todos os inimigos fazem save de DES; quem falha leva 3d6, quem passa leva metade.
+* **Chromatic Orb** (2x por descanso) — 4d8 num inimigo. Não tem save — a esfera acerta.
+* **Burning Hands** (2x por descanso) — todos os inimigos fazem save de DES; quem falha leva 3d6, quem passa leva metade.
 * **Dissonant Whispers** (1x por descanso) — um inimigo faz save de SAB; falhando, leva 3d6 e perde a próxima vez.
 
 ---
@@ -1502,7 +1502,7 @@ Escolhe uma: Chromatic Orb, Burning Hands ou Dissonant Whispers.
 **Skills:** 4  
 **Bônus de Skills:** +4 / +7 com Prof.  
 **Acerto:** +7  
-**Dano:** 1d10
+**Dano:** 1d10+2
 
 ### **Escolha — Metamagia**
 
@@ -1521,7 +1521,7 @@ Ele torce as próprias magias, para sempre. Escolhe uma: Empowered, Twinned ou H
 **Skills:** 5  
 **Bônus de Skills:** +4 / +8 com Prof.  
 **Acerto:** +8  
-**Dano:** 2d10
+**Dano:** 2d10+2
 
 ### **Escolha — Magia da origem**
 
@@ -1540,13 +1540,13 @@ Escolhe uma: Lightning Bolt, Haste ou Grilhões Planares.
 **Skills:** 5  
 **Bônus de Skills:** +5 / +10 com Prof.  
 **Acerto:** +9  
-**Dano:** 2d10
+**Dano:** 2d10+2
 
 ### **Escolha — Segunda metamagia**
 
 Mais um jeito de torcer as magias, e tem de ser OUTRO: Quickened, Empowered, Twinned ou Heightened.
 
-* **Quickened Spell** — Lança a magia E ataca no mesmo turno
+* **Quickened Spell** — 1x por rodada, lança a magia E ataca no mesmo turno
 * **Empowered Spell** — +1d8 de dano em toda magia dele
 * **Twinned Spell** — As magias de um alvo pegam dois
 * **Heightened Spell** — 1x por descanso: a criatura resiste com desvantagem
@@ -1568,7 +1568,7 @@ Escolhe uma: Polymorph, Cone of Cold ou Dimension Door.
 
 * **Polymorph** (1x por descanso) — um aliado vira uma fera por 3 rodadas — bate com o dado dela, +2 de CA e vida temporária.
 * **Cone of Cold** (1x por descanso) — todos os inimigos fazem save de CON; quem falha leva 8d8, quem passa leva metade.
-* **Dimension Door** (1x por descanso) — ele e um aliado desaparecem por 2 rodadas — nenhuma criatura consegue mirá-los.
+* **Dimension Door** (1x por descanso) — ele e um aliado piscam por 3 rodadas e levam metade do dano. Ele ataca na mesma rodada.
 
 ---
 
@@ -1614,7 +1614,7 @@ Escolhe uma: Surto Selvagem, Eco Arcano ou Metamagia Proibida.
 
 Escolhe uma: Healing Word, Dissonant Whispers ou Charm Person.
 
-* **Healing Word** (1x por descanso) — cura um aliado em 20% do HP máximo dele.
+* **Healing Word** (2x por descanso) — cura um aliado em 20% do HP máximo dele.
 * **Dissonant Whispers** (1x por descanso) — um inimigo faz save de SAB; falhando, leva 3d6 e perde a próxima vez.
 * **Charm Person** (1x por descanso) — um inimigo faz save de SAB; falhando, perde as duas próximas vezes.
 
@@ -1627,7 +1627,7 @@ Escolhe uma: Healing Word, Dissonant Whispers ou Charm Person.
 **Skills:** 4  
 **Bônus de Skills:** +4 / +7 com Prof.  
 **Acerto:** +7  
-**Dano:** 1d6
+**Dano:** 1d6+2
 
 ### **Escolha — Inspiração Bárdica**
 
@@ -1654,7 +1654,7 @@ Escolhe uma: Hypnotic Pattern, Aid ou Invisibility.
 
 * **Hypnotic Pattern** (1x por incursão) — todos os inimigos fazem save de SAB; quem falha perde as duas próximas vezes.
 * **Aid** (1x por descanso) — o grupo inteiro ganha 2d8 de vida temporária e cura 10% do HP máximo.
-* **Invisibility** (1x por descanso) — um aliado desaparece por 3 rodadas — os inimigos quase deixam de mirá-lo.
+* **Invisibility** (1x por descanso) — dois aliados somem por 3 rodadas — atacam com vantagem e levam metade do dano.
 
 ---
 

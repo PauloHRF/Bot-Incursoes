@@ -986,8 +986,8 @@ def linha_de_ameaca(combatentes) -> str:
     mostre isso rodada a rodada.
 
     **Com os fatores**, e não só com a ameaça crua. Sem eles a linha mentia
-    exatamente para quem gastou uma ação se protegendo: o mago com Fly lia
-    25% e era sorteado com 6%. O painel promete ser o número que decide, e o
+    exatamente para quem gastou uma ação se protegendo: lia 25% e era
+    sorteado com 6%. O painel promete ser o número que decide, e o
     número que decide inclui o fator — é por ele que `sortear_alvo` passa.
     """
     from . import ameaca

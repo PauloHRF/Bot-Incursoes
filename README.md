@@ -646,7 +646,7 @@ sala, porque as três opções fazem coisas diferentes.
 
 | Troca | Cura | O preço |
 |---|---|---|
-| Recuperar o fôlego | 20% do HP máximo + 10% de vida temporária | nada |
+| Recuperar o fôlego | 30% do HP máximo | nada |
 | Forçar a marcha | 40% | 1 ponto de Exaustão em cada um |
 | Queimar as reservas | 50% | 2 pontos de Exaustão em cada um |
 | Lavar as feridas | 10% | — e tira **todo debuff** do grupo |
@@ -821,9 +821,8 @@ habilidade liga o efeito e **ataca na mesma rodada, já com ele valendo**. É o 
 *Rage* e das duas marcas do Patrulheiro — antes era um turno inteiro parado para ligar um
 buff de 3 turnos, e na prática o buff rendia dois. O `acoes` dá o turno INTEIRO de golpes de
 quem usa, e não um golpe: com Multiataque, um golpe só faria a habilidade sair pior que
-atacar, que é como ela deixa de ser usada. As outras seis ativas com prazo (*Reckless
-Attack*, *Hex*, *Haste*, *Avatar da Luz*, *Invisibility*, *Fly*, *Antilife Shell*,
-*Dimension Door*) continuam custando o turno.
+atacar, que é como ela deixa de ser usada. As outras ativas com prazo (como *Haste*,
+*Avatar da Luz*, *Invisibility* e *Fly*) continuam custando o turno.
 
 **A Marca Fatal do Ladino é uma chave, e não um prazo.** Ela era passiva — ele marcava
 desde o primeiro golpe, sem decidir nada. Agora é **ativa, 1x por combate**: dá um ataque
@@ -1290,6 +1289,7 @@ tools/
   importar_ambientes.py      acrescenta meta.ambientes ao bestiário, do 5etools
   simular_combate.py         calibra os números de um combate fora do Discord
   simular_balanceamento.py   compara classes e builds em grupos mistos
+  medir_classes.py           aponta classe, escolha ou habilidade forte demais nas incursões do bot
   simulacao/                execucao compartilhada dos resolvedores do bot
   importar_bestiario.py      bestiário do 5etools -> data/bestiario.json
   bestiario_traducao.py      os nomes das criaturas e dos golpes em português

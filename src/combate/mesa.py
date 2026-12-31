@@ -266,22 +266,6 @@ class Mesa:
             return f"turno:{passo}"
         return "incursao"
 
-    async def _aviso_de_requisito(self, run, estado, user_id: int, habilidade) -> Optional[str]:
-        """O requisito de uma ativa vale no painel e na substituicao."""
-        exigida = (habilidade.acao or {}).get("exige")
-        if not exigida or estado is None:
-            return None
-        ligados = await db.efeitos_ativos(
-            self.bot.db, run["id"], self._passo(run), estado.rodada - 1
-        )
-        if any(
-            e["efeito"] == exigida and e["alvo_id"] == user_id
-            and e["alvo_tipo"] == "personagem"
-            for e in ligados
-        ):
-            return None
-        return f"**{habilidade.nome}** so vale com a outra habilidade ligada."
-
     async def _habilidades_disponiveis(
         self, run: dict[str, Any], personagem: dict[str, Any], passo: int
     ) -> list[tuple]:

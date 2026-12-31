@@ -321,5 +321,5 @@ def de_quem(combatentes: Iterable[Any]) -> list[int]:
 
 
 def fatores_de(combatentes: Iterable[Any]) -> list[float]:
-    """O multiplicador de peso de cada um — o Fly, por enquanto."""
+    """O multiplicador de peso de cada um. Nenhuma habilidade o usa hoje."""
     return [float(getattr(c, "ameaca_fator", 1.0)) for c in combatentes]

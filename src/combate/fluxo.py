@@ -367,7 +367,7 @@ class Fluxo:
             # serviria — num guerreiro de Multiattack ele não daria nada.
             if valor.get("ataques_extra"):
                 quem.ataques += valor["ataques_extra"]
-            # Fly: multiplica o peso dele no sorteio de alvo. Vale o menor
+            # Multiplica o peso dele no sorteio de alvo. Vale o menor
             # fator, que e o mais protegido.
             if valor.get("ameaca_fator") is not None:
                 quem.ameaca_fator = min(
@@ -951,6 +951,7 @@ class Fluxo:
         estado: EstadoCombate,
         antes: dict[int, int],
         depois: dict[int, int],
+        ja_agiram: set[tuple[str, int]],
     ) -> int:
         """O dano que as criaturas recém-presas não vão dar.
 
@@ -968,7 +969,11 @@ class Fluxo:
             inimigo = estado.inimigo(indice)
             if inimigo is None or inimigo.caido:
                 continue
-            desde = max(antes.get(indice, 0), estado.rodada)
+            # A vez desta rodada, quem já agiu não perde mais.
+            desde = max(
+                antes.get(indice, 0),
+                estado.rodada + ((motor.INIMIGO, indice) in ja_agiram),
+            )
             rodadas = max(0, ate - desde)
             if rodadas:
                 total += rodadas * motor.media_por_rodada(inimigo, ca)
@@ -1014,7 +1019,8 @@ class Fluxo:
                 dano=motor.dano_tomado(antes[0], depois),
                 cura=motor.hp_devolvido(antes[0], depois),
                 evitado=self._dano_evitado(
-                    estado, antes[1], await self._prisoes(run, estado)
+                    estado, antes[1], await self._prisoes(run, estado),
+                    await self._ja_agiram(run),
                 ),
                 hp_dos_inimigos=dos_inimigos,
                 hp_do_grupo=do_grupo,

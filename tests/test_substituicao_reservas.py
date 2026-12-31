@@ -76,23 +76,9 @@ class SubstituicaoReservas(unittest.IsolatedAsyncioTestCase):
             self.assertIsNone(await db.substituicao_aberta(conn, run["id"], cog._passo(run), 1, 101))
             self.assertEqual(await db.usos_da_run(conn, run["id"], 101), {})
 
-    async def test_pre_requisito_e_igual_ao_do_comando_normal(self):
-        async with preparar("barbaro") as (conn, canal, cog, run, _ids):
-            normal = FakeInteraction(canal, 101)
-            await cog.usar_habilidade(normal, run["id"], "OBJ", "brutal_strike", [])
-            inter = await pedir(cog, canal, 102, "brutal_strike")
-            self.assertIn("outra habilidade ligada", normal.resposta)
-            self.assertEqual(inter.resposta, normal.resposta)
-            self.assertEqual(await db.usos_da_run(conn, run["id"], 101), {})
-            self.assertIsNone(await db.substituicao_aberta(conn, run["id"], cog._passo(run), 1, 101))
-
-    async def test_habilidade_com_requisito_preenchido_resolve(self):
+    async def test_o_brutal_strike_sai_sem_o_reckless_ligado(self):
         async with preparar("barbaro") as (conn, canal, cog, run, _ids):
             passo = cog._passo(run)
-            await db.aplicar_efeito(
-                conn, run["id"], passo, "personagem", 101, "reckless_attack",
-                {"vantagem": True, "ameaca": 3}, 3,
-            )
             await pedir(cog, canal, 102, "brutal_strike")
             await pedir(cog, canal, 103)
             turno = await db.turno_de(conn, run["id"], passo, 1, 101)
@@ -100,20 +86,6 @@ class SubstituicaoReservas(unittest.IsolatedAsyncioTestCase):
             self.assertTrue(turno["resolvida"])
             usos = await db.usos_da_run(conn, run["id"], 101)
             self.assertEqual(usos[("brutal_strike", "incursao")], 1)
-
-    async def test_requisito_e_revalidado_apos_a_votacao(self):
-        async with preparar("barbaro") as (conn, canal, cog, run, _ids):
-            passo = cog._passo(run)
-            await db.aplicar_efeito(
-                conn, run["id"], passo, "personagem", 101, "reckless_attack",
-                {"vantagem": True, "ameaca": 3}, 3,
-            )
-            await pedir(cog, canal, 102, "brutal_strike")
-            await db.remover_efeito(conn, run["id"], passo, "personagem", 101, "reckless_attack")
-            await pedir(cog, canal, 103)
-            self.assertIsNone(await db.turno_de(conn, run["id"], passo, 1, 101))
-            self.assertEqual(await db.usos_da_run(conn, run["id"], 101), {})
-            self.assertTrue(any("outra habilidade ligada" in (m.content or "") for m in canal.enviadas))
 
     async def test_o_uso_volta_se_o_dono_age_primeiro(self):
         async with preparar() as (conn, canal, cog, run, _ids):

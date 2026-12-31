@@ -30,7 +30,7 @@ from .. import (
     embeds as E,
     motor,
 )
-from ..habilidades import ATIVA, Habilidade
+from ..habilidades import ATIVA, Habilidade, no_tier
 from ..rules import fmt
 
 # O que os resolvedores pedem de quem herda o combate: as portas de saída.
@@ -230,6 +230,7 @@ class Resolvedores:
         sozinho. Conjurar de novo troca o aliado: o pacto dá um por vez.
         """
         passo = self._passo(run)
+        acao = no_tier(acao, self._tier_da_run(run))
         falso = await db.invocar(
             self.bot.db, run["id"], passo, user_id,
             acao["nome"], acao["ca"], acao["ataque"], acao["dano"],
@@ -340,6 +341,11 @@ class Resolvedores:
             if dado_extra:
                 dado_da_area += rolar(dado_extra)
 
+        # Só quem tira a vez ou dá vantagem depende de quem já agiu.
+        ja_agiram = (
+            await self._ja_agiram(run)
+            if acao.get("atordoa") or acao.get("vantagem_do_grupo") else set()
+        )
         linhas: list[str] = []
         caidos: list[str] = []
         for inimigo in mirados:
@@ -381,7 +387,9 @@ class Resolvedores:
                 await db.aplicar_efeito(
                     self.bot.db, run["id"], passo, "inimigo", inimigo.indice,
                     "atordoado", {"por": habilidade.nome},
-                    estado.rodada + acao["atordoa"], dono=user_id,
+                    estado.rodada + acao["atordoa"]
+                    + ((motor.INIMIGO, inimigo.indice) in ja_agiram),
+                    dono=user_id,
                 )
                 sofridos.append("**perde a vez**")
             if not passou and acao.get("vira_contra") and not inimigo.caido:
@@ -410,7 +418,12 @@ class Resolvedores:
                 sofridos.append(f"**-{acao['penalidade_ataque']} de ataque**")
             if not passou and acao.get("vantagem_do_grupo"):
                 await self._vantagem_do_grupo(
-                    run, estado, inimigo, habilidade, acao.get("turnos", 1)
+                    run, estado, inimigo, habilidade, acao.get("turnos", 1),
+                    # De um turno só, vale na próxima vez de CADA um, e quem
+                    # lançou já gastou a desta. A mais longa conta rodadas,
+                    # como todo efeito com prazo.
+                    ja_agiram | {(motor.PERSONAGEM, user_id)}
+                    if acao.get("turnos", 1) == 1 else set(),
                 )
                 sofridos.append("**o grupo ataca ele com vantagem**")
 
@@ -453,8 +466,20 @@ class Resolvedores:
         )
         return f"**acerta {vitima.nome}** com **{golpe.dano}** de dano"
 
+    async def _ja_agiram(self, run: dict[str, Any]) -> set[tuple[str, int]]:
+        """(tipo, id) de quem a fila já deixou para trás nesta rodada.
+
+        O prazo dos efeitos conta rodadas, e esta já passou para eles: quem
+        chama soma uma, para o efeito valer na próxima vez que eles terão.
+        """
+        passo = self._passo(run)
+        ordem = await db.iniciativa(self.bot.db, run["id"], passo)
+        vez = (await db.estado_combate(self.bot.db, run["id"], passo))["vez"]
+        return {(a["tipo"], a["alvo_id"]) for a in ordem[:vez]}
+
     async def _vantagem_do_grupo(
-        self, run: dict[str, Any], estado, inimigo, habilidade, turnos: int
+        self, run: dict[str, Any], estado, inimigo, habilidade, turnos: int,
+        ja_agiram: set[tuple[str, int]],
     ) -> None:
         """Guiding Bolt: todo mundo do grupo ataca aquele inimigo com vantagem.
 
@@ -462,11 +487,12 @@ class Resolvedores:
         um efeito por pessoa, cada um dono do seu.
         """
         passo = self._passo(run)
-        expira = estado.rodada + max(1, turnos)
         for c in estado.vivos:
             await db.aplicar_efeito(
                 self.bot.db, run["id"], passo, "inimigo", inimigo.indice,
-                f"{habilidade.id}:{c.user_id}", {"vantagem": True}, expira,
+                f"{habilidade.id}:{c.user_id}", {"vantagem": True},
+                estado.rodada + max(1, turnos)
+                + ((motor.PERSONAGEM, c.user_id) in ja_agiram),
                 dono=c.user_id,
             )
 
@@ -776,7 +802,11 @@ class Resolvedores:
                     self.bot.db, run["id"], passo, "personagem", c.user_id,
                     habilidade.id, acao["efeitos"], expira,
                 )
-            linhas.append("e um bonus nos proximos ataques")
+            linhas.append(
+                f"metade do dano por {acao.get('turnos', 1)} rodadas"
+                if acao["efeitos"].get("reducao_dano")
+                else "e um bonus nos proximos ataques"
+            )
 
         corpo = "; ".join(linhas) or "o grupo inteiro leva o bonus"
         marca = " \u2b50" if pago else ""
@@ -859,7 +889,7 @@ class Resolvedores:
         elif acao.get("alvo") == "aliados":
             # Fly: pega varios do grupo, nao so quem lancou. Sem escolha vale
             # quem esta de pe, do mais exposto para o menos — o que o mago
-            # faria: tirar de alcance quem esta levando pancada.
+            # faria: proteger quem esta levando pancada.
             quantos = acao.get("alvos", 1)
             escolhidos = [c for c in estado.vivos if c.user_id in set(alvos or ())]
             # Dimension Door leva quem lancou junto, sempre em primeiro — e
@@ -871,7 +901,7 @@ class Resolvedores:
             # Escolha parcial COMPLETA, nao trunca: o menu aceita submeter um
             # alvo so, e quem pede dois nao pode entregar um em silencio. Sem
             # escolha nenhuma vale do mais exposto para o menos — o que o mago
-            # faria: tirar de alcance quem esta levando pancada.
+            # faria: proteger quem esta levando pancada.
             if len(escolhidos) < quantos:
                 sobram = sorted(
                     (c for c in estado.vivos if c not in escolhidos),
@@ -1081,16 +1111,11 @@ class Resolvedores:
             if certeiro:
                 # Quem ja agiu nesta rodada perde a vez da proxima; quem ainda
                 # vai agir, a desta.
-                ordem = await db.iniciativa(self.bot.db, run["id"], passo)
-                vez = (await db.estado_combate(self.bot.db, run["id"], passo))["vez"]
-                ja_agiu = any(
-                    a["tipo"] == motor.INIMIGO and a["alvo_id"] == certeiro[1].indice
-                    for a in ordem[:vez]
-                )
+                ja_agiu = (motor.INIMIGO, certeiro[1].indice) in await self._ja_agiram(run)
                 await db.aplicar_efeito(
                     self.bot.db, run["id"], passo, "inimigo", certeiro[1].indice,
                     "atordoado", {},
-                    estado.rodada + acao["atordoa"] + (1 if ja_agiu else 0),
+                    estado.rodada + acao["atordoa"] + ja_agiu,
                 )
                 await self._anunciar_habilidade(
                     run,

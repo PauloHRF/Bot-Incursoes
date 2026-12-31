@@ -272,8 +272,8 @@ def combate() -> str:
         "",
         "Três coisas fogem disso, e as três são a razão de existirem: a "
         "**reação** (dispara sozinha no gatilho, sem consumir a vez), o "
-        "**Quickened Spell** do feiticeiro (a magia sai como ação de bônus e "
-        "o turno fica livre) e a **Poção da Aceleração** (beber não custa a "
+        "**Quickened Spell** do feiticeiro (uma magia por rodada sai como ação "
+        "de bônus e o turno fica livre) e a **Poção da Aceleração** (beber não custa a "
         "ação). Ver `mercado.md` para as poções.",
         "",
         "## Preparar a ação, e mudar de ideia",
@@ -518,8 +518,7 @@ def combate() -> str:
         [
             [
                 t.nome,
-                (f"{t.cura_pct}%" if t.cura_pct else "—")
-                + (f" + {t.thp_pct}% de THP" if t.thp_pct else ""),
+                f"{t.cura_pct}%" if t.cura_pct else "—",
                 o_preco(t),
                 em_troca(t),
             ]
@@ -810,20 +809,13 @@ def ameaca_md() -> str:
         "Um fator multiplica o **peso** já curvado, e não a ameaça crua. A "
         "curva é quase reta embaixo, então mexer na ameaça só daria \"modesto\" "
         "ou \"imune\", sem meio-termo. No peso o fator é um botão de verdade, e "
-        "0 é imunidade de verdade (o Antilife Shell do druida).",
+        "0 é imunidade de verdade.",
         "",
-        "Quem tem fator hoje, e quanto do peso sobra:",
+        "Nenhuma habilidade usa o fator hoje. Fly, Invisibility, Antilife Shell "
+        "e Dimension Door usavam, e viraram metade do dano: com alguém fora da "
+        "mira as criaturas concentravam os golpes em quem sobrou, e o grupo "
+        "vencia menos.",
         "",
-    ]
-    L += lista([
-        f"**{H.POR_ID[hid].nome}** — fator "
-        f"{H.POR_ID[hid].acao['efeitos']['ameaca_fator']:g}"
-        for hid in ("fly", "invisibility", "antilife_shell", "dimension_door")
-        if hid in H.POR_ID
-        and (H.POR_ID[hid].acao or {}).get("efeitos", {}).get("ameaca_fator")
-        is not None
-    ])
-    L += [
         "## Uma escolha por vez da criatura",
         "",
         "A criatura sorteia o alvo **uma vez** e descarrega a vez inteira "

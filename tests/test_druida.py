@@ -13,7 +13,7 @@ from unittest.mock import patch
 RAIZ = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RAIZ))
 
-from src import ameaca, classes as cl, config, database as db, motor  # noqa: E402
+from src import ameaca, classes as cl, config, database as db, habilidades, motor  # noqa: E402
 from src.cogs.incursao import Incursoes  # noqa: E402
 from src.habilidades import media_do_dado  # noqa: E402
 from tools.simulacao.execucao import Bancada, Ficha  # noqa: E402
@@ -335,61 +335,27 @@ async def caso_conjure_animals_traz_o_bando():
                                        incursao.objetivo)
     bando = next((c for c in estado.combatentes if c.e_invocacao), None)
     assert bando is not None and bando.nome == "Bando selvagem"
-    assert bando.hp_max == 35 and bando.dono == JOGADORES[0]
+    # nivel 9 e o tier 5: o bando cresce com o tier (era 35 de HP em todos)
+    assert bando.hp_max == 80 and bando.dono == JOGADORES[0]
+    acao = habilidades.POR_ID["conjure_animals"].acao
+    assert [habilidades.no_tier(acao, t)["hp"] for t in (3, 4, 5, 6)] == [35, 55, 80, 80]
     print("  Conjure Animals usa o aliado conjurado que o bruxo trouxe: ok")
 
 
-async def caso_antilife_shell_protege_dois_aliados():
-    """A esfera escolhe dois: eles saem da mira enquanto houver mais alguém."""
+async def caso_antilife_shell_cobre_o_grupo():
+    """Todos levam metade do dano por duas rodadas, sem escolher ninguém."""
     conn, canal, cog, incursao, run = await preparar(
         escolhas={"magia_druida_t5": "antilife_shell"}
     )
     inter = FakeInteraction(canal, JOGADORES[0])
-    await cog.usar_habilidade(
-        inter, run["id"], "OBJ", "antilife_shell", [JOGADORES[1], JOGADORES[2]]
-    )
+    await cog.usar_habilidade(inter, run["id"], "OBJ", "antilife_shell")
     estado = await cog._estado_combate(await db.buscar_run(conn, run["id"]),
                                        incursao.objetivo)
-    fora = [c for c in estado.vivos if c.ameaca_fator == 0.0]
-    assert {c.user_id for c in fora} == {JOGADORES[1], JOGADORES[2]}, [
-        c.nome for c in fora
-    ]
-    # Quem lancou NAO entra de graca: sao dois aliados, a escolha dele.
-    assert estado.combatente(JOGADORES[0]).ameaca_fator == 1.0
-
-    # Com alguem de fora da esfera, as criaturas batem nele — nos protegidos,
-    # nunca.
-    rng = random.Random(3)
-    conta = collections.Counter(
-        motor.sortear_alvo(estado, rng).nome for _ in range(5000)
-    )
-    for protegido in fora:
-        assert conta[protegido.nome] == 0, conta
-    assert sum(conta.values()) == 5000, "os outros continuam sendo alvo"
-    print("  Antilife Shell tira dois da mira, e os outros absorvem: ok")
-
-
-async def caso_escolha_parcial_completa_a_esfera():
-    """O menu aceita submeter um alvo só; a esfera é de dois, e dois recebe."""
-    conn, canal, cog, incursao, run = await preparar(
-        escolhas={"magia_druida_t5": "antilife_shell"}
-    )
-    inter = FakeInteraction(canal, JOGADORES[0])
-    # Um alvo escolhido numa magia de dois: a vaga que sobra se completa pelo
-    # mais exposto, em vez de ser perdida em silencio.
-    await cog.usar_habilidade(
-        inter, run["id"], "OBJ", "antilife_shell", [JOGADORES[1]]
-    )
-    estado = await cog._estado_combate(await db.buscar_run(conn, run["id"]),
-                                       incursao.objetivo)
-    fora = [c for c in estado.vivos if c.ameaca_fator == 0.0]
-    assert len(fora) == 2, [c.nome for c in fora]
-    # O escolhido entra de todo jeito; o segundo e o de maior ameaca que sobrou.
-    assert JOGADORES[1] in {c.user_id for c in fora}, [c.nome for c in fora]
-    restantes = [c for c in estado.vivos if c.user_id != JOGADORES[1]]
-    maior = max(restantes, key=lambda c: c.ameaca_total)
-    assert maior in fora, (maior.nome, [c.nome for c in fora])
-    print("  escolhendo um, a esfera completa o segundo pelo mais exposto: ok")
+    assert [c.reducao_dano for c in estado.vivos] == [0.5] * 3
+    presos = [e for e in await db.efeitos_ativos(conn, run["id"], cog._passo(run), 0)
+              if e["efeito"] == "antilife_shell"]
+    assert {e["expira"] for e in presos} == {3}, presos
+    print("  Antilife Shell corta o dano do grupo inteiro por 2 rodadas: ok")
 
 
 def caso_a_esfera_nao_e_invulnerabilidade():
@@ -398,24 +364,10 @@ def caso_a_esfera_nao_e_invulnerabilidade():
     fatias = ameaca.fracoes([6, 3, 2], [0.0, 0.0, 1.0])
     assert fatias == [0.0, 0.0, 1.0], fatias
     # Sobrando so os dois: o peso zera para todos e o sorteio volta ao
-    # uniforme. E o que o Antilife Shell promete — desviar a atencao, nao
-    # apagar o alvo.
+    # uniforme: o fator desvia a atencao, nao apaga o alvo.
     fatias = ameaca.fracoes([6, 3], [0.0, 0.0])
     assert fatias == [0.5, 0.5], fatias
-    print("  sobrando so os protegidos, a esfera deixa de valer: ok")
-
-
-def caso_a_esfera_dura_duas_rodadas():
-    habilidade = next(
-        h for _t, h in cl.habilidades(
-            "druida", 9, {"magia_druida_t5": "antilife_shell"}
-        )
-        if h.id == "antilife_shell"
-    )
-    assert habilidade.acao["turnos"] == 2, habilidade.acao
-    assert habilidade.acao["alvos"] == 2, habilidade.acao
-    assert "inclui_quem_usou" not in habilidade.acao
-    print("  a esfera e de 2 rodadas e 2 alvos, nenhum de brinde: ok")
+    print("  sobrando so quem tem fator zero, o sorteio volta ao uniforme: ok")
 
 
 async def caso_ataque_da_forma_pode_encerrar_o_combate():
@@ -469,10 +421,8 @@ async def main():
         caso_as_outras_duas_opcoes_do_bichinho()
         await caso_aura_of_vitality_regenera_o_grupo()
         await caso_conjure_animals_traz_o_bando()
-        await caso_antilife_shell_protege_dois_aliados()
-        await caso_escolha_parcial_completa_a_esfera()
+        await caso_antilife_shell_cobre_o_grupo()
         caso_a_esfera_nao_e_invulnerabilidade()
-        caso_a_esfera_dura_duas_rodadas()
     finally:
         for conn in _ABERTAS:
             try:

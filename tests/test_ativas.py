@@ -534,11 +534,6 @@ async def caso_brutal_strike_soma_ao_ataque_em_vez_de_substituir():
     passo = cog._passo(run)
     dono = JOGADORES[0]
 
-    # O Brutal Strike exige o Reckless Attack ligado, e o Reckless gasta o
-    # turno: a rodada tem de virar antes de o golpe sair.
-    await usar(cog, canal, run, dono, "reckless_attack")
-    await db.atualizar_rodada(conn, run["id"], passo, 2)
-    run = await db.buscar_run(conn, run["id"])
     estado = await cog._estado_combate(run, incursao.objetivo)
     antes = estado.combatente(dono)
     thp_antes = antes.thp
@@ -547,7 +542,7 @@ async def caso_brutal_strike_soma_ao_ataque_em_vez_de_substituir():
 
     inter = await usar(cog, canal, run, dono, "brutal_strike")
     ataques = [
-        a for a in await db.ataques_da_rodada(conn, run["id"], passo, 2)
+        a for a in await db.ataques_da_rodada(conn, run["id"], passo, 1)
         if a["user_id"] == dono and a["origem"] == "habilidade"
     ]
     # A acao cheia: dois golpes, nao um.

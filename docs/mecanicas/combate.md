@@ -10,7 +10,7 @@ Iniciativa é **1d20 + o save de DES**, rolada uma vez quando o combate abre, pa
 
 Cada personagem faz **uma** coisa por rodada, e o painel tem os três botões que ela pode ser: **Atacar**, **Habilidade** e **⚗️ Poção**. Escolher qualquer um gasta a rodada — quem bebe não ataca.
 
-Três coisas fogem disso, e as três são a razão de existirem: a **reação** (dispara sozinha no gatilho, sem consumir a vez), o **Quickened Spell** do feiticeiro (a magia sai como ação de bônus e o turno fica livre) e a **Poção da Aceleração** (beber não custa a ação). Ver `mercado.md` para as poções.
+Três coisas fogem disso, e as três são a razão de existirem: a **reação** (dispara sozinha no gatilho, sem consumir a vez), o **Quickened Spell** do feiticeiro (uma magia por rodada sai como ação de bônus e o turno fica livre) e a **Poção da Aceleração** (beber não custa a ação). Ver `mercado.md` para as poções.
 
 ## Preparar a ação, e mudar de ideia
 
@@ -125,7 +125,7 @@ Toda troca cura mais que o descanso fixo e cobra por isso. A moeda cara é a **E
 
 | Troca | Cura | O que cobra | O que dá além da cura |
 |---|---|---|---|
-| Recuperar o fôlego | 20% + 10% de THP | nada | — |
+| Recuperar o fôlego | 30% | nada | — |
 | Forçar a marcha | 40% | 1 ponto de Exaustão em cada um | — |
 | Queimar as reservas | 50% | 2 pontos de Exaustão em cada um | — |
 | Lavar as feridas | 10% | nada | tira **todo debuff** do grupo |

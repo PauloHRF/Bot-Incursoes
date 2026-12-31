@@ -121,8 +121,6 @@ class Troca:
     texto: str
     # Fração do HP máximo que cada um recupera.
     cura_pct: int = 0
-    # Vida temporária, também em fração do HP máximo.
-    thp_pct: int = 0
     # Pontos de Exaustão em cada um do grupo.
     exaustao: int = 0
     # Tira TODO debuff de TODO mundo (a Exaustão não é debuff e fica).
@@ -135,9 +133,8 @@ class Troca:
 
 CATALOGO_DE_TROCAS: tuple[Troca, ...] = (
     Troca("folego", "Recuperar o fôlego",
-          "Cura **20%** do HP máximo e dá **10%** de vida temporária. "
-          "Não cobra nada.",
-          cura_pct=20, thp_pct=10),
+          "Cura **30%** do HP máximo. Não cobra nada.",
+          cura_pct=30),
     Troca("marcha", "Forçar a marcha",
           "Cura **40%**, e cada um leva **1 ponto de Exaustão**.",
           cura_pct=40, exaustao=1),
