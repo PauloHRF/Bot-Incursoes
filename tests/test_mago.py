@@ -49,8 +49,8 @@ BRUTAMONTES = {
 
 DOC = [
     (15, 13, 4, 3, 5, 5, "1d10"),
-    (27, 14, 4, 4, 7, 7, "1d10"),
-    (39, 15, 5, 4, 8, 8, "2d10"),
+    (27, 14, 4, 4, 7, 7, "1d10+2"),
+    (39, 15, 5, 4, 8, 8, "2d10+2"),
     (51, 16, 5, 5, 10, 9, "3d10"),
     (63, 17, 6, 5, 11, 11, "3d10"),
 ]
@@ -190,12 +190,11 @@ def caso_cantrip_e_o_ataque_basico():
     from src.habilidades import media_do_dado
     mago = cl.CLASSES["mago"]
     dados = [mago.tiers[t].dano for t in range(1, 6)]
-    assert dados == ["1d10", "1d10", "2d10", "3d10", "3d10"], dados
-    # A curva nunca desce, e cada degrau e um d10 inteiro: o cantrip cresce
-    # em dado, nao em numero solto.
+    assert dados == ["1d10", "1d10+2", "2d10+2", "3d10", "3d10"], dados
+    # A curva nunca desce, e o dado e sempre o d10 do cantrip.
     medias = [media_do_dado(d) for d in dados]
     assert medias == sorted(medias), medias
-    assert all(d.endswith("d10") for d in dados), dados
+    assert all("d10" in d for d in dados), dados
     # sem Multiattack: o cantrip sai uma vez por rodada
     assert cl.efeitos("mago", 10, {}).get("ataques", 1) == 1
     print(f"  o cantrip vai de {dados[0]} a {dados[-1]} e sai uma vez por rodada: ok")
@@ -282,10 +281,36 @@ async def caso_hold_monster_prende_tres_rodadas():
         if l["alvo_tipo"] == "inimigo" and l["efeito"] == "atordoado"
     ]
     if presos:
-        assert presos[0]["expira"] - estado.rodada == 3, presos[0]
+        assert presos[0]["expira"] - estado.rodada - await _agiu_antes(conn, run, cog, alvo) == 3, presos[0]
     else:
         assert "resistiu" in leu(inter), leu(inter)
     print("  Hold Monster prende por tres rodadas quando pega: ok")
+
+
+async def _agiu_antes(conn, run, cog, alvo) -> bool:
+    """A criatura joga antes de quem lançou: a vez desta rodada ela já teve."""
+    ordem = [(a["tipo"], a["alvo_id"])
+             for a in await db.iniciativa(conn, run["id"], cog._passo(run))]
+    return ordem.index(("inimigo", alvo)) < ordem.index(("personagem", JOGADORES[0]))
+
+
+async def caso_quem_ja_agiu_perde_a_proxima():
+    """O controle tira as vezes que promete, tenha a criatura agido ou não."""
+    conn, canal, cog, incursao, run = await preparar(
+        escolhas={"magia_mago_t5": "hold_monster"},
+        monstro=BRUTAMONTES, monstros=1,
+    )
+    passo = cog._passo(run)
+    estado = await cog._estado_combate(run, incursao.objetivo)
+    fila = len(await db.iniciativa(conn, run["id"], passo))
+    for vez, prazo in ((0, 3), (fila, 4)):
+        await db.definir_vez(conn, run["id"], passo, vez)
+        await cog._resolver_habilidade(
+            run, estado, JOGADORES[0], H.POR_ID["hold_monster"], [0]
+        )
+        preso = (await cog._prisoes(run, estado))[0]
+        assert preso - estado.rodada == prazo, (vez, preso, estado.rodada)
+    print("  quem ja agiu perde as proximas tres vezes, e nao duas: ok")
 
 
 async def caso_prender_chama_atencao_sem_dano():
@@ -320,7 +345,7 @@ async def caso_prender_chama_atencao_sem_dano():
         if e["alvo_tipo"] == "inimigo" and e["efeito"] == "atordoado"
     ]
     assert presos, f"o Brutamontes tinha de falhar o save: {leu(inter)}"
-    rodadas = presos[0]["expira"] - 1
+    rodadas = presos[0]["expira"] - 1 - await _agiu_antes(conn, run, cog, alvo)
     assert rodadas == 3, presos[0]
 
     # Nenhum HP saiu de lugar nenhum: so o controle pode ter gerado ameaca.
@@ -339,7 +364,7 @@ async def caso_prender_chama_atencao_sem_dano():
           f"sem dano nenhum: ok")
 
 
-async def caso_fly_tira_tres_de_alcance():
+async def caso_fly_protege_tres():
     conn, canal, cog, incursao, run = await preparar(
         escolhas={"magia_mago_t3": "fly"}
     )
@@ -350,19 +375,18 @@ async def caso_fly_tira_tres_de_alcance():
     )
     estado = await cog._estado_combate(await db.buscar_run(conn, run["id"]),
                                        incursao.objetivo)
-    voando = [c for c in estado.vivos if c.ameaca_fator < 1]
+    voando = [c for c in estado.vivos if c.reducao_dano]
     assert len(voando) == 3, [c.nome for c in estado.vivos]
     # O fator sai da propria habilidade: o caso afirma que ele CHEGA no
     # combatente, nao qual e o numero dele neste mes.
-    esperado = H.POR_ID["fly"].acao["efeitos"]["ameaca_fator"]
+    esperado = H.POR_ID["fly"].acao["efeitos"]["reducao_dano"]
     for c in voando:
-        assert c.ameaca_fator == esperado, (c.nome, c.ameaca_fator, esperado)
-        assert c.ameaca_total > 0, "a ameaca crua nao muda: o fator pesa o sorteio"
-    print(f"  Fly corta o peso de tres no sorteio de alvo para {esperado:g}x: ok")
+        assert c.reducao_dano == esperado, (c.nome, c.reducao_dano, esperado)
+    print(f"  Fly corta {esperado:.0%} do dano em tres: ok")
 
 
-def caso_fly_reduz_sem_zerar():
-    """Voando ele é raramente alvo, mas não imune — e o sorteio comprova."""
+def caso_o_fator_reduz_sem_zerar():
+    """Com o fator ele é raramente alvo, mas não imune — e o sorteio comprova."""
     rng = random.Random(4)
     tanque = motor.Combatente(1, "Tanque", 15, 5, "1d8", 100, 100, ameaca=6)
     mago = motor.Combatente(2, "Mago", 13, 5, "1d8", 60, 60, ameaca=2)
@@ -380,7 +404,7 @@ def caso_fly_reduz_sem_zerar():
     # cortou de verdade, e nao virou imunidade
     assert fatia < sem_voar / 3, (fatia, sem_voar)
     assert conta["Mago"] > 0, "o mago nao fica imune"
-    print(f"  voando ele leva {fatia:.1f}% (sem voar, {sem_voar:.0f}%): ok")
+    print(f"  com o fator ele leva {fatia:.1f}% (sem, {sem_voar:.0f}%): ok")
 
 
 # ---------------------------------------------------------- as duas passivas
@@ -473,9 +497,10 @@ async def main():
         await caso_fireball_pega_todos()
         await caso_a_bola_de_fogo_e_uma_so()
         await caso_hold_monster_prende_tres_rodadas()
+        await caso_quem_ja_agiu_perde_a_proxima()
         await caso_prender_chama_atencao_sem_dano()
-        await caso_fly_tira_tres_de_alcance()
-        caso_fly_reduz_sem_zerar()
+        await caso_fly_protege_tres()
+        caso_o_fator_reduz_sem_zerar()
         await caso_escudo_arcano_entra_no_combate()
         await caso_sabedoria_arcana_pega_o_grupo()
         caso_evocacao_potente_usa_o_dano_bonus()

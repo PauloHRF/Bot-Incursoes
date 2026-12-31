@@ -604,7 +604,7 @@
     0
    ],
    "leu": {
-    "resposta": "✨ **Flurry of Blows**\n⚔️ 🎲 **10** +11 = **21** vs CA 13 — acertou Revenante 1, **9** de dano.\n⤷ arma 1d10+5 → **8**\n⤷ passiva +1\n⚔️ 🎲 **10** +11 = **21** vs CA 13 — acertou Revenante 1, **15** de dano.\n⤷ arma 1d10+5 → **14**\n⤷ passiva +1\n⚔️ 🎲 **14** +11 = **25** vs CA 13 — acertou Revenante 1, **14** de dano.\n⤷ arma 1d10+5 → **13**\n⤷ passiva +1\n⚔️ 🎲 **7** +11 = **18** vs CA 13 — acertou Revenante 1, **10** de dano.\n⤷ arma 1d10+5 → **9**\n⤷ passiva +1\n⚔️ 🎲 **6** +11 = **17** vs CA 13 — acertou Revenante 1, **11** de dano.\n⤷ arma 1d10+5 → **10**\n⤷ passiva +1"
+    "resposta": "✨ **Flurry of Blows**\n⚔️ 🎲 **10** +11 = **21** vs CA 13 — acertou Revenante 1, **10** de dano.\n⤷ arma 1d10+6 → **9**\n⤷ passiva +1\n⚔️ 🎲 **10** +11 = **21** vs CA 13 — acertou Revenante 1, **16** de dano.\n⤷ arma 1d10+6 → **15**\n⤷ passiva +1\n⚔️ 🎲 **14** +11 = **25** vs CA 13 — acertou Revenante 1, **15** de dano.\n⤷ arma 1d10+6 → **14**\n⤷ passiva +1\n⚔️ 🎲 **7** +11 = **18** vs CA 13 — acertou Revenante 1, **11** de dano.\n⤷ arma 1d10+6 → **10**\n⤷ passiva +1\n⚔️ 🎲 **6** +11 = **17** vs CA 13 — acertou Revenante 1, **12** de dano.\n⤷ arma 1d10+6 → **11**\n⤷ passiva +1"
    },
    "canal": [
     {
@@ -640,7 +640,7 @@
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "💥 **CRITICO!** Ladino101 · 🎲 **20** → **39** de dano\n✨ Ladino101 usa **Furtividade**\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **9** de dano\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **15** de dano\n⚔️ Monge102 · 🎲 14 +11 = **25** vs CA 13 → **14** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **10** de dano\n⚔️ Monge102 · 🎲 6 +11 = **17** vs CA 13 → **11** de dano\n✨ Monge102 usa **Flurry of Blows**\n🩹 **Revenante 1** regenera **10** HP\n↩️ **Revenante 1** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Artifice104\n↩️ **Revenante 1** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Artifice104\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa"
+         "value": "💥 **CRITICO!** Ladino101 · 🎲 **20** → **39** de dano\n✨ Ladino101 usa **Furtividade**\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **10** de dano\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **16** de dano\n⚔️ Monge102 · 🎲 14 +11 = **25** vs CA 13 → **15** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **11** de dano\n⚔️ Monge102 · 🎲 6 +11 = **17** vs CA 13 → **12** de dano\n✨ Monge102 usa **Flurry of Blows**\n🩹 **Revenante 1** regenera **10** HP\n↩️ **Revenante 1** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Artifice104\n↩️ **Revenante 1** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Artifice104\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa"
         }
        ],
        "flags": 0,
@@ -730,20 +730,7 @@
        "bonus": 11,
        "ca_alvo": 13,
        "d20": 10,
-       "dano": 15,
-       "indice": 1,
-       "origem": "habilidade",
-       "passo": 4,
-       "rodada": 1,
-       "run_id": 1,
-       "user_id": 102
-      },
-      {
-       "alvo": 0,
-       "bonus": 11,
-       "ca_alvo": 13,
-       "d20": 10,
-       "dano": 9,
+       "dano": 10,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -755,8 +742,21 @@
        "alvo": 0,
        "bonus": 11,
        "ca_alvo": 13,
+       "d20": 10,
+       "dano": 16,
+       "indice": 1,
+       "origem": "habilidade",
+       "passo": 4,
+       "rodada": 1,
+       "run_id": 1,
+       "user_id": 102
+      },
+      {
+       "alvo": 0,
+       "bonus": 11,
+       "ca_alvo": 13,
        "d20": 14,
-       "dano": 14,
+       "dano": 15,
        "indice": 2,
        "origem": "habilidade",
        "passo": 4,
@@ -769,7 +769,7 @@
        "bonus": 11,
        "ca_alvo": 13,
        "d20": 6,
-       "dano": 11,
+       "dano": 12,
        "indice": 4,
        "origem": "habilidade",
        "passo": 4,
@@ -782,7 +782,7 @@
        "bonus": 11,
        "ca_alvo": 13,
        "d20": 7,
-       "dano": 10,
+       "dano": 11,
        "indice": 3,
        "origem": "habilidade",
        "passo": 4,
@@ -842,7 +842,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 39,
+       "hp_atual": 34,
        "hp_max": 127,
        "indice": 0,
        "matilha": 0,
@@ -947,7 +947,7 @@
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "💥 **CRITICO!** Ladino101 · 🎲 **20** → **39** de dano\n✨ Ladino101 usa **Furtividade**\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **9** de dano\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **15** de dano\n⚔️ Monge102 · 🎲 14 +11 = **25** vs CA 13 → **14** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **10** de dano\n⚔️ Monge102 · 🎲 6 +11 = **17** vs CA 13 → **11** de dano\n✨ Monge102 usa **Flurry of Blows**\n🩹 **Revenante 1** regenera **10** HP\n↩️ **Revenante 1** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Artifice104\n↩️ **Revenante 1** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Artifice104\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102"
+         "value": "💥 **CRITICO!** Ladino101 · 🎲 **20** → **39** de dano\n✨ Ladino101 usa **Furtividade**\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **10** de dano\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 13 → **16** de dano\n⚔️ Monge102 · 🎲 14 +11 = **25** vs CA 13 → **15** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **11** de dano\n⚔️ Monge102 · 🎲 6 +11 = **17** vs CA 13 → **12** de dano\n✨ Monge102 usa **Flurry of Blows**\n🩹 **Revenante 1** regenera **10** HP\n↩️ **Revenante 1** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Artifice104\n↩️ **Revenante 1** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Artifice104\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102"
         }
        ],
        "flags": 0,
@@ -1106,7 +1106,7 @@
     0
    ],
    "leu": {
-    "resposta": "✨ **Cacador Supremo** em **Revenante 1** — vale por 3 turno(s), ate a rodada 3.\n⚔️ 🎲 **15** +10 = **25** vs CA 13 — acertou Revenante 1, **25** de dano.\n⤷ arma 1d8+5 → **13**\n⤷ passiva +1\n⤷ contra ferido +2\n⤷ Cacador Supremo 2d8 → **9**\n⚔️ 🎲 **19** +10 = **29** vs CA 13 — acertou Revenante 1, **21** de dano.\n⤷ arma 1d8+5 → **9**\n⤷ passiva +1\n⤷ contra ferido +2\n⤷ Cacador Supremo 2d8 → **9**"
+    "resposta": "✨ **Cacador Supremo** em **Revenante 1** — vale por 3 turno(s), ate a rodada 3.\n⚔️ 🎲 **15** +10 = **25** vs CA 13 — acertou Revenante 1, **27** de dano.\n⤷ arma 1d8+7 → **15**\n⤷ passiva +1\n⤷ contra ferido +2\n⤷ Cacador Supremo 2d8 → **9**\n⚔️ 🎲 **19** +10 = **29** vs CA 13 — acertou Revenante 1, **23** de dano.\n⤷ arma 1d8+7 → **11**\n⤷ passiva +1\n⤷ contra ferido +2\n⤷ Cacador Supremo 2d8 → **9**"
    },
    "canal": [
     {
@@ -1142,7 +1142,7 @@
         {
          "inline": false,
          "name": "Rodada 1 (em andamento)",
-         "value": "…\n🩹 **Revenante 1** regenera **10** HP\n↩️ **Revenante 1** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Artifice104\n↩️ **Revenante 1** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Artifice104\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **25** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **21** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo."
+         "value": "…\n🩹 **Revenante 1** regenera **10** HP\n↩️ **Revenante 1** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Artifice104\n↩️ **Revenante 1** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Artifice104\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Monge102 escapa\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **27** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **23** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo."
         }
        ],
        "flags": 0,
@@ -1226,7 +1226,7 @@
        "bonus": 10,
        "ca_alvo": 13,
        "d20": 15,
-       "dano": 25,
+       "dano": 27,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -1239,7 +1239,7 @@
        "bonus": 10,
        "ca_alvo": 13,
        "d20": 19,
-       "dano": 21,
+       "dano": 23,
        "indice": 1,
        "origem": "habilidade",
        "passo": 4,
@@ -1305,7 +1305,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":4}"
       }
      ],
      "-": []
@@ -1341,7 +1341,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 39,
+       "hp_atual": 34,
        "hp_max": 127,
        "indice": 0,
        "matilha": 0,
@@ -1437,7 +1437,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Monge102 27% · Patrulheiro103 26% · Ladino101 19% · Artifice104 14% · Mago105 14%"
+         "value": "Monge102 27% · Patrulheiro103 25% · Ladino101 19% · Artifice104 14% · Mago105 14%"
         },
         {
          "inline": false,
@@ -1447,7 +1447,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **25** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **21** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
+         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **27** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **23** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
         }
        ],
        "flags": 0,
@@ -1740,7 +1740,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Monge102 27% · Patrulheiro103 26% · Ladino101 19% · Artifice104 14% · Mago105 14%"
+         "value": "Monge102 27% · Patrulheiro103 25% · Ladino101 19% · Artifice104 14% · Mago105 14%"
         },
         {
          "inline": false,
@@ -1750,7 +1750,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **25** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **21** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
+         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **27** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **23** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
         },
         {
          "inline": false,
@@ -1934,7 +1934,7 @@
     1
    ],
    "leu": {
-    "resposta": "✨ **Stunning Strike**\n⚔️ 🎲 **7** +11 = **18** vs CA 13 — acertou Revenante 2, **13** de dano.\n⤷ arma 1d10+5 → **12**\n⤷ passiva +1"
+    "resposta": "✨ **Stunning Strike**\n⚔️ 🎲 **7** +11 = **18** vs CA 13 — acertou Revenante 2, **14** de dano.\n⤷ arma 1d10+6 → **13**\n⤷ passiva +1"
    },
    "canal": [
     {
@@ -1960,7 +1960,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Monge102 27% · Patrulheiro103 26% · Ladino101 19% · Artifice104 14% · Mago105 14%"
+         "value": "Monge102 27% · Patrulheiro103 25% · Ladino101 19% · Artifice104 14% · Mago105 14%"
         },
         {
          "inline": false,
@@ -1970,12 +1970,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **25** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **21** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
+         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **27** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **23** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu"
         }
        ],
        "flags": 0,
@@ -2068,7 +2068,7 @@
        "bonus": 11,
        "ca_alvo": 13,
        "d20": 7,
-       "dano": 13,
+       "dano": 14,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -2138,7 +2138,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 82,
+       "hp_atual": 81,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -2235,7 +2235,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Monge102 27% · Patrulheiro103 26% · Ladino101 19% · Artifice104 14% · Mago105 14%"
+         "value": "Monge102 27% · Patrulheiro103 25% · Ladino101 19% · Artifice104 14% · Mago105 14%"
         },
         {
          "inline": false,
@@ -2245,12 +2245,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **25** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **21** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
+         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **27** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **23** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez"
         }
        ],
        "flags": 0,
@@ -2449,7 +2449,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Monge102 27% · Patrulheiro103 26% · Ladino101 19% · Artifice104 14% · Mago105 14%"
+         "value": "Monge102 27% · Patrulheiro103 25% · Ladino101 19% · Artifice104 14% · Mago105 14%"
         },
         {
          "inline": false,
@@ -2459,12 +2459,12 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **25** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **21** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
+         "value": "…\n↩️ **Revenante 2** · Pancada · 🎲 4 +7 = **11** vs CA 20 → errou Monge102\n↩️ **Revenante 2** · Pancada · 🎲 6 +7 = **13** vs CA 20 → errou Monge102\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 13 → **27** de dano\n⚔️ Patrulheiro103 · 🎲 19 +10 = **29** vs CA 13 → **23** de dano\n✨ Patrulheiro103 usa **Cacador Supremo**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 14 +5 = **19** vs CA 20 → errou Monge102\n↩️ **Múmia 2** · Punho Putrefato · 🎲 19 +5 = **24** vs CA 20 → **17** de dano em Monge102\n✴️ **Múmia 2** · Punho Putrefato em Monge102 · 🎲 1 +7 = **8** vs CD 17 → falhou: **🩸 Deterioração**\n🧪 **Monge102** fica com 🩸 Deterioração — -10% do HP máximo.\n✨ Mago105 usa **Circle of Power**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 20 → errou Monge102\n↩️ **Múmia 1** · Punho Putrefato · 🎲 15 +5 = **20** vs CA 20 → **7** de dano em Monge102\n✴️ **Múmia 1** · Punho Putrefato em Monge102 · 🎲 11 +7 = **18** vs CD 17 → resistiu"
         },
         {
          "inline": false,
          "name": "Rodada 2 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu"
         }
        ],
        "flags": 0,
@@ -2655,7 +2655,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
         }
        ],
        "flags": 0,
@@ -2862,7 +2862,7 @@
        "expira": 3,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":4}"
       }
      ]
     },
@@ -2933,7 +2933,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 78,
+       "hp_atual": 77,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3011,7 +3011,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 82,
+       "hp_atual": 81,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3097,7 +3097,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
         },
         {
          "inline": false,
@@ -3246,7 +3246,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 47,
+       "hp_atual": 46,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3267,7 +3267,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 78,
+       "hp_atual": 77,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3317,7 +3317,7 @@
     1
    ],
    "leu": {
-    "resposta": "✨ **Perfect Strike**\n💥 🎲 **9** — **CRITICO!** **24** de dano em Revenante 2.\n⤷ arma 2d10+5 → **23**\n⤷ passiva +1"
+    "resposta": "✨ **Perfect Strike**\n💥 🎲 **9** — **CRITICO!** **25** de dano em Revenante 2.\n⤷ arma 2d10+6 → **24**\n⤷ passiva +1"
    },
    "canal": [
     {
@@ -3353,12 +3353,12 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 19 +10 = **29** vs CA 13 → **31** de dano\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **24** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa"
+         "value": "⚔️ Ladino101 · 🎲 19 +10 = **29** vs CA 13 → **31** de dano\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa"
         }
        ],
        "flags": 0,
@@ -3442,7 +3442,7 @@
        "bonus": 11,
        "ca_alvo": 13,
        "d20": 9,
-       "dano": 24,
+       "dano": 25,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -3502,7 +3502,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 23,
+       "hp_atual": 21,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3523,7 +3523,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 47,
+       "hp_atual": 46,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3571,7 +3571,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **13** +12 = **25** vs CA 13 — acertou Revenante 2, **17** de dano.\n⤷ arma 3d10 → **13**\n⤷ passiva +4"
+    "resposta": "⚔️ 🎲 **13** +12 = **25** vs CA 13 — acertou Revenante 2, **19** de dano.\n⤷ arma 3d10+2 → **15**\n⤷ passiva +4"
    },
    "canal": [
     {
@@ -3607,12 +3607,12 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 19 +10 = **29** vs CA 13 → **31** de dano\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **24** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **17** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104"
+         "value": "⚔️ Ladino101 · 🎲 19 +10 = **29** vs CA 13 → **31** de dano\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **19** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104"
         }
        ],
        "flags": 0,
@@ -3687,7 +3687,7 @@
        "bonus": 12,
        "ca_alvo": 13,
        "d20": 13,
-       "dano": 17,
+       "dano": 19,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -3747,7 +3747,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 16,
+       "hp_atual": 12,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3768,7 +3768,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 23,
+       "hp_atual": 21,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -3830,7 +3830,7 @@
     3
    ],
    "leu": {
-    "resposta": "✨ **Rajada do Cacador**\n⚔️ 🎲 **16** +10 = **26** vs CA 13 — acertou Revenante 2, **17** de dano.\n⤷ arma 1d8+5 → **13**\n⤷ passiva +2\n⤷ contra ferido +2\n💥 🎲 **20** — **CRITICO!** **20** de dano em Múmia 1.\n⤷ arma 2d8+5 → **18**\n⤷ passiva +2\n⚔️ 🎲 **15** +10 = **25** vs CA 11 — acertou Múmia 2, **11** de dano.\n⤷ arma 1d8+5 → **9**\n⤷ passiva +2"
+    "resposta": "✨ **Rajada do Cacador**\n⚔️ 🎲 **16** +10 = **26** vs CA 13 — acertou Revenante 2, **19** de dano.\n⤷ arma 1d8+7 → **15**\n⤷ passiva +2\n⤷ contra ferido +2\n💥 🎲 **20** — **CRITICO!** **22** de dano em Múmia 1.\n⤷ arma 2d8+7 → **20**\n⤷ passiva +2\n⚔️ 🎲 **15** +10 = **25** vs CA 11 — acertou Múmia 2, **13** de dano.\n⤷ arma 1d8+7 → **11**\n⤷ passiva +2"
    },
    "canal": [
     {
@@ -3866,12 +3866,12 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **13** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
+         "value": "⚔️ Ladino101 · 🎲 18 +10 = **28** vs CA 13 → **32** de dano\n⚔️ Monge102 · 🎲 7 +11 = **18** vs CA 13 → **14** de dano\n✨ Monge102 usa **Stunning Strike**\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 8 +8 = **16** vs CD 11 → resistiu\n✨ Artifice104 usa **Arcane Jolt — restaurador**\n😵 Revenante 2 está atordoado e perde a vez\n✴️ **Múmia 2** · Olhar Aterrador em Ladino101 · 🎲 14 +7 = **21** vs CD 11 → resistiu\n✨ Mago105 usa **Thunderwave**\n✴️ **Múmia 1** · Olhar Aterrador em Monge102 · 🎲 19 +7 = **26** vs CD 11 → resistiu"
         },
         {
          "inline": false,
          "name": "Rodada 3 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 19 +10 = **29** vs CA 13 → **31** de dano\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **24** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **17** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **17** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **20** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **11** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104"
+         "value": "⚔️ Ladino101 · 🎲 19 +10 = **29** vs CA 13 → **31** de dano\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **19** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **19** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **22** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **13** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104"
         }
        ],
        "flags": 0,
@@ -3983,7 +3983,7 @@
        "bonus": 10,
        "ca_alvo": 13,
        "d20": 16,
-       "dano": 17,
+       "dano": 19,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -3996,7 +3996,7 @@
        "bonus": 10,
        "ca_alvo": 11,
        "d20": 20,
-       "dano": 20,
+       "dano": 22,
        "indice": 1,
        "origem": "habilidade",
        "passo": 4,
@@ -4009,7 +4009,7 @@
        "bonus": 10,
        "ca_alvo": 11,
        "d20": 15,
-       "dano": 11,
+       "dano": 13,
        "indice": 2,
        "origem": "habilidade",
        "passo": 4,
@@ -4080,7 +4080,7 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 30,
+       "hp_atual": 28,
        "hp_max": 58,
        "indice": 2,
        "matilha": 0,
@@ -4099,7 +4099,7 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 39,
+       "hp_atual": 37,
        "hp_max": 58,
        "indice": 3,
        "matilha": 0,
@@ -4177,7 +4177,7 @@
        "dano": "2d6+4",
        "golpes": "[{\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}, {\"nome\": \"Pancada\", \"ataque\": 7, \"dano\": \"2d6+4\"}]",
        "habilidade": "{\"nome\": \"Olhar Vingativo\", \"save\": \"SAB\", \"cd\": 15, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 2, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": true, \"metade\": false}",
-       "hp_atual": 16,
+       "hp_atual": 12,
        "hp_max": 127,
        "indice": 1,
        "matilha": 0,
@@ -4222,14 +4222,10 @@
   {
    "rodada": 3,
    "quem": 105,
-   "faz": "habilidade:fly",
-   "alvos": [
-    102,
-    104,
-    101
-   ],
+   "faz": "ataque",
+   "alvos": [],
    "leu": {
-    "resposta": "✨ **Fly** em **Ladino101, Monge102, Artifice104** — vale por 3 turno(s), ate a rodada 5.",
+    "resposta": "💥 🎲 **20** — **CRITICO!** **34** de dano em Múmia 1.\n⤷ arma 6d10 → **33**\n⤷ passiva +1",
     "apagada": true
    },
    "canal": [
@@ -4245,8 +4241,8 @@
        "fields": [
         {
          "inline": false,
-         "name": "Inimigos (3 de pé de 5)",
-         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n👹 **Múmia 1** ▰▰▰▰▱▱▱▱ · CA 11 · 2 golpes\n👹 **Múmia 2** ▰▰▰▰▰▱▱▱ · CA 11 · 2 golpes\n👹 **Múmia 3** ▰▰▰▰▰▰▰▱ · CA 11 · 2 golpes"
+         "name": "Inimigos (2 de pé de 5)",
+         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n☠️ ~~Múmia 1~~ — abatido\n👹 **Múmia 2** ▰▰▰▰▰▱▱▱ · CA 11 · 2 golpes\n👹 **Múmia 3** ▰▰▰▰▰▰▰▱ · CA 11 · 2 golpes"
         },
         {
          "inline": false,
@@ -4256,17 +4252,17 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 58% · Mago105 31% · Monge102 5% · Artifice104 4% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 22% · Mago105 21% · Artifice104 18% · Ladino101 11%"
         },
         {
          "inline": false,
          "name": "Iniciativa",
-         "value": "▶️ `24` 🧝 Ladino101 — **sua vez de escolher**\n▫️ `22` 🧝 Monge102\n☠️ `22` ~~Revenante 1~~\n▫️ `18` 👹 Múmia 3\n▫️ `15` 🧝 Artifice104\n☠️ `15` ~~Revenante 2~~\n▫️ `14` 🧝 Patrulheiro103\n▫️ `14` 👹 Múmia 2\n▫️ ` 9` 🧝 Mago105\n▫️ ` 1` 👹 Múmia 1"
+         "value": "▶️ `24` 🧝 Ladino101 — **sua vez de escolher**\n▫️ `22` 🧝 Monge102\n☠️ `22` ~~Revenante 1~~\n▫️ `18` 👹 Múmia 3\n▫️ `15` 🧝 Artifice104\n☠️ `15` ~~Revenante 2~~\n▫️ `14` 🧝 Patrulheiro103\n▫️ `14` 👹 Múmia 2\n▫️ ` 9` 🧝 Mago105\n☠️ ` 1` ~~Múmia 1~~"
         },
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "…\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **17** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **17** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **20** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **11** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n✨ Mago105 usa **Fly**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 5 +5 = **10** vs CA 17 → errou Mago105\n↩️ **Múmia 1** · Punho Putrefato · 🎲 9 +5 = **14** vs CA 17 → errou Mago105"
+         "value": "…\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **19** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **19** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **22** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **13** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n💥 **CRITICO!** Mago105 · 🎲 **20** → **34** de dano"
         }
        ],
        "flags": 0,
@@ -4284,12 +4280,6 @@
         1
        ],
        "opcoes": [
-        [
-         "Múmia 1",
-         "2",
-         "▰▰▰▰▱▱▱▱ · CA 11",
-         false
-        ],
         [
          "Múmia 2",
          "3",
@@ -4365,15 +4355,6 @@
     {
      "mensagem": 1019,
      "como": "nova",
-     "conteudo": "✨ Mago105 usa **Fly** em **Ladino101, Monge102, Artifice104**.",
-     "embeds": [],
-     "view": null,
-     "arquivo": null,
-     "apagada": true
-    },
-    {
-     "mensagem": 1020,
-     "como": "nova",
      "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
      "embeds": [],
      "view": null,
@@ -4382,6 +4363,24 @@
     }
    ],
    "banco": {
+    "run_ataques": {
+     "+": [
+      {
+       "alvo": 2,
+       "bonus": 11,
+       "ca_alvo": 11,
+       "d20": 20,
+       "dano": 34,
+       "indice": 0,
+       "origem": "turno",
+       "passo": 4,
+       "rodada": 3,
+       "run_id": 1,
+       "user_id": 105
+      }
+     ],
+     "-": []
+    },
     "run_combate": {
      "+": [
       {
@@ -4409,34 +4408,14 @@
     "run_efeitos": {
      "+": [
       {
-       "alvo_id": 101,
+       "alvo_id": 105,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "fly",
-       "expira": 6,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca_fator\": 0.1}"
-      },
-      {
-       "alvo_id": 102,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "fly",
-       "expira": 6,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca_fator\": 0.1}"
-      },
-      {
-       "alvo_id": 104,
-       "alvo_tipo": "personagem",
-       "dono": null,
-       "efeito": "fly",
-       "expira": 6,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"ameaca_fator\": 0.1}"
+       "valor": "{\"ameaca\":4}"
       }
      ],
      "-": [
@@ -4542,29 +4521,61 @@
       }
      ]
     },
+    "run_inimigos": {
+     "+": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 11,
+       "carregada": 1,
+       "dano": "1d10+3+3d6",
+       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
+       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
+       "hp_atual": 0,
+       "hp_max": 58,
+       "indice": 2,
+       "matilha": 0,
+       "nome": "Múmia 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
+       "saves_vantagem": "[]"
+      }
+     ],
+     "-": [
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 11,
+       "carregada": 1,
+       "dano": "1d10+3+3d6",
+       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
+       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
+       "hp_atual": 28,
+       "hp_max": 58,
+       "indice": 2,
+       "matilha": 0,
+       "nome": "Múmia 1",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
+       "saves_vantagem": "[]"
+      }
+     ]
+    },
     "run_turnos": {
      "+": [
       {
-       "acao": "fly",
-       "alvos": "[102, 104, 101]",
+       "acao": "ataque",
+       "alvos": "[]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 3,
        "run_id": 1,
        "substituto": null,
        "user_id": 105
-      }
-     ],
-     "-": []
-    },
-    "run_usos": {
-     "+": [
-      {
-       "chave": "descanso:0",
-       "habilidade": "fly",
-       "run_id": 1,
-       "user_id": 105,
-       "usos": 1
       }
      ],
      "-": []
@@ -4577,7 +4588,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **2** +10 = **12** vs CA 11 — acertou Múmia 1, **33** de dano.\n⤷ arma 6d6+5 → **32**\n⤷ passiva +1"
+    "resposta": "💢 🎲 **1 natural** — erro critico, o golpe passa longe."
    },
    "canal": [
     {
@@ -4603,7 +4614,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 58% · Mago105 31% · Monge102 5% · Artifice104 4% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 22% · Mago105 21% · Artifice104 18% · Ladino101 11%"
         },
         {
          "inline": false,
@@ -4613,12 +4624,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "…\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **17** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **17** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **20** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **11** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n✨ Mago105 usa **Fly**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 5 +5 = **10** vs CA 17 → errou Mago105\n↩️ **Múmia 1** · Punho Putrefato · 🎲 9 +5 = **14** vs CA 17 → errou Mago105"
+         "value": "…\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **19** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **19** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **22** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **13** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n💥 **CRITICO!** Mago105 · 🎲 **20** → **34** de dano"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 2 +10 = **12** vs CA 11 → **33** de dano"
+         "value": "💢 Ladino101 · 🎲 **1** → erro critico, passa longe"
         }
        ],
        "flags": 0,
@@ -4677,11 +4688,11 @@
     "run_ataques": {
      "+": [
       {
-       "alvo": 2,
+       "alvo": 3,
        "bonus": 10,
        "ca_alvo": 11,
-       "d20": 2,
-       "dano": 33,
+       "d20": 1,
+       "dano": 0,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -4716,50 +4727,6 @@
       }
      ]
     },
-    "run_inimigos": {
-     "+": [
-      {
-       "ataque": 5,
-       "ataques": 2,
-       "ca": 11,
-       "carregada": 1,
-       "dano": "1d10+3+3d6",
-       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 0,
-       "hp_max": 58,
-       "indice": 2,
-       "matilha": 0,
-       "nome": "Múmia 1",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
-       "saves_vantagem": "[]"
-      }
-     ],
-     "-": [
-      {
-       "ataque": 5,
-       "ataques": 2,
-       "ca": 11,
-       "carregada": 1,
-       "dano": "1d10+3+3d6",
-       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 30,
-       "hp_max": 58,
-       "indice": 2,
-       "matilha": 0,
-       "nome": "Múmia 1",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
-       "saves_vantagem": "[]"
-      }
-     ]
-    },
     "run_turnos": {
      "+": [
       {
@@ -4783,7 +4750,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "💢 🎲 **1 natural** — erro critico, o golpe passa longe.\n⚔️ 🎲 **10** +11 = **21** vs CA 11 — acertou Múmia 2, **16** de dano.\n⤷ arma 1d10+5 → **15**\n⤷ passiva +1"
+    "resposta": "⚔️ 🎲 **10** +11 = **21** vs CA 11 — acertou Múmia 2, **17** de dano.\n⤷ arma 1d10+6 → **16**\n⤷ passiva +1\n⚔️ 🎲 **6** +12 = **18** vs CA 11 — acertou Múmia 2, **16** de dano.\n⤷ arma 1d10+6 → **15**\n⤷ passiva +1"
    },
    "canal": [
     {
@@ -4799,7 +4766,7 @@
         {
          "inline": false,
          "name": "Inimigos (2 de pé de 5)",
-         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n☠️ ~~Múmia 1~~ — abatido\n👹 **Múmia 2** ▰▰▰▱▱▱▱▱ · CA 11 · 2 golpes\n👹 **Múmia 3** ▰▰▰▰▰▰▰▱ · CA 11 · 2 golpes"
+         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n☠️ ~~Múmia 1~~ — abatido\n👹 **Múmia 2** ▰▱▱▱▱▱▱▱ · CA 11 · 2 golpes\n👹 **Múmia 3** ▰▰▰▰▰▰▰▱ · CA 11 · 2 golpes"
         },
         {
          "inline": false,
@@ -4809,7 +4776,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 58% · Mago105 31% · Monge102 5% · Artifice104 4% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 22% · Mago105 21% · Artifice104 18% · Ladino101 11%"
         },
         {
          "inline": false,
@@ -4819,12 +4786,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "…\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **17** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **17** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **20** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **11** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n✨ Mago105 usa **Fly**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 5 +5 = **10** vs CA 17 → errou Mago105\n↩️ **Múmia 1** · Punho Putrefato · 🎲 9 +5 = **14** vs CA 17 → errou Mago105"
+         "value": "…\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **19** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **19** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **22** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **13** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n💥 **CRITICO!** Mago105 · 🎲 **20** → **34** de dano"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 2 +10 = **12** vs CA 11 → **33** de dano\n💢 Monge102 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Patrulheiro103 · 🎲 18 +7 = **25** vs CD 11 → resistiu"
+         "value": "💢 Ladino101 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **17** de dano\n⚔️ Monge102 · 🎲 6 +12 = **18** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 14 +8 = **22** vs CD 11 → resistiu"
         }
        ],
        "flags": 0,
@@ -4845,7 +4812,7 @@
         [
          "Múmia 2",
          "3",
-         "▰▰▰▱▱▱▱▱ · CA 11",
+         "▰▱▱▱▱▱▱▱ · CA 11",
          false
         ],
         [
@@ -4886,8 +4853,8 @@
        "alvo": 3,
        "bonus": 11,
        "ca_alvo": 11,
-       "d20": 1,
-       "dano": 0,
+       "d20": 10,
+       "dano": 17,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -4897,9 +4864,9 @@
       },
       {
        "alvo": 3,
-       "bonus": 11,
+       "bonus": 12,
        "ca_alvo": 11,
-       "d20": 10,
+       "d20": 6,
        "dano": 16,
        "indice": 1,
        "origem": "turno",
@@ -4945,7 +4912,7 @@
        "expira": 6,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"ameaca\":4}"
       },
       {
        "alvo_id": 102,
@@ -4955,7 +4922,7 @@
        "expira": 9999,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"pilha\": 1}"
+       "valor": "{\"pilha\": 2}"
       }
      ],
      "-": []
@@ -4970,7 +4937,7 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 23,
+       "hp_atual": 4,
        "hp_max": 58,
        "indice": 3,
        "matilha": 0,
@@ -4991,7 +4958,7 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 39,
+       "hp_atual": 37,
        "hp_max": 58,
        "indice": 3,
        "matilha": 0,
@@ -5045,7 +5012,7 @@
         {
          "inline": false,
          "name": "Inimigos (2 de pé de 5)",
-         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n☠️ ~~Múmia 1~~ — abatido\n👹 🎯 **Múmia 2** ▰▰▰▱▱▱▱▱ · CA 11 · 2 golpes\n👹 **Múmia 3** ▰▰▰▰▰▰▰▱ · CA 11 · 2 golpes"
+         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n☠️ ~~Múmia 1~~ — abatido\n👹 🎯 **Múmia 2** ▰▱▱▱▱▱▱▱ · CA 11 · 2 golpes\n👹 **Múmia 3** ▰▰▰▰▰▰▰▱ · CA 11 · 2 golpes"
         },
         {
          "inline": false,
@@ -5055,7 +5022,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 58% · Mago105 31% · Monge102 5% · Artifice104 4% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 22% · Mago105 21% · Artifice104 18% · Ladino101 11%"
         },
         {
          "inline": false,
@@ -5065,12 +5032,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "…\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **17** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **17** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **20** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **11** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n✨ Mago105 usa **Fly**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 5 +5 = **10** vs CA 17 → errou Mago105\n↩️ **Múmia 1** · Punho Putrefato · 🎲 9 +5 = **14** vs CA 17 → errou Mago105"
+         "value": "…\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **19** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **19** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **22** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **13** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n💥 **CRITICO!** Mago105 · 🎲 **20** → **34** de dano"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 2 +10 = **12** vs CA 11 → **33** de dano\n💢 Monge102 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Patrulheiro103 · 🎲 18 +7 = **25** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**"
+         "value": "💢 Ladino101 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **17** de dano\n⚔️ Monge102 · 🎲 6 +12 = **18** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 14 +8 = **22** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**"
         }
        ],
        "flags": 0,
@@ -5091,7 +5058,7 @@
         [
          "Múmia 2",
          "3",
-         "▰▰▰▱▱▱▱▱ · CA 11",
+         "▰▱▱▱▱▱▱▱ · CA 11",
          false
         ],
         [
@@ -5125,7 +5092,7 @@
      "apagada": false
     },
     {
-     "mensagem": 1021,
+     "mensagem": 1020,
      "como": "nova",
      "conteudo": "✨ **Faerie Fire** (CD 19)\n· Múmia 2 · 🎲 14 -1 = **13** vs CD 19 → **o grupo ataca ele com vantagem**",
      "embeds": [],
@@ -5251,7 +5218,7 @@
     3
    ],
    "leu": {
-    "resposta": "✨ **Marca do Cacador** em **Múmia 2** — vale por 3 turno(s), ate a rodada 6.\n⚔️ 🎲 **14** +10 = **24** vs CA 11 — acertou Múmia 2, **21** de dano.\n⤷ arma 1d8+5 → **11**\n⤷ passiva +2\n⤷ contra ferido +2\n⤷ Marca do Cacador 1d6 → **6**\n⚔️ 🎲 **18** +10 = **28** vs CA 11 — acertou Múmia 2, **14** de dano.\n⤷ arma 1d8+5 → **8**\n⤷ passiva +2\n⤷ contra ferido +2\n⤷ Marca do Cacador 1d6 → **2**"
+    "resposta": "✨ **Marca do Cacador** em **Múmia 2** — vale por 3 turno(s), ate a rodada 6.\n⚔️ 🎲 **18** +10 = **28** vs CA 11 — acertou Múmia 2, **21** de dano.\n⤷ arma 1d8+7 → **15**\n⤷ passiva +2\n⤷ contra ferido +2\n⤷ Marca do Cacador 1d6 → **2**\n⚔️ 🎲 **8** +10 = **18** vs CA 11 — acertou Múmia 3, **16** de dano.\n⤷ arma 1d8+7 → **14**\n⤷ passiva +2"
    },
    "canal": [
     {
@@ -5267,7 +5234,7 @@
         {
          "inline": false,
          "name": "Inimigos (1 de pé de 5)",
-         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n☠️ ~~Múmia 1~~ — abatido\n☠️ ~~Múmia 2~~ — abatido\n👹 **Múmia 3** ▰▰▰▰▰▰▰▱ · CA 11 · 2 golpes"
+         "value": "☠️ ~~Revenante 1~~ — abatido\n☠️ ~~Revenante 2~~ — abatido\n☠️ ~~Múmia 1~~ — abatido\n☠️ ~~Múmia 2~~ — abatido\n👹 **Múmia 3** ▰▰▰▰▰▱▱▱ · CA 11 · 2 golpes"
         },
         {
          "inline": false,
@@ -5277,7 +5244,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 58% · Mago105 31% · Monge102 5% · Artifice104 4% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 22% · Mago105 21% · Artifice104 18% · Ladino101 11%"
         },
         {
          "inline": false,
@@ -5287,12 +5254,12 @@
         {
          "inline": false,
          "name": "Rodada 3",
-         "value": "…\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **17** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **17** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **20** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **11** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n✨ Mago105 usa **Fly**\n↩️ **Múmia 1** · Punho Putrefato · 🎲 5 +5 = **10** vs CA 17 → errou Mago105\n↩️ **Múmia 1** · Punho Putrefato · 🎲 9 +5 = **14** vs CA 17 → errou Mago105"
+         "value": "…\n✨ Ladino101 usa **Marca Fatal**\n💥 **CRITICO!** Monge102 · 🎲 **20** → **25** de dano\n✨ Monge102 usa **Perfect Strike**\n↩️ **Múmia 3** · Punho Putrefato · 🎲 3 +5 = **8** vs CA 17 → errou Mago105\n↩️ **Múmia 3** · Punho Putrefato · 💢 🎲 **1** → erro critico, Mago105 escapa\n⚔️ Artifice104 · 🎲 13 +12 = **25** vs CA 13 → **19** de dano\n🩹 **Revenante 2** regenera **10** HP\n↩️ **Revenante 2** · Pancada · 🎲 15 +7 = **22** vs CA 20 → **12** de dano em Artifice104\n↩️ **Revenante 2** · Pancada · 🎲 3 +7 = **10** vs CA 20 → errou Artifice104\n⚔️ Patrulheiro103 · 🎲 16 +10 = **26** vs CA 13 → **19** de dano\n💥 **CRITICO!** Patrulheiro103 · 🎲 **20** → **22** de dano\n⚔️ Patrulheiro103 · 🎲 15 +10 = **25** vs CA 11 → **13** de dano\n✨ Patrulheiro103 usa **Rajada do Cacador**\n↩️ **Múmia 2** · Punho Putrefato · 🎲 7 +5 = **12** vs CA 20 → errou Artifice104\n↩️ **Múmia 2** · Punho Putrefato · 🎲 6 +5 = **11** vs CA 20 → errou Artifice104\n💥 **CRITICO!** Mago105 · 🎲 **20** → **34** de dano"
         },
         {
          "inline": false,
          "name": "Rodada 4 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 2 +10 = **12** vs CA 11 → **33** de dano\n💢 Monge102 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Patrulheiro103 · 🎲 18 +7 = **25** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 14 +10 = **24** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **14** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**"
+         "value": "💢 Ladino101 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **17** de dano\n⚔️ Monge102 · 🎲 6 +12 = **18** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 14 +8 = **22** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 8 +10 = **18** vs CA 11 → **16** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**"
         }
        ],
        "flags": 0,
@@ -5331,7 +5298,7 @@
      "apagada": false
     },
     {
-     "mensagem": 1022,
+     "mensagem": 1021,
      "como": "nova",
      "conteudo": "✨ Patrulheiro103 usa **Marca do Cacador**.",
      "embeds": [],
@@ -5347,7 +5314,7 @@
        "alvo": 3,
        "bonus": 10,
        "ca_alvo": 11,
-       "d20": 14,
+       "d20": 18,
        "dano": 21,
        "indice": 0,
        "origem": "habilidade",
@@ -5357,11 +5324,11 @@
        "user_id": 103
       },
       {
-       "alvo": 3,
+       "alvo": 4,
        "bonus": 10,
        "ca_alvo": 11,
-       "d20": 18,
-       "dano": 14,
+       "d20": 8,
+       "dano": 16,
        "indice": 1,
        "origem": "habilidade",
        "passo": 4,
@@ -5441,6 +5408,25 @@
        "run_id": 1,
        "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
        "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 11,
+       "carregada": 1,
+       "dano": "1d10+3+3d6",
+       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
+       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
+       "hp_atual": 38,
+       "hp_max": 58,
+       "indice": 4,
+       "matilha": 0,
+       "nome": "Múmia 3",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
+       "saves_vantagem": "[]"
       }
      ],
      "-": [
@@ -5452,11 +5438,30 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 23,
+       "hp_atual": 4,
        "hp_max": 58,
        "indice": 3,
        "matilha": 0,
        "nome": "Múmia 2",
+       "passo": 4,
+       "regeneracao": 0,
+       "run_id": 1,
+       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
+       "saves_vantagem": "[]"
+      },
+      {
+       "ataque": 5,
+       "ataques": 2,
+       "ca": 11,
+       "carregada": 1,
+       "dano": "1d10+3+3d6",
+       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
+       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
+       "hp_atual": 54,
+       "hp_max": 58,
+       "indice": 4,
+       "matilha": 0,
+       "nome": "Múmia 3",
        "passo": 4,
        "regeneracao": 0,
        "run_id": 1,
@@ -5497,10 +5502,14 @@
   {
    "rodada": 4,
    "quem": 105,
-   "faz": "ataque",
-   "alvos": [],
+   "faz": "habilidade:fly",
+   "alvos": [
+    102,
+    104,
+    101
+   ],
    "leu": {
-    "resposta": "⚔️ 🎲 **13** +11 = **24** vs CA 11 — acertou Múmia 3, **17** de dano.\n⤷ arma 3d10 → **16**\n⤷ passiva +1",
+    "resposta": "✨ **Fly** em **Ladino101, Monge102, Artifice104** — vale por 3 turno(s), ate a rodada 6.",
     "apagada": true
    },
    "canal": [
@@ -5522,12 +5531,12 @@
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65  🩸\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73  ✨\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
+         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73 🛡️\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65 🛡️  🩸\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73 🛡️  ✨\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 52% · Mago105 38% · Monge102 4% · Artifice104 3% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 27% · Artifice104 17% · Mago105 17% · Ladino101 12%"
         },
         {
          "inline": false,
@@ -5537,7 +5546,7 @@
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "⚔️ Ladino101 · 🎲 2 +10 = **12** vs CA 11 → **33** de dano\n💢 Monge102 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Patrulheiro103 · 🎲 18 +7 = **25** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 14 +10 = **24** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **14** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**\n⚔️ Mago105 · 🎲 13 +11 = **24** vs CA 11 → **17** de dano"
+         "value": "💢 Ladino101 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **17** de dano\n⚔️ Monge102 · 🎲 6 +12 = **18** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 14 +8 = **22** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 8 +10 = **18** vs CA 11 → **16** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**\n✨ Mago105 usa **Fly**"
         }
        ],
        "flags": 0,
@@ -5576,7 +5585,7 @@
      "apagada": false
     },
     {
-     "mensagem": 1020,
+     "mensagem": 1019,
      "como": "editada",
      "conteudo": "⚔️ **Rodada 4** — <@101> <@102> <@103> <@104> <@105> — escolham a ação; ela sai na ordem da iniciativa.",
      "embeds": [],
@@ -5585,7 +5594,7 @@
      "apagada": true
     },
     {
-     "mensagem": 1021,
+     "mensagem": 1020,
      "como": "editada",
      "conteudo": "✨ **Faerie Fire** (CD 19)\n· Múmia 2 · 🎲 14 -1 = **13** vs CD 19 → **o grupo ataca ele com vantagem**",
      "embeds": [],
@@ -5594,9 +5603,18 @@
      "apagada": true
     },
     {
-     "mensagem": 1022,
+     "mensagem": 1021,
      "como": "editada",
      "conteudo": "✨ Patrulheiro103 usa **Marca do Cacador**.",
+     "embeds": [],
+     "view": null,
+     "arquivo": null,
+     "apagada": true
+    },
+    {
+     "mensagem": 1022,
+     "como": "nova",
+     "conteudo": "✨ Mago105 usa **Fly** em **Ladino101, Monge102, Artifice104**.",
      "embeds": [],
      "view": null,
      "arquivo": null,
@@ -5613,24 +5631,6 @@
     }
    ],
    "banco": {
-    "run_ataques": {
-     "+": [
-      {
-       "alvo": 4,
-       "bonus": 11,
-       "ca_alvo": 11,
-       "d20": 13,
-       "dano": 17,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 4,
-       "run_id": 1,
-       "user_id": 105
-      }
-     ],
-     "-": []
-    },
     "run_combate": {
      "+": [
       {
@@ -5658,14 +5658,34 @@
     "run_efeitos": {
      "+": [
       {
-       "alvo_id": 105,
+       "alvo_id": 101,
        "alvo_tipo": "personagem",
        "dono": null,
-       "efeito": "ameaca_rodada:4",
-       "expira": 6,
+       "efeito": "fly",
+       "expira": 7,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":2}"
+       "valor": "{\"reducao_dano\": 0.5}"
+      },
+      {
+       "alvo_id": 102,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "fly",
+       "expira": 7,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"reducao_dano\": 0.5}"
+      },
+      {
+       "alvo_id": 104,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "fly",
+       "expira": 7,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"reducao_dano\": 0.5}"
       }
      ],
      "-": [
@@ -5718,64 +5738,42 @@
        "passo": 4,
        "run_id": 1,
        "valor": "{\"ameaca\":2}"
-      }
-     ]
-    },
-    "run_inimigos": {
-     "+": [
+      },
       {
-       "ataque": 5,
-       "ataques": 2,
-       "ca": 11,
-       "carregada": 1,
-       "dano": "1d10+3+3d6",
-       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 37,
-       "hp_max": 58,
-       "indice": 4,
-       "matilha": 0,
-       "nome": "Múmia 3",
+       "alvo_id": 105,
+       "alvo_tipo": "personagem",
+       "dono": null,
+       "efeito": "ameaca_rodada:3",
+       "expira": 5,
        "passo": 4,
-       "regeneracao": 0,
        "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
-       "saves_vantagem": "[]"
-      }
-     ],
-     "-": [
-      {
-       "ataque": 5,
-       "ataques": 2,
-       "ca": 11,
-       "carregada": 1,
-       "dano": "1d10+3+3d6",
-       "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
-       "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 54,
-       "hp_max": 58,
-       "indice": 4,
-       "matilha": 0,
-       "nome": "Múmia 3",
-       "passo": 4,
-       "regeneracao": 0,
-       "run_id": 1,
-       "saves": "{\"FOR\": 3, \"DES\": -1, \"CON\": 2, \"INT\": -2, \"SAB\": 3, \"CAR\": 1}",
-       "saves_vantagem": "[]"
+       "valor": "{\"ameaca\":4}"
       }
      ]
     },
     "run_turnos": {
      "+": [
       {
-       "acao": "ataque",
-       "alvos": "[]",
+       "acao": "fly",
+       "alvos": "[102, 104, 101]",
        "passo": 4,
        "resolvida": 1,
        "rodada": 4,
        "run_id": 1,
        "substituto": null,
        "user_id": 105
+      }
+     ],
+     "-": []
+    },
+    "run_usos": {
+     "+": [
+      {
+       "chave": "descanso:0",
+       "habilidade": "fly",
+       "run_id": 1,
+       "user_id": 105,
+       "usos": 1
       }
      ],
      "-": []
@@ -5788,7 +5786,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **4** +10 = **14** vs CA 11 — acertou Múmia 3, **21** de dano.\n⤷ arma 6d6+5 → **20**\n⤷ passiva +1\n🎯 **Múmia 3** fica com **Marca Fatal ×1**"
+    "resposta": "⚔️ 🎲 **6** +10 = **16** vs CA 11 — acertou Múmia 3, **24** de dano.\n⤷ arma 6d6+5 → **23**\n⤷ passiva +1\n🎯 **Múmia 3** fica com **Marca Fatal ×1**"
    },
    "canal": [
     {
@@ -5809,12 +5807,12 @@
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65  🩸\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73  ✨\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
+         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73 🛡️\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65 🛡️  🩸\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73 🛡️  ✨\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 52% · Mago105 38% · Monge102 4% · Artifice104 3% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 27% · Artifice104 17% · Mago105 17% · Ladino101 12%"
         },
         {
          "inline": false,
@@ -5824,12 +5822,12 @@
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "⚔️ Ladino101 · 🎲 2 +10 = **12** vs CA 11 → **33** de dano\n💢 Monge102 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Patrulheiro103 · 🎲 18 +7 = **25** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 14 +10 = **24** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **14** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**\n⚔️ Mago105 · 🎲 13 +11 = **24** vs CA 11 → **17** de dano"
+         "value": "💢 Ladino101 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **17** de dano\n⚔️ Monge102 · 🎲 6 +12 = **18** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 14 +8 = **22** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 8 +10 = **18** vs CA 11 → **16** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**\n✨ Mago105 usa **Fly**"
         },
         {
          "inline": false,
          "name": "Rodada 5 (em andamento)",
-         "value": "⚔️ Ladino101 · 🎲 4 +10 = **14** vs CA 11 → **21** de dano\n🎯 **Múmia 3** fica com **Marca Fatal ×1**"
+         "value": "⚔️ Ladino101 · 🎲 6 +10 = **16** vs CA 11 → **24** de dano\n🎯 **Múmia 3** fica com **Marca Fatal ×1**"
         }
        ],
        "flags": 0,
@@ -5875,8 +5873,8 @@
        "alvo": 4,
        "bonus": 10,
        "ca_alvo": 11,
-       "d20": 4,
-       "dano": 21,
+       "d20": 6,
+       "dano": 24,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -5946,7 +5944,7 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 16,
+       "hp_atual": 14,
        "hp_max": 58,
        "indice": 4,
        "matilha": 0,
@@ -5967,7 +5965,7 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 37,
+       "hp_atual": 38,
        "hp_max": 58,
        "indice": 4,
        "matilha": 0,
@@ -6003,7 +6001,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **12** +12 = **24** vs CA 11 — acertou Múmia 3, **9** de dano.\n⤷ arma 1d10+5 → **8**\n⤷ passiva +1\n⚔️ 🎲 **12** +13 = **25** vs CA 11 — acertou Múmia 3, **11** de dano.\n⤷ arma 1d10+5 → **10**\n⤷ passiva +1",
+    "resposta": "⚔️ 🎲 **4** +13 = **17** vs CA 11 — acertou Múmia 3, **16** de dano.\n⤷ arma 1d10+6 → **15**\n⤷ passiva +1",
     "apagada": true
    },
    "canal": [
@@ -6025,12 +6023,12 @@
         {
          "inline": false,
          "name": "Grupo",
-         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65  🩸\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73  ✨\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
+         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73 🛡️\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65 🛡️  🩸\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73 🛡️  ✨\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
         },
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Patrulheiro103 52% · Mago105 38% · Monge102 4% · Artifice104 3% · Ladino101 2%"
+         "value": "Patrulheiro103 28% · Monge102 27% · Artifice104 17% · Mago105 17% · Ladino101 12%"
         },
         {
          "inline": false,
@@ -6040,12 +6038,12 @@
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "⚔️ Ladino101 · 🎲 2 +10 = **12** vs CA 11 → **33** de dano\n💢 Monge102 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Patrulheiro103 · 🎲 18 +7 = **25** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 14 +10 = **24** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **14** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**\n⚔️ Mago105 · 🎲 13 +11 = **24** vs CA 11 → **17** de dano"
+         "value": "💢 Ladino101 · 🎲 **1** → erro critico, passa longe\n⚔️ Monge102 · 🎲 10 +11 = **21** vs CA 11 → **17** de dano\n⚔️ Monge102 · 🎲 6 +12 = **18** vs CA 11 → **16** de dano\n✴️ **Múmia 3** · Olhar Aterrador em Artifice104 · 🎲 14 +8 = **22** vs CD 11 → resistiu\n✨ Artifice104 usa **Faerie Fire**\n⚔️ Patrulheiro103 · 🎲 18 +10 = **28** vs CA 11 → **21** de dano\n⚔️ Patrulheiro103 · 🎲 8 +10 = **18** vs CA 11 → **16** de dano\n✨ Patrulheiro103 usa **Marca do Cacador**\n✨ Mago105 usa **Fly**"
         },
         {
          "inline": false,
          "name": "Rodada 5",
-         "value": "⚔️ Ladino101 · 🎲 4 +10 = **14** vs CA 11 → **21** de dano\n🎯 **Múmia 3** fica com **Marca Fatal ×1**\n⚔️ Monge102 · 🎲 12 +12 = **24** vs CA 11 → **9** de dano\n⚔️ Monge102 · 🎲 12 +13 = **25** vs CA 11 → **11** de dano"
+         "value": "⚔️ Ladino101 · 🎲 6 +10 = **16** vs CA 11 → **24** de dano\n🎯 **Múmia 3** fica com **Marca Fatal ×1**\n⚔️ Monge102 · 🎲 4 +13 = **17** vs CA 11 → **16** de dano"
         }
        ],
        "flags": 0,
@@ -6077,7 +6075,7 @@
         {
          "inline": false,
          "name": "5 inimigos foram derrotados em 5 rodada(s)",
-         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
+         "value": "❤️ Ladino101 — ▰▰▰▰▰▰ 73/73 🛡️\n❤️ Monge102 — ▰▰▰▰▰▱ 58/65 🛡️\n❤️ Patrulheiro103 — ▰▰▰▰▰▰ 83/83\n❤️ Artifice104 — ▰▰▰▰▰▱ 61/73 🛡️\n❤️ Mago105 — ▰▰▰▰▰▰ 63/63"
         },
         {
          "inline": false,
@@ -6259,24 +6257,11 @@
      "+": [
       {
        "alvo": 4,
-       "bonus": 12,
-       "ca_alvo": 11,
-       "d20": 12,
-       "dano": 9,
-       "indice": 0,
-       "origem": "turno",
-       "passo": 4,
-       "rodada": 5,
-       "run_id": 1,
-       "user_id": 102
-      },
-      {
-       "alvo": 4,
        "bonus": 13,
        "ca_alvo": 11,
-       "d20": 12,
-       "dano": 11,
-       "indice": 1,
+       "d20": 4,
+       "dano": 16,
+       "indice": 0,
        "origem": "turno",
        "passo": 4,
        "rodada": 5,
@@ -6332,7 +6317,7 @@
        "expira": 9999,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"pilha\": 1}"
+       "valor": "{\"pilha\": 2}"
       },
       {
        "alvo_id": 4,
@@ -6377,7 +6362,7 @@
        "dano": "1d10+3+3d6",
        "golpes": "[{\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}, {\"nome\": \"Punho Putrefato\", \"ataque\": 5, \"dano\": \"1d10+3+3d6\", \"efeito\": {\"nome\": \"Punho Putrefato\", \"save\": \"CON\", \"cd\": 17, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": "{\"nome\": \"Olhar Aterrador\", \"save\": \"SAB\", \"cd\": 11, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"medo\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}",
-       "hp_atual": 16,
+       "hp_atual": 14,
        "hp_max": 58,
        "indice": 4,
        "matilha": 0,

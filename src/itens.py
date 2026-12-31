@@ -46,8 +46,8 @@ DOMINIO: dict[str, tuple[str, ...]] = {
     "capa": ("bonus_save", "bonus_save_atributo"),
     # O curinga, e o único que mexe em quem a criatura escolhe bater.
     #
-    # `ameaca_fator` NAO entra aqui, e a tentação é grande: ele é o que o Fly e
-    # o Antilife Shell usam para tirar alguém da mira. Mas ele é campo de
+    # `ameaca_fator` NAO entra aqui, e a tentação é grande: ele tira
+    # alguém da mira das criaturas. Mas ele é campo de
     # Combatente preenchido pelo caminho de duração, não chave de efeito — num
     # item ele seria descartado em silêncio por `juntar_efeito`. E mesmo que
     # entrasse, a consolidação é por `max()`, e num fator o melhor é o MENOR:

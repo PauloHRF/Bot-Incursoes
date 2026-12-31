@@ -26,6 +26,7 @@ class Ficha:
     nivel: int
     escolhas: dict | None = None
     equipamento: tuple[str, ...] = ()
+    pericias: tuple[str, ...] = ()
 
     def __post_init__(self):
         if self.classe not in classes.CLASSES:
@@ -224,6 +225,8 @@ class _Combate(Combate):
 
 class Bancada:
     """Uma composicao fixa; cada luta cria uma run limpa no banco em memoria."""
+    combate = _Combate
+
     def __init__(self, fichas, monstros, *, limite=50, tier=None, coletar_detalhes=True):
         if not fichas or len(fichas) > 6:
             raise ValueError("Use de 1 a 6 personagens.")
@@ -239,7 +242,7 @@ class Bancada:
         try:
             await db.criar_schema(self.conn)
             for i, ficha in enumerate(self.fichas, 1):
-                pid = await db.criar_personagem(self.conn, 1, i, f"P{i}", ficha.classe, [], nivel=ficha.nivel)
+                pid = await db.criar_personagem(self.conn, 1, i, f"P{i}", ficha.classe, list(ficha.pericias), nivel=ficha.nivel)
                 self.ids.append(pid)
                 for chave, opcao in ficha.escolhas.items():
                     await db.definir_escolha(self.conn, pid, chave, opcao)
@@ -257,8 +260,8 @@ class Bancada:
     async def __aexit__(self, *exc):
         await self.conn.close()
 
-    async def iniciar(self):
-        self.cog = _Combate(self.conn)
+    async def iniciar(self, abrir=True):
+        self.cog = self.combate(self.conn)
         self.cog.coletar_detalhes = self.coletar_detalhes
         self.cog.limite = self.limite
         self.cog.fichas = dict(enumerate(self.fichas, 1))
@@ -280,14 +283,13 @@ class Bancada:
         self.hp_inicial = sum(p["hp_max"] for p in await db.personagens_da_run(self.conn, self.run_id))
         await db.atualizar_run(self.conn, self.run_id, status="objetivo", sala_atual="OBJ", linha_atual=self.incursao.paradas + 1)
         self.run = await db.buscar_run(self.conn, self.run_id)
-        await self.cog._abrir_combate(self.run, self.sala)
+        if abrir:
+            await self.cog._abrir_combate(self.run, self.sala)
 
     async def escolher(self, run, estado, uid):
         personagem = await self.cog._personagem_na_run(run, uid)
         disponiveis = await self.cog._habilidades_disponiveis(run, personagem, self.cog._passo(run))
-        permitidas = [h for h, _ in disponiveis
-                      if not await self.cog._aviso_de_requisito(run, estado, uid, h)]
-        h = politica.escolher(permitidas, estado.combatente(uid), estado)
+        h = politica.escolher([h for h, _ in disponiveis], estado.combatente(uid), estado)
         if not h:
             return None, []
         opcoes = await self.cog._alvos_possiveis(run, h, estado)

@@ -187,11 +187,6 @@ class Acoes:
                 "Você está atordoado e perde esta rodada.")
             return
 
-        aviso = await self._aviso_de_requisito(run, estado, interaction.user.id, habilidade)
-        if aviso:
-            await self._dizer(interaction, aviso)
-            return
-
         # So a cura funciona fora do combate: o resto mexe em rodada e inimigo.
         if acao.get("tipo") != "cura" and estado is None:
             await self._dizer(interaction, 
@@ -236,9 +231,15 @@ class Acoes:
 
         # Quickened Spell: o feiticeiro lanca a magia como acao de bonus, e o
         # turno fica livre para atacar depois. A magia resolve na hora, em vez
-        # de esperar a vez na iniciativa — senao ela nao seria "rapida".
+        # de esperar a vez na iniciativa — senao ela nao seria "rapida". So a
+        # primeira da rodada: a segunda gasta o turno, como em quem nao a tem.
         personagem = await self._personagem_na_run(run, interaction.user.id)
-        if ((personagem or {}).get("efeitos") or {}).get("magia_rapida"):
+        if ((personagem or {}).get("efeitos") or {}).get("magia_rapida") and (
+            await db.gastar_uso(
+                self.bot.db, run_id, interaction.user.id, "magia_rapida",
+                f"rodada:{passo}:{estado.rodada}", 1,
+            )
+        ):
             await self._magia_rapida(interaction, run, sala, habilidade, alvos or [])
             return
 

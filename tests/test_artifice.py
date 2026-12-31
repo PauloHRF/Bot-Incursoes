@@ -87,7 +87,7 @@ def caso_tabela_e_identidade():
     # O dado de dano e o que os separa: d10 com tres degraus, onde o clerigo
     # tem d8 com dois.
     assert [artifice.tiers[t].dano for t in range(1, 6)] == [
-        "1d10", "1d10", "2d10", "2d10", "3d10"
+        "1d10", "1d10", "2d10+2", "2d10+2", "3d10+2"
     ]
     assert artifice.saves == ("CON", "INT"), "os saves do livro novo"
     assert "Artífice" not in cl.CLASSES_PENDENTES

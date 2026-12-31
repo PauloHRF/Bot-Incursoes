@@ -256,6 +256,9 @@ async def caso_quickened_deixa_o_turno_livre():
         "a magia rapida encerrou um combate que nao acabou"
     )
     assert (await db.buscar_run(conn, run["id"]))["status"] == "objetivo"
+    # So a primeira da rodada e rapida: a segunda gastaria o turno.
+    usos = await db.usos_da_run(conn, run["id"], JOGADORES[0])
+    assert usos[("magia_rapida", f"rodada:{cog._passo(run)}:{estado.rodada}")] == 1, usos
     # e ele ainda ataca na mesma rodada
     inter = FakeInteraction(canal, JOGADORES[0])
     await cog.atacar(inter, run["id"], "OBJ", alvo)
@@ -265,6 +268,24 @@ async def caso_quickened_deixa_o_turno_livre():
     # 4d8 da magia (4-32) mais o cantrip 4d10 (4-40): o total passa de 8
     assert levou >= 8, levou
     print(f"  Quickened: ele lanca E ataca no mesmo turno ({levou} de dano): ok")
+
+
+async def caso_a_segunda_magia_da_rodada_gasta_o_turno():
+    conn, canal, cog, incursao, run = await preparar(
+        escolhas={"magia_feit_t1": "chromatic_orb", "metamagia_t4": "quickened"},
+        monstros=1,
+    )
+    estado = await cog._estado_combate(run, incursao.objetivo)
+    for _ in range(2):
+        inter = FakeInteraction(canal, JOGADORES[0])
+        await cog.usar_habilidade(
+            inter, run["id"], "OBJ", "chromatic_orb", [estado.inimigos[0].indice]
+        )
+    turno = await db.turno_de(
+        conn, run["id"], cog._passo(run), estado.rodada, JOGADORES[0]
+    )
+    assert turno and turno["acao"] == "chromatic_orb", turno
+    print("  Quickened: a segunda magia da rodada gasta o turno: ok")
 
 
 async def caso_quickened_que_mata_o_ultimo_encerra_o_combate():
@@ -519,13 +540,14 @@ async def caso_dimension_door_leva_dois():
     )
     estado = await cog._estado_combate(await db.buscar_run(conn, run["id"]),
                                        incursao.objetivo)
-    fora = [c for c in estado.vivos if c.ameaca_fator == 0.0]
+    fora = [c for c in estado.vivos if c.reducao_dano == 0.5]
     assert len(fora) == 2, [c.nome for c in fora]
     # quem lancou vai sempre, e o aliado escolhido tambem
     assert {c.user_id for c in fora} == {JOGADORES[0], JOGADORES[1]}
-    # e o terceiro continua na mira
-    assert estado.combatente(JOGADORES[2]).ameaca_fator == 1.0
-    print("  Dimension Door tira ele e um aliado da mira, e so os dois: ok")
+    assert estado.combatente(JOGADORES[2]).reducao_dano == 0
+    # e ele ataca na mesma rodada
+    assert await db.ataques_da_rodada(conn, run["id"], cog._passo(run), 1)
+    print("  Dimension Door corta o dano dele e de um aliado, e ele ataca: ok")
 
 
 async def main():
@@ -538,6 +560,7 @@ async def main():
         await caso_twinned_pega_um_alvo_a_mais()
         await caso_heightened_poe_desvantagem_no_save()
         await caso_quickened_deixa_o_turno_livre()
+        await caso_a_segunda_magia_da_rodada_gasta_o_turno()
         await caso_quickened_que_mata_o_ultimo_encerra_o_combate()
         await caso_quickened_e_golpe_juntos_nao_perdem_dano()
         await caso_quickened_que_chega_tarde_devolve_o_uso()

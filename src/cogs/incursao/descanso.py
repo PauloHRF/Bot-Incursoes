@@ -205,7 +205,6 @@ class Descanso:
         linhas: list[str] = []
 
         hps: dict[int, int] = {}
-        thps: dict[int, int] = {}
         for c in combatentes:
             nota = []
             if troca.cura_pct:
@@ -218,17 +217,10 @@ class Descanso:
                 if quanto:
                     hps[c.user_id] = c.hp_atual
                     nota.append(f"+{quanto} de HP")
-            if troca.thp_pct:
-                ganho = max(1, (c.hp_max * troca.thp_pct) // 100)
-                motor.ganhar_thp(c, ganho)
-                thps[c.user_id] = c.thp
-                nota.append(f"+{ganho} de vida temporária")
             if nota:
                 linhas.append(f"• **{c.nome}** {', '.join(nota)}")
         if hps:
             await db.definir_hp_varios(self.bot.db, run["id"], hps)
-        if thps:
-            await db.definir_thp_varios(self.bot.db, run["id"], thps)
 
         if troca.exaustao:
             for c in combatentes:

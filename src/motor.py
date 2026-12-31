@@ -405,11 +405,11 @@ class Combatente:
     # ameaca: o guerreiro chama o dobro do mago pelo mesmo golpe. Ver
     # `ameaca.gerada_por`.
     classe: str = ""
-    # Fly: multiplica o PESO dele no sorteio, nao a ameaca crua. A curva
+    # Multiplica o PESO dele no sorteio, nao a ameaca crua. A curva
     # x/(x+Y) e quase reta embaixo — ameaca 1 e 2 estao a 1,8x de distancia —,
     # entao mexer na ameaca so daria "modesto" ou "imune", sem meio-termo. O
     # fator e esse meio-termo: 0.2 deixa dificil de alcancar sem invulneravel.
-    # Em 0 e imunidade de verdade, que e o Antilife Shell do druida.
+    # Em 0 e imunidade de verdade.
     ameaca_fator: float = 1.0
     # Wild Shape: enquanto dura, o corpo dele e de outro bicho. O nome entra
     # para o painel dizer de que forma ele esta.

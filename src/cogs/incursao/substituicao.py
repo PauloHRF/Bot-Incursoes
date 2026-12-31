@@ -63,13 +63,6 @@ class Substituicao:
                 ),
                 None,
             )
-            if habilidade is not None:
-                aviso = await self._aviso_de_requisito(run, estado, alvo_id, habilidade)
-                if aviso:
-                    canal = await self._canal(run)
-                    if canal:
-                        await canal.send(aviso + " A vez continua aberta.")
-                    return
             # O uso e gasto AQUI, e nao ao propor: entre propor e resolver passa
             # uma votacao, e proposta recusada nao pode custar o uso de ninguem.
             # Se ele acabou nesse meio-tempo, o grupo e avisado e a vez continua
@@ -120,9 +113,6 @@ class Substituicao:
                 f"`{acao}` não é uma ação que o grupo possa usar por ele. "
                 f"Poção não entra: ela é do ouro dele."
             )
-        aviso = await self._aviso_de_requisito(run, estado, alvo_id, habilidade)
-        if aviso:
-            return None, aviso
         opcoes = await self._alvos_possiveis(run, habilidade, estado)
         if opcoes is None:
             return (habilidade.id, []), ""

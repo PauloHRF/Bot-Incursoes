@@ -198,6 +198,42 @@ número que vá para o jogo:
   formações em 100/100/100/0% davam taxa negativa. Ver
   `tools/simulacao/estatisticas.mesa_azarada`.
 
+## Quem está forte demais: a incursão inteira
+
+```bash
+python tools/medir_classes.py --tier 3
+python tools/medir_classes.py --saida docs/FORCA_DAS_CLASSES.md
+```
+
+As lutas dos outros comandos começam com tudo cheio. Este joga as incursões de
+`data/incursoes` do começo ao fim: as salas sorteadas do banco, os descansos e o
+combate final, com as criaturas como estão no jogo. Perder uma sala de teste
+cobra o que o bot cobra: HP, debuff ou a emboscada dos Mímicos. HP, caídos,
+condições e usos passam de uma sala para a outra.
+
+- **O grupo foge do combate.** Entre as três portas, abre a sala de teste em que
+  é melhor. Com a porta ao acaso, as lutas eram quase o dobro e a vitória caía
+  pela metade.
+- **As criaturas não são reforçadas.** Dar mais HP a elas alonga a luta, e isso
+  prejudica quem tem habilidade "1x por combate".
+- **Tier sem incursão não é medido.** Hoje é o caso do 6.
+- **Os grupos são sorteados**, cinco classes sem repetir. Cada masmorra informa
+  sobre cinco classes, e nenhuma é julgada por um grupo-base escolhido a dedo.
+- **O número de uma classe é a vitória dos grupos com ela menos a dos grupos sem
+  ela.**
+- **As classes são comparadas com as melhores escolhas delas**, medidas antes em
+  outro conjunto de masmorras.
+- **O valor de uma habilidade é o que o grupo perde sem ela.** Só as ativas que
+  o jogador clica entram; reação e passiva ficam de fora.
+- **⬆️ e ⬇️ exigem 10 pontos E três erros padrão.** São mais de cem comparações
+  por tier: com menos rigor, algumas apareceriam só por sorte.
+
+Quem joga é uma política, e ela pode jogar mal uma habilidade. Antes de mexer
+no jogo, repita com `--politica simples`: achado que só aparece numa das duas é
+sobre a política. Ficam de fora itens e poções.
+
+O padrão, 3000 incursões por passo, leva alguns minutos por tier.
+
 ## Resultados e interpretação
 
 `--relatorio PASTA` grava:

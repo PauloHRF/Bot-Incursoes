@@ -105,12 +105,7 @@ async def na_vigilia(conn, canal, cog, mesa=None):
     return run
 
 
-async def thps(conn, run_id):
-    """A vida temporária de cada um, lida do banco e não da memória."""
-    async with conn.execute(
-        "SELECT user_id, thp FROM run_participantes WHERE run_id = ?", (run_id,)
-    ) as cur:
-        return {r["user_id"]: r["thp"] for r in await cur.fetchall()}
+
 
 
 def fechar(conn):
@@ -149,7 +144,6 @@ def caso_as_trocas_do_catalogo():
     for troca in X.CATALOGO_DE_TROCAS:
         algo = (
             troca.cura_pct
-            or troca.thp_pct
             or troca.limpa_debuffs
             or troca.ouro_de_sala
             or troca.buff
@@ -536,22 +530,25 @@ async def caso_a_vigilia_sobrevive_a_um_restart():
     fechar(conn)
     print("  os botões da vigília sobrevivem a um restart: ok")
 
-async def caso_folego_cura_e_da_thp():
-    """Recuperar o fôlego: 20% de cura, 10% de temporária, e nada cobrado."""
+async def caso_folego_so_cura():
+    """Recuperar o fôlego: 30% de cura, e nada cobrado."""
     conn, canal, cog, incursao = await preparar("Longa")
-    run, parada = await _vigilia_com(conn, canal, cog, "folego")
-    troca = X.TROCA_POR_ID["folego"]
-
-    # Entraram inteiros: a cura bate no teto, mas a temporária é por cima.
-    temporaria = await thps(conn, run["id"])
-    esperado = max(1, (HP_MAX * troca.thp_pct) // 100)
-    assert temporaria and all(t == esperado for t in temporaria.values()), temporaria
+    run = await na_vigilia(conn, canal, cog, mesa=_mesa_com("folego"))
+    for user_id in JOGADORES:
+        await db.definir_hp(conn, run["id"], user_id, 1)
+    msg = await canal.fetch_message(run["mensagem_id"])
+    for user_id in JOGADORES:
+        await cog.votar_troca(
+            FakeInteraction(canal, user_id, msg), run["id"], run["linha_atual"], "folego"
+        )
+    hps = await db.hp_dos_participantes(conn, run["id"])
+    assert all(hps[u] == 1 + HP_MAX * 30 // 100 for u in JOGADORES), hps
     assert not await db.condicoes_da_run(conn, run["id"]), (
         "o fôlego não cobra nada: ninguém deveria sair com condição"
     )
     await conn.close()
     fechar(conn)
-    print("  o fôlego cura, dá temporária e não cobra: ok")
+    print("  o fôlego cura 30% e não cobra: ok")
 
 
 async def caso_reservas_cobra_dois_pontos():
@@ -666,7 +663,7 @@ async def caso_a_vigilia_levanta_quem_caiu():
             FakeInteraction(canal, user_id, msg), run["id"], parada, "folego"
         )
     hps = await db.hp_dos_participantes(conn, run["id"])
-    assert hps[caido] == max(1, (HP_MAX * 20) // 100), (
+    assert hps[caido] == max(1, (HP_MAX * 30) // 100), (
         f"o caído deveria voltar com a cura da troca, veio {hps[caido]}"
     )
 
@@ -856,7 +853,7 @@ async def main() -> None:
     await caso_a_maioria_fecha_a_vigilia()
     await caso_a_vigilia_aplica_uma_vez_so()
     await caso_a_vigilia_sobrevive_a_um_restart()
-    await caso_folego_cura_e_da_thp()
+    await caso_folego_so_cura()
     await caso_reservas_cobra_dois_pontos()
     await caso_feridas_limpa_debuff_e_deixa_exaustao()
     await caso_revirar_paga_o_ouro_de_uma_sala()

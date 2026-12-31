@@ -1389,7 +1389,7 @@
    "faz": "habilidade:rage",
    "alvos": [],
    "leu": {
-    "resposta": "✨ **Rage** — vale por 3 turno(s), ate a rodada 3.\n⚔️ 🎲 **11** +5 = **16** vs CA 12 — acertou Carniçal 1, **13** de dano.\n⤷ arma 1d12+3 → **11**\n⤷ passiva +2",
+    "resposta": "✨ **Rage** — vale por 3 turno(s), ate a rodada 3.\n⚔️ 🎲 **11** +5 = **16** vs CA 12 — acertou Carniçal 1, **10** de dano.\n⤷ arma 1d12 → **8**\n⤷ passiva +2",
     "apagada": true
    },
    "canal": [
@@ -1426,7 +1426,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **13** de dano\n✨ Barbaro101 usa **Rage**"
+         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **10** de dano\n✨ Barbaro101 usa **Rage**"
         }
        ],
        "flags": 0,
@@ -1555,7 +1555,7 @@
        "bonus": 5,
        "ca_alvo": 12,
        "d20": 11,
-       "dano": 13,
+       "dano": 10,
        "indice": 0,
        "origem": "habilidade",
        "passo": 4,
@@ -1730,7 +1730,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **13** de dano\n✨ Barbaro101 usa **Rage**"
+         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **10** de dano\n✨ Barbaro101 usa **Rage**"
         }
        ],
        "flags": 0,
@@ -1923,7 +1923,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **13** de dano\n✨ Barbaro101 usa **Rage**"
+         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **10** de dano\n✨ Barbaro101 usa **Rage**"
         },
         {
          "inline": false,
@@ -2137,7 +2137,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **13** de dano\n✨ Barbaro101 usa **Rage**"
+         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **10** de dano\n✨ Barbaro101 usa **Rage**"
         },
         {
          "inline": false,
@@ -2404,7 +2404,7 @@
         {
          "inline": false,
          "name": "Rodada 1",
-         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **13** de dano\n✨ Barbaro101 usa **Rage**"
+         "value": "✨ Bruxo103 usa **Arms of Hadar**\n↩️ **Carniçal 3** · Mordida · 🎲 14 +4 = **18** vs CA 17 → **9** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 5 +4 = **9** vs CA 17 → errou Paladino104\n💥 **CRITICO!** Patrulheiro105 · 🎲 **20** → **15** de dano\n✨ Patrulheiro105 usa **Marca do Cacador**\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 14 → **12** de dano em Bardo102\n↩️ **Carniçal 2** · Mordida · 🎲 7 +4 = **11** vs CA 14 → errou Bardo102\n↩️ **Espectro 2** · Drenar Vida · 🎲 3 +4 = **7** vs CA 14 → errou Bardo102\n↩️ **Espectro 1** · Drenar Vida · 🎲 8 +4 = **12** vs CA 15 → errou Barbaro101\n⚔️ Barbaro101 · 🎲 11 +5 = **16** vs CA 12 → **10** de dano\n✨ Barbaro101 usa **Rage**"
         },
         {
          "inline": false,
@@ -2517,7 +2517,7 @@
        "alvo_tipo": "inimigo",
        "dono": 102,
        "efeito": "atordoado",
-       "expira": 3,
+       "expira": 4,
        "passo": 4,
        "run_id": 1,
        "valor": "{\"por\": \"Dissonant Whispers\"}"
@@ -2614,7 +2614,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **7** +5 = **12** vs CA 12 — acertou Carniçal 2, **14** de dano.\n⤷ arma 1d12+3 → **12**\n⤷ passiva +2",
+    "resposta": "⚔️ 🎲 **7** +5 = **12** vs CA 12 — acertou Carniçal 2, **11** de dano.\n⤷ arma 1d12 → **9**\n⤷ passiva +2",
     "apagada": true
    },
    "canal": [
@@ -2651,7 +2651,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **14** de dano"
+         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **11** de dano"
         }
        ],
        "flags": 0,
@@ -2774,7 +2774,7 @@
        "bonus": 5,
        "ca_alvo": 12,
        "d20": 7,
-       "dano": 14,
+       "dano": 11,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -2823,16 +2823,6 @@
       }
      ],
      "-": [
-      {
-       "alvo_id": 1,
-       "alvo_tipo": "inimigo",
-       "dono": 102,
-       "efeito": "atordoado",
-       "expira": 3,
-       "passo": 4,
-       "run_id": 1,
-       "valor": "{\"por\": \"Dissonant Whispers\"}"
-      },
       {
        "alvo_id": 101,
        "alvo_tipo": "personagem",
@@ -2978,7 +2968,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **14** de dano"
+         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **11** de dano"
         },
         {
          "inline": false,
@@ -3205,7 +3195,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **14** de dano"
+         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **11** de dano"
         },
         {
          "inline": false,
@@ -3433,7 +3423,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **14** de dano"
+         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **11** de dano"
         },
         {
          "inline": false,
@@ -3682,7 +3672,7 @@
         {
          "inline": false,
          "name": "Rodada 2",
-         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **14** de dano"
+         "value": "✨ Paladino104 usa **Cura pelas Maos**\n↩️ **Carniçal 3** · Mordida · 🎲 19 +4 = **23** vs CA 17 → **10** de dano em Paladino104\n↩️ **Carniçal 3** · Mordida · 🎲 13 +4 = **17** vs CA 17 → **6** de dano em Paladino104\n💨 Patrulheiro105 · 🎲 5 +6 = **11** vs CA 12 → errou\n↩️ **Carniçal 2** · Mordida · 🎲 16 +4 = **20** vs CA 15 → **2** de dano em Barbaro101\n↩️ **Carniçal 2** · Mordida · 🎲 9 +4 = **13** vs CA 15 → errou Barbaro101\n↩️ **Espectro 2** · Drenar Vida · 🎲 15 +4 = **19** vs CA 15 → **4** de dano em Patrulheiro105\n✴️ **Espectro 2** · Drenar Vida em Patrulheiro105 · 🎲 12 +5 = **17** vs CD 16 → resistiu\n✨ Bardo102 usa **Dissonant Whispers**\n↩️ **Espectro 1** · Drenar Vida · 🎲 9 +4 = **13** vs CA 14 → errou Bardo102\n⚔️ Barbaro101 · 🎲 7 +5 = **12** vs CA 12 → **11** de dano"
         },
         {
          "inline": false,
@@ -4054,6 +4044,16 @@
        "passo": 4,
        "run_id": 1,
        "valor": "{\"dano_bonus\": \"1d6\"}"
+      },
+      {
+       "alvo_id": 1,
+       "alvo_tipo": "inimigo",
+       "dono": 102,
+       "efeito": "atordoado",
+       "expira": 4,
+       "passo": 4,
+       "run_id": 1,
+       "valor": "{\"por\": \"Dissonant Whispers\"}"
       },
       {
        "alvo_id": 101,
@@ -4928,7 +4928,7 @@
    "faz": "ataque",
    "alvos": [],
    "leu": {
-    "resposta": "⚔️ 🎲 **19** +5 = **24** vs CA 12 — acertou Espectro 2, **10** de dano.",
+    "resposta": "⚔️ 🎲 **19** +5 = **24** vs CA 12 — acertou Espectro 2, **7** de dano.",
     "apagada": true
    },
    "canal": [
@@ -4945,7 +4945,7 @@
         {
          "inline": false,
          "name": "Inimigos (1 de pé de 5)",
-         "value": "☠️ ~~Carniçal 1~~ — abatido\n☠️ ~~Carniçal 2~~ — abatido\n☠️ ~~Carniçal 3~~ — abatido\n☠️ ~~Espectro 1~~ — abatido\n👹 **Espectro 2** ▰▰▰▱▱▱▱▱ · CA 12 · 1 golpes"
+         "value": "☠️ ~~Carniçal 1~~ — abatido\n☠️ ~~Carniçal 2~~ — abatido\n☠️ ~~Carniçal 3~~ — abatido\n☠️ ~~Espectro 1~~ — abatido\n👹 **Espectro 2** ▰▰▰▰▱▱▱▱ · CA 12 · 1 golpes"
         },
         {
          "inline": false,
@@ -4955,7 +4955,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Barbaro101 24% · Paladino104 24% · Bruxo103 19% · Patrulheiro105 17% · Bardo102 16%"
+         "value": "Paladino104 25% · Barbaro101 23% · Bruxo103 19% · Patrulheiro105 17% · Bardo102 16%"
         },
         {
          "inline": false,
@@ -4965,7 +4965,7 @@
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "⚔️ Bruxo103 · 🎲 12 +5 = **17** vs CA 12 → **9** de dano\n⚔️ Paladino104 · 🎲 10 +7 = **17** vs CA 12 → **12** de dano\n💨 Patrulheiro105 · 🎲 3 +6 = **9** vs CA 12 → errou\n↩️ **Espectro 2** · Drenar Vida · 🎲 13 +4 = **17** vs CA 15 → **11** de dano em Barbaro101\n✴️ **Espectro 2** · Drenar Vida em Barbaro101 · 🎲 7 +5 = **12** vs CD 16 → falhou: **🩸 Deterioração**\n🧪 **Barbaro101** fica com 🩸 Deterioração — -10% do HP máximo.\n💨 Bardo102 · 🎲 5 +5 = **10** vs CA 12 → errou\n⚔️ Bardo102 · 🎲 10 +5 = **15** vs CA 12 → **1** de dano\n⚔️ Barbaro101 · 🎲 19 +5 = **24** vs CA 12 → **10** de dano"
+         "value": "⚔️ Bruxo103 · 🎲 12 +5 = **17** vs CA 12 → **9** de dano\n⚔️ Paladino104 · 🎲 10 +7 = **17** vs CA 12 → **12** de dano\n💨 Patrulheiro105 · 🎲 3 +6 = **9** vs CA 12 → errou\n↩️ **Espectro 2** · Drenar Vida · 🎲 13 +4 = **17** vs CA 15 → **11** de dano em Barbaro101\n✴️ **Espectro 2** · Drenar Vida em Barbaro101 · 🎲 7 +5 = **12** vs CD 16 → falhou: **🩸 Deterioração**\n🧪 **Barbaro101** fica com 🩸 Deterioração — -10% do HP máximo.\n💨 Bardo102 · 🎲 5 +5 = **10** vs CA 12 → errou\n⚔️ Bardo102 · 🎲 10 +5 = **15** vs CA 12 → **1** de dano\n⚔️ Barbaro101 · 🎲 19 +5 = **24** vs CA 12 → **7** de dano"
         }
        ],
        "flags": 0,
@@ -5030,7 +5030,7 @@
        "bonus": 5,
        "ca_alvo": 12,
        "d20": 19,
-       "dano": 10,
+       "dano": 7,
        "indice": 0,
        "origem": "turno",
        "passo": 4,
@@ -5075,7 +5075,7 @@
        "expira": 6,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":5}"
+       "valor": "{\"ameaca\":3}"
       }
      ],
      "-": [
@@ -5151,7 +5151,7 @@
        "dano": "2d6",
        "golpes": "[{\"nome\": \"Drenar Vida\", \"ataque\": 4, \"dano\": \"2d6\", \"efeito\": {\"nome\": \"Drenar Vida\", \"save\": \"CON\", \"cd\": 16, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": null,
-       "hp_atual": 7,
+       "hp_atual": 10,
        "hp_max": 22,
        "indice": 4,
        "matilha": 0,
@@ -5224,7 +5224,7 @@
         {
          "inline": false,
          "name": "Inimigos (1 de pé de 5)",
-         "value": "☠️ ~~Carniçal 1~~ — abatido\n☠️ ~~Carniçal 2~~ — abatido\n☠️ ~~Carniçal 3~~ — abatido\n☠️ ~~Espectro 1~~ — abatido\n👹 **Espectro 2** ▰▰▰▱▱▱▱▱ · CA 12 · 1 golpes"
+         "value": "☠️ ~~Carniçal 1~~ — abatido\n☠️ ~~Carniçal 2~~ — abatido\n☠️ ~~Carniçal 3~~ — abatido\n☠️ ~~Espectro 1~~ — abatido\n👹 **Espectro 2** ▰▰▰▰▱▱▱▱ · CA 12 · 1 golpes"
         },
         {
          "inline": false,
@@ -5234,7 +5234,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Barbaro101 24% · Paladino104 24% · Bruxo103 19% · Patrulheiro105 17% · Bardo102 16%"
+         "value": "Paladino104 25% · Barbaro101 23% · Bruxo103 19% · Patrulheiro105 17% · Bardo102 16%"
         },
         {
          "inline": false,
@@ -5244,7 +5244,7 @@
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "⚔️ Bruxo103 · 🎲 12 +5 = **17** vs CA 12 → **9** de dano\n⚔️ Paladino104 · 🎲 10 +7 = **17** vs CA 12 → **12** de dano\n💨 Patrulheiro105 · 🎲 3 +6 = **9** vs CA 12 → errou\n↩️ **Espectro 2** · Drenar Vida · 🎲 13 +4 = **17** vs CA 15 → **11** de dano em Barbaro101\n✴️ **Espectro 2** · Drenar Vida em Barbaro101 · 🎲 7 +5 = **12** vs CD 16 → falhou: **🩸 Deterioração**\n🧪 **Barbaro101** fica com 🩸 Deterioração — -10% do HP máximo.\n💨 Bardo102 · 🎲 5 +5 = **10** vs CA 12 → errou\n⚔️ Bardo102 · 🎲 10 +5 = **15** vs CA 12 → **1** de dano\n⚔️ Barbaro101 · 🎲 19 +5 = **24** vs CA 12 → **10** de dano"
+         "value": "⚔️ Bruxo103 · 🎲 12 +5 = **17** vs CA 12 → **9** de dano\n⚔️ Paladino104 · 🎲 10 +7 = **17** vs CA 12 → **12** de dano\n💨 Patrulheiro105 · 🎲 3 +6 = **9** vs CA 12 → errou\n↩️ **Espectro 2** · Drenar Vida · 🎲 13 +4 = **17** vs CA 15 → **11** de dano em Barbaro101\n✴️ **Espectro 2** · Drenar Vida em Barbaro101 · 🎲 7 +5 = **12** vs CD 16 → falhou: **🩸 Deterioração**\n🧪 **Barbaro101** fica com 🩸 Deterioração — -10% do HP máximo.\n💨 Bardo102 · 🎲 5 +5 = **10** vs CA 12 → errou\n⚔️ Bardo102 · 🎲 10 +5 = **15** vs CA 12 → **1** de dano\n⚔️ Barbaro101 · 🎲 19 +5 = **24** vs CA 12 → **7** de dano"
         },
         {
          "inline": false,
@@ -5381,7 +5381,7 @@
         {
          "inline": false,
          "name": "❗ Ameaça",
-         "value": "Barbaro101 24% · Paladino104 24% · Bruxo103 19% · Patrulheiro105 17% · Bardo102 16%"
+         "value": "Paladino104 25% · Barbaro101 23% · Bruxo103 19% · Patrulheiro105 17% · Bardo102 16%"
         },
         {
          "inline": false,
@@ -5391,7 +5391,7 @@
         {
          "inline": false,
          "name": "Rodada 4",
-         "value": "⚔️ Bruxo103 · 🎲 12 +5 = **17** vs CA 12 → **9** de dano\n⚔️ Paladino104 · 🎲 10 +7 = **17** vs CA 12 → **12** de dano\n💨 Patrulheiro105 · 🎲 3 +6 = **9** vs CA 12 → errou\n↩️ **Espectro 2** · Drenar Vida · 🎲 13 +4 = **17** vs CA 15 → **11** de dano em Barbaro101\n✴️ **Espectro 2** · Drenar Vida em Barbaro101 · 🎲 7 +5 = **12** vs CD 16 → falhou: **🩸 Deterioração**\n🧪 **Barbaro101** fica com 🩸 Deterioração — -10% do HP máximo.\n💨 Bardo102 · 🎲 5 +5 = **10** vs CA 12 → errou\n⚔️ Bardo102 · 🎲 10 +5 = **15** vs CA 12 → **1** de dano\n⚔️ Barbaro101 · 🎲 19 +5 = **24** vs CA 12 → **10** de dano"
+         "value": "⚔️ Bruxo103 · 🎲 12 +5 = **17** vs CA 12 → **9** de dano\n⚔️ Paladino104 · 🎲 10 +7 = **17** vs CA 12 → **12** de dano\n💨 Patrulheiro105 · 🎲 3 +6 = **9** vs CA 12 → errou\n↩️ **Espectro 2** · Drenar Vida · 🎲 13 +4 = **17** vs CA 15 → **11** de dano em Barbaro101\n✴️ **Espectro 2** · Drenar Vida em Barbaro101 · 🎲 7 +5 = **12** vs CD 16 → falhou: **🩸 Deterioração**\n🧪 **Barbaro101** fica com 🩸 Deterioração — -10% do HP máximo.\n💨 Bardo102 · 🎲 5 +5 = **10** vs CA 12 → errou\n⚔️ Bardo102 · 🎲 10 +5 = **15** vs CA 12 → **1** de dano\n⚔️ Barbaro101 · 🎲 19 +5 = **24** vs CA 12 → **7** de dano"
         },
         {
          "inline": false,
@@ -5658,7 +5658,7 @@
        "expira": 7,
        "passo": 4,
        "run_id": 1,
-       "valor": "{\"ameaca\":3}"
+       "valor": "{\"ameaca\":5}"
       }
      ],
      "-": []
@@ -5694,7 +5694,7 @@
        "dano": "2d6",
        "golpes": "[{\"nome\": \"Drenar Vida\", \"ataque\": 4, \"dano\": \"2d6\", \"efeito\": {\"nome\": \"Drenar Vida\", \"save\": \"CON\", \"cd\": 16, \"texto\": \"\", \"dano\": null, \"alvos\": 1, \"atordoa\": 0, \"debuff\": [\"deterioracao\"], \"cada\": 2, \"recarga\": null, \"save_repete\": false, \"metade\": false}}]",
        "habilidade": null,
-       "hp_atual": 7,
+       "hp_atual": 10,
        "hp_max": 22,
        "indice": 4,
        "matilha": 0,

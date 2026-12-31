@@ -46,7 +46,7 @@ SEM_DEFESA = {**SACO, "ataque": -40}
 
 DOC = [
     (19, 14, 4, 3, 5, 5, "1d10"),
-    (31, 15, 4, 4, 7, 7, "1d10"),
+    (31, 15, 4, 4, 7, 7, "1d10+2"),
     (45, 16, 5, 4, 8, 8, "2d10"),
     (59, 17, 5, 5, 10, 9, "2d10"),
     (73, 18, 6, 5, 11, 11, "3d10"),
@@ -138,8 +138,9 @@ def caso_tudo_e_uma_vez_por_combate():
     assert len(ativas) >= 9, f"uma por opcao dos tres tiers impares, nao {len(ativas)}"
     for h in ativas:
         assert h.escopo == "combate", (h.nome, h.escopo)
-        assert h.vezes == 1, (h.nome, h.vezes)
-        assert "1x por combate" in h.texto, h.nome
+        # Healing Light é a exceção: uma cura só não disputava a escolha.
+        assert h.vezes == (2 if h.id == "healing_light" else 1), (h.nome, h.vezes)
+        assert f"{h.vezes}x por combate" in h.texto, h.nome
     # e nenhuma outra classe tem isso: o mago e o clerigo misturam escopos
     do_mago = {
         h.escopo

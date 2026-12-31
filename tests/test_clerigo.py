@@ -35,10 +35,10 @@ SACO = {**INDEFESO, "hp": 500, "ataque": 1, "dano": "1d1"}
 # A tabela do documento: hp, ca, skills, bonus, prof, acerto, dano.
 DOC = [
     (19, 15, 4, 3, 5, 5, "1d8"),
-    (31, 16, 4, 4, 7, 7, "1d8"),
-    (45, 17, 5, 4, 8, 8, "2d8"),
-    (59, 18, 5, 5, 10, 9, "2d8"),
-    (73, 19, 6, 5, 11, 11, "3d8"),
+    (31, 16, 4, 4, 7, 7, "1d8+3"),
+    (45, 17, 5, 4, 8, 8, "2d8+3"),
+    (59, 18, 5, 5, 10, 9, "2d8+4"),
+    (73, 19, 6, 5, 11, 11, "3d8+4"),
 ]
 
 
@@ -333,6 +333,12 @@ async def caso_guiding_bolt_da_vantagem_ao_grupo():
     # e todo mundo do grupo ataca aquele inimigo com vantagem
     for c in estado.vivos:
         assert alvo in c.vantagem_contra, (c.nome, c.vantagem_contra)
+    # quem lancou ja gastou a vez desta rodada: a vantagem dele e a da proxima
+    dele = next(
+        e for e in await db.efeitos_ativos(conn, run["id"], cog._passo(run), 0)
+        if e["efeito"] == f"guiding_bolt:{JOGADORES[0]}"
+    )
+    assert dele["expira"] == estado.rodada + 2, dele
     print(f"  Guiding Bolt da {levou} de dano e vantagem para o grupo inteiro: ok")
 
 

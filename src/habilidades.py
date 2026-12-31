@@ -94,6 +94,12 @@ def _usos(por: str, vezes: int = 1) -> dict:
     return {"por": por, "vezes": vezes}
 
 
+def no_tier(acao: dict, tier: int) -> dict:
+    """A ação com o que `por_tier` muda nela, no maior degrau até este tier."""
+    degraus = [t for t in acao.get("por_tier") or {} if t <= tier]
+    return {**acao, **acao["por_tier"][max(degraus)]} if degraus else acao
+
+
 MULTIATAQUE = Habilidade(
     "multiataque", "Multiattack", PASSIVA, "Ataca 2x por rodada.", {"ataques": 2}
 )
@@ -209,13 +215,12 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
         # acao cheia, e `bonus_uma_vez` poe o d10 num golpe so — somar em cada
         # um dobraria o que a habilidade promete.
         5: [Habilidade("brutal_strike", "Brutal Strike", ATIVA,
-                       "1x por incursao: com Reckless Attack ligado, o ataque "
-                       "sai com +1d10 de dano, e ele ganha o mesmo em THP.",
+                       "1x por incursao: o ataque sai com +1d10 de dano, e ele "
+                       "ganha o mesmo em THP.",
                        usos=_usos("incursao"),
                        acao={"tipo": "golpes", "acoes": 1,
                              "bonus_uma_vez": "1d10",
-                             "thp_igual_ao_bonus": True,
-                             "exige": "reckless_attack"})],
+                             "thp_igual_ao_bonus": True})],
         6: [Habilidade("furia_do_fim_do_mundo", "Furia do Fim do Mundo", PASSIVA,
                        "+3 de dano em todo golpe, e critico com 19 ou 20.",
                        {"dano_extra": 3, "critico_em": 19})],
@@ -421,10 +426,10 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                             "efeito": {"thp_na_cura": 4}},
                        ]}),
             Habilidade("danca_totemica", "Danca totemica", ATIVA,
-                       "1x por descanso: o grupo cura 10% da vida, ganha 4d6 de "
+                       "1x por descanso: o grupo cura 10% da vida, ganha 2d6 de "
                        "THP e +1d6+4 no proximo ataque.",
                        usos=_usos("descanso"),
-                       acao={"tipo": "grupo", "thp": "4d6", "turnos": 1,
+                       acao={"tipo": "grupo", "thp": "2d6", "turnos": 1,
                              "cura_fracao": 0.1,
                              "efeitos": {"dano_bonus": "1d6+4"}})],
         # O gatilho do Espirito Guardiao cai de 19 para 15: a Sintonizacao
@@ -474,8 +479,8 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                             "texto": "4d6 e o grupo ataca ele com vantagem"},
                        ]}),
             Habilidade("cure_wounds", "Cure Wounds", ATIVA,
-                       "1x por descanso: cura um aliado em 30% do HP maximo dele.",
-                       usos=_usos("descanso"),
+                       "2x por descanso: cura um aliado em 30% do HP maximo dele.",
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "cura", "fracao": 0.3, "alvo": "aliado"},
                        exige_escolha=("magia_t1", "cure_wounds")),
             Habilidade("command", "Command", ATIVA,
@@ -485,9 +490,9 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "save", "save": "SAB", "alvos": 1, "atordoa": 1},
                        exige_escolha=("magia_t1", "command")),
             Habilidade("guiding_bolt", "Guiding Bolt", ATIVA,
-                       "1x por descanso: 4d6 de dano num inimigo; o grupo ataca "
+                       "2x por descanso: 4d6 de dano num inimigo; o grupo ataca "
                        "ele com vantagem na proxima rodada.",
-                       usos=_usos("descanso"),
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "save", "save": "DES", "alvos": 1,
                              "dano": "4d6", "sem_save": True, "turnos": 1,
                              "vantagem_do_grupo": True},
@@ -532,15 +537,15 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
             # custaria reescrever todas as linhas e consertar o `vez`, por um
             # -2 que move a criatura um slot. A magia fica so no estouro.
             Habilidade("spirit_guardians", "Spirit Guardians", ATIVA,
-                       "1x por incursao: todos os inimigos fazem save de SAB; "
+                       "2x por incursao: todos os inimigos fazem save de SAB; "
                        "quem falha leva 3d8.",
-                       usos=_usos("incursao"),
+                       usos=_usos("incursao", 2),
                        acao={"tipo": "save", "save": "SAB", "alvos": "todos",
                              "dano": "3d8"},
                        exige_escolha=("magia_t3", "spirit_guardians")),
             Habilidade("mass_healing_word", "Mass Healing Word", ATIVA,
-                       "1x por descanso: o grupo inteiro cura 15% do HP maximo.",
-                       usos=_usos("descanso"),
+                       "2x por descanso: o grupo inteiro cura 15% do HP maximo.",
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "grupo", "cura_fracao": 0.15},
                        exige_escolha=("magia_t3", "mass_healing_word")),
             Habilidade("hypnotic_pattern", "Hypnotic Pattern", ATIVA,
@@ -573,7 +578,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                            {"id": "mass_cure_wounds", "nome": "Mass Cure Wounds",
                             "texto": "O grupo inteiro cura 5d8+5"},
                            {"id": "dominate_person", "nome": "Dominate Person",
-                            "texto": "Um inimigo ataca outro"},
+                            "texto": "Um inimigo ataca outro e perde duas vezes"},
                        ]}),
             Habilidade("flame_strike", "Flame Strike", ATIVA,
                        "1x por incursao: todos os inimigos fazem save de DES; "
@@ -589,10 +594,11 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        exige_escolha=("magia_t5", "mass_cure_wounds")),
             Habilidade("dominate_person", "Dominate Person", ATIVA,
                        "1x por descanso: um inimigo faz save de SAB; falhando, "
-                       "ataca outra criatura dele.",
+                       "ataca outra criatura dele e perde as duas proximas "
+                       "vezes.",
                        usos=_usos("descanso"),
                        acao={"tipo": "save", "save": "SAB", "alvos": 1,
-                             "vira_contra": True},
+                             "vira_contra": True, "atordoa": 2},
                        exige_escolha=("magia_t5", "dominate_person"))],
         6: [Habilidade("dominio_t6", "Dominio supremo", ESCOLHA,
                        "Escolhe um: Sentenca Divina, Milagre Vivo ou Manto dos Santos.",
@@ -738,9 +744,9 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                             "texto": "2d8 em todos, metade em quem resistir"},
                        ]}),
             Habilidade("magic_missile", "Magic Missile", ATIVA,
-                       "1x por descanso: 3d4+3 num inimigo. Nao tem save — os "
+                       "2x por descanso: 3d4+3 num inimigo. Nao tem save — os "
                        "dardos sempre acertam.",
-                       usos=_usos("descanso"),
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "save", "save": "DES", "alvos": 1,
                              "dano": "3d4+3", "sem_save": True},
                        exige_escolha=("magia_mago_t1", "magic_missile")),
@@ -752,9 +758,9 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "atordoa": 1},
                        exige_escolha=("magia_mago_t1", "sleep")),
             Habilidade("thunderwave_mago", "Thunderwave", ATIVA,
-                       "1x por descanso: todos os inimigos fazem save de CON; "
+                       "2x por descanso: todos os inimigos fazem save de CON; "
                        "quem falha leva 2d8, quem passa leva metade.",
-                       usos=_usos("descanso"),
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "save", "save": "CON", "alvos": "todos",
                              "dano": "2d8", "metade": True},
                        exige_escolha=("magia_mago_t1", "thunderwave_mago"))],
@@ -783,12 +789,12 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                            {"id": "hypnotic_pattern_mago", "nome": "Hypnotic Pattern",
                             "texto": "Os inimigos que falharem perdem a vez"},
                            {"id": "fly", "nome": "Fly",
-                            "texto": "Tres aliados saem de alcance por 3 rodadas"},
+                            "texto": "Tres aliados levam metade do dano por 3 rodadas"},
                        ]}),
             Habilidade("fireball", "Fireball", ATIVA,
-                       "1x por descanso: todos os inimigos fazem save de DES; "
+                       "2x por descanso: todos os inimigos fazem save de DES; "
                        "quem falha leva 8d6, quem passa leva metade.",
-                       usos=_usos("descanso"),
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "save", "save": "DES", "alvos": "todos",
                              "dano": "8d6", "metade": True},
                        exige_escolha=("magia_mago_t3", "fireball")),
@@ -805,11 +811,11 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
             # x/(x+10) e quase reta embaixo: mexer na ameaca crua so daria
             # "modesto" (13% -> 9%) ou "imune" (peso 0), sem meio-termo.
             Habilidade("fly", "Fly", ATIVA,
-                       "1x por descanso: tres aliados sobem fora de alcance "
-                       "por 3 rodadas — os inimigos quase deixam de mira-los.",
-                       usos=_usos("descanso"),
+                       "2x por descanso: tres aliados sobem fora de alcance "
+                       "por 3 rodadas e levam metade do dano.",
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "duracao", "turnos": 3, "alvo": "aliados",
-                             "alvos": 3, "efeitos": {"ameaca_fator": 0.1}},
+                             "alvos": 3, "efeitos": {"reducao_dano": 0.5}},
                        exige_escolha=("magia_mago_t3", "fly"))],
         4: [Habilidade("tradicao_arcana", "Tradicao arcana", ESCOLHA,
                        "Escolhe uma: Evocacao Potente, Escudo Arcano ou "
@@ -860,7 +866,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        "Escolhe um: Segunda Leitura, Sobrecarga Arcana ou Contingencia.",
                        escolha={"tipo": "opcao", "opcoes": [
                            {"id": "segunda_leitura", "nome": "Segunda Leitura",
-                            "texto": "Suas magias de 1x por descanso passam a 2x",
+                            "texto": "Suas magias por descanso ganham +1 uso",
                             "efeito": {"usos_por_descanso": 1}},
                            {"id": "sobrecarga_arcana", "nome": "Sobrecarga Arcana",
                             "texto": "1x por descanso, a sua magia mais forte sai com o dano maximo",
@@ -953,7 +959,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                            {"id": "hunger_of_hadar", "nome": "Hunger of Hadar",
                             "texto": "3d6 em todos E os que falharem perdem a vez"},
                            {"id": "healing_light", "nome": "Healing Light",
-                            "texto": "Cura 6d6 de um aliado"},
+                            "texto": "Cura 60% de um aliado, 2x por combate"},
                            {"id": "hypnotic_pattern_bruxo", "nome": "Hypnotic Pattern",
                             "texto": "Os inimigos que falharem perdem a vez"},
                        ]}),
@@ -967,9 +973,9 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "dano": "3d6", "atordoa": 1},
                        exige_escolha=("pacto_t3", "hunger_of_hadar")),
             Habilidade("healing_light", "Healing Light", ATIVA,
-                       "1x por combate: cura um aliado em 40% do HP maximo dele.",
-                       usos=_usos("combate"),
-                       acao={"tipo": "cura", "fracao": 0.4, "alvo": "aliado"},
+                       "2x por combate: cura um aliado em 60% do HP maximo dele.",
+                       usos=_usos("combate", 2),
+                       acao={"tipo": "cura", "fracao": 0.6, "alvo": "aliado"},
                        exige_escolha=("pacto_t3", "healing_light")),
             Habilidade("hypnotic_pattern_bruxo", "Hypnotic Pattern", ATIVA,
                        "1x por combate: todos os inimigos fazem save de SAB; "
@@ -1125,7 +1131,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                            {"id": "call_lightning", "nome": "Call Lightning",
                             "texto": "6d10 em todos, metade no sucesso"},
                            {"id": "conjure_animals", "nome": "Conjure Animals",
-                            "texto": "Um bando entra na luta e bate sozinho"},
+                            "texto": "Um bando entra na luta, bate sozinho e cresce com o tier"},
                        ]}),
             Habilidade("aura_of_vitality", "Aura of Vitality", ATIVA,
                        "1x por descanso: por 3 rodadas o grupo inteiro recupera "
@@ -1143,11 +1149,16 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        exige_escolha=("magia_druida_t3", "call_lightning")),
             Habilidade("conjure_animals", "Conjure Animals", ATIVA,
                        "1x por descanso: um bando de bichos entra na sala, age "
-                       "na vez dele e bate no inimigo mais ferido.",
+                       "na vez dele e bate no inimigo mais ferido. Fica maior "
+                       "nos tiers 4 e 5.",
                        usos=_usos("descanso"),
                        acao={"tipo": "invocar", "nome": "Bando selvagem",
                              "ca": 13, "ataque": 7, "dano": "2d6+3", "hp": 35,
-                             "ameaca": 6, "iniciativa": 2},
+                             "ameaca": 6, "iniciativa": 2,
+                             "por_tier": {
+                                 4: {"hp": 55, "dano": "3d6+5", "ataque": 9},
+                                 5: {"hp": 80, "dano": "5d6+5", "ataque": 10},
+                             }},
                        exige_escolha=("magia_druida_t3", "conjure_animals"))],
         4: [Habilidade("natureza_t4", "Dadiva da natureza", ESCOLHA,
                        "Escolhe uma: Forma Lunar, Pressagio ou Golpe Primal.",
@@ -1173,30 +1184,21 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        "Mass Cure Wounds.",
                        escolha={"tipo": "opcao", "opcoes": [
                            {"id": "antilife_shell", "nome": "Antilife Shell",
-                            "texto": "Dois aliados saem do alcance dos inimigos"},
+                            "texto": "O grupo leva metade do dano por 2 rodadas"},
                            {"id": "conjure_elemental", "nome": "Conjure Elemental",
                             "texto": "Um elemental de 70 HP entra na luta"},
                            {"id": "mass_cure_wounds_druida", "nome": "Mass Cure Wounds",
                             "texto": "O grupo inteiro cura 5d8+5"},
                        ]}),
-            # Voar precisou de fator porque a curva nao tinha meio-termo; aqui
-            # o extremo e o certo: no livro a esfera impede a criatura viva de
-            # entrar, e todo ataque de criatura neste bot e corpo a corpo.
-            #
-            # Fator ZERO nao e invulnerabilidade: o sorteio de alvo tira do
-            # bolo quem ja foi escolhido e renormaliza o que sobra (ver
-            # `ameaca.sortear_varios`). Enquanto houver alguem fora da esfera,
-            # a criatura bate nele; quando os dois protegidos sao tudo que
-            # resta, o peso zera para todos e o sorteio volta ao uniforme —
-            # eles levam pancada. A esfera desvia a atencao, nao apaga o alvo.
+            # Metade do dano, e nao mais "sair da mira": com dois fora do
+            # alcance as criaturas concentravam os golpes em quem sobrou, e o
+            # grupo vencia MENOS com a esfera do que sem ela.
             Habilidade("antilife_shell", "Antilife Shell", ATIVA,
-                       "1x por descanso: dois aliados ficam 2 rodadas fora do "
-                       "alcance — as criaturas batem em quem sobrou, e so neles "
-                       "se nao houver mais ninguem.",
+                       "1x por descanso: a barreira cobre o grupo por 2 rodadas, "
+                       "e todos levam metade do dano.",
                        usos=_usos("descanso"),
-                       acao={"tipo": "duracao", "turnos": 2, "alvo": "aliados",
-                             "alvos": 2,
-                             "efeitos": {"ameaca_fator": 0.0}},
+                       acao={"tipo": "grupo", "turnos": 2,
+                             "efeitos": {"reducao_dano": 0.5}},
                        exige_escolha=("magia_druida_t5", "antilife_shell")),
             Habilidade("conjure_elemental", "Conjure Elemental", ATIVA,
                        "1x por descanso: um elemental entra na sala com 70 HP, "
@@ -1242,16 +1244,16 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                             "texto": "3d6 num alvo, e ele perde a vez"},
                        ]}),
             Habilidade("chromatic_orb", "Chromatic Orb", ATIVA,
-                       "1x por descanso: 4d8 num inimigo. Nao tem save — a "
+                       "2x por descanso: 4d8 num inimigo. Nao tem save — a "
                        "esfera acerta.",
-                       usos=_usos("descanso"),
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "save", "save": "DES", "alvos": 1,
                              "dano": "4d8", "sem_save": True},
                        exige_escolha=("magia_feit_t1", "chromatic_orb")),
             Habilidade("burning_hands", "Burning Hands", ATIVA,
-                       "1x por descanso: todos os inimigos fazem save de DES; "
+                       "2x por descanso: todos os inimigos fazem save de DES; "
                        "quem falha leva 3d6, quem passa leva metade.",
-                       usos=_usos("descanso"),
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "save", "save": "DES", "alvos": "todos",
                              "dano": "3d6", "metade": True},
                        exige_escolha=("magia_feit_t1", "burning_hands")),
@@ -1331,7 +1333,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                                 "nao_repete": ("metamagia_t2",),
                                 "opcoes": [
                            {"id": "quickened", "nome": "Quickened Spell",
-                            "texto": "Lanca a magia E ataca no mesmo turno",
+                            "texto": "1x por rodada, lanca a magia E ataca no mesmo turno",
                             "efeito": {"magia_rapida": 1}},
                            {"id": "empowered_2", "nome": "Empowered Spell",
                             "texto": "+1d8 de dano em toda magia dele",
@@ -1351,7 +1353,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                            {"id": "cone_of_cold_feit", "nome": "Cone of Cold",
                             "texto": "8d8 em todos, metade no sucesso"},
                            {"id": "dimension_door", "nome": "Dimension Door",
-                            "texto": "Ele e um aliado saem da mira"},
+                            "texto": "Ele e um aliado levam metade do dano, e ele ainda ataca"},
                        ]}),
             # Polymorph num ALIADO: e a forma do druida emprestada a outro.
             Habilidade("polymorph", "Polymorph", ATIVA,
@@ -1372,14 +1374,14 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                              "dano": "8d8", "metade": True},
                        exige_escolha=("magia_feit_t5", "cone_of_cold_feit")),
             # Teleporte nao tem onde pegar; o que sobra dele e "sair de onde
-            # estava". Mesmo caminho do Antilife Shell, em duas pessoas.
+            # estava": o golpe pega de raspao.
             Habilidade("dimension_door", "Dimension Door", ATIVA,
-                       "1x por descanso: ele e um aliado desaparecem por 2 "
-                       "rodadas — nenhuma criatura consegue mira-los.",
+                       "1x por descanso: ele e um aliado piscam por 3 rodadas e "
+                       "levam metade do dano. Ele ataca na mesma rodada.",
                        usos=_usos("descanso"),
-                       acao={"tipo": "duracao", "turnos": 2, "alvo": "aliados",
-                             "alvos": 2, "inclui_quem_usou": True,
-                             "efeitos": {"ameaca_fator": 0.0}},
+                       acao={"tipo": "duracao", "turnos": 3, "alvo": "aliados",
+                             "alvos": 2, "inclui_quem_usou": True, "acoes": 1,
+                             "efeitos": {"reducao_dano": 0.5}},
                        exige_escolha=("magia_feit_t5", "dimension_door"))],
         6: [Habilidade("magia_indomada", "Magia Indomada", ESCOLHA,
                        "Escolhe uma: Surto Selvagem, Eco Arcano ou Metamagia Proibida.",
@@ -1399,7 +1401,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                                 "nao_repete": ("metamagia_t2", "metamagia_t4"),
                                 "opcoes": [
                            {"id": "quickened_3", "nome": "Quickened Spell",
-                            "texto": "Lanca a magia E ataca no mesmo turno",
+                            "texto": "1x por rodada, lanca a magia E ataca no mesmo turno",
                             "efeito": {"magia_rapida": 1}},
                            {"id": "empowered_3", "nome": "Empowered Spell",
                             "texto": "+1d8 de dano em toda magia dele",
@@ -1435,8 +1437,8 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
             # 20%, e nao os 30% do clerigo: a cura do bardo sempre foi a
             # menor do jogo de proposito — ele socorre com dado, nao com cura.
             Habilidade("healing_word", "Healing Word", ATIVA,
-                       "1x por descanso: cura um aliado em 20% do HP maximo dele.",
-                       usos=_usos("descanso"),
+                       "2x por descanso: cura um aliado em 20% do HP maximo dele.",
+                       usos=_usos("descanso", 2),
                        acao={"tipo": "cura", "fracao": 0.2, "alvo": "aliado"},
                        exige_escolha=("magia_bardo_t1", "healing_word")),
             Habilidade("dissonant_whispers_bardo", "Dissonant Whispers", ATIVA,
@@ -1495,7 +1497,7 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                            {"id": "aid", "nome": "Aid",
                             "texto": "O grupo ganha vida temporaria e cura"},
                            {"id": "invisibility", "nome": "Invisibility",
-                            "texto": "Um aliado sai da mira por 3 rodadas"},
+                            "texto": "Dois aliados atacam com vantagem e levam metade do dano"},
                        ]}),
             Habilidade("hypnotic_pattern_bardo", "Hypnotic Pattern", ATIVA,
                        "1x por incursao: todos os inimigos fazem save de SAB; "
@@ -1511,14 +1513,15 @@ HABILIDADES: dict[str, dict[int, list[Habilidade]]] = {
                        acao={"tipo": "grupo", "thp": "2d8", "cura_fracao": 0.1},
                        exige_escolha=("magia_bardo_t3", "aid")),
             # Invisibilidade e furtividade, e o bot nao tem nem uma nem outra.
-            # O que sobra dela e "nao te acham": mesmo caminho do Fly e do
-            # Antilife Shell, com o fator de ameaca.
+            # O que sobra dela e "nao te acham": bate com vantagem, e o golpe
+            # de volta pega de raspao.
             Habilidade("invisibility", "Invisibility", ATIVA,
-                       "1x por descanso: um aliado desaparece por 3 rodadas — "
-                       "os inimigos quase deixam de mira-lo.",
+                       "1x por descanso: dois aliados somem por 3 rodadas — "
+                       "atacam com vantagem e levam metade do dano.",
                        usos=_usos("descanso"),
                        acao={"tipo": "duracao", "turnos": 3, "alvo": "aliados",
-                             "alvos": 1, "efeitos": {"ameaca_fator": 0.1}},
+                             "alvos": 2,
+                             "efeitos": {"vantagem": True, "reducao_dano": 0.5}},
                        exige_escolha=("magia_bardo_t3", "invisibility"))],
         # Duas coisas no tier: o dado cresce de graca, e ele escolhe uma
         # passiva de pericia. O bardo do livro e metade recurso, metade saber.
@@ -1713,7 +1716,7 @@ NEUTRO: dict = {
     # ---- tier 6
     # Cunning Strike: o acerto cobra save de CON, e quem falha ataca pior.
     "veneno": False,
-    # Segunda Leitura: usos a mais nas habilidades de "1x por descanso".
+    # Segunda Leitura: um uso a mais em cada habilidade "por descanso".
     # Quem le e `Classe.habilidades_ate`, que ja entrega a lista com eles.
     "usos_por_descanso": 0,
     "sobrecarga": False,
